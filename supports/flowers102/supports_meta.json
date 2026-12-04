@@ -1,0 +1,108 @@
+{
+  "dataset": "flowers102",
+  "k_shots": [
+    1,
+    2,
+    4,
+    8,
+    16
+  ],
+  "seeds": [
+    1,
+    2,
+    3
+  ],
+  "prefix_nested": true,
+  "supports": {
+    "k1_s1": {
+      "file": "support_k1_s1.csv",
+      "num_images": 102,
+      "sha256_image_ids": "a283e5d0d90fd4043d6cd0276862f6e30163bcd46fd72d98df532a0d15502427",
+      "sha256_file": "c8121a9ea3fadd12b972f8bd01dbd4f827f77bd3293dc67bffb6f24761cb2f2e"
+    },
+    "k2_s1": {
+      "file": "support_k2_s1.csv",
+      "num_images": 204,
+      "sha256_image_ids": "3fbf69389d7d9341066e85372d90e083d0113fb6c9784fb646136824fcd5d7d0",
+      "sha256_file": "4a48b5d8f8c34a430340223700656ecda7f8317f373e1c0d391e920699201d28"
+    },
+    "k4_s1": {
+      "file": "support_k4_s1.csv",
+      "num_images": 408,
+      "sha256_image_ids": "938932f8b36be7852d57ff3bec75ee358ee2ff78d92646c4b9c6c95a2aa83dd3",
+      "sha256_file": "09eed6aa13175926937b41a8db0846702faa86e04abb4d95f81b7b2298daabbc"
+    },
+    "k8_s1": {
+      "file": "support_k8_s1.csv",
+      "num_images": 816,
+      "sha256_image_ids": "b7d45ddc1dd1cee2e843b7c1ca0f9f95d284639fed0d79e1111c7a4e9fcc0014",
+      "sha256_file": "ff8a89ecea34ec338c42118b79dacbf8d927a9f5e674fb4ca1e26754d7782417"
+    },
+    "k16_s1": {
+      "file": "support_k16_s1.csv",
+      "num_images": 1632,
+      "sha256_image_ids": "af80b38a7a115cbb8f2f577a754c1b6981151f2d794428f2bb8ac85057f8f4bd",
+      "sha256_file": "98da23a520f56d35a55c3a44a56642fc7b0d2bac75d1a86f619e6de0de3dec03"
+    },
+    "k1_s2": {
+      "file": "support_k1_s2.csv",
+      "num_images": 102,
+      "sha256_image_ids": "f1084e717d0526cc327a2ff82a120f7b3e215136108f316d1815a52d9e7dae9f",
+      "sha256_file": "f9b4ddc091eaf9bca0caaff2736fb1d5312d1db5a226eaf9b8abe6db7bbe877b"
+    },
+    "k2_s2": {
+      "file": "support_k2_s2.csv",
+      "num_images": 204,
+      "sha256_image_ids": "59ad8675a84a7f16c4b38f660181b84c60afa0d91fa9a1dc5250cd04235a881a",
+      "sha256_file": "343aeff80cccef8eef1708cf613e4768e3b696f72c40254cbd2186cc529e27ca"
+    },
+    "k4_s2": {
+      "file": "support_k4_s2.csv",
+      "num_images": 408,
+      "sha256_image_ids": "bfc98420cfdae6489b7157a0cdc84ffbdfa35902d2b11ccbf0f84aec160f84cb",
+      "sha256_file": "19aeb332a6d7954d4b1928d0885d6cf2ff0eef0882d0b4b96aee5d19faa177de"
+    },
+    "k8_s2": {
+      "file": "support_k8_s2.csv",
+      "num_images": 816,
+      "sha256_image_ids": "ac4861d69b268a158ce765429dcf8a14266c1dcc21e617522f64e4638b7d9263",
+      "sha256_file": "8c7e3a3da09cf851c88eb3c4e718914e09f8f4bb7a296ed9ab6c223cf9a301fb"
+    },
+    "k16_s2": {
+      "file": "support_k16_s2.csv",
+      "num_images": 1632,
+      "sha256_image_ids": "e558e8e8fb99230b9720824619a3a6dcd75c0b57149d746096ad2df4caf2d0ea",
+      "sha256_file": "fef52141e6d25a6c5d0a0bdc8a3fdb710a7b2b6061cf4feab994b5108cc7b0ab"
+    },
+    "k1_s3": {
+      "file": "support_k1_s3.csv",
+      "num_images": 102,
+      "sha256_image_ids": "8e2781d2c505ead2c589421dcb9e0aad6a9fcb64e7d302863d93e2b7c267d168",
+      "sha256_file": "f6e3c1f675cd30157a3f64d1a85a45d3713cbc18d4f1691502d1869a3c7670c4"
+    },
+    "k2_s3": {
+      "file": "support_k2_s3.csv",
+      "num_images": 204,
+      "sha256_image_ids": "993facd439c1955fea979efa8308bc70228621b1c4ec20a8d3cbaaba12566b92",
+      "sha256_file": "36f1e69080021d1ed9012cbf7819052128dafdbb2e50c13b063d3e8a1f0f4eb5"
+    },
+    "k4_s3": {
+      "file": "support_k4_s3.csv",
+      "num_images": 408,
+      "sha256_image_ids": "6eecfe0e52e19e18f0d7acc07273c791b1e6c39ae794f052a45b076c700264cc",
+      "sha256_file": "7debae9750c46e641e1eed2c5f822ff04d6064b0bd5351d4e1d6baf922265016"
+    },
+    "k8_s3": {
+      "file": "support_k8_s3.csv",
+      "num_images": 816,
+      "sha256_image_ids": "8c220a46e04754d3f7bac38de4bbe47c17be8cb5598626a780044061ab99efcf",
+      "sha256_file": "f2f620ca4b133e125b24581b9cae13dd4ae8394add4428a73314973ad343da46"
+    },
+    "k16_s3": {
+      "file": "support_k16_s3.csv",
+      "num_images": 1632,
+      "sha256_image_ids": "d0a7f48d3785e24cc5fd48e5165124914d2d7a26b69e1edebdec528a38e1730b",
+      "sha256_file": "c6d7c16cc8a63e906eb4e8f805575a3aa9dda554bf83a95beb4ba8606338bb78"
+    }
+  }
+}

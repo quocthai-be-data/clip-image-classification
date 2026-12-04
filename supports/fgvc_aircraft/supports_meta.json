@@ -1,0 +1,320 @@
+{
+  "dataset": "fgvc_aircraft",
+  "source_budget_level": "variant",
+  "k_shots": [
+    1,
+    2,
+    4,
+    8,
+    16
+  ],
+  "seeds": [
+    1,
+    2,
+    3
+  ],
+  "prefix_nested": true,
+  "shared_image_ids_across_3_levels": true,
+  "supports": {
+    "k1_s1": {
+      "file": "support_k1_s1.csv",
+      "num_images": 100,
+      "sha256_image_ids": "476fcf6560f9f513c27d4669a4119b4eb18e2fe56ca46443adc0bef28a3f1514",
+      "sha256_file": "ee9a08fd9e57f829b4fb7c179518132c2a3460c5ed87b90f29ac6ac6b193981f",
+      "per_level_min_max_shots": {
+        "variant": [
+          1,
+          1
+        ],
+        "family": [
+          1,
+          8
+        ],
+        "manufacturer": [
+          1,
+          22
+        ]
+      }
+    },
+    "k2_s1": {
+      "file": "support_k2_s1.csv",
+      "num_images": 200,
+      "sha256_image_ids": "96777e8c5618b2d167da8852aaf11f3ca92213b8fba9cb48a4839e3cf93526e0",
+      "sha256_file": "d9e5b343ed70f6e590466f8b0024144f6fb99fdd36cce50444c957abe6bc6ec8",
+      "per_level_min_max_shots": {
+        "variant": [
+          2,
+          2
+        ],
+        "family": [
+          2,
+          16
+        ],
+        "manufacturer": [
+          2,
+          44
+        ]
+      }
+    },
+    "k4_s1": {
+      "file": "support_k4_s1.csv",
+      "num_images": 400,
+      "sha256_image_ids": "29093629b1c5a952f058619bfedb0217a6c15854882bb8c6957c6dc80f82b478",
+      "sha256_file": "176549568cce8502b7b272a2dc4803f1c0a7935f103d1dcf832bd6d9fcb58e22",
+      "per_level_min_max_shots": {
+        "variant": [
+          4,
+          4
+        ],
+        "family": [
+          4,
+          32
+        ],
+        "manufacturer": [
+          4,
+          88
+        ]
+      }
+    },
+    "k8_s1": {
+      "file": "support_k8_s1.csv",
+      "num_images": 800,
+      "sha256_image_ids": "4135b72c4f683038a6e7a5c05fc3184e8c214b84f90422d02f0bb3f23a29a13e",
+      "sha256_file": "dbba7db4f2d264c299cb78dd4266ce95d86feebc18b5620b41c3b44b458a6b27",
+      "per_level_min_max_shots": {
+        "variant": [
+          8,
+          8
+        ],
+        "family": [
+          8,
+          64
+        ],
+        "manufacturer": [
+          8,
+          176
+        ]
+      }
+    },
+    "k16_s1": {
+      "file": "support_k16_s1.csv",
+      "num_images": 1600,
+      "sha256_image_ids": "c5f8e497a1b2be869cb2b49c6157ff0af2cb0a30e46917fe2536dab7fe6477c1",
+      "sha256_file": "8b732018754069e65f946a5916b0bd06d36cfac6edac828fd9741d7533e1779d",
+      "per_level_min_max_shots": {
+        "variant": [
+          16,
+          16
+        ],
+        "family": [
+          16,
+          128
+        ],
+        "manufacturer": [
+          16,
+          352
+        ]
+      }
+    },
+    "k1_s2": {
+      "file": "support_k1_s2.csv",
+      "num_images": 100,
+      "sha256_image_ids": "614b040fb81c8b8168260d19e6db1e9b787b14070b864375f382155685fd13bf",
+      "sha256_file": "42c2b5f69a2c5824f593393a47ffb452d96b97dcec6fb234c4f62b6471e304ff",
+      "per_level_min_max_shots": {
+        "variant": [
+          1,
+          1
+        ],
+        "family": [
+          1,
+          8
+        ],
+        "manufacturer": [
+          1,
+          22
+        ]
+      }
+    },
+    "k2_s2": {
+      "file": "support_k2_s2.csv",
+      "num_images": 200,
+      "sha256_image_ids": "66bec325888b595c7d8f55c23e8f4382e6faad12d159c595fd9ff5a1bebc8baf",
+      "sha256_file": "6bc04335bfe763a97560b638427aa21d6155dee61841e6dfb6df58de99b46cf0",
+      "per_level_min_max_shots": {
+        "variant": [
+          2,
+          2
+        ],
+        "family": [
+          2,
+          16
+        ],
+        "manufacturer": [
+          2,
+          44
+        ]
+      }
+    },
+    "k4_s2": {
+      "file": "support_k4_s2.csv",
+      "num_images": 400,
+      "sha256_image_ids": "bafcfa06849860bb6c243735a54d94cb7b089457ca2a29abf2e8209b305f89c9",
+      "sha256_file": "fd1ca5bc86abbeb946277b6b4c1bb0bbd67d39ea68f09a893cee50585d30d4ac",
+      "per_level_min_max_shots": {
+        "variant": [
+          4,
+          4
+        ],
+        "family": [
+          4,
+          32
+        ],
+        "manufacturer": [
+          4,
+          88
+        ]
+      }
+    },
+    "k8_s2": {
+      "file": "support_k8_s2.csv",
+      "num_images": 800,
+      "sha256_image_ids": "ffa35f15d3092cf9e47bcbc7842f6fc4fafa47138b9ac01aa49e29e6811bd815",
+      "sha256_file": "6df136d0ffb2401464ebeae764a853a550e3d1ea29f99ca4e80c7f067e38bbee",
+      "per_level_min_max_shots": {
+        "variant": [
+          8,
+          8
+        ],
+        "family": [
+          8,
+          64
+        ],
+        "manufacturer": [
+          8,
+          176
+        ]
+      }
+    },
+    "k16_s2": {
+      "file": "support_k16_s2.csv",
+      "num_images": 1600,
+      "sha256_image_ids": "a8f5d74c3fd886913bbe3eea3aa1bb871ed2ee2823ecb068de8cb17681edcd8b",
+      "sha256_file": "eb050f9f8999f1eb5f381e9adec092b2e67a4c9e604ded64f8b1e84b4ed1bd27",
+      "per_level_min_max_shots": {
+        "variant": [
+          16,
+          16
+        ],
+        "family": [
+          16,
+          128
+        ],
+        "manufacturer": [
+          16,
+          352
+        ]
+      }
+    },
+    "k1_s3": {
+      "file": "support_k1_s3.csv",
+      "num_images": 100,
+      "sha256_image_ids": "9a30d56456ef4d61194050b32af5602a99f1587dc719cc3f7e4b16e6ffcffbdd",
+      "sha256_file": "0dd5796d9eb5790157e840c27498fa9dfa8e33a8859b8f0bc5a59650966d2cdc",
+      "per_level_min_max_shots": {
+        "variant": [
+          1,
+          1
+        ],
+        "family": [
+          1,
+          8
+        ],
+        "manufacturer": [
+          1,
+          22
+        ]
+      }
+    },
+    "k2_s3": {
+      "file": "support_k2_s3.csv",
+      "num_images": 200,
+      "sha256_image_ids": "f1a9c3f64e9b665360e1e803fbadaae2f769216150efb4922e5782d876ececb4",
+      "sha256_file": "4e568839dc7c017ec8590b97d8ae5c7f86ebccbc6efae313a68c561cd69e4dda",
+      "per_level_min_max_shots": {
+        "variant": [
+          2,
+          2
+        ],
+        "family": [
+          2,
+          16
+        ],
+        "manufacturer": [
+          2,
+          44
+        ]
+      }
+    },
+    "k4_s3": {
+      "file": "support_k4_s3.csv",
+      "num_images": 400,
+      "sha256_image_ids": "911d1f42dc032ea7b1073ceb60c2bab7b4cb1514b97db6bfa96cd0c051fd9e20",
+      "sha256_file": "050c8cc80d0aed8ac1251a42c36d61f0770d1c3acde8830d40f5f02e6108bd18",
+      "per_level_min_max_shots": {
+        "variant": [
+          4,
+          4
+        ],
+        "family": [
+          4,
+          32
+        ],
+        "manufacturer": [
+          4,
+          88
+        ]
+      }
+    },
+    "k8_s3": {
+      "file": "support_k8_s3.csv",
+      "num_images": 800,
+      "sha256_image_ids": "e21ed4ae0f97c3a5a0b0e9cc6803fa31bd12a2b0e85e2f8bf6ca36889729ca09",
+      "sha256_file": "65f59942e9df847ea491821756390392bd233f3c8f550c018a211a3c2dc0195e",
+      "per_level_min_max_shots": {
+        "variant": [
+          8,
+          8
+        ],
+        "family": [
+          8,
+          64
+        ],
+        "manufacturer": [
+          8,
+          176
+        ]
+      }
+    },
+    "k16_s3": {
+      "file": "support_k16_s3.csv",
+      "num_images": 1600,
+      "sha256_image_ids": "6aedfba51601737eb4b25b55d30b1f8a30aa78f09cd66ad516ef851d98d9c094",
+      "sha256_file": "fcbf38a9c451cc682d339f8286352d1053cce5b3bacc56c742fe38e6f1f9cda4",
+      "per_level_min_max_shots": {
+        "variant": [
+          16,
+          16
+        ],
+        "family": [
+          16,
+          128
+        ],
+        "manufacturer": [
+          16,
+          352
+        ]
+      }
+    }
+  }
+}
