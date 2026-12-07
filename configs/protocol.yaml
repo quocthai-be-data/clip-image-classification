@@ -1,0 +1,89 @@
+project:
+  name: "CLIP-FewShot-Survey"
+  p1_author: "Tran Dang Khoa (24127425)"
+  global_seed: 2026
+
+model:
+  backbone: "ViT-B/32"
+  source: "openai/clip"
+  checkpoint_count: 1
+  freeze_encoder: true
+  eval_mode: true
+  feature_dim: 512
+  dtype: "float32"
+  l2_normalize: true
+  l2_norm_tolerance: 1.0e-4
+  logit_scale: 100.0
+  data_augmentation: false
+
+splits:
+  validation:
+    shots_per_class: 4
+    seed: 2026
+    shared_across_k_and_seeds: true
+    cifar10_split_from_train_before_support: true
+  few_shot:
+    k_shots: [1, 2, 4, 8, 16]
+    fallback_k_shots: [1, 4, 16]   # Phương án dự phòng rút gọn (76 nền + 57 bổ sung = 133 bản ghi)
+    seeds: [1, 2, 3]
+    prefix_nested: true            # Cùng seed: tập support K nhỏ là tiền tố của K lớn
+
+datasets:
+  coarse:
+    - name: "cifar10"
+      num_classes: 10
+      image_size: "32x32"
+      default_level: "default"
+      prompt_template: "a photo of a {class}."
+    - name: "caltech101"
+      num_classes: 100
+      split_protocol: "coop_tip_adapter"
+      default_level: "default"
+      prompt_template: "a photo of a {class}."
+  fine:
+    - name: "flowers102"
+      num_classes: 102
+      split_protocol: "coop"       # Dùng split CoOp để đảm bảo >= 16 ảnh train/lớp
+      default_level: "default"
+      prompt_template: "a photo of a {class}, a type of flower."
+    - name: "fgvc_aircraft"
+      version: "2013b"
+      num_classes: 100
+      default_level: "variant"
+      prompt_templates:
+        variant: "a photo of a {class}, a type of aircraft."
+        family: "a photo of a {class}, a type of aircraft."
+        manufacturer: "a photo of an aircraft manufactured by {class}."
+
+methods:
+  zero_shot:
+    type: "training_free"
+    uses_support: false
+
+  linear_probe:
+    type: "parametric"
+    uses_support: true
+    estimator: "sklearn.linear_model.LogisticRegression"
+    penalty: "l2"
+    solver: "lbfgs"
+    max_iter: 1000
+    random_state: 2026
+    warm_start: true
+    c_grid: [0.001, 0.01, 0.1, 1.0, 10.0, 100.0]
+    selection_metric: "top1_val"
+    tie_breaker: "smaller_c"
+
+  tip_adapter:
+    type: "training_free"
+    variant: "tip_adapter"         # Khóa cứng bản không huấn luyện (cấm Tip-Adapter-F)
+    uses_support: true
+    alpha_grid: [0.0, 0.5, 1.0, 2.0, 4.0]
+    beta_grid: [1.0, 2.0, 4.0, 8.0, 16.0]
+    selection_metric: "top1_val"
+    tie_breaker: ["smaller_alpha", "smaller_beta"]
+    boundary_check_alpha_zero: true
+
+evaluation:
+  primary_metrics: ["top1_acc", "mean_per_class_acc"]
+  std_ddof: 1                    # Sample standard deviation qua 3 seed
+  recompute_independently: true  # Đối soát độc lập từ predictions/ ở P7

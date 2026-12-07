@@ -1,0 +1,43 @@
+{
+  "dataset": "flowers102",
+  "source": "VGG Oxford 102 Flowers + CoOp split_zhou_OxfordFlowers.json",
+  "oxford_original_split_counts": {
+    "train": 1020,
+    "val": 1020,
+    "test": 6149
+  },
+  "num_classes": 102,
+  "total_images": 8189,
+  "counts": {
+    "train": 4093,
+    "val_pool": 1633,
+    "selected_val": 408,
+    "test": 2463
+  },
+  "per_class_min_max": {
+    "train": [
+      20,
+      129
+    ],
+    "val_pool": [
+      8,
+      52
+    ],
+    "selected_val": [
+      4,
+      4
+    ],
+    "test": [
+      12,
+      77
+    ]
+  },
+  "validation_seed": 2026,
+  "validation_shots_per_class": 4,
+  "sha256_image_ids": {
+    "train": "eebe188d9f765f91f639138c13f84c82c55a1c68ca40a3ec2685e6c621f4fe94",
+    "val_pool": "b65c239dac525ae901986b4157afb05ebd437cf0a630bf7e2450b12ca81f9213",
+    "val": "a694b182c814b0b58b88cd918f4b0b8eb8d8ec842642b69e9f3ae21ab2e92bb3",
+    "test": "d0a4531a16a56e2666dbbe708c6129ffdeb70b13c1855048cc5aa6c3f78ebb00"
+  }
+}
