@@ -45,6 +45,11 @@
 
 ## Hướng dẫn tái lập nhanh (P1 & P3)
 
+### 0. Cài đặt thư viện phụ thuộc
+```bash
+pip install pyyaml scipy numpy matplotlib
+```
+
 ### 1. Sinh lại bộ Manifest 181 kịch bản (P1)
 ```bash
 python src/make_manifest.py

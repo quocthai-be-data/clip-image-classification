@@ -194,7 +194,7 @@ def analyze_t2_ood_per_class(
             }
         )
 
-    worst = sorted(per_class, key=lambda x: x["gap_pp"], reverse=True)[:top_n_drops]
+    worst = sorted(per_class, key=lambda x: (-x["gap_pp"], str(x["class_id"])))[:top_n_drops]
     return {
         "overall_acc_id": compute_top1_acc(yt_id, yp_id),
         "overall_acc_ood": compute_top1_acc(yt_ood, yp_ood),
@@ -224,7 +224,13 @@ def compute_hierarchical_metrics(
     family_to_manufacturer: dict[str, str],
     max_error_examples: int = 5,
 ) -> dict[str, Any]:
-    """Tính 4 độ đo phân cấp T3 kèm kiểm tra khớp image_id và phân loại lỗi."""
+    """Tính 4 độ đo phân cấp T3 kèm kiểm tra khớp image_id và phân loại lỗi.
+
+    Lưu ý: 3 nhóm lỗi trong error_breakdown (wrong_variant_right_parent,
+    wrong_parent, hierarchy_violation) được thống kê theo từng tiêu chí độc lập
+    và có thể giao nhau (ví dụ một mẫu vừa sai cấp cha vừa vi phạm cây),
+    không cộng trực tiếp 3 số đếm này làm tổng số mẫu lỗi.
+    """
     ids = _check_unique_aligned_ids(
         [image_ids_variant, image_ids_family, image_ids_manufacturer],
         ["variant", "family", "manufacturer"],
