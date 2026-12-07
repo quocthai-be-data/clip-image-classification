@@ -1,0 +1,112 @@
+% Muc 3.4 - Phuong phap Linear Probe (ban nhap, theo 5 buoc: So do -> Nguyen ly -> Phuong phap -> Giai thuat -> Code).
+% Can \usepackage{amsmath,amssymb,tikz} va \usetikzlibrary{positioning}.
+% Doi cac khoa \cite{...} cho khop file .bib cua nhom: radford2021 = [1] CLIP (ban ICML), zhou2022 = [2] CoOp.
+% Ky hieu nhat quan voi docs/chuong_3.tex: f_i = dac trung hang chuan hoa L2, w^lp_c / W_lp = trong so Linear Probe.
+% \ref can: sec:encode, sec:select (docs/chuong_3.tex).
+% Cac cho ghi [CHO DIEN] chi dien sau khi co src/linear_probe.py va ket qua Pilot (P5). Khong dien so lieu khi chua chay.
+% GIA DINH can xac nhan: bo phan lop cuoi cung fit tren tap support, validation chi dung de chon C_lp.
+\section{Phương pháp Linear Probe}\label{sec:linear-probe}
+
+\subsection{Sơ đồ}
+
+Linear Probe dùng lại kho đặc trưng ảnh đã trích ở Mục~\ref{sec:encode} và chỉ học thêm một lớp tuyến tính phía trên. Bộ mã hóa CLIP được đóng băng, nên toàn bộ phần học nằm trong bộ phân lớp.
+
+\begin{figure}[h]
+\centering
+\resizebox{\linewidth}{!}{%
+\begin{tikzpicture}[node distance=7mm, box/.style={draw, rounded corners, align=center, minimum height=9mm, inner sep=4pt, font=\small}, >=stealth]
+\node[box] (img) {Ảnh support\\($K$ ảnh/lớp)};
+\node[box, right=of img] (enc) {Bộ mã hóa ảnh CLIP\\ViT-B/32 (đóng băng)};
+\node[box, right=of enc] (feat) {$\mathbf{f}_i\in\mathbb{R}^{1\times 512}$\\chuẩn hóa L2};
+\node[box, right=of feat] (clf) {Hồi quy logistic\\$W_{\mathrm{lp}},\mathbf{b}$};
+\node[box, right=of clf] (out) {Điểm theo lớp\\$\hat y=\arg\max$};
+\node[box, above=6mm of clf] (loss) {Cross-entropy\\và điều chuẩn L2};
+\node[box, above=6mm of feat] (y) {Nhãn $y_i$\\(support)};
+\node[box, below=6mm of clf] (val) {Validation:\\chọn $C_{\mathrm{lp}}$};
+\node[box, below=6mm of enc] (test) {Ảnh test};
+\draw[->, dashed] (img) -- (enc);
+\draw[->] (enc) -- (feat);
+\draw[->, dashed] (feat) -- (clf);
+\draw[->] (clf) -- (out);
+\draw[->, dashed] (y) -- (loss);
+\draw[->, dashed] (loss) -- (clf);
+\draw[->, dashed] (val) -- (clf);
+\draw[->] (test) -- (enc);
+\end{tikzpicture}}
+\caption{Sơ đồ Linear Probe trên đặc trưng CLIP đóng băng. Nét đứt là luồng học và chọn $C_{\mathrm{lp}}$, nét liền là luồng kiểm thử.}\label{fig:lp-diagram}
+\end{figure}
+
+\subsection{Nguyên lý}
+
+CLIP đưa ảnh vào một không gian biểu diễn mà các lớp thường tách được bằng ranh giới tuyến tính. Bài gốc đánh giá chất lượng đặc trưng bằng cách học một hồi quy logistic trên vector đã đóng băng vì cách này cần rất ít tinh chỉnh siêu tham số và có quy trình đánh giá chuẩn hóa~\cite[Mục~3.3]{radford2021}. Khác với Zero-shot, Linear Probe không dùng văn bản: mỗi lớp có một vector trọng số $\mathbf{w}^{\mathrm{lp}}_c$ được ước lượng hoàn toàn từ ảnh có nhãn.
+
+Điều này giải thích hành vi theo số mẫu. Khi $K$ rất nhỏ, mỗi $\mathbf{w}^{\mathrm{lp}}_c$ chỉ được ước lượng từ vài vector nên kém ổn định, trong khi Zero-shot tận dụng sẵn tri thức văn bản đã tiền huấn luyện. Khi $K$ tăng, ước lượng tốt dần. Trong thiết lập của CoOp, Linear Probe cần hơn 4 ảnh mỗi lớp mới đạt mức của Zero-shot, tính trung bình trên 11 tập với ResNet-50~\cite[Mục~4.1]{zhou2022}. Đồ án đo lại ngưỡng này với ViT-B/32 trên từng tập (thách thức T1).
+
+\subsection{Phương pháp}
+
+\paragraph{Đầu vào và nhãn chuẩn.} Với mỗi cặp (tập, $K$, seed $s$), tập support gồm $N=C\cdot K$ ảnh. Mỗi ảnh $i$ có đặc trưng $\mathbf{f}_i\in\mathbb{R}^{1\times D}$ ($D=512$, float32, chuẩn hóa L2) và nhãn $y_i\in\{1,\dots,C\}$. Nhãn $y_i$ do bộ dữ liệu cung cấp (Bảng~\ref{tab:datasets}) và là đích của hàm mất mát; với T3, nhãn cha suy ra từ nhãn Variant theo cây phân cấp. Không dùng data augmentation.
+
+\paragraph{Mô hình.} Hồi quy logistic đa lớp (multinomial) với điểm và xác suất
+\begin{equation}
+z_c(\mathbf{f})=\mathbf{f}\,\mathbf{w}^{\mathrm{lp}\,\top}_c+b_c,\qquad
+\hat p_c(\mathbf{f})=\frac{\exp z_c(\mathbf{f})}{\sum_{c'=1}^{C}\exp z_{c'}(\mathbf{f})}.
+\end{equation}
+Tham số $W_{\mathrm{lp}}\in\mathbb{R}^{C\times D}$ (mỗi hàng là một $\mathbf{w}^{\mathrm{lp}}_c$) và $\mathbf{b}$ được tìm bằng cách cực tiểu hóa hàm mục tiêu điều chuẩn L2
+\begin{equation}
+\min_{W_{\mathrm{lp}},\mathbf{b}}\ \frac{1}{2}\lVert W_{\mathrm{lp}}\rVert_F^{2}+C_{\mathrm{lp}}\sum_{i=1}^{N}-\log \hat p_{y_i}(\mathbf{f}_i),
+\end{equation}
+trong đó $C_{\mathrm{lp}}>0$ càng lớn thì điều chuẩn càng yếu (theo quy ước của \texttt{scikit-learn}). Dự đoán là $\hat y=\arg\max_c z_c(\mathbf{f})$.
+
+\paragraph{Cài đặt.} Dùng \texttt{LogisticRegression} của \texttt{scikit-learn} 1.9.1 với điều chuẩn L2 (mặc định). Từ bản 1.8 tham số \texttt{penalty} bị cảnh báo ngừng hỗ trợ, tương đương \texttt{l1\_ratio=0}. Các cấu hình còn lại là \texttt{solver='lbfgs'}, \texttt{max\_iter=1000} và \texttt{random\_state=2026}. Với \texttt{lbfgs}, lời giải là xác định nên \texttt{random\_state} chỉ để khóa cấu hình.
+
+\paragraph{Chọn siêu tham số.} Duyệt $C_{\mathrm{lp}}\in\{0{,}001;\,0{,}01;\,0{,}1;\,1;\,10;\,100\}$ theo chiều tăng dần với \texttt{warm\_start=True}: nghiệm của giá trị trước làm điểm khởi tạo cho giá trị sau, thường giảm số vòng lặp ở các giá trị $C_{\mathrm{lp}}$ lớn (cần đo lại trên đặc trưng CLIP thật). Giá trị được chọn theo quy tắc chung ở Mục~\ref{sec:select}, trong đó bước hòa cuối chọn $C_{\mathrm{lp}}$ nhỏ hơn. Tập validation là 4 ảnh mỗi lớp cố định (seed 2026, dùng chung cho mọi $K$ và mọi seed). Tập test chỉ dùng để chấm cấu hình đã chọn.
+
+\paragraph{Chi phí.} Mỗi vòng lặp tối ưu tốn $O(N\cdot D\cdot C)$ và phải chạy cho từng giá trị $C_{\mathrm{lp}}$ thử. Suy luận mỗi ảnh: $O(C\cdot D)$. Bộ nhớ thêm: $C\cdot(D+1)$ phần tử (tính theo công thức; fit chạy trên CPU nên không có số bộ nhớ đo, xem mục~\ref{sec:design}). Mỗi cấu hình duyệt 6 giá trị $C_{\mathrm{lp}}$. Trong 87 lượt Linear Probe, 9 lượt T2 dùng lại bộ phân lớp nguồn đã fit nên chỉ có $60+18=78$ cấu hình thật sự fit (60 lượt nền và 18 lượt cấp cha của Aircraft), tức $78\times6=468$ lần fit (lộ trình ghi 87 cấu hình, tức 522 lần fit, nếu tính cả 9 lượt T2 không fit lại). Khi đo chi phí bằng \texttt{timing.measure}, mỗi lần quét chạy 4 lần (1 khởi động, 3 lần đo) nên số lần fit thực tế khi đo lớn hơn. Log hội tụ (\texttt{n\_iter} và cờ \texttt{converged} của mỗi $C_{\mathrm{lp}}$, phát hiện qua \texttt{ConvergenceWarning}) được lưu thành tệp \texttt{.csv}; trọng số chỉ lưu cho $C_{\mathrm{lp}}^{*}$.
+
+\subsection{Giải thuật}
+
+\begin{enumerate}
+\item \textbf{[Học]} Nạp đặc trưng support $\{(\mathbf{f}_i,y_i)\}$ và đặc trưng validation đã khóa cho (tập, $K$, $s$).
+\item \textbf{[Học]} Khởi tạo bộ phân lớp \texttt{LogisticRegression} với \texttt{warm\_start=True}.
+\item \textbf{[Học]} Với mỗi $C_{\mathrm{lp}}$ theo thứ tự tăng dần: đặt $C_{\mathrm{lp}}$, fit trên support (nghiệm trước làm khởi tạo), ghi Top-1 và độ chính xác trung bình theo lớp trên validation cùng log hội tụ, rồi \emph{lưu bản sao} $W_{\mathrm{lp}},\mathbf{b}$ (\texttt{coef\_}, \texttt{intercept\_}), để không phụ thuộc vào cách \texttt{scikit-learn} cấp phát lại mảng khi fit giá trị $C_{\mathrm{lp}}$ kế tiếp.
+\item \textbf{[Học]} Chọn $C_{\mathrm{lp}}^{*}$ theo quy tắc ở Mục~\ref{sec:select} (Top-1 validation, rồi độ chính xác trung bình theo lớp, rồi $C_{\mathrm{lp}}$ nhỏ hơn).
+\item \textbf{[Kiểm thử]} Lấy $W_{\mathrm{lp}},\mathbf{b}$ đã lưu ứng với $C_{\mathrm{lp}}^{*}$, rồi dự đoán trên tập test và ghi kết quả theo \texttt{image\_id}.
+\item \textbf{[Kiểm thử]} Với thách thức T2, nạp lại bộ phân lớp đã lưu từ CIFAR-10 để chấm CIFAR-10.1 v6, không fit lại và không chọn lại $C_{\mathrm{lp}}$.
+\end{enumerate}
+
+\subsection{Chương trình và ví dụ minh họa}
+
+Bộ phân lớp được cài đặt trong \texttt{src/linear\_probe.py} và được kiểm tra tự động trên đặc trưng giả ở \texttt{tests/test\_linear\_probe.py} (chưa chạy trên đặc trưng CLIP thật). Đoạn mã chính (rút gọn, bỏ phần kiểm tra đầu vào) gồm vòng lặp duyệt $C_{\mathrm{lp}}$ với \texttt{warm\_start}, lưu bản sao trọng số và chọn $C^{*}$:
+
+\begin{footnotesize}
+\begin{verbatim}
+def choose(rows):  # Top-1 val, then mean per-class acc, then smaller C
+    return max(rows, key=lambda r: (r["val_top1"],
+                                    round(r["val_mpca"], 12), -r["C"]))
+
+def sweep_c(X, y, Xv, yv, grid=C_GRID, max_iter=1000, seed=2026):
+    clf = LogisticRegression(solver="lbfgs", max_iter=max_iter,
+                             random_state=seed, warm_start=True)
+    rows = []
+    for c in sorted(grid):
+        clf.set_params(C=c)
+        with warnings.catch_warnings(record=True) as caught:
+            warnings.simplefilter("always")
+            clf.fit(X, y)
+        for w in caught:  # only ConvergenceWarning is consumed
+            if not issubclass(w.category, ConvergenceWarning):
+                warnings.warn_explicit(w.message, w.category,
+                                       w.filename, w.lineno)
+        pv = clf.predict(Xv)
+        rows.append({"C": c, "val_top1": top1(pv, yv), "val_mpca": mpca(pv, yv),
+                     "n_iter": int(np.max(clf.n_iter_)),
+                     "converged": not any(issubclass(w.category, ConvergenceWarning)
+                                          for w in caught),
+                     "coef": clf.coef_.copy(), "intercept": clf.intercept_.copy()})
+    return {"rows": rows, "best": choose(rows), "classes": clf.classes_.copy()}
+\end{verbatim}
+\end{footnotesize}
+
+Hàm \texttt{save} ghi trọng số của $C^{*}$ vào tệp \texttt{.npz} và ghi log hội tụ mỗi $C_{\mathrm{lp}}$ (\texttt{n\_iter}, \texttt{converged}) vào tệp \texttt{.csv}; hàm \texttt{load} cùng \texttt{predict} nạp lại bộ phân lớp CIFAR-10 để chấm CIFAR-10.1 mà không fit lại (thách thức T2).
+
+[CHỖ ĐIỀN: ví dụ minh họa Pilot trên CIFAR-10 và Caltech101 ở $K=1$ và $K=16$, seed 1: bảng Top-1 validation theo $C_{\mathrm{lp}}$, giá trị $C^{*}$ được chọn, số vòng lặp hội tụ.]

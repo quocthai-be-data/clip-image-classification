@@ -1,0 +1,262 @@
+% ============================================================================
+% BAN SUA CHUONG 1-2 (theo readme_requirement.md, 8 loi thay neu). Dan vao theo so muc.
+% Can: \usepackage{amsmath,amssymb,tabularx,booktabs,graphicx}.
+% Quy uoc: \section = muc x.y, \subsection = x.y.z (giong docs/muc_3_4.tex).
+%
+% Cach ghep vao main (khong co main.tex trong thu muc, ghep tay theo so muc):
+%   Chuong 1, muc 1.3 sau khi sua co thu tu:
+%     1.3.1 Dau vao, dau ra (GIU, kem 1.3.1.1-1.3.1.3 thiet ke T1-T3)
+%     1.3.2 Mo ta tap du lieu      (MOI, ben duoi)
+%     1.3.3 Framework chung        (THAY muc 1.3.3 cu)
+%     1.3.4 Giai doan hoc          (MOI)
+%     1.3.5 Do do danh gia         (MOI)
+%     1.3.6 Cau hoi nghien cuu     (muc 1.3.2 cu, chi doi so)
+%   BUOC BAT BUOC khi ghep 1.3.1: cac muc 1.3.1.1-1.3.1.3 va vung 1.3.3 cu con chua noi dung gan voi phuong phap
+%   (luoi C_lp va alpha/beta, "Linear Probe fit trong so, Tip-Adapter dung cache", Bang 1.2, doan "Nguon cua quy uoc":
+%   logit_scale 100, lbfgs...). Chuyen cac phan do sang muc 3.6 (thiet ke kiem dinh ba thach thuc) va 4.1; Bang 1.2
+%   con nhac protocol.yaml va challenges.yaml (khong co trong thu muc). Chuong 1 chi giu muc tieu T1-T3 va cong thuc
+%   do chung. Cong thuc (1.1) (Gap) va dinh nghia do phan cap T3 o 1.3.1.2-1.3.1.3 van phai o lai Chuong 1
+%   vi muc 1.3.5 tro toi; neu doi so thi sua 2 cho tro do.
+%   Muc 1.4: THAY. Chuong 2: THAY muc 2.2, 2.3, 2.4; muc 2.1 giu nguyen.
+%   Hinh 1.2 (kien truc CLIP) chuyen sang muc 3.2 lam minh hoa giai phap duoc chon,
+%   khong con nam trong framework chung.
+%
+% Khoa \cite: radford2021=[1] (BAN ICML: so muc/hinh theo ban ICML), zhou2022=[12] CoOp,
+%   zhang2022tip=[13], wei2022=[16], recht2018=[10], maji2013=[4], caltech101=[6],
+%   flowers102=[8], zhou2022cocoop=MOI, gao2021adapter=MOI (them vao .bib, xem cuoi file).
+% So muc/bang cua [12], [13] doi chieu tren ban arXiv trong tai_lieu_tham_khao/
+%   (2109.01134, 2207.09519); ban IJCV/ECCV co the danh so khac.
+% CoCoOp doi chieu tren arXiv 2203.05557v2; CLIP-Adapter tren arXiv 2110.04544v2 (= ban IJCV).
+% Dong "% KIEM" con lai: chi con cap lop CIFAR-10 bi nham (cho ket qua Chuong 4).
+% ============================================================================
+
+% ============================ CHUONG 1 ======================================
+
+% ---- 1.3.2 (MOI) ----
+\subsection{Mô tả các tập dữ liệu}\label{sec:datasets}
+
+Mỗi tập dữ liệu trong đồ án được chọn để đặt hệ thống trước một thách thức cụ thể. Một tập không chứa thách thức của bài toán thì độ chính xác cao trên tập đó chưa đủ để kết luận giải pháp tốt, nên Bảng~\ref{tab:datasets} ghi cho từng tập cách gán nhãn, quy mô và thách thức mà tập chứa.
+
+\begin{table}[h]
+\centering
+\footnotesize
+\begin{tabularx}{\linewidth}{@{}p{2.0cm}p{1.9cm}p{1.5cm}p{2.0cm}X X@{}}
+\hline
+Tập & Vai trò & Số lớp & Ảnh (train / val khóa / test) & Cách gán nhãn & Thách thức \\ \hline
+CIFAR-10 & Thô; nguồn cho T1, T2 & 10 & 49\,960 / 40 / 10\,000 & Sinh viên được trả công gán nhãn ảnh lấy từ Tiny Images theo bản hướng dẫn; nhóm tác giả kiểm lại nhãn và loại ảnh gần trùng bằng tìm láng giềng gần~\cite{recht2018} & Ảnh $32\times32$ rất nhỏ so với đầu vào $224\times224$ của bộ mã hóa ảnh. Khoảng 800 ảnh test (8\%) bị Recht và cộng sự xếp là gần trùng với ảnh train, nên Top-1 trên test gốc có thể cao hơn khả năng tổng quát thật~\cite[Mục~5.2]{recht2018}. % KIEM: them cac cap lop bi nham nhieu nhat khi co ket qua Chuong 4
+\\
+Caltech-101 & Thô; T1 & 100 & 4\,128 / 400 / 2\,465 & Bỏ hai lớp \texttt{BACKGROUND\_Google} và \texttt{Faces\_easy}. Ảnh do Fei-Fei Li, M.~Andreetto và M.~Ranzato thu thập (tháng 9/2003); nhãn là thư mục lớp; nhóm tác giả vẽ đường viền đối tượng cho từng ảnh. Trang phát hành không mô tả cách lấy ảnh và cách chọn lớp~\cite{caltech101}. & 100 lớp đối tượng đa dạng, ảnh khoảng $300\times200$~\cite{caltech101}; số ảnh mỗi lớp rất lệch (từ 31 đến 800, đếm từ \texttt{splits/\allowbreak caltech101.csv}). \\
+Oxford Flowers 102 & Tinh; T1 & 102 & 4\,093 / 408 / 2\,463 & Nhãn loài của tập gốc; lớp là các loài hoa phổ biến ở Anh, trang phát hành không mô tả quy trình gán nhãn~\cite{flowers102}. Nhóm đối chiếu 8\,189 chỉ số ảnh với \texttt{imagelabels.mat}, không lệch nhãn nào. & Biến thiên lớn về tỉ lệ, tư thế và ánh sáng; một số loài rất giống nhau; mỗi lớp có 40--258 ảnh~\cite{flowers102}. Sau khi chia: train 20--129, test 12--77 ảnh mỗi lớp. \\
+FGVC-Aircraft 2013b & Tinh và phân cấp; T1, T3 & 100 Variant, 70 Family, 30 Manufacturer & 3\,334 / 400 / 3\,333 & Ảnh và nhãn mẫu máy bay lấy từ ảnh của người chụp máy bay trên Airliners.net; khung bao do Amazon Mechanical Turk gán (3 người mỗi ảnh); cây phân cấp lập bằng kiểm tra thủ công, nhãn Family và Manufacturer suy ra từ cây~\cite[Mục~3]{maji2013} & Khác biệt giữa các biến thể nhỏ (ví dụ các bản Boeing 737 chủ yếu khác chiều dài thân); biến thiên trong một lớp lớn (góc chụp, sân bay, hãng bay). Ảnh được chọn để tối đa độ đa dạng theo người chụp, thời gian, hãng bay và sân bay~\cite[Mục~3.2,~3.4]{maji2013}. \\
+CIFAR-10.1 v6 & OOD; chỉ để kiểm tra, T2 & 10 & -- / -- / 2\,000 & Tái hiện quy trình gán nhãn của CIFAR-10 trên ảnh mới lấy từ Tiny Images: một tác giả chọn ảnh theo hướng dẫn gán nhãn gốc, tác giả còn lại rà soát~\cite{recht2018} & Dịch chuyển phân phối nhỏ nhưng có thật: bài gốc ghi nhận độ chính xác của VGG và ResNet giảm từ khoảng 93\% xuống khoảng 85\%~\cite{recht2018}. \\ \hline
+\end{tabularx}
+\caption{Các tập dữ liệu: vai trò, quy mô, cách gán nhãn và thách thức.}\label{tab:datasets}
+\end{table}
+
+\paragraph{Tiêu chí chọn tập.} (i) Có nhãn công khai và bản chia tái lập được. (ii) Phủ hai mức chi tiết của nhãn: thô (CIFAR-10, Caltech-101) và tinh (Flowers-102, Aircraft), để thấy ngân sách nhãn nhỏ tác động khác nhau thế nào. (iii) Có tập kiểm thử cùng không gian nhãn nhưng khác phân phối (CIFAR-10.1) để tách riêng tác động của dịch chuyển phân phối. (iv) Có nhãn phân cấp (Aircraft) để kiểm tra tính nhất quán giữa các tầng nhãn. Phân bổ theo thách thức: T1 dùng cả bốn tập nền, T2 dùng cặp CIFAR-10 và CIFAR-10.1, T3 dùng Aircraft.
+
+% ---- 1.3.3 (THAY muc 1.3.3 cu) ----
+\subsection{Framework chung của hệ thống}\label{sec:framework}
+
+Bài toán phân lớp ảnh khi chỉ có ít ảnh có nhãn cho mỗi lớp được chia thành bốn công đoạn. Mỗi công đoạn có một ẩn số phải tìm, và mỗi ẩn số có nhiều hướng giải. Bảng dưới đây chỉ liệt kê các họ hướng giải, chưa chọn hướng nào. Việc chọn phương pháp cụ thể cho từng công đoạn thuộc Chương~3.
+
+\begin{table}[h]
+\centering
+\footnotesize
+\begin{tabularx}{\linewidth}{@{}p{2.1cm}XXX@{}}
+\hline
+Công đoạn & Đầu vào & Ẩn số cần tìm & Các hướng giải có thể \\ \hline
+1. Chuẩn bị dữ liệu & Ảnh có nhãn của tập; ngân sách $K$ ảnh mỗi lớp; tên lớp & Phép chia train/val/test; tập support $K$ ảnh mỗi lớp; câu mô tả lớp viết sẵn (nếu dùng văn bản) & Chia ngẫu nhiên theo seed hoặc theo bản chia đã công bố; một mẫu câu hoặc nhiều mẫu câu viết tay cho mỗi lớp. \\
+2. Biểu diễn & Ảnh $x$; mô tả văn bản $t_c$ của lớp $c$ & Các ánh xạ biểu diễn $\phi_I(x)\in\mathbb{R}^{D}$ và $\phi_T(t_c)\in\mathbb{R}^{D}$ & Huấn luyện riêng cho tác vụ; dùng mô hình đã tiền huấn luyện và đóng băng; tinh chỉnh một phần hoặc thêm mô-đun biến đổi đặc trưng nhỏ sau bộ mã hóa. \\
+3. Phân lớp, thích nghi & Biểu diễn của ảnh cần phân lớp; tập support & Hàm điểm $s_c(x;\theta)$ cho từng lớp, tức tham số $\theta$ (trọng số lớp, bộ nhớ, hệ số trộn, vector mô tả học được) & Dựa trên mô tả văn bản; bộ phân lớp tuyến tính; truy xuất từ bộ nhớ ảnh support; học mô tả văn bản dạng vector liên tục; kết hợp các hướng trên. \\
+4. Đánh giá & Dự đoán $\hat y$; nhãn thật; chi phí đo được & Giá trị các độ đo độ chính xác và độ đo chi phí (mục~\ref{sec:metrics}) & Độ chính xác tổng, theo lớp; hiệu số khi đổi phân phối; nhất quán phân cấp; thời gian, bộ nhớ. \\ \hline
+\end{tabularx}
+\caption{Bốn công đoạn của framework, ẩn số và các hướng giải.}\label{tab:stages}
+\end{table}
+
+\paragraph{Luồng học và luồng kiểm thử.} Giai đoạn học đi qua công đoạn 1, 2, 3: tạo tập support, biểu diễn ảnh (và văn bản nếu có), rồi xác định tham số $\theta$ của hàm điểm trên tập support; siêu tham số được chọn trên tập validation cố định. Giai đoạn kiểm thử đi qua công đoạn 2, 3, 4: ảnh test được biểu diễn, chấm điểm theo từng lớp bằng $s_c(x;\theta)$, lấy $\hat y=\arg\max_c s_c(x;\theta)$, rồi tính độ đo. Tập test không tham gia chọn tham số hay siêu tham số.
+
+% ---- 1.3.4 (MOI) ----
+\subsection{Giai đoạn học: đầu vào, nhãn chuẩn và hàm mục tiêu}\label{sec:learning}
+
+\paragraph{Đầu vào.} Tập support $S=\{(x_i,y_i)\}_{i=1}^{N}$ với $N=C\cdot K$ ảnh, kèm biểu diễn $\phi_I(x_i)$ của từng ảnh.
+
+\paragraph{Nhãn chuẩn (groundtruth).} $y_i\in\{1,\dots,C\}$ là nhãn lớp mà bộ dữ liệu cung cấp; cách gán nhãn của từng tập ghi ở Bảng~\ref{tab:datasets}. Với thách thức T3, nhãn Family và Manufacturer không gán riêng mà suy ra từ nhãn Variant theo cây phân cấp. Tùy giải pháp, nhãn chuẩn được dùng theo một trong ba cách: làm đích của hàm mất mát; làm giá trị lưu trong bộ nhớ (vector one-hot), không qua bước học; hoặc chỉ để chọn siêu tham số trên validation. Mục~\ref{sec:solutions} ghi rõ cách dùng của từng giải pháp.
+
+\paragraph{Ẩn số và hàm mục tiêu.} Ẩn số của giai đoạn học là tham số $\theta$ của hàm điểm $s_c(x;\theta)$; $\theta$ có thể gồm cả tham số của mô-đun biến đổi đặc trưng ở công đoạn 2. Nếu giải pháp có học $\theta$, $\theta$ được tìm bằng cách cực tiểu hóa
+\begin{equation}
+\min_{\theta}\ \sum_{i=1}^{N}\ell\big(s(x_i;\theta),y_i\big)+\Omega(\theta),\qquad
+\ell(s,y)=-\log\frac{\exp s_y}{\sum_{c=1}^{C}\exp s_c},
+\end{equation}
+trong đó $\ell$ là cross-entropy, một hàm thay thế khả vi cho sai số 0--1, và $\Omega$ là hạng điều chuẩn. Nếu giải pháp không học (hàm điểm xây trực tiếp từ mô tả văn bản hoặc từ tập support), giải pháp không có hàm mất mát và phải nêu rõ điều đó. Hàm mất mát và nhãn chuẩn của từng giải pháp ghi ở mục~\ref{sec:solutions}; công thức chi tiết ở Chương~3.
+
+\paragraph{Quan hệ giữa hàm mất mát và độ đo.} Cross-entropy tối ưu xác suất gán cho nhãn đúng, còn Top-1 chỉ xét lớp có điểm cao nhất. Hai đại lượng thường cùng chiều nhưng không đồng nhất, nhất là khi các lớp mất cân bằng (Aircraft ở tầng Family và Manufacturer). Để tránh học một đằng, đánh giá một nẻo, siêu tham số được chọn trực tiếp bằng Top-1 trên validation, và báo cáo thêm độ chính xác trung bình theo lớp. Với T3, không hàm mất mát nào chứa ràng buộc cha--con: mỗi tầng nhãn có một bộ phân lớp riêng. Độ nhất quán phân cấp vì thế được đo nhưng không được tối ưu, và kết quả T3 phải được đọc theo nghĩa đó.
+
+% ---- 1.3.5 (MOI) ----
+\subsection{Độ đo đánh giá}\label{sec:metrics}
+
+\paragraph{Độ chính xác.} Với tập test có $N_t$ ảnh, $T_c$ là tập ảnh test thuộc lớp $c$:
+\begin{equation}
+\mathrm{Top1}=\frac{1}{N_t}\sum_{i=1}^{N_t}\mathbb{I}[\hat y_i=y_i],\qquad
+\mathrm{MPCA}=\frac{1}{C}\sum_{c=1}^{C}\frac{1}{|T_c|}\sum_{i\in T_c}\mathbb{I}[\hat y_i=y_i].
+\end{equation}
+Hai độ đo khác nhau khi số ảnh test mỗi lớp không đều. MPCA chính là độ chính xác trung bình chuẩn hóa theo lớp mà bài gốc của Aircraft dùng~\cite[Mục~4]{maji2013}. Với T1 báo cáo thêm $\mathrm{Gain}$ so với Zero-shot; với T2 báo cáo $\mathrm{Gap}_{pp}$ (công thức~(1.1)); với T3 báo cáo các độ đo phân cấp đã định nghĩa ở mục~1.3.1.3.
+
+\paragraph{Độ phức tạp tính toán.} Gồm ba đại lượng đo trên cùng một máy: (i) thời gian chuẩn bị, tính riêng thời gian trích đặc trưng dùng chung và thời gian fit hoặc dựng bộ nhớ của từng phương pháp; (ii) thời gian suy luận trên mỗi ảnh khi đã có đặc trưng; (iii) bộ nhớ: số tham số hoặc số phần tử phương pháp phải lưu (tính theo công thức) và bộ nhớ CUDA đỉnh khi chạy. Thời gian và bộ nhớ CUDA đỉnh đo bằng \texttt{src/timing.py}, hiện chưa đo bộ nhớ trên CPU; độ phức tạp theo kích thước bài toán ($C$ lớp, $N=C\cdot K$ ảnh support, chiều $D$) của từng giải pháp ghi ở mục~\ref{sec:solutions}.
+
+% ---- 1.4 (THAY) ----
+\section{Đóng góp}\label{sec:contrib}
+
+Báo cáo này khảo sát và cài đặt lại các giải pháp đã công bố, không đề xuất giải pháp mới. Nội dung đóng góp gồm:
+\begin{enumerate}
+\item Hệ thống hóa bài toán phân lớp ảnh ít mẫu thành bốn công đoạn, mỗi công đoạn có ẩn số và các hướng giải (Bảng~\ref{tab:stages}).
+\item So sánh các giải pháp tiêu biểu theo cùng bộ tiêu chí xếp theo công đoạn (Bảng~\ref{tab:compare}) và chỉ ra khuyết điểm còn lại ở từng công đoạn, nên cải thiện độ chính xác hay độ phức tạp (mục~\ref{sec:gaps}).
+\item Trình bày lại một giải pháp tiên tiến (Chương~3) và thiết kế phép so sánh ba phương pháp (Zero-shot CLIP, Linear Probe, Tip-Adapter) trên cùng đặc trưng và cùng bản chia dữ liệu, theo ba thách thức T1, T2, T3. Thiết kế gồm 124 lượt nền, 19 lượt T2 và 38 lượt T3, tổng cộng 181 lượt. Phần đã làm xong là bản chia và tập support tái lập được, có kiểm tra tự động, cho CIFAR-10, Caltech-101 và CIFAR-10.1 (mục~4.1).
+\end{enumerate}
+
+\paragraph{Phạm vi.} Mọi thực nghiệm dùng một checkpoint OpenAI CLIP ViT-B/32 đóng băng. Lựa chọn này giới hạn kết luận trong phạm vi một mô hình nền và các tập ở Bảng~\ref{tab:datasets}. Kết quả thực nghiệm sẽ được báo cáo ở Chương~4.
+
+% ============================ CHUONG 2 ======================================
+
+% ---- 2.2 (THAY) ----
+\section{Các giải pháp theo cùng một dàn bài}\label{sec:solutions}
+
+Mỗi giải pháp dưới đây được trình bày theo cùng sáu mục, ứng với bốn công đoạn ở mục~\ref{sec:framework}: (a) công đoạn mà giải pháp tác động; (b) ý tưởng; (c) đầu vào, nhãn chuẩn và hàm mất mát; (d) độ chính xác, kèm giao thức đo; (e) độ phức tạp; (f) khuyết điểm. Các giải pháp xếp theo trình tự phát triển: CLIP (2021) tạo nền, rồi các cách thích nghi bằng ít ảnh có nhãn (2021--2022). Số liệu lấy từ bài gốc và ghi kèm giao thức; số liệu từ các giao thức khác nhau không so trực tiếp với nhau. Ký hiệu: $C$ lớp, $N=C\cdot K$ ảnh support, $D$ chiều đặc trưng, $T_{\mathrm{img}}$ và $T_{\mathrm{txt}}$ là chi phí một lượt chạy bộ mã hóa ảnh và bộ mã hóa văn bản.
+
+\subsection{Zero-shot CLIP (ICML 2021)~\cite{radford2021}}\label{sec:zs-prior}
+\begin{description}
+\item[(a)] Công đoạn 2 và 3. Trọng số phân lớp lấy từ đặc trưng văn bản của tên lớp; công đoạn 3 không học tham số.
+\item[(b)] Hai bộ mã hóa ảnh và văn bản được huấn luyện chung trên khoảng 400 triệu cặp (ảnh, văn bản); phân lớp bằng độ tương đồng cosin giữa ảnh và mô tả của từng lớp.
+\item[(c)] Tiền huấn luyện: đầu vào là một batch $N$ cặp (ảnh, văn bản); nhãn chuẩn là $N$ cặp ghép đúng (đường chéo của ma trận $N\times N$), $N^2-N$ cặp còn lại là cặp sai; hàm mất mát là cross-entropy đối xứng trên ma trận tương đồng~\cite[Mục~2.2, Hình~3]{radford2021}:
+\begin{equation}
+\mathcal{L}=-\frac{1}{2N}\sum_{i=1}^{N}\left[\log\frac{e^{s_{ii}}}{\sum_{j}e^{s_{ij}}}+\log\frac{e^{s_{ii}}}{\sum_{j}e^{s_{ji}}}\right],\quad s_{ij}=\tau^{-1}\,\hat f_I(x_i)^{\top}\hat f_T(t_j).
+\end{equation}
+Khi áp dụng cho tập mới không có bước học nào, nên không có hàm mất mát và không dùng nhãn của tập đích.
+\item[(d)] Bộ phân lớp Zero-shot thắng bộ phân lớp tuyến tính học có giám sát đầy đủ trên đặc trưng ResNet-50 ở 16 trên 27 tập, kể cả ImageNet~\cite[Hình~4]{radford2021}, và trung bình ngang Linear Probe 4-shot trên cùng không gian đặc trưng~\cite[Hình~5]{radford2021}. Trên ImageNet với ResNet-50 theo giao thức 16-shot của~\cite[Bảng~1]{zhang2022tip}, Zero-shot đạt $60{,}33\%$.
+\item[(e)] Chuẩn bị: chạy bộ mã hóa văn bản $C$ lần, lưu ma trận $C\times D$. Suy luận mỗi ảnh: $T_{\mathrm{img}}+O(C\cdot D)$. Bộ nhớ thêm: $C\cdot D$. Đo trong~\cite[Bảng~1]{zhang2022tip}: $10{,}22$\,ms, 2\,227\,MiB GPU (batch 32, RTX 3090).
+\item[(f)] Kết quả nhạy với cách viết câu nhắc: trên Caltech101, chỉ thêm chữ ``a'' trước tên lớp đã làm độ chính xác tăng hơn 5\%~\cite[Mục~1]{zhou2022}. Không dùng được ảnh có nhãn nên chưa khai thác dấu hiệu riêng của lớp tinh; bài gốc ghi Zero-shot kém hồi quy logistic trên đặc trưng ResNet-50 hơn 10\% trên Flowers102 và FGVCAircraft~\cite[Mục~3.2]{radford2021}.
+\end{description}
+
+\subsection{Linear Probe trên đặc trưng CLIP~\cite{radford2021,zhou2022}}
+\begin{description}
+\item[(a)] Công đoạn 3: học bộ phân lớp tuyến tính trên đặc trưng ảnh đóng băng (công đoạn 2 cố định).
+\item[(b)] Hồi quy logistic trên vector đặc trưng đã đóng băng, dùng để đo chất lượng đặc trưng~\cite[Mục~3.3]{radford2021} và làm đối chứng trong các so sánh ít mẫu~\cite{zhou2022}.
+\item[(c)] Đầu vào: $(\mathbf{x}_i,y_i)$ với $\mathbf{x}_i=\phi_I(x_i)$ và $y_i$ là nhãn của tập support, dùng làm đích của hàm mất mát. Hàm mất mát: cross-entropy đa lớp có điều chuẩn L2,
+$\min_{W,\mathbf{b}}\ \tfrac12\lVert W\rVert_F^2+C_{\mathrm{lp}}\sum_{i}-\log\hat p_{y_i}(\mathbf{x}_i)$.
+\item[(d)] Theo CoOp, Linear Probe cần hơn 4 ảnh mỗi lớp mới đạt mức Zero-shot, trung bình 11 tập với ResNet-50~\cite[Mục~4.1]{zhou2022}. Trên ImageNet 16-shot ResNet-50, Linear Probe đạt $56{,}13\%$, thời gian fit 13 phút~\cite[Bảng~1]{zhang2022tip}.
+\item[(e)] Mỗi vòng lặp tối ưu tốn $O(N\cdot D\cdot C)$ và phải chạy cho từng giá trị $C_{\mathrm{lp}}$ thử. Suy luận: $T_{\mathrm{img}}+O(C\cdot D)$. Bộ nhớ thêm: $C\cdot(D+1)$.
+\item[(f)] Không dùng văn bản nên yếu khi $K$ rất nhỏ; ước lượng trọng số kém ổn định; phải chọn $C_{\mathrm{lp}}$ nên tăng số lần fit.
+\end{description}
+
+\subsection{CoOp (IJCV 2022)~\cite{zhou2022}}
+\begin{description}
+\item[(a)] Công đoạn 3: ẩn số là các vector ngữ cảnh của câu nhắc; trọng số lớp là đặc trưng văn bản của câu nhắc học được. Hai bộ mã hóa đóng băng.
+\item[(b)] Thay câu nhắc viết tay bằng $M$ vector ngữ cảnh liên tục đặt trước tên lớp, học từ ảnh có nhãn~\cite[Mục~3.2]{zhou2022}.
+\item[(c)] Đầu vào là ảnh support; nhãn của chúng là đích của hàm mất mát cross-entropy trên softmax của độ tương đồng giữa ảnh và câu nhắc của từng lớp. Gradient lan truyền ngược qua bộ mã hóa văn bản vào các vector ngữ cảnh~\cite[Mục~3.2]{zhou2022}.
+\item[(d)] ImageNet 16-shot ResNet-50: $62{,}95\%$, huấn luyện 200 epoch mất 14 giờ 40 phút (số do~\cite[Bảng~1]{zhang2022tip} báo cáo lại).
+\item[(e)] Tham số học: $M\times512$ (512 là chiều word embedding của CLIP). Mỗi vòng lặp huấn luyện chạy xuôi và ngược bộ mã hóa văn bản cho $C$ câu nhắc, tức $O(C\cdot T_{\mathrm{txt}})$. Đo trong~\cite[Bảng~1]{zhang2022tip}: suy luận $299{,}64$\,ms và 7\,193\,MiB GPU, so với $10{,}22$\,ms và 2\,227\,MiB của Zero-shot (batch 32). Nhận xét của nhóm: sau khi học xong, đặc trưng văn bản của câu nhắc có thể tính một lần, nên về nguyên tắc chi phí suy luận có thể đưa về mức Zero-shot.
+\item[(f)] Thời gian huấn luyện dài nhất trong~\cite[Bảng~1]{zhang2022tip}. Quá khớp vào lớp đã thấy: khi học trên nửa số lớp (base) và kiểm tra trên nửa còn lại (new), độ chính xác trung bình 11 tập giảm từ $82{,}69\%$ xuống $63{,}22\%$ (giao thức base-to-new, ViT-B/16, 16-shot)~\cite[Bảng~1]{zhou2022cocoop}.
+\end{description}
+
+\subsection{CoCoOp (CVPR 2022)~\cite{zhou2022cocoop}}
+\begin{description}
+\item[(a)] Công đoạn 3: như CoOp, thêm một mạng nhỏ sinh phần ngữ cảnh theo từng ảnh. Hai bộ mã hóa đóng băng.
+\item[(b)] Mở rộng CoOp để câu nhắc tổng quát hóa sang lớp chưa thấy: mạng Meta-Net (Linear--ReLU--Linear, lớp ẩn giảm chiều 16 lần) nhận đặc trưng ảnh $x$ và sinh vector $\pi$; mỗi vector ngữ cảnh thành $v_m(x)=v_m+\pi$~\cite[Mục~3.2]{zhou2022cocoop}.
+\item[(c)] Đầu vào là ảnh có nhãn của các lớp base (16 ảnh mỗi lớp); nhãn là đích của hàm mất mát cross-entropy trên xác suất dự đoán tính từ câu nhắc phụ thuộc ảnh; học đồng thời $\{v_m\}$ và tham số Meta-Net~\cite[Mục~3]{zhou2022cocoop}. Thiết lập: ViT-B/16, $M=4$ khởi tạo từ ``a photo of a'', batch 1, 10 epoch~\cite[Mục~4]{zhou2022cocoop}.
+\item[(d)] Giao thức base-to-new, ViT-B/16, trung bình 11 tập (base / new / trung bình điều hòa H): CoCoOp $80{,}47 / 71{,}69 / 75{,}83$; CoOp $82{,}69 / 63{,}22 / 71{,}66$; CLIP $69{,}34 / 74{,}22 / 71{,}70$~\cite[Bảng~1]{zhou2022cocoop}. ImageNet 16-shot đủ 1\,000 lớp, ViT-B/16: CoCoOp $71{,}02\%$, CoOp $71{,}51\%$, CLIP $66{,}73\%$~\cite[Bảng~3]{zhou2022cocoop}.
+\item[(e)] Tham số học trên ImageNet: 34\,816, so với 2\,048 của CoOp với $M=4$~\cite[Bảng~5]{zhou2022cocoop}. Huấn luyện: mỗi ảnh cần một lượt riêng qua bộ mã hóa văn bản cho câu nhắc của nó~\cite[Mục~5]{zhou2022cocoop}, tức $O(C\cdot T_{\mathrm{txt}})$ mỗi ảnh. Suy luận: vì câu nhắc phụ thuộc ảnh, mỗi ảnh test cũng cần $T_{\mathrm{img}}+O(C\cdot T_{\mathrm{txt}})$ (suy ra từ công thức dự đoán; bài gốc không báo cáo thời gian suy luận).
+\item[(f)] Bài gốc tự nêu hai hạn chế: huấn luyện chậm và tốn nhiều bộ nhớ GPU nếu batch lớn hơn 1; độ chính xác trên lớp new vẫn thấp hơn CLIP ở 7 trên 11 tập~\cite[Mục~5]{zhou2022cocoop}. Độ chính xác trên lớp base giảm so với CoOp ở 9 trên 11 tập~\cite[Mục~4.1]{zhou2022cocoop}.
+\end{description}
+
+\subsection{CLIP-Adapter (arXiv 2021; IJCV 2024)~\cite{gao2021adapter}}
+\begin{description}
+\item[(a)] Công đoạn 2: thêm adapter học được sau bộ mã hóa đóng băng để biến đổi đặc trưng. Công đoạn 3 giữ trọng số lớp từ văn bản viết tay.
+\item[(b)] Adapter là hai lớp tuyến tính dạng thắt cổ chai có ReLU; đặc trưng mới được trộn dư với đặc trưng gốc: $f^{\star}=\alpha A_v(f)^{\top}+(1-\alpha)f$. Bản mặc định chỉ dùng adapter ở nhánh ảnh, lớp ẩn 256 chiều (bằng $D/4$ với ResNet-50)~\cite[Mục~3.2, 4.1]{gao2021adapter}.
+\item[(c)] Đầu vào là ảnh support; nhãn là đích của hàm mất mát. Bài gốc gọi đây là hàm mất mát tương phản theo CLIP; công thức trong bài là log-softmax của điểm $W^{\top}f^{\star}/\tau$ lấy tại lớp đúng, tức dạng cross-entropy. Chỉ tham số adapter được học; $\alpha$ chọn bằng tìm lưới và bài gốc báo cáo kết quả tốt nhất trong lưới, không ghi rõ chọn trên tập nào~\cite[Mục~3.2, 4.1]{gao2021adapter}.
+\item[(d)] ImageNet 16-shot ResNet-50 theo~\cite[Bảng~1]{zhang2022tip}: $63{,}59\%$, 200 epoch, 50 phút. Bản IJCV của bài gốc tự đo lại với thiết lập riêng: CLIP-Adapter $61{,}33\%$, Zero-shot $55{,}41\%$, CoOp $60{,}46\%$~\cite[Bảng~1]{gao2021adapter}. Hai bộ số của cùng phương pháp lệch nhau khoảng 2 điểm, cho thấy giao thức ảnh hưởng mạnh tới số liệu.
+\item[(e)] Tham số học: khoảng $D^2/2$ (0,52 triệu với ResNet-50)~\cite[Bảng~1]{gao2021adapter}. Gradient chỉ lan truyền ngược qua adapter, nhưng ảnh huấn luyện được cắt và lật ngẫu nhiên~\cite[Mục~4.1]{gao2021adapter} nên mỗi epoch vẫn chạy lại bộ mã hóa ảnh: $N\cdot T_{\mathrm{img}}+O(N\cdot D^2)$. Suy luận mỗi ảnh: $T_{\mathrm{img}}+O(D^2+C\cdot D)$; đo trong~\cite[Bảng~1]{zhang2022tip}: $10{,}59$\,ms, 2\,227\,MiB GPU (batch 32).
+\item[(f)] Vẫn cần huấn luyện bằng gradient (200 epoch); phải tìm $\alpha$ riêng cho từng tập; tinh chỉnh thêm có nguy cơ quá khớp nên phải dùng thắt cổ chai và trộn dư~\cite[Mục~3.2]{gao2021adapter}.
+\end{description}
+
+\subsection{Tip-Adapter và Tip-Adapter-F (ECCV 2022)~\cite{zhang2022tip}}
+\begin{description}
+\item[(a)] Công đoạn 3: thêm nhánh bộ nhớ khóa--giá trị từ ảnh support, cộng vào điểm Zero-shot.
+\item[(b)] Dựng bộ nhớ từ đặc trưng ảnh support và truy xuất bằng độ tương đồng cosin; không cập nhật gradient (training-free). Tip-Adapter-F là biến thể tinh chỉnh khóa của bộ nhớ~\cite[Mục~3.1]{zhang2022tip}.
+\item[(c)] Khóa $F_{\mathrm{train}}\in\mathbb{R}^{N\times D}$ là đặc trưng ảnh support chuẩn hóa L2; giá trị $L_{\mathrm{train}}\in\mathbb{R}^{N\times C}$ là nhãn one-hot của chúng, tức nhãn chuẩn được lưu thẳng vào bộ nhớ chứ không làm đích của hàm mất mát. Điểm dự đoán:
+\begin{equation}
+\mathrm{logits}(f)=\alpha\,\varphi\big(fF_{\mathrm{train}}^{\top}\big)L_{\mathrm{train}}+fW_c^{\top},\qquad \varphi(x)=\exp\big(-\beta(1-x)\big).
+\end{equation}
+Tip-Adapter không có hàm mất mát; $\alpha,\beta$ là siêu tham số, đồ án chọn chúng bằng Top-1 trên validation. Tip-Adapter-F mở khóa $F_{\mathrm{train}}$ để học, giữ nguyên $L_{\mathrm{train}}$ và hai bộ mã hóa~\cite[Mục~3.1]{zhang2022tip}. Bài gốc không ghi hàm mất mát của Tip-Adapter-F. Mục~3.1 nói tinh chỉnh bằng SGD, còn phần cài đặt ghi AdamW, learning rate 0,001, batch 256, 20 epoch (100 epoch với EuroSAT)~\cite[Mục~4.1]{zhang2022tip}.
+\item[(d)] ImageNet 16-shot ResNet-50: Tip-Adapter đạt $62{,}03\%$, hơn Zero-shot $1{,}70$ điểm phần trăm và hơn Linear Probe $5{,}90$ điểm (tính từ Bảng~1); Tip-Adapter-F đạt $65{,}51\%$ sau 5 phút tinh chỉnh~\cite[Bảng~1]{zhang2022tip}. Thời gian suy luận đo trên một GPU RTX 3090 với batch 32: Tip-Adapter $10{,}42$\,ms, Tip-Adapter-F $10{,}53$\,ms, Zero-shot $10{,}22$\,ms.
+\item[(e)] Dựng bộ nhớ: $N$ lượt $T_{\mathrm{img}}$ và $N\cdot(D+C)$ bộ nhớ. Suy luận mỗi ảnh: $T_{\mathrm{img}}+O(N\cdot D+N\cdot C+C\cdot D)$. Tip-Adapter-F học thêm $N\cdot D$ tham số khóa; vì ảnh huấn luyện được cắt và lật ngẫu nhiên theo tiền xử lý của CLIP~\cite[Mục~4.1]{zhang2022tip}, mỗi epoch tinh chỉnh tốn thêm $N\cdot T_{\mathrm{img}}+O(N\cdot(N{+}C)\cdot D)$ (nhóm tự ước lượng).
+\item[(f)] Bộ nhớ và chi phí truy xuất tăng theo $N=C\cdot K$; phải chọn $\alpha,\beta$ bằng validation; khi $K$ tăng, bản không huấn luyện dần thua các phương pháp có huấn luyện~\cite[Mục~3.1]{zhang2022tip}; Tip-Adapter-F mất tính training-free.
+\end{description}
+
+\subsection{Benchmark và khảo sát liên quan}
+% Giu nguyen noi dung cac muc 2.2.2 (Wei va cong su~\cite{wei2022}), phan dau muc 2.2.4
+% (Aircraft~\cite{maji2013}) va muc 2.2.6 (CIFAR-10.1~\cite{recht2018}) cua ban hien tai, dua xuong
+% day voi ten "Benchmark va khao sat". Day la tai lieu nen cho bai toan va du lieu, khong phai giai phap,
+% nen khong theo dan bai (a)-(f).
+% DA KIEM: 48,69% Variant, 58,48% Family, 71,30% Manufacturer khop chu thich Hinh 3-4 cua [4]
+% (doan van Muc 4 cua [4] ghi nham 58,48% cho variant). Giu so cua ban hien tai.
+
+% ---- 2.3 (THAY) ----
+\section{So sánh các giải pháp}\label{sec:compare}
+
+Bảng~\ref{tab:compare} dùng các cột ứng với bốn công đoạn ở mục~\ref{sec:framework} và các mục (c)--(f) ở mục~\ref{sec:solutions}, nên mọi giải pháp được so cùng một bộ tiêu chí.
+
+\begin{table}[h]
+\centering
+\scriptsize
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{@{}p{1.7cm}p{1.9cm}p{2.5cm}p{1.9cm}p{1.9cm}p{2.5cm}p{2.5cm}p{2.5cm}@{}}
+\hline
+Giải pháp & CĐ2: biểu diễn & CĐ3: phân lớp, thích nghi & Tham số học & Hàm mất mát & Độ chính xác (số gốc, kèm giao thức) & Độ phức tạp & Khuyết điểm \\ \hline
+Zero-shot~\cite{radford2021} & Đóng băng & Trọng số từ văn bản của tên lớp & Không & Không (tiền huấn luyện: cross-entropy đối xứng) & ImageNet 16-shot RN50~\cite{zhang2022tip}: $60{,}33\%$ & $O(CD)$ mỗi ảnh; bộ nhớ $CD$ & Nhạy câu nhắc; không dùng ảnh có nhãn \\
+Linear Probe~\cite{radford2021,zhou2022} & Đóng băng & Hồi quy logistic trên đặc trưng ảnh & $C(D{+}1)$ & Cross-entropy và điều chuẩn L2 & ImageNet 16-shot RN50~\cite{zhang2022tip}: $56{,}13\%$ & Fit $O(NDC)$ mỗi vòng, thử nhiều $C_{\mathrm{lp}}$; 13 phút & Yếu khi $K$ nhỏ \\
+CoOp~\cite{zhou2022} & Đóng băng & Ngữ cảnh học được cho câu nhắc & $M\times512$ & Cross-entropy qua bộ mã hóa văn bản & ImageNet 16-shot RN50~\cite{zhang2022tip}: $62{,}95\%$ & 14 giờ 40 phút (200 epoch); suy luận 299,64\,ms & Chi phí huấn luyện; quá khớp lớp base \\
+CoCoOp~\cite{zhou2022cocoop} & Đóng băng & Ngữ cảnh học được, cộng vector sinh từ ảnh & $\{v_m\}$ và Meta-Net (34\,816 trên ImageNet) & Cross-entropy qua bộ mã hóa văn bản & Base-to-new ViT-B/16, 11 tập: H $75{,}83\%$; ImageNet 16-shot ViT-B/16: $71{,}02\%$~\cite{zhou2022cocoop} & $O(C\,T_{\mathrm{txt}})$ mỗi ảnh khi học; khi suy luận cũng vậy (suy ra từ công thức); batch 1 & Chậm, tốn bộ nhớ; lớp new thua CLIP ở 7/11 tập \\
+CLIP-Adapter~\cite{gao2021adapter} & Đóng băng, thêm adapter nhánh ảnh & Trọng số từ văn bản; trộn dư hệ số $\alpha$ & Adapter $\approx D^2/2$ (0,52M) & Cross-entropy (bài gốc gọi là tương phản) & ImageNet 16-shot RN50~\cite{zhang2022tip}: $63{,}59\%$ (bài gốc tự đo: $61{,}33\%$) & 200 epoch, 50 phút; suy luận 10,59\,ms & Vẫn cần huấn luyện; chọn $\alpha$ theo tập \\
+Tip-Adapter~\cite{zhang2022tip} & Đóng băng & Bộ nhớ khóa--giá trị cộng điểm Zero-shot & Không ($\alpha,\beta$ chọn trên val) & Không & ImageNet 16-shot RN50~\cite{zhang2022tip}: $62{,}03\%$ & Dựng $N$ lượt mã hóa ảnh; suy luận $O(ND{+}NC{+}CD)$; 10,42\,ms & Bộ nhớ theo $N$ \\
+Tip-Adapter-F~\cite{zhang2022tip} & Đóng băng & Như trên, khóa được tinh chỉnh & Khóa $N\times D$ & Bài gốc không ghi & ImageNet 16-shot RN50~\cite{zhang2022tip}: $65{,}51\%$ & 20 epoch, 5 phút; suy luận 10,53\,ms & Mất tính training-free \\ \hline
+\end{tabular}}
+\caption{So sánh các giải pháp theo cùng bộ tiêu chí xếp theo công đoạn. Số ImageNet RN50 và thời gian lấy từ~\cite[Bảng~1]{zhang2022tip} (16-shot, ResNet-50, RTX 3090, batch 32). Số của CoCoOp thuộc giao thức ViT-B/16 của bài CoCoOp, không so trực tiếp với các dòng khác.}\label{tab:compare}
+\end{table}
+
+% ---- 2.4 (THAY) ----
+\section{Tổng hợp và hướng khảo sát}\label{sec:synthesis}
+
+\subsection{Các công trình đã làm được gì}
+CLIP cho thấy có thể tạo bộ phân lớp từ tên lớp và đo chất lượng đặc trưng bằng Linear Probe. CoOp cho thấy có thể học ngữ cảnh của câu nhắc từ một lượng nhỏ nhãn, kèm so sánh theo số shot. CoCoOp chỉ ra ngữ cảnh học được bị quá khớp vào lớp đã thấy và giảm được điều đó bằng câu nhắc phụ thuộc ảnh, đổi lại chi phí huấn luyện cao. CLIP-Adapter chuyển phần học từ câu nhắc sang một adapter nhỏ trên đặc trưng, giảm thời gian huấn luyện so với CoOp. Tip-Adapter cho thấy ảnh support có thể truy xuất từ bộ nhớ mà không cần huấn luyện, và Tip-Adapter-F đạt độ chính xác cao nhất trong Bảng~1 của~\cite{zhang2022tip} với số epoch bằng 1/10 của CoOp và CLIP-Adapter. Khảo sát nhận dạng chi tiết nêu vai trò của dấu hiệu thị giác cục bộ. CIFAR-10.1 và Aircraft đặt ra hai cách đánh giá khác nhau: kiểm tra tổng quát hóa khi đổi tập ảnh, và kiểm tra dự đoán ở nhiều mức nhãn.
+
+\subsection{Khuyết điểm còn tồn đọng theo công đoạn}\label{sec:gaps}
+
+\begin{table}[h]
+\centering
+\footnotesize
+\begin{tabularx}{\linewidth}{@{}p{2.2cm}XXp{2.3cm}@{}}
+\hline
+Công đoạn & Khuyết điểm còn lại & Căn cứ & Cần cải tiến \\ \hline
+1. Chuẩn bị dữ liệu & Kết quả ít mẫu phụ thuộc vào câu nhắc và vào ảnh support được chọn; số lần chạy lặp ít hoặc không ghi. & Thêm một chữ trong câu nhắc đổi độ chính xác hơn 5\%~\cite[Mục~1]{zhou2022}; CoCoOp và CLIP-Adapter lấy trung bình 3 lần chạy, bản arXiv của Tip-Adapter không ghi số lần chạy; độ lệch giữa các seed sẽ đo ở Chương~4. & Độ chính xác (độ ổn định). \\
+2. Biểu diễn & Bộ mã hóa đóng băng chưa chắc giữ dấu hiệu cục bộ mà nhận dạng chi tiết cần; tinh chỉnh bộ mã hóa thì tăng chi phí và dễ quá khớp; adapter nhỏ giảm chi phí nhưng vẫn phải huấn luyện. & Vai trò của vùng và dấu hiệu phân biệt~\cite[Mục~5]{wei2022}; tinh chỉnh cả hai bộ mã hóa làm Tip-Adapter giảm còn $51{,}22\%$~\cite[Bảng~6]{zhang2022tip}. & Độ chính xác ở lớp tinh; tinh chỉnh làm tăng độ phức tạp. \\
+3. Phân lớp, thích nghi & Linear Probe yếu khi $K$ nhỏ; CoOp tốn huấn luyện và quá khớp lớp base; CoCoOp tổng quát hơn nhưng chậm và tốn bộ nhớ; CLIP-Adapter vẫn cần 200 epoch; Tip-Adapter nhanh nhưng bộ nhớ tăng theo $C\cdot K$ và cần chọn $\alpha,\beta$; Tip-Adapter-F mất tính training-free. & Ngưỡng $K>4$ của Linear Probe~\cite{zhou2022}; base/new của CoOp và hạn chế tự nêu của CoCoOp~\cite{zhou2022cocoop}; thời gian huấn luyện trong~\cite[Bảng~1]{zhang2022tip}. & Độ chính xác (Linear Probe ở $K$ nhỏ, lớp new); độ phức tạp (CoOp, CoCoOp, bộ nhớ Tip-Adapter). \\
+4. Đánh giá & Số liệu giữa các bài lấy theo giao thức khác nhau nên không so trực tiếp; chi phí hiếm khi đo thống nhất trên một máy; ít bài đo tính nhất quán của nhãn phân cấp. & Cùng CLIP-Adapter trên ImageNet 16-shot RN50: $63{,}59\%$ trong~\cite{zhang2022tip}, $61{,}33\%$ trong~\cite{gao2021adapter}; CoCoOp dùng ViT-B/16 (Bảng~\ref{tab:compare}). & Cả hai: cách đo chung và có kiểm soát. \\ \hline
+\end{tabularx}
+\caption{Khuyết điểm theo công đoạn và hướng cải tiến.}\label{tab:gaps}
+\end{table}
+
+\subsection{Đồ án muốn làm gì}
+Đồ án không đề xuất giải pháp mới. Đồ án đo lại ba phương pháp trong điều kiện có kiểm soát (cùng đặc trưng, cùng bản chia, cùng máy) để trả lời: ngân sách nhãn tối thiểu mang lại cải thiện là bao nhiêu (công đoạn 1, 3), độ chính xác thay đổi thế nào khi đổi phân phối (công đoạn 4), nhãn phân cấp có nhất quán không (công đoạn 4), và chi phí đi kèm là bao nhiêu (độ phức tạp). Đồ án chỉ dùng bản Tip-Adapter không huấn luyện để đối chiếu trực tiếp chi phí và độ chính xác với Linear Probe. CoOp, CoCoOp và CLIP-Adapter chỉ được khảo sát qua số liệu bài gốc. Cải tiến độ chính xác hay độ phức tạp ở từng công đoạn (Bảng~\ref{tab:gaps}) là hướng phát triển, nêu ở Chương~5.
+
+% ---- Muc .bib can them (da kiem nam, noi dang ngay 2026-12-07) ----
+% @inproceedings{zhou2022cocoop, author={Zhou, Kaiyang and Yang, Jingkang and Loy, Chen Change and Liu, Ziwei},
+%   title={Conditional Prompt Learning for Vision-Language Models},
+%   booktitle={Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
+%   year={2022}, note={arXiv:2203.05557}}
+%   (Bo so trang: trang CVF ghi 16816--16825, DBLP ghi 16795--16804.)
+% @article{gao2021adapter, author={Gao, Peng and Geng, Shijie and Zhang, Renrui and Ma, Teli and Fang, Rongyao and Zhang, Yongfeng and Li, Hongsheng and Qiao, Yu},
+%   title={CLIP-Adapter: Better Vision-Language Models with Feature Adapters},
+%   journal={International Journal of Computer Vision}, volume={132}, number={2}, pages={581--595},
+%   year={2024}, doi={10.1007/s11263-023-01891-x}}
+%   (Crossref: online 15/9/2023, ban in 2/2024. Giu ten khoa gao2021adapter de khong vo \cite.)
+% Cac khoa caltech101, flowers102 = [6], [8] trong danh sach hien tai.

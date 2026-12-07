@@ -1,0 +1,259 @@
+% ============================================================================
+% BAN VIET CHUONG 3 (Phuong phap). Thay cac muc 3.1-3.6 dang la cho trong (main.pdf trang 22).
+% Can: \usepackage{amsmath,amssymb,tabularx,tikz} va \usetikzlibrary{positioning}.
+% Muc 3.4 (Linear Probe) la noi dung docs/muc_3_4.tex: dan nguyen van vao cho "% ==== 3.4 ====" ben duoi.
+% Khoa \cite: radford2021=[1] (ban ICML), zhou2022=[12], zhang2022tip=[13], maji2013=[4]; nhu docs/c1_c2_sua.tex.
+% \ref can: sec:framework, sec:learning, sec:metrics (c1_c2_sua.tex), sec:env-data (muc_4_1.tex),
+%   sec:zs-prior (muc "Zero-shot CLIP" trong muc 2.2 cua c1_c2_sua.tex).
+% Cac dong ghi [CHO DIEN] chi dien sau khi co src/zero_shot.py, src/linear_probe.py, src/tip_adapter.py,
+% script trich dac trung va ket qua Pilot. Khong dien so lieu khi chua chay.
+% Quyet dinh can xac nhan voi thay: giai phap tien tien duoc trinh bay chinh la Tip-Adapter
+% (Zero-shot la nen, Linear Probe la doi chung), theo ly do o muc 2.4.3.
+% Hinh 1.2 (kien truc CLIP) chuyen ve muc 3.2 lam minh hoa.
+% Khi ghep: chuyen Bang 1.2 va doan "Nguon cua quy uoc" cua Chuong 1 vao muc 3.6 va 4.1 (xem docs/c1_c2_sua.tex).
+% Con 3 cho khac trong tai lieu: cau nhac cua CIFAR-10, Caltech-101, Flowers-102 (muc 3.2); mo ta "muc 1.3.1.3"
+% o muc 3.6 la so muc viet cung.
+% ============================================================================
+
+% ==== 3.1 ====
+\section{Sơ đồ chung của hệ thống}\label{sec:sys-diagram}
+
+Chương này trình bày Tip-Adapter làm giải pháp tiên tiến chính, kèm Zero-shot CLIP làm mốc nền và Linear Probe làm mốc đối chứng. Tip-Adapter được chọn vì không cần huấn luyện, chứa Zero-shot như trường hợp $\alpha=0$ và cho phép đối chiếu chi phí với độ chính xác so với Linear Probe (lý do ở mục~2.4.3). Ba phương pháp dùng chung một kho đặc trưng. Thứ tự trình bày của mỗi phương pháp là sơ đồ, nguyên lý, phương pháp, giải thuật, chương trình và ví dụ.
+
+\paragraph{Đầu vào và đầu ra.} Đầu vào gồm tập support ($K$ ảnh có nhãn mỗi lớp), tập validation cố định (4 ảnh có nhãn mỗi lớp), ảnh cần phân lớp và tên các lớp. Đầu ra là vector điểm theo $C$ lớp cho mỗi ảnh, nhãn dự đoán $\hat y=\arg\max_c s_c(x)$ và các độ đo ở mục~\ref{sec:metrics}.
+
+\begin{figure}[h]
+\centering
+\resizebox{\linewidth}{!}{%
+\begin{tikzpicture}[box/.style={draw, rounded corners, align=center, minimum height=8mm, inner sep=3pt, font=\small}, >=stealth]
+\node[box] (sup) at (0,2.6) {Ảnh support\\($K$ ảnh/lớp)};
+\node[box] (val) at (0,1.0) {Ảnh validation\\(4 ảnh/lớp)};
+\node[box] (test) at (0,-0.6) {Ảnh cần\\phân lớp};
+\node[box] (txt) at (0,-2.2) {Câu nhắc theo\\tên lớp};
+\node[box] (encI) at (3.8,1.2) {Bộ mã hóa ảnh\\(đóng băng)};
+\node[box] (encT) at (3.8,-2.2) {Bộ mã hóa văn bản\\(đóng băng)};
+\node[box] (bank) at (7.6,0) {Kho đặc trưng\\(trích một lần)};
+\node[box] (lp) at (11.2,1.6) {Linear Probe};
+\node[box] (ta) at (11.2,0) {Tip-Adapter};
+\node[box] (zs) at (11.2,-1.6) {Zero-shot};
+\node[box] (lab) at (11.2,3.2) {Nhãn $y_i$ của\\support và validation};
+\node[box] (out) at (14.6,0) {Điểm theo lớp\\$\hat y$, độ đo};
+\draw[->, dashed] (sup) -- (encI);
+\draw[->, dashed] (val) -- (encI);
+\draw[->] (test) -- (encI);
+\draw[->] (txt) -- (encT);
+\draw[->] (encI) -- (bank);
+\draw[->] (encT) -- (bank);
+\draw[->] (bank) -- (zs);
+\draw[->] (bank) -- (lp);
+\draw[->] (bank) -- (ta);
+\draw[->, dashed] (lab) -- (lp);
+\draw[->, dashed] (lab.west) to[bend right=50] (ta.west);
+\draw[->] (zs) -- (out);
+\draw[->] (lp) -- (out);
+\draw[->] (ta) -- (out);
+\end{tikzpicture}}
+\caption{Sơ đồ chung: một kho đặc trưng đóng băng dùng cho ba phương pháp. Nét đứt là luồng học và chọn siêu tham số (dùng nhãn), nét liền là luồng kiểm thử.}\label{fig:sys}
+\end{figure}
+
+\paragraph{Ứng với bốn công đoạn của framework (mục~\ref{sec:framework}).} Công đoạn 1 (chuẩn bị dữ liệu) là phép chia, tập support và câu nhắc, trình bày ở mục~\ref{sec:design}. Công đoạn 2 (biểu diễn) là bộ mã hóa đóng băng và kho đặc trưng, mục~\ref{sec:encode}. Công đoạn 3 (phân lớp, thích nghi) là ba phương pháp ở các mục~\ref{sec:zs}, \ref{sec:linear-probe}, \ref{sec:tip}. Công đoạn 4 (đánh giá) dùng các độ đo ở mục~\ref{sec:metrics}. Luồng học đi qua công đoạn 1, 2, 3 trên tập support; luồng kiểm thử đi qua công đoạn 2, 3, 4 trên tập test. Trong các giải thuật bên dưới, mỗi bước được gắn nhãn [Học] hoặc [Kiểm thử].
+
+\paragraph{Nhãn chuẩn, hàm mất mát và chọn tham số của từng phương pháp.} Bảng~\ref{tab:learn-summary} tóm tắt các nội dung mà mục~\ref{sec:learning} yêu cầu. Nhãn chuẩn $y_i$ do bộ dữ liệu cung cấp (Bảng~\ref{tab:datasets}); với T3, nhãn Family và Manufacturer suy ra từ nhãn Variant theo cây phân cấp. Quy tắc chọn siêu tham số dùng chung ở mục~\ref{sec:select}.
+
+\begin{table}[h]
+\centering
+\footnotesize
+\begin{tabularx}{\linewidth}{@{}p{2.1cm}p{1.5cm}XXX@{}}
+\hline
+Phương pháp & Có học & Nhãn chuẩn $y_i$ được dùng thế nào & Hàm mất mát & Chọn tham số \\ \hline
+Zero-shot & Không & Chỉ để chấm kết quả trên test & Không có & Không có; câu nhắc cố định cho mỗi tập \\
+Linear Probe & Có & Đích của hàm mất mát trên tập support & Cross-entropy đa lớp và điều chuẩn L2 & $C_{\mathrm{lp}}$ theo mục~\ref{sec:select} \\
+Tip-Adapter & Không có gradient & Giá trị one-hot $L_{\mathrm{train}}$ trong bộ nhớ & Không có & $\alpha,\beta$ theo mục~\ref{sec:select} \\ \hline
+\end{tabularx}
+\caption{Nhãn chuẩn, hàm mất mát và cách chọn tham số của ba phương pháp.}\label{tab:learn-summary}
+\end{table}
+
+% ==== 3.2 ====
+\section{Nguyên lý và mã hóa đặc trưng}\label{sec:encode}
+
+\subsection{Nguyên lý}
+CLIP gồm hai bộ mã hóa, một cho ảnh và một cho văn bản, được huấn luyện chung để vector của ảnh và vector của mô tả đúng nó có độ tương đồng cosin cao hơn các cặp sai trong cùng batch (công thức ở mục~\ref{sec:zs-prior}). Nhờ đó ảnh và văn bản cùng nằm trong một không gian $D$ chiều, và tên lớp viết thành câu có thể đóng vai trò một điểm đại diện của lớp~\cite[Hình~1, Mục~2.5]{radford2021}. Đồ án không huấn luyện lại bước này: mọi phương pháp dùng trọng số của một checkpoint OpenAI CLIP ViT-B/32 ở chế độ \texttt{eval()}.
+
+% Hinh 1.2 cu (kien truc tien huan luyen tuong phan cua CLIP, nguon [1, Hinh 1]) dat o day:
+% \begin{figure}[h]\centering\includegraphics[width=\linewidth]{<duong dan hinh 1.2>}\caption{...}\label{fig:clip-arch}\end{figure}
+
+\subsection{Mã hóa ảnh và văn bản}
+Mục này mô tả thiết kế; script trích đặc trưng chưa có trong \texttt{src/}.
+
+\paragraph{Ảnh.} Bộ tiền xử lý của gói OpenAI CLIP đổi cạnh ngắn của ảnh về 224 pixel bằng nội suy bicubic, cắt giữa $224\times224$, rồi chuẩn hóa theo trung bình và độ lệch chuẩn của CLIP. Với ảnh không vuông (Caltech-101, Aircraft), phép cắt giữa bỏ phần rìa hai bên. Trong tên ViT-B/32, \emph{B} là cấu hình Vision Transformer Base và \emph{32} là cạnh mỗi mảnh ảnh (pixel), nên ảnh $224\times224$ được cắt thành $7\times7=49$ mảnh. Đầu ra là vector $\phi_I(x)\in\mathbb{R}^{512}$. Với Aircraft, mỗi ảnh gốc sẽ được cắt bỏ dải ghi thông tin tác giả ảnh (cao 20 pixel ở đáy ảnh) trước khi vào bộ tiền xử lý~\cite[Mục~2]{maji2013}. Với CIFAR-10 và CIFAR-10.1, ảnh $32\times32$ được phóng lên $224$ bởi cùng bộ tiền xử lý.
+
+\paragraph{Văn bản.} Bộ mã hóa văn bản là một Transformer 12 lớp xử lý chuỗi BPE viết thường, bọc bởi hai token \texttt{[SOS]} và \texttt{[EOS]}; kích hoạt ở lớp cao nhất tại \texttt{[EOS]} là biểu diễn của văn bản~\cite[Mục~2.3]{radford2021}, được chiếu tuyến tính về $\phi_T(t_c)\in\mathbb{R}^{512}$ (độ dài ngữ cảnh 77, theo mã nguồn OpenAI CLIP). Mỗi tập dùng một câu nhắc cố định, không chọn lại theo kết quả test. Với Aircraft ở cả ba tầng nhãn, câu nhắc là \texttt{a photo of a \{label\}, a type of aircraft.} Các bước kiểm tra tái lập ở mục~\ref{sec:env-data} dùng \texttt{a photo of a \{class\}} không có dấu chấm cuối, nên cần chốt một mẫu thống nhất khi viết code. [CHỖ ĐIỀN: bảng câu nhắc cố định của CIFAR-10, Caltech-101, Flowers-102 và cách chuẩn hóa tên lớp (ví dụ thay dấu gạch dưới trong tên lớp Caltech-101).]
+
+\paragraph{Chuẩn hóa và điểm.} Đặc trưng ảnh là vector hàng $\mathbf{f}\in\mathbb{R}^{1\times D}$ và trọng số văn bản của lớp $c$ là vector hàng $\mathbf{w}_c\in\mathbb{R}^{1\times D}$, đều chuẩn hóa L2:
+\begin{equation}
+\mathbf{f}=\frac{\phi_I(x)}{\lVert\phi_I(x)\rVert_2},\qquad
+\mathbf{w}_c=\frac{\phi_T(t_c)}{\lVert\phi_T(t_c)\rVert_2},
+\end{equation}
+nên $\mathbf{f}\mathbf{w}_c^{\top}$ chính là độ tương đồng cosin. Điểm văn bản dùng hệ số cố định $100{,}0$, là $1/\tau$ của checkpoint ViT-B/32:
+\begin{equation}
+s^{\mathrm{txt}}_c(x)=100\,\mathbf{f}\mathbf{w}_c^{\top}.
+\end{equation}
+Hệ số này dùng cho Zero-shot và cho nhánh văn bản của Tip-Adapter; Linear Probe không dùng $s^{\mathrm{txt}}$. Với Zero-shot, hệ số không đổi nhãn dự đoán. Với Tip-Adapter, hệ số quyết định tỉ trọng giữa điểm văn bản và điểm bộ nhớ, nên lưới $\alpha$ ở mục~\ref{sec:tip} tính trên thang điểm này.
+
+\subsection{Kho đặc trưng dùng chung}
+Mỗi ảnh (support, validation, test) và mỗi câu nhắc sẽ chỉ được mã hóa một lần, lưu dạng float32 ở chế độ fp32 và tắt TF32, để mọi phương pháp dùng cùng đặc trưng. Thời gian mã hóa được tính riêng (pha \texttt{encode\_shared}), không cộng vào chi phí của từng phương pháp, kể cả $C$ lượt mã hóa câu nhắc. Môi trường và kiểm tra tái lập nằm ở mục~\ref{sec:env-data}.
+
+% ==== 3.3 ====
+\section{Phương pháp Zero-shot CLIP}\label{sec:zs}
+
+\subsection{Sơ đồ}
+\begin{figure}[h]
+\centering
+\resizebox{\linewidth}{!}{%
+\begin{tikzpicture}[node distance=7mm, box/.style={draw, rounded corners, align=center, minimum height=9mm, inner sep=4pt, font=\small}, >=stealth]
+\node[box] (txt) {Tên lớp\\$\to$ câu nhắc};
+\node[box, right=of txt] (enc) {Bộ mã hóa văn bản\\(đóng băng)};
+\node[box, right=of enc] (w) {$\mathbf{w}_c\in\mathbb{R}^{1\times 512}$\\chuẩn hóa L2};
+\node[box, right=of w] (sc) {$s_c=100\,\mathbf{f}\mathbf{w}_c^{\top}$};
+\node[box, right=of sc] (out) {$\hat y=\arg\max_c s_c$};
+\node[box, below=6mm of sc] (f) {$\mathbf{f}$ của ảnh test};
+\draw[->] (txt) -- (enc);
+\draw[->] (enc) -- (w);
+\draw[->] (w) -- (sc);
+\draw[->] (sc) -- (out);
+\draw[->] (f) -- (sc);
+\end{tikzpicture}}
+\caption{Sơ đồ Zero-shot CLIP: trọng số phân lớp lấy từ văn bản, không có nhánh học.}\label{fig:zs-diagram}
+\end{figure}
+
+\subsection{Nguyên lý}
+Vì ảnh và mô tả đúng của nó gần nhau trong không gian chung, vector văn bản của tên lớp đóng vai trò trọng số của một bộ phân lớp tuyến tính mà không cần ảnh có nhãn~\cite[Hình~1, Mục~2.5]{radford2021}. Phương pháp tương ứng $K=0$.
+
+\subsection{Phương pháp}
+\paragraph{Đầu vào, nhãn chuẩn, hàm mất mát.} Đầu vào là ảnh $x$ và danh sách tên lớp. Không có giai đoạn học: không có tham số cần ước lượng, nên không có hàm mất mát. Nhãn chuẩn chỉ dùng ở công đoạn 4 để chấm.
+
+\paragraph{Mô hình.} Với $\mathbf{w}_c$ và $s^{\mathrm{txt}}_c$ ở mục~\ref{sec:encode}:
+\begin{equation}
+\hat y=\arg\max_{c}\ s^{\mathrm{txt}}_c(x),\qquad
+\hat p_c(x)=\frac{\exp s^{\mathrm{txt}}_c(x)}{\sum_{c'=1}^{C}\exp s^{\mathrm{txt}}_{c'}(x)}.
+\end{equation}
+Ma trận $W_{\mathrm{txt}}=[\mathbf{w}_1^{\top},\dots,\mathbf{w}_C^{\top}]^{\top}\in\mathbb{R}^{C\times D}$ (mỗi hàng là một $\mathbf{w}_c$) chỉ cần tính một lần cho mỗi tập.
+
+\paragraph{Chi phí.} Chuẩn bị: $C$ lượt bộ mã hóa văn bản, tính trong pha \texttt{encode\_shared}. Suy luận mỗi ảnh (khi đã có đặc trưng): $O(C\cdot D)$. Bộ nhớ thêm: $C\cdot D$.
+
+\subsection{Giải thuật}
+\begin{enumerate}
+\item \textbf{[Học]} Không có bước học.
+\item \textbf{[Kiểm thử]} Với mỗi lớp $c$, tạo câu nhắc cố định của tập, mã hóa và chuẩn hóa L2 để được $\mathbf{w}_c$; xếp thành $W_{\mathrm{txt}}$.
+\item \textbf{[Kiểm thử]} Với mỗi ảnh cần phân lớp, lấy $\mathbf{f}$ từ kho đặc trưng.
+\item \textbf{[Kiểm thử]} Tính $s^{\mathrm{txt}}=100\,\mathbf{f}\,W_{\mathrm{txt}}^{\top}$, lấy $\hat y=\arg\max$ và ghi kết quả theo \texttt{image\_id}.
+\end{enumerate}
+
+\subsection{Chương trình và ví dụ minh họa}
+Đoạn kiểm tra nạp mô hình trong \texttt{src/env\_check.py} (mã hóa câu nhắc, chuẩn hóa, nhân $100$ rồi softmax) làm đúng các bước 2--4 trên mười nhãn ứng viên. Với ảnh \texttt{airplanes.jpg}, câu nhắc \texttt{a photo of a \{c\}} và mười nhãn ứng viên (không phải tên lớp CIFAR-10), nhãn đúng \texttt{airplane} đạt xác suất $0{,}7390$, theo sau là \texttt{cat} ($0{,}0798$) và \texttt{car} ($0{,}0580$) (mục~\ref{sec:env-data}).
+
+[CHỖ ĐIỀN: đoạn mã chính của \texttt{zero\_shot.py} (dựng $W_{\mathrm{txt}}$ và chấm điểm cho từng tập) khi có file.]
+
+% ==== 3.4 ====
+% Dan noi dung docs/muc_3_4.tex vao day (Phuong phap Linear Probe, label sec:linear-probe).
+
+% ==== 3.5 ====
+\section{Phương pháp Tip-Adapter}\label{sec:tip}
+
+\subsection{Sơ đồ}
+\begin{figure}[h]
+\centering
+\resizebox{\linewidth}{!}{%
+\begin{tikzpicture}[node distance=7mm, box/.style={draw, rounded corners, align=center, minimum height=9mm, inner sep=4pt, font=\small}, >=stealth]
+\node[box] (sup) {Ảnh support\\$(x_i,y_i)$, $N=CK$};
+\node[box, right=of sup] (cache) {Bộ nhớ khóa--giá trị\\$F_{\mathrm{train}}\in\mathbb{R}^{N\times D}$\\$L_{\mathrm{train}}\in\mathbb{R}^{N\times C}$};
+\node[box, right=of cache] (aff) {Truy xuất\\$\alpha\,\varphi(\mathbf{f}F_{\mathrm{train}}^{\top})L_{\mathrm{train}}$};
+\node[box, right=of aff] (sum) {$\mathrm{logits}=$ truy xuất $+\,s^{\mathrm{txt}}$};
+\node[box, right=of sum] (out) {$\hat y=\arg\max$};
+\node[box, below=6mm of aff] (f) {$\mathbf{f}$ của ảnh test};
+\node[box, below=6mm of sum] (zs) {$s^{\mathrm{txt}}=100\,\mathbf{f}W_{\mathrm{txt}}^{\top}$};
+\node[box, below=5mm of f] (wt) {$W_{\mathrm{txt}}$ (mục~\ref{sec:zs})};
+\node[box, above=6mm of aff] (sel) {Chọn $(\alpha,\beta)$ trên validation\\(mục~\ref{sec:select})};
+\draw[->, dashed] (sup) -- (cache);
+\draw[->, dashed] (cache) -- (aff);
+\draw[->] (aff) -- (sum);
+\draw[->] (sum) -- (out);
+\draw[->] (f) -- (aff);
+\draw[->] (f) -- (zs);
+\draw[->] (wt) -- (zs);
+\draw[->] (zs) -- (sum);
+\draw[->, dashed] (sel) -- (aff);
+\end{tikzpicture}}
+\caption{Sơ đồ Tip-Adapter: bộ nhớ từ ảnh support được truy xuất và cộng vào điểm Zero-shot. Nét đứt là phần dựng từ support và chọn $(\alpha,\beta)$; nét liền là luồng kiểm thử.}\label{fig:tip-diagram}
+\end{figure}
+
+\subsection{Nguyên lý}
+Ý tưởng là giữ nguyên tri thức văn bản của CLIP và bổ sung tri thức từ vài ảnh support bằng truy xuất, thay vì học tham số mới. Bộ nhớ lưu đặc trưng ảnh support làm khóa và nhãn one-hot làm giá trị; ảnh cần phân lớp được so với mọi khóa, và các giá trị được cộng lại theo độ gần~\cite[Mục~3.1]{zhang2022tip}. Hàm $\varphi$ đổi độ tương đồng cosin thành trọng số không âm, trong đó $\beta$ điều chỉnh độ nhọn: $\beta$ lớn thì chỉ những ảnh support rất gần mới đóng góp~\cite[Mục~4.4]{zhang2022tip}. Hệ số $\alpha$ là tỉ trọng của nhánh bộ nhớ so với nhánh văn bản. Khi $\alpha=0$ nhánh bộ nhớ biến mất và kết quả trùng Zero-shot.
+
+\subsection{Phương pháp}
+\paragraph{Đầu vào và nhãn chuẩn.} Tập support $\{(x_i,y_i)\}_{i=1}^{N}$ với $N=C\cdot K$, đặc trưng chuẩn hóa $\mathbf{f}_i$ từ kho đặc trưng. Nhãn chuẩn $y_i$ không đi vào hàm mất mát nào mà được mã hóa thành giá trị one-hot $L_{\mathrm{train}}\in\{0,1\}^{N\times C}$ trong bộ nhớ. Nhãn của validation chỉ dùng để chọn $\alpha,\beta$; nhãn của test chỉ dùng để chấm.
+
+\paragraph{Mô hình.} Với $F_{\mathrm{train}}=[\mathbf{f}_1^{\top},\dots,\mathbf{f}_N^{\top}]^{\top}$ (mỗi hàng là một $\mathbf{f}_i$), $W_{\mathrm{txt}}$ ở mục~\ref{sec:zs} và ảnh cần phân lớp có đặc trưng $\mathbf{f}$:
+\begin{equation}
+\mathrm{logits}(\mathbf{f})=\alpha\,\varphi\big(\mathbf{f}F_{\mathrm{train}}^{\top}\big)L_{\mathrm{train}}+100\,\mathbf{f}W_{\mathrm{txt}}^{\top},\qquad
+\varphi(u)=\exp\big(-\beta(1-u)\big).
+\end{equation}
+Không có hàm mất mát và không có gradient (0 epoch). Phương trình của bài gốc không ghi hệ số $100$ ở số hạng văn bản; đồ án dùng $100$ theo checkpoint nên giá trị $\alpha$ phụ thuộc thang điểm này. Ký hiệu của bài gốc cũng khác: bài gốc dùng $N$ cho số lớp, $C$ cho số chiều và $NK$ cho số mẫu support, còn đồ án dùng $C$, $D$ và $N=C\cdot K$. Biến thể Tip-Adapter-F mở khóa $F_{\mathrm{train}}$ để học nên không còn training-free; đồ án chỉ khảo sát bản training-free. Bài gốc trích đặc trưng ảnh support có cắt ngẫu nhiên, đổi kích thước và lật ngang ngẫu nhiên~\cite[Mục~4.1]{zhang2022tip}; đồ án không dùng data augmentation, nên số liệu không so trực tiếp với số của bài gốc.
+
+\paragraph{Chọn siêu tham số.} Duyệt lưới $\alpha\in\{0;\,0{,}5;\,1;\,2;\,4\}$ và $\beta\in\{1;\,2;\,4;\,8;\,16\}$, tức 25 cặp, mỗi cặp chỉ cần các phép nhân ma trận trên đặc trưng đã có. Cặp được chọn theo quy tắc chung ở mục~\ref{sec:select}; trong bước hòa cuối, chọn $\alpha$ nhỏ hơn, rồi $\beta$ nhỏ hơn. Tập test chỉ dùng để chấm cặp đã chọn. Kiểm tra cài đặt: với $\alpha=0$, kết quả phải trùng từng ảnh với Zero-shot.
+
+\paragraph{Thách thức T2.} Bộ nhớ và cặp $(\alpha,\beta)$ chọn trên CIFAR-10 được giữ nguyên khi chấm CIFAR-10.1 v6, không chọn lại.
+
+\paragraph{Chi phí.} Dựng bộ nhớ: $O(N\cdot D)$ thời gian, $N\cdot(D+C)$ bộ nhớ. Duyệt lưới trên tập validation $N_v$ ảnh: $O(N_v\cdot N\cdot D)$ để tính độ tương đồng một lần, cộng $O(5\,N_v\cdot N\cdot C)$ cho năm giá trị $\beta$ ($\alpha$ chỉ là hệ số nhân). Suy luận mỗi ảnh: $O(N\cdot D+N\cdot C+C\cdot D)$. Bộ nhớ tăng tuyến tính theo $K$. Phần duyệt lưới thuộc pha \texttt{prepare}, giống vòng quét $C_{\mathrm{lp}}$ của Linear Probe.
+
+\subsection{Giải thuật}
+\begin{enumerate}
+\item \textbf{[Học]} Nạp $F_{\mathrm{train}}$ từ kho đặc trưng cho (tập, $K$, seed $s$); dựng $L_{\mathrm{train}}$ one-hot từ nhãn support.
+\item \textbf{[Học]} Nạp $W_{\mathrm{txt}}$ của tập và đặc trưng validation đã khóa.
+\item \textbf{[Học]} Với mỗi cặp $(\alpha,\beta)$ trong lưới: tính $\mathrm{logits}$ trên validation, ghi Top-1 và độ chính xác trung bình theo lớp.
+\item \textbf{[Học]} Chọn $(\alpha^{*},\beta^{*})$ theo mục~\ref{sec:select}.
+\item \textbf{[Kiểm thử]} Tính $\mathrm{logits}$ trên tập test với $(\alpha^{*},\beta^{*})$, lấy $\hat y=\arg\max$ và ghi kết quả theo \texttt{image\_id}.
+\item \textbf{[Kiểm thử]} Với T2: giữ nguyên bộ nhớ và $(\alpha^{*},\beta^{*})$ của CIFAR-10, chấm CIFAR-10.1 v6.
+\end{enumerate}
+
+\subsection{Chương trình và ví dụ minh họa}
+Ví dụ số dưới đây là giả định để minh họa công thức, không phải kết quả thực nghiệm. Giả sử $C=2$, $K=1$ và ảnh test có cosin $0{,}90$ với ảnh support của lớp 1 và $0{,}50$ với ảnh support của lớp 2; điểm văn bản là $s^{\mathrm{txt}}=(25;\,27)$. Zero-shot chọn lớp 2. Với $\beta=4$: $\varphi(0{,}90)=e^{-0{,}4}\approx0{,}670$ và $\varphi(0{,}50)=e^{-2}\approx0{,}135$. Với $\alpha=4$, điểm là $25+4\cdot0{,}670\approx27{,}68$ cho lớp 1 và $27+4\cdot0{,}135\approx27{,}54$ cho lớp 2, nên dự đoán đổi sang lớp 1, lớp có ảnh support giống ảnh test hơn.
+
+[CHỖ ĐIỀN: đoạn mã chính của \texttt{tip\_adapter.py} (dựng bộ nhớ, duyệt lưới $(\alpha,\beta)$, chọn theo validation) và ví dụ Pilot trên CIFAR-10 ở $K=1$ và $K=16$, seed 1, khi có file và kết quả.]
+
+% ==== 3.6 ====
+\section{Thiết kế kiểm định ba thách thức}\label{sec:design}
+
+Cả ba thách thức dùng chung kho đặc trưng, ba phương pháp ở trên và cùng tập support lồng tiền tố: với mỗi seed $s\in\{1,2,3\}$, ảnh train của mỗi lớp được hoán vị và lấy $K$ ảnh đầu, nên tập $K$ nhỏ là tiền tố của tập $K$ lớn hơn. Tập validation cố định 4 ảnh/lớp (seed 2026) chung cho mọi $K$ và seed. Mọi kết quả báo cáo là trung bình và độ lệch chuẩn mẫu ($n-1$) qua ba seed; Zero-shot chỉ có một kết quả cho mỗi tập.
+
+\subsection{Quy tắc chọn siêu tham số (dùng chung)}\label{sec:select}
+Siêu tham số ($C_{\mathrm{lp}}$ của Linear Probe, $(\alpha,\beta)$ của Tip-Adapter) được chọn theo thứ tự: (1) Top-1 cao nhất trên validation; (2) nếu hòa, độ chính xác trung bình theo lớp cao hơn trên validation; (3) nếu còn hòa, giá trị nhỏ hơn ($C_{\mathrm{lp}}$ nhỏ hơn; với Tip-Adapter, $\alpha$ nhỏ hơn rồi $\beta$ nhỏ hơn). Tập test không tham gia. Hai lưu ý: validation có đúng 4 ảnh mỗi lớp ở CIFAR-10, Caltech-101, Flowers-102 và Aircraft cấp Variant, nên độ chính xác trung bình theo lớp bằng Top-1 ở đó và bước (2) chỉ có tác dụng ở hai tầng cha của T3, nơi validation ánh xạ bị lệch giữa các lớp. CIFAR-10 chỉ có 40 ảnh validation nên Top-1 nhảy từng 2,5 điểm phần trăm, hòa sẽ xảy ra thường xuyên và bước (3) thường là bước quyết định.
+
+\subsection{T1: ít mẫu học}
+Bốn tập nền (CIFAR-10, Caltech-101, Flowers-102, Aircraft ở tầng Variant), $K\in\{1,2,4,8,16\}$ cho Linear Probe và Tip-Adapter, kèm Zero-shot. Số lượt nền là $4\times[1+2\times5\times3]=124$. Độ đo: Top-1 và độ chính xác trung bình theo lớp; $\mathrm{Gain}_{pp}=\mathrm{Top1}_{\text{few-shot}}-\mathrm{Top1}_{\text{zero-shot}}$. Báo cáo $K$ nhỏ nhất có Gain trung bình dương nếu quan sát được, và đối chiếu lỗi theo từng ảnh giữa $K=1$ và $K=16$ ở seed 1 (sai thành đúng, đúng thành sai, sai ở cả hai), kèm hai cặp lớp bị nhầm nhiều nhất.
+
+\subsection{T2: chuyển phân phối ảnh}
+Chọn và khóa cấu hình trên CIFAR-10 (nguồn), rồi chấm trên cả CIFAR-10 và CIFAR-10.1 v6 (đích) với $K\in\{1,4,16\}$, ba seed. Số cấu hình là $1+9+9=19$ (Zero-shot, Linear Probe, Tip-Adapter). Bộ phân lớp Linear Probe được fit một lần trên CIFAR-10 và dùng lại trên CIFAR-10.1; Tip-Adapter dùng lại bộ nhớ và $(\alpha,\beta)$. Độ đo: $\mathrm{Gap}_{pp}=\mathrm{Acc}_{\mathrm{ID}}-\mathrm{Acc}_{\mathrm{OOD}}$ cho từng cặp đối chiếu. Phân tích lỗi: 5 mẫu lỗi đầu tiên ở $K=16$, $s=1$ và hai lớp có mức sụt giảm lớn nhất. Khái niệm OOD ở đây là tương đối so với phân phối của bộ phân lớp nguồn, không khẳng định ảnh kiểm thử chưa từng xuất hiện khi tiền huấn luyện CLIP.
+
+\subsection{T3: nhãn phân cấp}
+Trên Aircraft với $K\in\{1,4,16\}$ và ba seed, giữ tập support và validation ở cấp Variant, chỉ ánh xạ nhãn mục tiêu sang Family (70 lớp) và Manufacturer (30 lớp), nên số ảnh support mỗi lớp cha có thể lệch nhau tự nhiên. Ba đầu phân lớp độc lập theo từng tầng, cùng câu nhắc ở mục~\ref{sec:encode}, mỗi đầu có softmax riêng; $C_{\mathrm{lp}}$ và $(\alpha,\beta)$ được chọn lại độc lập cho từng tầng trên validation đã ánh xạ về tầng đó. Ở cấp cha, điểm bộ nhớ của Tip-Adapter là tổng theo mọi ảnh support thuộc lớp cha, nên lớp cha có nhiều biến thể (ví dụ Boeing có 22 biến thể) có điểm bộ nhớ lớn hơn lớp cha ít biến thể. Đây là đặc tính của phương pháp được đo, không hiệu chỉnh. Số bản ghi: 19 lượt Variant nền dùng lại từ T1 và 38 lượt mới ($19+19$) ở cấp cha, tức 57 bản ghi đánh giá và 38 lượt tính thêm vào tổng 181. Độ đo là bốn nhóm đã định nghĩa ở mục~1.3.1.3 (độ chính xác theo tầng, đúng cả đường đi, tỉ lệ nhất quán, độ chính xác cấp cha khi suy từ Variant). Không áp dụng hậu xử lý ép ràng buộc cây: khảo sát đo mức mâu thuẫn tự nhiên của các bộ phân lớp độc lập.
+
+\subsection{Đo chi phí}
+Chi phí được đo bằng \texttt{src/timing.py} theo ba pha: \texttt{encode\_shared} (trích đặc trưng và mã hóa câu nhắc dùng chung, ghi một lần), \texttt{prepare} (fit hoặc dựng bộ nhớ, kèm vòng chọn siêu tham số trên validation) và \texttt{infer} (chấm tập test). Mỗi phép đo chạy khởi động một lần (bỏ) rồi ba lần có tính giờ, và ghi thiết bị chạy (\texttt{cpu} hoặc \texttt{cuda}). Hai hạn chế cần nêu khi báo cáo. Thứ nhất, bộ nhớ ghi được là đỉnh cấp phát CUDA tổng cộng, gồm cả các tensor đã nằm sẵn trên GPU (mô hình, kho đặc trưng), không phải phần tăng thêm của phương pháp; Linear Probe fit trên CPU nên không có số bộ nhớ đo, chỉ có số phần tử theo công thức. Thứ hai, nếu pha \texttt{prepare} của hai phương pháp chạy trên thiết bị khác nhau thì thời gian không so trực tiếp được, nên phải ghi thiết bị kèm mỗi số.
+
+\subsection{Liên kết với câu hỏi nghiên cứu}
+\begin{table}[h]
+\centering
+\footnotesize
+\begin{tabularx}{\linewidth}{@{}p{1.7cm}p{1.6cm}XX@{}}
+\hline
+Câu hỏi & Thách thức & Phép thử & Độ đo \\ \hline
+RQ1 & T1 & Zero-shot ($K=0$) trên từng tập nền & Top-1, trung bình theo lớp \\
+RQ2, RQ3 & T1 & Linear Probe và Tip-Adapter theo $K$, so với Zero-shot trên cùng test & Gain, trung bình, độ lệch chuẩn qua seed \\
+RQ4 & T1, T2, T3 & Đo ba pha chi phí ở mục trước & Thời gian chuẩn bị, thời gian suy luận, bộ nhớ \\
+RQ5 & T1 & Đối chiếu Gain theo từng tập thô và tinh & Ngưỡng $K$ có Gain dương \\
+RQ6 & T2 & Ghép lượt CIFAR-10 và CIFAR-10.1 theo mã lượt nguồn & $\mathrm{Gap}_{pp}$ \\
+RQ7 & T3 & Ghép theo ảnh, ba tầng nhãn & Độ chính xác theo tầng, nhất quán, độ chính xác cấp cha \\ \hline
+\end{tabularx}
+\caption{Từ câu hỏi nghiên cứu đến phép thử và độ đo.}\label{tab:rq-map}
+\end{table}

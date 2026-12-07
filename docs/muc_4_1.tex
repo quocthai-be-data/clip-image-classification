@@ -1,0 +1,78 @@
+% Muc 4.1 - Moi truong phan cung/phan mem & Ho so du lieu Coarse.
+% Dan vao Chuong 4 tren Prism. Can \usepackage[utf8]{inputenc}, \usepackage[vietnamese]{babel} (hoac vietnam), \usepackage{booktabs} khong bat buoc.
+\section{Môi trường thực nghiệm và hồ sơ dữ liệu Coarse}\label{sec:env-data}
+
+\subsection{Môi trường phần cứng và phần mềm}
+
+Toàn bộ mã nguồn chạy trong một môi trường ảo Python duy nhất. Bảng~\ref{tab:env} ghi các phiên bản đã kiểm thử; cùng nội dung được lưu máy đọc được trong \texttt{environment.json}, còn phiên bản chính xác của từng thư viện nằm trong \texttt{requirements.txt}.
+
+\begin{table}[h]
+\centering
+\begin{tabular}{ll}
+\hline
+Hạng mục & Giá trị \\ \hline
+Hệ điều hành & Windows 11 \\
+Python & 3.13.14 \\
+GPU & NVIDIA GeForce RTX 4060 Laptop (8\,GB) \\
+CUDA (bản dựng của PyTorch) & 12.8, cuDNN 9.19 \\
+\texttt{torch} / \texttt{torchvision} & 2.11.0+cu128 / 0.26.0+cu128 \\
+\texttt{scikit-learn} & 1.9.1 \\
+OpenAI CLIP & commit \texttt{d05afc436d78f1c48dc0dbf8e5980a9d471f35f6} \\
+Checkpoint & ViT-B/32 (sha256 \texttt{40d36571\ldots 50af}) \\ \hline
+\end{tabular}
+\caption{Môi trường đã kiểm thử.}\label{tab:env}
+\end{table}
+
+Máy chỉ có CPU cài bản \texttt{+cpu} của \texttt{torch} và \texttt{torchvision} theo hướng dẫn trong \texttt{README.md}. Các phiên bản còn lại giữ nguyên.
+
+\subsection{Kiểm thử nạp mô hình và tái lập kết quả}
+
+Script \texttt{src/env\_check.py} nạp ViT-B/32, ép toàn bộ về fp32 và tắt TF32 (TF32 làm xác suất lệch cỡ $10^{-3}$ giữa GPU và CPU), rồi dự đoán thử trên ảnh mẫu với tập nhãn ứng viên gồm mười lớp. Mô hình có 151\,277\,313 tham số, độ phân giải đầu vào $224\times224$. Với ảnh \texttt{airplanes.jpg}, nhãn đúng \texttt{airplane} đạt xác suất $0{,}7390$, theo sau là \texttt{cat} ($0{,}0798$) và \texttt{car} ($0{,}0580$).
+
+Năm ảnh mẫu trong thư mục \texttt{samples/} cho kết quả sau; chạy lại trên CPU và trên GPU đều ra đúng bảng này (bốn chữ số thập phân).
+
+\begin{table}[h]
+\centering
+\begin{tabular}{lllcc}
+\hline
+Ảnh & sha256 (12 ký tự đầu) & Nhãn top-1 & Xác suất & $\|f\|_1$ \\ \hline
+airplanes  & 419fea6bcbd2 & airplane  & 0{,}7390 & 15{,}072 \\
+Motorbikes & 0f5658383dbe & motorbike & 0{,}9965 & 13{,}482 \\
+butterfly  & 991dda014e12 & butterfly & 0{,}9998 & 12{,}897 \\
+pizza      & 690aaec2e238 & pizza     & 0{,}9998 & 12{,}853 \\
+sunflower  & cf93cee197a0 & sunflower & 0{,}9998 & 11{,}253 \\ \hline
+\end{tabular}
+\caption{Kiểm tra tái lập trên năm ảnh mẫu ($f$ là đặc trưng ảnh đã chuẩn hóa L2).}\label{tab:sample-check}
+\end{table}
+
+Người chạy lại cần thấy đúng sha256 của ảnh, nhãn top-1 và xác suất như Bảng~\ref{tab:sample-check}. Nhật ký đầy đủ nằm ở \texttt{logs/env\_check\_cpu.log} và \texttt{logs/env\_check\_cuda.log}.
+
+\subsection{Dữ liệu Coarse-grained}
+
+Hai bộ dữ liệu Coarse là CIFAR-10 (10 lớp, ảnh $32\times32$) và Caltech-101. Cả hai được chuẩn hóa bằng \texttt{src/prepare\_data.py}; mọi phép xáo trộn đều dùng seed tường minh nên chạy lại cho ra đúng cùng kết quả. Mỗi ảnh có một dòng trong \texttt{splits/<bộ>.csv} với các cột \texttt{image\_id}, \texttt{path}, \texttt{label}, \texttt{class\_name}, \texttt{split}, \texttt{hash}. Cột \texttt{hash} là sha256 của byte pixel RGB đã giải mã đối với họ CIFAR (để so sánh chéo giữa CIFAR-10 và CIFAR-10.1) và sha256 của byte file đối với Caltech-101.
+
+\begin{table}[h]
+\centering
+\begin{tabular}{lrrrr}
+\hline
+Bộ dữ liệu & train & val (chọn) & val\_pool còn lại & test \\ \hline
+CIFAR-10      & 49\,960 & 40  & --      & 10\,000 \\
+Caltech-101   & 4\,128  & 400 & 1\,249  & 2\,465 \\
+CIFAR-10.1 v6 & --      & --  & --      & 2\,000 \\ \hline
+\end{tabular}
+\caption{Số ảnh theo phân vùng.}\label{tab:splits}
+\end{table}
+
+\paragraph{CIFAR-10.} Tập train gốc 50\,000 ảnh (bản Kaggle) được tách trước: với seed $2026$, lấy trực tiếp 4 ảnh mỗi lớp làm tập \emph{selected validation} dùng chung, còn lại 49\,960 ảnh làm train. Tập test là 10\,000 ảnh của bản CIFAR-10 chính thức. Mã ảnh Kaggle $N$ trùng với chỉ số $N-1$ của \texttt{torchvision.datasets.CIFAR10(train=True)}; chúng tôi đã đối chiếu hash pixel và nhãn của cả 50\,000 ảnh và thấy khớp hoàn toàn.
+
+\paragraph{Caltech-101.} Theo quy ước của CoOp và Tip-Adapter: bỏ \texttt{BACKGROUND\_Google} và \texttt{Faces\_easy} (còn 100 lớp), chia mỗi lớp theo tỉ lệ $50/20/30$ thành train, \texttt{val\_pool} và test, với \texttt{random.Random(1)}. Số ảnh thu được (4\,128 / 1\,649 / 2\,465) trùng với số liệu của CoOp. Tập \emph{selected validation} gồm 4 ảnh mỗi lớp lấy từ \texttt{val\_pool} bằng seed $2026$. Lưu ý rằng chúng tôi tái tạo phép chia theo đúng quy trình, không dùng tệp \texttt{split\_zhou\_Caltech101.json} gốc, nên danh sách ảnh cụ thể có thể khác bản của CoOp.
+
+\paragraph{Tập support.} Với mỗi $s\in\{1,2,3\}$ và mỗi lớp, ảnh train được hoán vị bằng seed $s$ và lấy $K\in\{1,2,4,8,16\}$ ảnh đầu tiên, nên tập $K$ nhỏ luôn là tiền tố của tập $K$ lớn hơn cùng seed. Mỗi bộ có $3\times5=15$ tệp \texttt{supports/<bộ>\_seed<s>\_K<k>.csv}, tổng cộng 30 tệp.
+
+\subsection{Tập đích OOD: CIFAR-10.1 v6}
+
+CIFAR-10.1 v6 gồm hai tệp \texttt{cifar10.1\_v6\_data.npy} và \texttt{cifar10.1\_v6\_labels.npy}. Chúng tôi kiểm tra đúng 2\,000 ảnh $32\times32\times3$ kiểu \texttt{uint8}, 10 lớp, mỗi lớp 200 ảnh, và chỉ đưa vào phân vùng \texttt{test}. Không có sha256 nào của CIFAR-10.1 trùng với train, val hay test của CIFAR-10. Để kiểm chứng thứ tự nhãn khớp CIFAR-10, chúng tôi chạy zero-shot ViT-B/32 với câu nhắc \texttt{a photo of a \{class\}} (không dấu chấm cuối) và tên lớp CIFAR-10 trên toàn bộ 2\,000 ảnh, đạt độ chính xác $83{,}3\%$ (1\,666/2\,000); nếu thứ tự lệch, kết quả sẽ gần mức ngẫu nhiên ($10\%$).
+
+\subsection{Kiểm tra tự động và giới hạn}
+
+Tệp \texttt{tests/test\_splits.py} kiểm tra: không trùng \texttt{image\_id}; không có hash chung giữa train, val và test; mỗi lớp đúng 4 ảnh val; mỗi tập support là tập con của train, đủ $K$ ảnh mỗi lớp và là tập con của tập $K$ lớn hơn kế tiếp. Công cụ kiểm tra toàn bộ \texttt{src/check\_splits.py} do thành viên phụ trách riêng viết; kết quả của công cụ đó chưa được đưa vào mục này.
