@@ -76,7 +76,7 @@ trong đó $C_{\mathrm{lp}}>0$ càng lớn thì điều chuẩn càng yếu (the
 
 \subsection{Chương trình và ví dụ minh họa}
 
-Bộ phân lớp được cài đặt trong \texttt{src/linear\_probe.py} và được kiểm tra tự động trên đặc trưng giả ở \texttt{tests/test\_linear\_probe.py} (chưa chạy trên đặc trưng CLIP thật). Đoạn mã chính (rút gọn, bỏ phần kiểm tra đầu vào) gồm vòng lặp duyệt $C_{\mathrm{lp}}$ với \texttt{warm\_start}, lưu bản sao trọng số và chọn $C^{*}$:
+Bộ phân lớp được cài đặt trong \texttt{src/linear\_probe.py} và được kiểm tra tự động trên đặc trưng giả ở \texttt{tests/test\_linear\_probe.py} (kiểm tra tự động dùng đặc trưng giả; ví dụ Pilot trên đặc trưng CLIP thật ở cuối mục). Đoạn mã chính (rút gọn, bỏ phần kiểm tra đầu vào) gồm vòng lặp duyệt $C_{\mathrm{lp}}$ với \texttt{warm\_start}, lưu bản sao trọng số và chọn $C^{*}$:
 
 \begin{footnotesize}
 \begin{verbatim}
@@ -109,4 +109,21 @@ def sweep_c(X, y, Xv, yv, grid=C_GRID, max_iter=1000, seed=2026):
 
 Hàm \texttt{save} ghi trọng số của $C^{*}$ vào tệp \texttt{.npz} và ghi log hội tụ mỗi $C_{\mathrm{lp}}$ (\texttt{n\_iter}, \texttt{converged}) vào tệp \texttt{.csv}; hàm \texttt{load} cùng \texttt{predict} nạp lại bộ phân lớp CIFAR-10 để chấm CIFAR-10.1 mà không fit lại (thách thức T2).
 
-[CHỖ ĐIỀN: ví dụ minh họa Pilot trên CIFAR-10 và Caltech101 ở $K=1$ và $K=16$, seed 1: bảng Top-1 validation theo $C_{\mathrm{lp}}$, giá trị $C^{*}$ được chọn, số vòng lặp hội tụ.]
+\paragraph{Ví dụ Pilot trên đặc trưng CLIP thật.} Bảng~\ref{tab:lp-pilot} là kết quả chạy \texttt{sweep\_c} trên CIFAR-10 và Caltech-101 ở $K\in\{1,16\}$, seed 1, với tập support của mục~\ref{sec:design} và validation 4 ảnh mỗi lớp (40 ảnh với CIFAR-10, 400 ảnh với Caltech-101). Đây là số trên validation, chưa chấm tập test.
+
+\begin{table}[h]
+\centering
+\footnotesize
+\begin{tabular}{@{}llrrrrrrrr@{}}
+\hline
+Tập & $K$ & \multicolumn{6}{c}{Top-1 validation (\%) theo $C_{\mathrm{lp}}$} & $C_{\mathrm{lp}}^{*}$ & $n_{\mathrm{iter}}$ tại $C_{\mathrm{lp}}^{*}$ \\
+ & & 0,001 & 0,01 & 0,1 & 1 & 10 & 100 & & \\ \hline
+CIFAR-10 & 1 & 55,0 & 55,0 & \textbf{72,5} & 70,0 & 67,5 & 62,5 & 0,1 & 6 \\
+CIFAR-10 & 16 & \textbf{90,0} & 87,5 & 87,5 & 85,0 & 87,5 & 87,5 & 0,001 & 1 \\
+Caltech-101 & 1 & 69,5 & 69,75 & 71,0 & \textbf{73,75} & 73,75 & 71,75 & 1 & 5 \\
+Caltech-101 & 16 & 87,25 & 84,5 & 85,75 & 89,25 & \textbf{92,5} & 92,25 & 10 & 24 \\ \hline
+\end{tabular}
+\caption{Pilot Linear Probe, seed 1: Top-1 validation theo $C_{\mathrm{lp}}$ và giá trị được chọn (in đậm). Độ chính xác trung bình theo lớp bằng Top-1 ở cả bốn dòng vì validation cân bằng 4 ảnh mỗi lớp.}\label{tab:lp-pilot}
+\end{table}
+
+Cả 24 lần fit đều hội tụ, với $n_{\mathrm{iter}}$ từ 1 đến 33, thấp hơn nhiều so với \texttt{max\_iter=1000}. Ba điểm đáng chú ý. (i) Ở Caltech-101 với $K=1$, $C_{\mathrm{lp}}=1$ và $C_{\mathrm{lp}}=10$ cùng đạt $73{,}75\%$; theo quy tắc ở Mục~\ref{sec:select} bước hòa cuối chọn giá trị nhỏ hơn nên $C_{\mathrm{lp}}^{*}=1$. (ii) CIFAR-10 chỉ có 40 ảnh validation nên mỗi ảnh lệch $2{,}5$ điểm phần trăm; ở $K=16$ giá trị $0{,}001$ chỉ hơn các giá trị còn lại 1 đến 2 ảnh và nằm ở biên dưới của lưới, nên việc chọn $C_{\mathrm{lp}}^{*}$ trên CIFAR-10 nhiễu hơn trên Caltech-101. (iii) Ở $C_{\mathrm{lp}}=0{,}001$ mọi lần fit dừng sau 1 vòng lặp vì điều chuẩn rất mạnh. Với một seed, pilot này chưa cho phép kết luận về Gain so với Zero-shot.
