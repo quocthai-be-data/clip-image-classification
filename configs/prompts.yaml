@@ -1,0 +1,147 @@
+# ==============================================================================
+# Cấu hình câu nhắc (Prompts) và ánh xạ tên lớp chuẩn hóa cho đồ án CLIP
+# Giai đoạn P3 (CV-07) — Phụ trách: Trương Minh Quốc Thái (24127537)
+#
+# Quy ước khóa theo protocol.yaml & Báo cáo Chương 1:
+# - Mỗi (dataset, label_level) có đúng 1 cấu hình chính (primary) dùng cho toàn bộ
+#   181 lượt thực nghiệm chính thức (124 nền + 19 OOD T2 + 38 cấp cha T3).
+# - Các mẫu diagnostics chỉ dùng cho khảo sát độ nhạy prompt ở Giai đoạn P7,
+#   tuyệt đối không dùng để chọn cấu hình trên tập Test.
+# - Trường classnames_hash được tự động kiểm chứng / cập nhật bởi src/check_splits.py.
+# ==============================================================================
+
+version: "1.0"
+logit_scale: 100.0
+backbone: "ViT-B/32"
+
+datasets:
+  cifar10:
+    group: "coarse"
+    default_level: "default"
+    num_classes: 10
+    classnames_source: "splits/cifar10.csv"
+    levels:
+      default:
+        primary_prompt_id: "p_coarse_default"
+        classnames_hash: null  # Chốt tự động khi chạy: python src/check_splits.py --write-hashes
+        prompts:
+          p_coarse_default:
+            role: "primary"
+            template: "a photo of a {class}."
+          diag_bare:
+            role: "diagnostic"
+            template: "{class}"
+          diag_blurry:
+            role: "diagnostic"
+            template: "a blurry photo of a {class}."
+
+  cifar10_1_v6:
+    group: "ood"
+    default_level: "default"
+    num_classes: 10
+    inherits_classnames_from: "cifar10"
+    classnames_source: "splits/cifar10_1_v6.csv"
+    levels:
+      default:
+        primary_prompt_id: "p_coarse_default"
+        classnames_hash: null
+        prompts:
+          p_coarse_default:
+            role: "primary"
+            template: "a photo of a {class}."
+
+  caltech101:
+    group: "coarse"
+    default_level: "default"
+    num_classes: 100
+    ignored_classes:
+      - "BACKGROUND_Google"
+      - "Faces_easy"
+    classname_renames:
+      airplanes: "airplane"
+      Faces: "face"
+      Leopards: "leopard"
+      Motorbikes: "motorbike"
+    classnames_source: "splits/caltech101.csv"
+    levels:
+      default:
+        primary_prompt_id: "p_coarse_default"
+        classnames_hash: null
+        prompts:
+          p_coarse_default:
+            role: "primary"
+            template: "a photo of a {class}."
+          diag_bare:
+            role: "diagnostic"
+            template: "{class}"
+          diag_object:
+            role: "diagnostic"
+            template: "a photo of a {class}, an object."
+
+  flowers102:
+    group: "fine"
+    default_level: "default"
+    num_classes: 102
+    classnames_source: "splits/flowers102/classnames.json"
+    levels:
+      default:
+        primary_prompt_id: "p_flower_default"
+        classnames_hash: null
+        prompts:
+          p_flower_default:
+            role: "primary"
+            template: "a photo of a {class}, a type of flower."
+          diag_generic:
+            role: "diagnostic"
+            template: "a photo of a {class}."
+          diag_bare:
+            role: "diagnostic"
+            template: "{class}"
+
+  fgvc_aircraft:
+    group: "fine"
+    default_level: "variant"
+    crop_bottom_px: 20  # Cắt dải thông tin bản quyền 20px ở cạnh đáy (Maji et al., 2013)
+    hierarchy_source: "splits/fgvc_aircraft/aircraft_hierarchy.json"
+    levels:
+      variant:
+        num_classes: 100
+        classnames_source: "splits/fgvc_aircraft/classnames_variant.json"
+        primary_prompt_id: "p_aircraft_variant"
+        classnames_hash: null
+        prompts:
+          p_aircraft_variant:
+            role: "primary"
+            template: "a photo of a {class}, a type of aircraft."
+          diag_generic:
+            role: "diagnostic"
+            template: "a photo of a {class}."
+          diag_bare:
+            role: "diagnostic"
+            template: "{class}"
+
+      family:
+        num_classes: 70
+        classnames_source: "splits/fgvc_aircraft/classnames_family.json"
+        primary_prompt_id: "p_aircraft_family"
+        classnames_hash: null
+        prompts:
+          p_aircraft_family:
+            role: "primary"
+            template: "a photo of a {class}, a type of aircraft."
+          diag_generic:
+            role: "diagnostic"
+            template: "a photo of a {class}."
+
+      manufacturer:
+        num_classes: 30
+        classnames_source: "splits/fgvc_aircraft/classnames_manufacturer.json"
+        primary_prompt_id: "p_aircraft_manufacturer"
+        classnames_hash: null
+        prompts:
+          p_aircraft_manufacturer:
+            role: "primary"
+            template: "a photo of an aircraft manufactured by {class}."
+          diag_generic:
+            role: "diagnostic"
+            template: "a photo of a {class} aircraft."
