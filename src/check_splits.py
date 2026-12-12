@@ -1,7 +1,7 @@
 """Công cụ kiểm định tự động toàn bộ splits/ và supports/ cho Gate P3 (CV-07).
 
 Phụ trách: Trương Minh Quốc Thái (24127537)
-Tương thích đồng thời hai cấu trúc lưu trữ hiện có của nhóm:
+Tương thích đồng thời hai cấu trúc lưu trữ của nhóm:
   1) Nhánh Coarse (Hiển):
        - splits/{cifar10,caltech101,cifar10_1_v6}.csv
          (cột: image_id, path, label, class_name, split, hash)
@@ -10,15 +10,6 @@ Tương thích đồng thời hai cấu trúc lưu trữ hiện có của nhóm:
        - splits/{flowers102,fgvc_aircraft}/{train,val_pool,val,test}.csv + split_meta.json
        - supports/{flowers102,fgvc_aircraft}/support_k{K}_s{S}.csv + supports_meta.json
        - splits/fgvc_aircraft/aircraft_hierarchy.json & labels_all.csv
-
-Chức năng:
-  - Kiểm tra số lớp thực dùng, ngưỡng tối thiểu (>=16 train/lớp, >=4 val_pool/lớp, đúng 4 val/lớp).
-  - Phát hiện trùng image_id trong từng split và giao cắt image_id giữa train / val_pool / val / test.
-  - Phát hiện ảnh trùng nội dung (hash) giao cắt giữa các split (và giữa CIFAR-10 với CIFAR-10.1 v6).
-  - Kiểm tra tính chất prefix-nested của supports qua K in {1,2,4,8,16} và 3 seed {1,2,3}.
-  - Kiểm tra ánh xạ cây 3 cấp FGVC-Aircraft (30 Manufacturer -> 70 Family -> 100 Variant) và
-    tính đồng bộ image_id qua cả 3 cấp.
-  - Tính mã băm SHA-256 của classnames, splits, supports và xuất báo cáo JSON/log chi tiết kèm image_id lỗi.
 
 Cách chạy từ thư mục gốc dự án:
   python src/check_splits.py
@@ -32,6 +23,7 @@ import argparse
 import csv
 import hashlib
 import json
+import re
 import sys
 from collections import Counter, defaultdict
 from pathlib import Path
@@ -68,9 +60,7 @@ def detect_layout(splits_dir: Path, dataset: str) -> str:
 def load_dataset_splits(
     splits_dir: Path, dataset: str
 ) -> tuple[str, dict[str, list[dict[str, Any]]], dict[int, str]]:
-    """Nạp thống nhất mọi split về cấu trúc chuẩn:
-    record = {image_id, path, label, class_name, split, hash, ...}
-    """
+    """Nạp thống nhất mọi split về cấu trúc chuẩn."""
     layout = detect_layout(splits_dir, dataset)
     splits: dict[str, list[dict[str, Any]]] = defaultdict(list)
     id_to_name: dict[int, str] = {}
@@ -158,13 +148,13 @@ def check_one_dataset(
             item["total_affected"] = len(image_ids)
         errors.append(item)
 
-    # 1. Kiểm tra số lớp và chỉ số lớp liên tục 0..C-1
+    if not classnames:
+        add_err("EMPTY_DATASET", f"Dataset '{dataset}' không có lớp hoặc không có dòng dữ liệu nào")
     if expected_classes is not None and len(classnames) != expected_classes:
         add_err("CLASS_COUNT", f"Số lớp thực tế={len(classnames)} != kỳ vọng={expected_classes}")
     if sorted(id_to_name.keys()) != list(range(len(id_to_name))):
         add_err("CLASS_ID_NON_CONTIGUOUS", f"label ID không liên tục 0..{len(id_to_name) - 1}")
 
-    # 2. Kiểm tra trùng image_id trong từng split
     split_ids: dict[str, set[str]] = {}
     split_hashes: dict[str, str] = {}
     split_counts: dict[str, int] = {}
@@ -178,27 +168,42 @@ def check_one_dataset(
             add_err("DUPLICATE_IMAGE_ID", f"Split '{sp}' có {len(dups)} image_id trùng", dups)
         split_ids[sp] = set(ids)
 
-    # 3. Kiểm tra rỗng giao giữa train, val_pool, val, test
     if dataset == "cifar10_1_v6":
         if set(splits.keys()) != {"test"}:
-            add_err("OOD_NON_TEST_SPLIT", f"CIFAR-10.1 v6 chỉ được phép có split 'test', gặp {list(splits.keys())}")
+            add_err(
+                "OOD_NON_TEST_SPLIT",
+                f"CIFAR-10.1 v6 chỉ được phép có split 'test', gặp {list(splits.keys())}",
+            )
         if split_counts.get("test", 0) != 2000:
-            add_err("OOD_TEST_COUNT", f"CIFAR-10.1 v6 phải có đúng 2000 ảnh test, gặp {split_counts.get('test', 0)}")
+            add_err(
+                "OOD_TEST_COUNT",
+                f"CIFAR-10.1 v6 phải có đúng 2000 ảnh test, gặp {split_counts.get('test', 0)}",
+            )
     else:
-        for a, b in (("train", "val"), ("train", "test"), ("val", "test"), ("train", "val_pool"), ("val_pool", "test")):
+        for a, b in (
+            ("train", "val"),
+            ("train", "test"),
+            ("val", "test"),
+            ("train", "val_pool"),
+            ("val_pool", "test"),
+        ):
             if a in split_ids and b in split_ids:
                 inter = sorted(split_ids[a] & split_ids[b])
                 if inter:
                     add_err("SPLIT_OVERLAP", f"Giao cắt image_id giữa '{a}' và '{b}'", inter)
 
-        # Với layout subdir_csv (Khoa), val phải là tập con của val_pool;
-        # với layout flat_csv (Hiển), val_pool lưu phần còn lại sau khi rút val (nên rỗng giao với val).
         if layout == "subdir_csv" and "val" in split_ids and "val_pool" in split_ids:
             not_in_pool = sorted(split_ids["val"] - split_ids["val_pool"])
             if not_in_pool:
                 add_err("VAL_NOT_IN_POOL", "val có image_id không thuộc val_pool", not_in_pool)
+            vp_cnt = Counter(r["label"] for r in splits["val_pool"])
+            low_vp = [c for c in range(len(classnames)) if vp_cnt.get(c, 0) < EXPECTED_VAL_PER_CLASS]
+            if low_vp:
+                add_err(
+                    "LOW_VAL_POOL_PER_CLASS",
+                    f"{len(low_vp)} lớp có < {EXPECTED_VAL_PER_CLASS} ảnh val_pool (ví dụ class_id={low_vp[:5]})",
+                )
 
-        # Kiểm tra ngưỡng số mẫu mỗi lớp
         if "train" in splits:
             tr_cnt = Counter(r["label"] for r in splits["train"])
             low_tr = [c for c in range(len(classnames)) if tr_cnt.get(c, 0) < MIN_TRAIN_PER_CLASS]
@@ -221,7 +226,6 @@ def check_one_dataset(
         else:
             add_err("MISSING_VAL", "Thiếu split 'val' (selected validation 4 ảnh/lớp)")
 
-    # 4. Kiểm tra ảnh trùng nội dung (hash) xuyên split nếu có cột hash
     hash_to_splits: dict[str, set[str]] = defaultdict(set)
     hash_to_ids: dict[str, list[str]] = defaultdict(list)
     for sp in ("train", "val", "test"):
@@ -230,9 +234,7 @@ def check_one_dataset(
             if h:
                 hash_to_splits[h].add(sp)
                 hash_to_ids[h].append(f"{sp}:{r['image_id']}")
-    cross_hash_ids = [
-        ",".join(hash_to_ids[h]) for h, sps in hash_to_splits.items() if len(sps) > 1
-    ]
+    cross_hash_ids = [",".join(hash_to_ids[h]) for h, sps in hash_to_splits.items() if len(sps) > 1]
     if cross_hash_ids:
         add_err(
             "CONTENT_HASH_LEAK",
@@ -240,7 +242,6 @@ def check_one_dataset(
             cross_hash_ids,
         )
 
-    # 5. Kiểm tra supports (prefix-nested, thuộc train, đúng K ảnh/lớp)
     support_hashes: dict[str, str] = {}
     if dataset != "cifar10_1_v6" and "train" in split_ids:
         train_id_set = split_ids["train"]
@@ -252,7 +253,28 @@ def check_one_dataset(
                     add_err("MISSING_SUPPORT", f"Thiếu file support cho {dataset} K={k} seed={seed}")
                     continue
                 s_rows = read_csv(sp_path)
-                lbl_col = "variant_id" if dataset == "fgvc_aircraft" else ("label" if "label" in s_rows[0] else "class_id")
+                if not s_rows:
+                    add_err("SUPPORT_EMPTY", f"Support K={k} s={seed} bị rỗng (0 dòng): {sp_path.name}")
+                    continue
+
+                first_row = s_rows[0]
+                if dataset == "fgvc_aircraft":
+                    lbl_col = "variant_id"
+                elif "label" in first_row:
+                    lbl_col = "label"
+                elif "class_id" in first_row:
+                    lbl_col = "class_id"
+                else:
+                    add_err(
+                        "SUPPORT_SCHEMA",
+                        f"Support K={k} s={seed} thiếu cột nhãn ('label'/'class_id'/'variant_id')",
+                    )
+                    continue
+
+                if "image_id" not in first_row:
+                    add_err("SUPPORT_SCHEMA", f"Support K={k} s={seed} thiếu cột 'image_id'")
+                    continue
+
                 s_ids = [r["image_id"].strip() for r in s_rows]
                 support_hashes[f"k{k}_s{seed}"] = sha256_lines(s_ids)
 
@@ -285,7 +307,6 @@ def check_one_dataset(
                         )
                 prev_by_cls = by_cls
 
-    # 6. Kiểm tra riêng cây 3 cấp cho FGVC-Aircraft
     hierarchy_info: dict[str, Any] = {}
     if dataset == "fgvc_aircraft":
         hier_path = splits_dir / "fgvc_aircraft" / "aircraft_hierarchy.json"
@@ -295,6 +316,8 @@ def check_one_dataset(
             hier = json.loads(hier_path.read_text(encoding="utf-8"))
             v2f = hier["parent_map_name"]["variant_to_family"]
             f2m = hier["parent_map_name"]["family_to_manufacturer"]
+            v2f_id = hier.get("parent_map_id", {}).get("variant_to_family", {})
+            f2m_id = hier.get("parent_map_id", {}).get("family_to_manufacturer", {})
             v_cls = hier["levels"]["variant"]["classes"]
             f_cls = hier["levels"]["family"]["classes"]
             m_cls = hier["levels"]["manufacturer"]["classes"]
@@ -314,6 +337,14 @@ def check_one_dataset(
                     vn, fn, mn = r["class_name"], r["family_name"], r["manufacturer_name"]
                     if v2f.get(vn) != fn or f2m.get(fn) != mn:
                         bad_hier_ids.append(r["image_id"])
+                        continue
+                    if v2f_id and str(r["label"]) in v2f_id:
+                        if int(v2f_id[str(r["label"])]) != r["family_id"]:
+                            bad_hier_ids.append(r["image_id"])
+                            continue
+                    if f2m_id and str(r["family_id"]) in f2m_id:
+                        if int(f2m_id[str(r["family_id"])]) != r["manufacturer_id"]:
+                            bad_hier_ids.append(r["image_id"])
             if bad_hier_ids:
                 add_err("HIERARCHY_MISMATCH", "Ảnh Aircraft vi phạm ánh xạ cây 3 cấp", bad_hier_ids)
 
@@ -358,23 +389,88 @@ def check_cifar_ood_cross(root: Path) -> list[dict[str, Any]]:
     return errs
 
 
-def update_prompts_yaml_hashes(prompts_path: Path, reports: dict[str, dict[str, Any]]) -> None:
-    """Cập nhật tự động classnames_hash vào configs/prompts.yaml nếu người dùng bật --write-hashes."""
-    import yaml
-
-    cfg = yaml.safe_load(prompts_path.read_text(encoding="utf-8"))
-    ds_cfg = cfg.get("datasets", {})
+def _collect_target_hashes(reports: dict[str, dict[str, Any]]) -> dict[tuple[str, str], str]:
+    target: dict[tuple[str, str], str] = {}
     for ds_name, rep in reports.items():
-        if ds_name not in ds_cfg:
-            continue
-        levels = ds_cfg[ds_name].get("levels", {})
         if ds_name == "fgvc_aircraft" and rep.get("hierarchy"):
             for lv in ("variant", "family", "manufacturer"):
-                if lv in levels and f"{lv}_hash" in rep["hierarchy"]:
-                    levels[lv]["classnames_hash"] = rep["hierarchy"][f"{lv}_hash"]
-        elif "default" in levels:
-            levels["default"]["classnames_hash"] = rep["classnames_hash"]
-    prompts_path.write_text(yaml.safe_dump(cfg, sort_keys=False, allow_unicode=True), encoding="utf-8")
+                h = rep["hierarchy"].get(f"{lv}_hash")
+                if h:
+                    target[(ds_name, lv)] = h
+        elif rep.get("classnames_hash"):
+            target[(ds_name, "default")] = rep["classnames_hash"]
+    return target
+
+
+def update_prompts_yaml_hashes(prompts_path: Path, reports: dict[str, dict[str, Any]]) -> int:
+    """Cập nhật trực tiếp các dòng `classnames_hash:` trong configs/prompts.yaml,
+    bảo toàn tuyệt đối chú thích (comments), thứ tự khóa và định dạng gốc.
+    """
+    targets = _collect_target_hashes(reports)
+    if not targets:
+        return 0
+
+    raw_text = prompts_path.read_text(encoding="utf-8")
+    lines = raw_text.splitlines(keepends=True)
+
+    in_datasets = False
+    current_ds: str | None = None
+    in_levels = False
+    current_level: str | None = None
+    updated_count = 0
+
+    hash_line_re = re.compile(r"^(?P<prefix>\s*classnames_hash:\s*)(?P<val>[^#\r\n]*?)(?P<suffix>\s*(?:#.*)?)(?P<eol>\r?\n?)$")
+    key_re = re.compile(r"^(?P<indent>\s*)(?P<key>[A-Za-z0-9_]+):\s*(?:#.*)?$")
+
+    out_lines: list[str] = []
+    for line in lines:
+        stripped = line.strip()
+        if not stripped or stripped.startswith("#"):
+            out_lines.append(line)
+            continue
+
+        indent = len(line) - len(line.lstrip(" "))
+        m_key = key_re.match(line.rstrip("\r\n"))
+
+        if indent == 0 and m_key:
+            in_datasets = m_key.group("key") == "datasets"
+            current_ds = None
+            in_levels = False
+            current_level = None
+            out_lines.append(line)
+            continue
+
+        if in_datasets:
+            if indent == 2 and m_key:
+                current_ds = m_key.group("key")
+                in_levels = False
+                current_level = None
+                out_lines.append(line)
+                continue
+            if current_ds and indent == 4 and m_key:
+                in_levels = m_key.group("key") == "levels"
+                current_level = None
+                out_lines.append(line)
+                continue
+            if in_levels and indent == 6 and m_key:
+                current_level = m_key.group("key")
+                out_lines.append(line)
+                continue
+            if current_ds and current_level and indent == 8:
+                m_hash = hash_line_re.match(line)
+                if m_hash and (current_ds, current_level) in targets:
+                    new_hash = targets[(current_ds, current_level)]
+                    suffix = m_hash.group("suffix")
+                    eol = m_hash.group("eol")
+                    new_line = f'{m_hash.group("prefix")}"{new_hash}"{suffix}{eol}'
+                    out_lines.append(new_line)
+                    updated_count += 1
+                    continue
+
+        out_lines.append(line)
+
+    prompts_path.write_text("".join(out_lines), encoding="utf-8")
+    return updated_count
 
 
 def main() -> int:
@@ -383,7 +479,11 @@ def main() -> int:
     parser.add_argument("--datasets", nargs="+", default=list(ALL_DATASETS), choices=list(ALL_DATASETS))
     parser.add_argument("--prompts", type=Path, default=None, help="Đường dẫn configs/prompts.yaml")
     parser.add_argument("--log-out", type=Path, default=None, help="Xuất log JSON kiểm định")
-    parser.add_argument("--write-hashes", action="store_true", help="Ghi classnames_hash vào configs/prompts.yaml")
+    parser.add_argument(
+        "--write-hashes",
+        action="store_true",
+        help="Cập nhật classnames_hash vào configs/prompts.yaml (giữ nguyên comment gốc)",
+    )
     args = parser.parse_args()
 
     root = args.root.resolve()
@@ -422,8 +522,8 @@ def main() -> int:
         print(f"[LOG] Đã ghi báo cáo kiểm định tại: {args.log_out}")
 
     if args.write_hashes and prompts_path.is_file() and not any_fail:
-        update_prompts_yaml_hashes(prompts_path, reports)
-        print(f"[OK] Đã cập nhật classnames_hash vào: {prompts_path}")
+        n_updated = update_prompts_yaml_hashes(prompts_path, reports)
+        print(f"[OK] Đã cập nhật {n_updated} giá trị classnames_hash (bảo toàn comment) vào: {prompts_path}")
 
     return 0 if not any_fail else 1
 
