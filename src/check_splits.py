@@ -126,6 +126,21 @@ def find_support_csv(supports_dir: Path, dataset: str, k: int, seed: int) -> Pat
     return None
 
 
+def _lookup_parent_id(mapping: Any, child_id: int) -> int | None:
+    """Tra cứu ID cha từ cấu trúc list (chuẩn aircraft_hierarchy.json) hoặc dict."""
+    if isinstance(mapping, list):
+        if 0 <= child_id < len(mapping):
+            return int(mapping[child_id])
+        return None
+    if isinstance(mapping, dict):
+        if str(child_id) in mapping:
+            return int(mapping[str(child_id)])
+        if child_id in mapping:
+            return int(mapping[child_id])
+        return None
+    return None
+
+
 def check_one_dataset(
     root: Path,
     dataset: str,
@@ -258,7 +273,14 @@ def check_one_dataset(
                     continue
 
                 first_row = s_rows[0]
+                if "image_id" not in first_row:
+                    add_err("SUPPORT_SCHEMA", f"Support K={k} s={seed} thiếu cột 'image_id'")
+                    continue
+
                 if dataset == "fgvc_aircraft":
+                    if "variant_id" not in first_row:
+                        add_err("SUPPORT_SCHEMA", f"Support K={k} s={seed} thiếu cột 'variant_id'")
+                        continue
                     lbl_col = "variant_id"
                 elif "label" in first_row:
                     lbl_col = "label"
@@ -269,10 +291,6 @@ def check_one_dataset(
                         "SUPPORT_SCHEMA",
                         f"Support K={k} s={seed} thiếu cột nhãn ('label'/'class_id'/'variant_id')",
                     )
-                    continue
-
-                if "image_id" not in first_row:
-                    add_err("SUPPORT_SCHEMA", f"Support K={k} s={seed} thiếu cột 'image_id'")
                     continue
 
                 s_ids = [r["image_id"].strip() for r in s_rows]
@@ -287,8 +305,23 @@ def check_one_dataset(
                     add_err("SUPPORT_OUTSIDE_TRAIN", f"Support K={k} s={seed} có ảnh ngoài tập train", outside)
 
                 by_cls: dict[int, list[str]] = defaultdict(list)
+                bad_lbl_ids: list[str] = []
                 for r in s_rows:
-                    by_cls[int(r[lbl_col])].append(r["image_id"].strip())
+                    raw_val = r.get(lbl_col, "")
+                    try:
+                        lbl_int = int(raw_val)
+                    except (TypeError, ValueError):
+                        bad_lbl_ids.append(r.get("image_id", "").strip() or "<unknown>")
+                        continue
+                    by_cls[lbl_int].append(r["image_id"].strip())
+                if bad_lbl_ids:
+                    add_err(
+                        "SUPPORT_BAD_LABEL",
+                        f"Support K={k} s={seed} có giá trị cột '{lbl_col}' không phải số nguyên",
+                        bad_lbl_ids,
+                    )
+                    continue
+
                 bad_k = [c for c in range(len(classnames)) if len(by_cls.get(c, [])) != k]
                 if bad_k:
                     add_err("SUPPORT_CLASS_COUNT", f"Support K={k} s={seed}: {len(bad_k)} lớp không đủ đúng {k} ảnh")
@@ -316,8 +349,13 @@ def check_one_dataset(
             hier = json.loads(hier_path.read_text(encoding="utf-8"))
             v2f = hier["parent_map_name"]["variant_to_family"]
             f2m = hier["parent_map_name"]["family_to_manufacturer"]
-            v2f_id = hier.get("parent_map_id", {}).get("variant_to_family", {})
-            f2m_id = hier.get("parent_map_id", {}).get("family_to_manufacturer", {})
+            v2m = hier["parent_map_name"].get("variant_to_manufacturer", {})
+
+            parent_id_block = hier.get("parent_map_id", {})
+            v2f_id = parent_id_block.get("variant_to_family_id", parent_id_block.get("variant_to_family"))
+            f2m_id = parent_id_block.get("family_to_manufacturer_id", parent_id_block.get("family_to_manufacturer"))
+            v2m_id = parent_id_block.get("variant_to_manufacturer_id", parent_id_block.get("variant_to_manufacturer"))
+
             v_cls = hier["levels"]["variant"]["classes"]
             f_cls = hier["levels"]["family"]["classes"]
             m_cls = hier["levels"]["manufacturer"]["classes"]
@@ -331,22 +369,47 @@ def check_one_dataset(
             }
             if (len(v_cls), len(f_cls), len(m_cls)) != (100, 70, 30):
                 add_err("HIERARCHY_SIZE", f"Cây Aircraft sai kích thước: {(len(v_cls), len(f_cls), len(m_cls))}")
+            if v2f_id is None or f2m_id is None:
+                add_err(
+                    "HIERARCHY_MISSING_ID_MAP",
+                    "aircraft_hierarchy.json thiếu bảng ánh xạ ID ('variant_to_family_id' / 'family_to_manufacturer_id')",
+                )
+
             bad_hier_ids: list[str] = []
             for sp in ("train", "val_pool", "val", "test"):
                 for r in splits.get(sp, []):
+                    vid, fid, mid = r["label"], r["family_id"], r["manufacturer_id"]
                     vn, fn, mn = r["class_name"], r["family_name"], r["manufacturer_name"]
-                    if v2f.get(vn) != fn or f2m.get(fn) != mn:
+
+                    # 1. Đối chiếu ánh xạ tên cha-con
+                    if v2f.get(vn) != fn or f2m.get(fn) != mn or (v2m and v2m.get(vn) != mn):
                         bad_hier_ids.append(r["image_id"])
                         continue
-                    if v2f_id and str(r["label"]) in v2f_id:
-                        if int(v2f_id[str(r["label"])]) != r["family_id"]:
-                            bad_hier_ids.append(r["image_id"])
-                            continue
-                    if f2m_id and str(r["family_id"]) in f2m_id:
-                        if int(f2m_id[str(r["family_id"])]) != r["manufacturer_id"]:
-                            bad_hier_ids.append(r["image_id"])
+
+                    # 2. Đối chiếu cặp (id <-> name) với danh sách classes của từng tầng
+                    if not (0 <= vid < len(v_cls) and v_cls[vid] == vn):
+                        bad_hier_ids.append(r["image_id"])
+                        continue
+                    if not (0 <= fid < len(f_cls) and f_cls[fid] == fn):
+                        bad_hier_ids.append(r["image_id"])
+                        continue
+                    if not (0 <= mid < len(m_cls) and m_cls[mid] == mn):
+                        bad_hier_ids.append(r["image_id"])
+                        continue
+
+                    # 3. Đối chiếu ánh xạ ID cha-con trong parent_map_id (list hoặc dict)
+                    if v2f_id is not None and _lookup_parent_id(v2f_id, vid) != fid:
+                        bad_hier_ids.append(r["image_id"])
+                        continue
+                    if f2m_id is not None and _lookup_parent_id(f2m_id, fid) != mid:
+                        bad_hier_ids.append(r["image_id"])
+                        continue
+                    if v2m_id is not None and _lookup_parent_id(v2m_id, vid) != mid:
+                        bad_hier_ids.append(r["image_id"])
+                        continue
+
             if bad_hier_ids:
-                add_err("HIERARCHY_MISMATCH", "Ảnh Aircraft vi phạm ánh xạ cây 3 cấp", bad_hier_ids)
+                add_err("HIERARCHY_MISMATCH", "Ảnh Aircraft vi phạm ánh xạ cây 3 cấp (tên hoặc ID)", bad_hier_ids)
 
     return {
         "dataset": dataset,

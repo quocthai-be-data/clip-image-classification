@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import csv
+import json
 import sys
 import tempfile
 import unittest
@@ -13,6 +14,117 @@ if str(ROOT / "src") not in sys.path:
     sys.path.insert(0, str(ROOT / "src"))
 
 import check_splits as cs
+
+
+def _build_minimal_aircraft_fixture(root: Path, corrupt_family_id: bool = False, drop_support_variant_id: bool = False) -> None:
+    """Tạo fixture fgvc_aircraft đúng schema JSON thực tế (list trong parent_map_id)."""
+    ds_dir = root / "splits" / "fgvc_aircraft"
+    sup_dir = root / "supports" / "fgvc_aircraft"
+    ds_dir.mkdir(parents=True, exist_ok=True)
+    sup_dir.mkdir(parents=True, exist_ok=True)
+
+    # 100 variant, 70 family, 30 manufacturer (variant 0 -> family 12 -> manufacturer 4; family 69 -> manufacturer 28)
+    v_cls = [f"V{i}" for i in range(100)]
+    f_cls = [f"F{i}" for i in range(70)]
+    m_cls = [f"M{i}" for i in range(30)]
+    v2f_id = [12 if i == 0 else (i % 70) for i in range(100)]
+    f2m_id = [4 if i == 12 else (28 if i == 69 else (i % 30)) for i in range(70)]
+    v2m_id = [f2m_id[v2f_id[i]] for i in range(100)]
+
+    hier = {
+        "levels": {
+            "variant": {"classes": v_cls},
+            "family": {"classes": f_cls},
+            "manufacturer": {"classes": m_cls},
+        },
+        "parent_map_name": {
+            "variant_to_family": {v_cls[i]: f_cls[v2f_id[i]] for i in range(100)},
+            "family_to_manufacturer": {f_cls[i]: m_cls[f2m_id[i]] for i in range(70)},
+            "variant_to_manufacturer": {v_cls[i]: m_cls[v2m_id[i]] for i in range(100)},
+        },
+        "parent_map_id": {
+            "variant_to_family_id": v2f_id,
+            "family_to_manufacturer_id": f2m_id,
+            "variant_to_manufacturer_id": v2m_id,
+        },
+    }
+    (ds_dir / "aircraft_hierarchy.json").write_text(json.dumps(hier), encoding="utf-8")
+
+    cols = [
+        "image_id",
+        "rel_path",
+        "variant_id",
+        "variant_name",
+        "family_id",
+        "family_name",
+        "manufacturer_id",
+        "manufacturer_name",
+    ]
+    train_rows, val_pool_rows, val_rows, test_rows = [], [], [], []
+    for v in range(100):
+        fid = v2f_id[v]
+        mid = f2m_id[fid]
+        for i in range(16):
+            row_fid = 69 if (corrupt_family_id and v == 0 and i == 0) else fid
+            train_rows.append(
+                {
+                    "image_id": f"tr_{v}_{i}",
+                    "rel_path": f"images/tr_{v}_{i}.jpg",
+                    "variant_id": str(v),
+                    "variant_name": v_cls[v],
+                    "family_id": str(row_fid),
+                    "family_name": f_cls[fid],
+                    "manufacturer_id": str(mid),
+                    "manufacturer_name": m_cls[mid],
+                }
+            )
+        for i in range(4):
+            rec = {
+                "image_id": f"va_{v}_{i}",
+                "rel_path": f"images/va_{v}_{i}.jpg",
+                "variant_id": str(v),
+                "variant_name": v_cls[v],
+                "family_id": str(fid),
+                "family_name": f_cls[fid],
+                "manufacturer_id": str(mid),
+                "manufacturer_name": m_cls[mid],
+            }
+            val_pool_rows.append(rec)
+            val_rows.append(rec)
+        test_rows.append(
+            {
+                "image_id": f"te_{v}_0",
+                "rel_path": f"images/te_{v}_0.jpg",
+                "variant_id": str(v),
+                "variant_name": v_cls[v],
+                "family_id": str(fid),
+                "family_name": f_cls[fid],
+                "manufacturer_id": str(mid),
+                "manufacturer_name": m_cls[mid],
+            }
+        )
+
+    for sp_name, rows in (("train", train_rows), ("val_pool", val_pool_rows), ("val", val_rows), ("test", test_rows)):
+        with (ds_dir / f"{sp_name}.csv").open("w", newline="", encoding="utf-8") as f:
+            w = csv.DictWriter(f, cols)
+            w.writeheader()
+            w.writerows(rows)
+
+    for seed in cs.SEEDS:
+        for k in cs.KS:
+            sp_file = sup_dir / f"support_k{k}_s{seed}.csv"
+            if drop_support_variant_id and seed == 1 and k == 1:
+                with sp_file.open("w", newline="", encoding="utf-8") as f:
+                    w = csv.DictWriter(f, ["image_id", "rel_path"])
+                    w.writeheader()
+                    w.writerow({"image_id": "tr_0_0", "rel_path": "images/tr_0_0.jpg"})
+            else:
+                with sp_file.open("w", newline="", encoding="utf-8") as f:
+                    w = csv.DictWriter(f, ["image_id", "variant_id"])
+                    w.writeheader()
+                    for v in range(100):
+                        for i in range(k):
+                            w.writerow({"image_id": f"tr_{v}_{i}", "variant_id": str(v)})
 
 
 class TestCheckSplits(unittest.TestCase):
@@ -43,6 +155,35 @@ class TestCheckSplits(unittest.TestCase):
             codes = {e["code"] for e in rep["errors"]}
             self.assertEqual(rep["status"], "FAIL")
             self.assertIn("SUPPORT_EMPTY", codes)
+
+    def test_aircraft_corrupted_family_id_is_caught_by_gate(self) -> None:
+        """Hồi quy bug 1: đổi family_id từ 12 -> 69 nhưng giữ nguyên family_name phải bị FAIL."""
+        with tempfile.TemporaryDirectory() as td:
+            root = Path(td)
+            _build_minimal_aircraft_fixture(root, corrupt_family_id=True)
+            rep = cs.check_one_dataset(root, "fgvc_aircraft", expected_classes=100)
+            codes = {e["code"] for e in rep["errors"]}
+            self.assertEqual(rep["status"], "FAIL")
+            self.assertIn("HIERARCHY_MISMATCH", codes)
+            hier_err = next(e for e in rep["errors"] if e["code"] == "HIERARCHY_MISMATCH")
+            self.assertIn("tr_0_0", hier_err["sample_image_ids"])
+
+    def test_aircraft_support_missing_variant_id_reports_schema_error(self) -> None:
+        """Hồi quy bug 2: support Aircraft thiếu cột variant_id phải báo SUPPORT_SCHEMA, không KeyError."""
+        with tempfile.TemporaryDirectory() as td:
+            root = Path(td)
+            _build_minimal_aircraft_fixture(root, drop_support_variant_id=True)
+            rep = cs.check_one_dataset(root, "fgvc_aircraft", expected_classes=100)
+            codes = {e["code"] for e in rep["errors"]}
+            self.assertEqual(rep["status"], "FAIL")
+            self.assertIn("SUPPORT_SCHEMA", codes)
+
+    def test_aircraft_valid_fixture_passes(self) -> None:
+        with tempfile.TemporaryDirectory() as td:
+            root = Path(td)
+            _build_minimal_aircraft_fixture(root)
+            rep = cs.check_one_dataset(root, "fgvc_aircraft", expected_classes=100)
+            self.assertEqual(rep["status"], "PASS", rep["errors"])
 
     def test_write_hashes_preserves_yaml_comments(self) -> None:
         sample_yaml = (
