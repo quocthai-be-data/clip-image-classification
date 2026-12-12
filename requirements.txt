@@ -1,0 +1,18 @@
+# Tested on Python 3.13.14, Windows 11, RTX 4060 (CUDA 12.8 wheels). See environment.json.
+# GPU install : pip install -r requirements.txt --extra-index-url https://download.pytorch.org/whl/cu128
+# CPU install : replace the torch/torchvision lines below with 2.11.0+cpu / 0.26.0+cpu and use
+#               --extra-index-url https://download.pytorch.org/whl/cpu
+setuptools==78.1.0  # CLIP does `from pkg_resources import packaging`; newer setuptools drops pkg_resources
+torch==2.11.0+cu128
+torchvision==0.26.0+cu128
+scikit-learn==1.9.1
+numpy==2.5.4
+scipy==1.18.1
+pillow==13.0.0
+pyyaml==6.0.4
+matplotlib==3.11.2
+ftfy==6.3.1
+regex==2026.11.19
+tqdm==4.70.1
+py7zr==1.1.4
+clip @ git+https://github.com/openai/CLIP.git@d05afc436d78f1c48dc0dbf8e5980a9d471f35f6

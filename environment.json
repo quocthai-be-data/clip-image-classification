@@ -1,0 +1,12 @@
+{
+  "python": "3.13.14",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "cuda_version": "12.8",
+  "cudnn_version": 91900,
+  "torch": "2.11.0+cu128",
+  "torchvision": "0.26.0+cu128",
+  "scikit_learn": "1.9.1",
+  "clip_commit": "d05afc436d78f1c48dc0dbf8e5980a9d471f35f6"
+}

@@ -1,0 +1,8 @@
+feature_task_id,run_id,phase,repeat,seconds,peak_mem_mb,device
+cifar10_1_v6__test,,encode_shared,1,6.678884,993.3,cuda
+cifar10__train,,encode_shared,1,3.844713,993.3,cuda
+cifar10__val,,encode_shared,1,0.294973,732.8,cuda
+cifar10__test,,encode_shared,1,30.324080,993.3,cuda
+caltech101__train,,encode_shared,1,26.484828,993.3,cuda
+caltech101__val,,encode_shared,1,3.930654,993.3,cuda
+caltech101__test,,encode_shared,1,23.041715,993.3,cuda
