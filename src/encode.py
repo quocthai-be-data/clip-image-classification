@@ -1,31 +1,13 @@
 """Trích xuất và lưu kho đặc trưng dùng chung bằng OpenAI CLIP ViT-B/32 (P4 - CV-10).
 
 Phụ trách: Trương Minh Quốc Thái (24127537)
-Tuân thủ tuyệt đối protocol.yaml, env_check.py (Hiển) và evaluate.py (Khoa):
-  - Checkpoint cố định: OpenAI CLIP ViT-B/32, đóng băng 100% (.float().eval(), no_grad).
-  - Tắt TF32 và bật chế độ deterministic để tái lập trên cùng phần cứng.
-  - Không dùng Data Augmentation; riêng FGVC-Aircraft cắt bỏ dải bản quyền 20px ở cạnh đáy
-    trước khi đưa vào bộ tiền xử lý của CLIP (Maji et al., 2013; Báo cáo Mục 4.1).
-  - Tương thích cả 2 schema dữ liệu:
-      * Coarse (Hiển): splits/{cifar10,caltech101,cifar10_1_v6}.csv (hỗ trợ cả ảnh PNG/JPG,
-        CIFAR-10 pickle `test_batch[i]` và CIFAR-10.1 `cifar10.1_v6_data.npy[i]`).
-      * Fine (Khoa): splits/{flowers102,fgvc_aircraft}/{train,val,test}.csv.
-  - Để tối ưu thời gian trích xuất (đúng lộ trình P4), split `train` mặc định chỉ mã hóa
-    hợp (union) của tất cả ảnh trong tập support K=16 qua 3 seed (có thể truyền --full-train
-    nếu muốn trích toàn bộ tập train).
-  - Xuất kho đặc trưng chuẩn:
-      features/{dataset}/
-        ├── feature_inputs.json          (danh sách image_id + SHA-256 theo từng split)
-        ├── {split}.npz                  (X: float32 (N,512) L2-norm, y: int64, image_id: str;
-        │                                 riêng fgvc_aircraft lưu thêm y_variant, y_family, y_manufacturer)
-        ├── text_{level}_{prompt_id}.npy (đặc trưng văn bản float32 (C,512) L2-norm)
-        └── meta.json                    (checkpoint hash, transform, shape, l2_max_err, versions, ...)
+Tuân thủ tuyệt đối protocol.yaml, env_check.py (Hiển) và evaluate.py (Khoa).
 
 Cách chạy từ thư mục gốc dự án:
-  python src/encode.py --dataset flowers102 --device cuda
+  python src/encode.py --dataset flowers102 --device cuda --log-timing results/timing.csv
   python src/encode.py --dataset fgvc_aircraft --device cuda --log-timing results/timing.csv
   python src/encode.py --dataset cifar10 --device cuda --log-timing results/timing.csv
-  python src/encode.py --dataset cifar10_1_v6 --splits test --device cuda
+  python src/encode.py --dataset cifar10_1_v6 --splits test --device cuda --log-timing results/timing.csv
 """
 
 from __future__ import annotations
@@ -95,7 +77,6 @@ class UnifiedImageReader:
             if file_path not in self._npy_cache:
                 self._npy_cache[file_path] = np.load(file_path)
             return self._npy_cache[file_path]
-        # CIFAR-10 official pickle test_batch
         if file_path not in self._pickle_cache:
             with file_path.open("rb") as f:
                 tb = pickle.load(f, encoding="bytes")
@@ -144,10 +125,12 @@ def validate_l2_features(X: np.ndarray, expected_dim: int = 512, l2_tol: float =
         raise AssertionError(f"Feature phải có dtype=float32, nhận được {X.dtype}")
     if X.ndim != 2 or X.shape[1] != expected_dim:
         raise AssertionError(f"Feature phải có shape (N, {expected_dim}), nhận được {X.shape}")
+    if X.shape[0] == 0:
+        raise AssertionError("Feature không được rỗng (0 mẫu).")
     if not np.all(np.isfinite(X)):
         raise AssertionError("Feature chứa giá trị NaN hoặc Inf!")
     norms = np.linalg.norm(X, axis=1)
-    max_err = float(np.max(np.abs(norms - 1.0))) if len(norms) > 0 else 0.0
+    max_err = float(np.max(np.abs(norms - 1.0)))
     if max_err > l2_tol:
         raise AssertionError(f"Sai số chuẩn hóa L2 vượt ngưỡng: {max_err:.2e} > {l2_tol:.2e}")
     return max_err
@@ -162,6 +145,9 @@ def encode_images(
     batch_size: int = 128,
 ) -> tuple[np.ndarray, float, float | None]:
     import torch
+
+    if not records:
+        raise ValueError("Danh sách ảnh đầu vào rỗng (0 mẫu), không thể trích xuất đặc trưng.")
 
     if device == "cuda":
         torch.cuda.reset_peak_memory_stats()
@@ -185,7 +171,7 @@ def encode_images(
         peak_mem_mb = None
     elapsed = time.perf_counter() - t0
 
-    X = np.vstack(feats_list).astype(np.float32) if feats_list else np.empty((0, 512), dtype=np.float32)
+    X = np.vstack(feats_list).astype(np.float32)
     return X, elapsed, peak_mem_mb
 
 
@@ -197,6 +183,9 @@ def encode_texts(
 ) -> np.ndarray:
     import clip
     import torch
+
+    if not classnames:
+        raise ValueError("Danh sách tên lớp rỗng, không thể trích xuất đặc trưng văn bản.")
 
     prompts = [template.format(**{"class": c}) for c in classnames]
     tokens = clip.tokenize(prompts).to(device)
@@ -217,7 +206,10 @@ def select_train_support_union(
             raise FileNotFoundError(
                 f"Không tìm thấy support K={max_k}, seed={seed} cho {dataset} để lọc tập train union."
             )
-        for r in read_csv(sp_path):
+        rows = read_csv(sp_path)
+        if not rows:
+            raise ValueError(f"File support {sp_path} bị rỗng (0 dòng).")
+        for r in rows:
             needed_ids.add(r["image_id"].strip())
     selected = [r for r in train_records if r["image_id"] in needed_ids]
     selected.sort(key=lambda r: r["image_id"])
@@ -338,7 +330,6 @@ def main() -> int:
         "text_files": {},
     }
 
-    # 1. Trích xuất đặc trưng ảnh cho từng split
     for sp in target_splits:
         if sp not in splits_data:
             raise KeyError(f"Dataset '{args.dataset}' không có split '{sp}'")
@@ -389,10 +380,15 @@ def main() -> int:
         }
         print(f"  -> Đã lưu {npz_path} | shape={X.shape} | l2_err={l2_err:.2e} | {elapsed:.2f}s")
 
-    # 2. Trích xuất đặc trưng văn bản theo prompts.yaml
     for level_name, lv_cfg in ds_cfg["levels"].items():
         classnames = get_level_classnames(root, args.dataset, level_name, id_to_name)
         c_hash = sha256_lines(classnames)
+        locked_hash = lv_cfg.get("classnames_hash")
+        if locked_hash is not None and locked_hash != c_hash:
+            raise ValueError(
+                f"Sai lệch classnames_hash cho {args.dataset}/{level_name}: "
+                f"prompts.yaml={locked_hash} != thực tế={c_hash}"
+            )
         for prompt_id, p_cfg in lv_cfg["prompts"].items():
             if p_cfg.get("role") != "primary" and not args.include_diagnostics:
                 continue
@@ -400,11 +396,7 @@ def main() -> int:
             T = encode_texts(model, classnames, template, device)
             l2_err = validate_l2_features(T, expected_dim=512, l2_tol=1e-4)
 
-            fname = (
-                f"text_{prompt_id}.npy"
-                if level_name == "default"
-                else f"text_{level_name}_{prompt_id}.npy"
-            )
+            fname = f"text_{prompt_id}.npy" if level_name == "default" else f"text_{level_name}_{prompt_id}.npy"
             npy_path = out_dir / fname
             np.save(npy_path, T)
             meta["text_files"][f"{level_name}:{prompt_id}"] = {
@@ -425,9 +417,7 @@ def main() -> int:
     (out_dir / "feature_inputs.json").write_text(
         json.dumps(feature_inputs, indent=2, ensure_ascii=False) + "\n", encoding="utf-8"
     )
-    (out_dir / "meta.json").write_text(
-        json.dumps(meta, indent=2, ensure_ascii=False) + "\n", encoding="utf-8"
-    )
+    (out_dir / "meta.json").write_text(json.dumps(meta, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     print(f"[DONE] Hoàn tất kho đặc trưng tại: {out_dir}")
     return 0
 

@@ -3,30 +3,28 @@
 Phụ trách: Trương Minh Quốc Thái (24127537)
 Tuân thủ tuyệt đối protocol.yaml, prompts.yaml, encode.py và evaluate.py (Khoa):
   - Sử dụng đặc trưng ảnh X (N, 512) và trọng số văn bản W_text (C, 512) dạng float32,
-    chuẩn hóa L2 (sai số <= 1e-4), đã trích xuất sẵn từ OpenAI CLIP ViT-B/32 bởi src/encode.py.
+    khác rỗng (N > 0), hữu hạn, chuẩn hóa L2 (sai số <= 1e-4).
   - Công thức điểm khớp tuyệt đối với nhánh Zero-shot trong src/tip_adapter.py:
         logits = logit_scale * (X @ W_text.T), với logit_scale = 100.0 (float32).
-  - Dự đoán: y_pred = argmax(logits, axis=1). Xuất cả logits lẫn xác suất softmax
-    (lưu ý xác suất softmax chỉ là điểm chuẩn hóa theo nhiệt độ, không phải xác suất hiệu chỉnh).
-  - Đo thời gian suy luận theo chuẩn timing.py (warm-up=1, repeats=3) nếu có --log-timing.
-  - Hỗ trợ đầy đủ cả 4 tập nền (T1), tập OOD CIFAR-10.1 v6 (T2) và 3 tầng nhãn
-    variant / family / manufacturer của FGVC-Aircraft (T3).
-  - Mặc định chạy Pilot trên tập validation (`--split val`), KHÔNG ghi đè results/results.csv
-    (chỉ chạy `--split test` khi được gọi có chủ đích từ P6 / run.py).
+  - Khắc phục F1 (Schema Prediction chuẩn hóa cho toàn bộ dự án & T3):
+      * Luôn xuất đầy đủ 10 cột chuẩn:
+          image_id, y_true, y_pred, true_class_id, pred_class_id,
+          true_class_name, pred_class_name, top1_logit, top1_prob, correct
+      * Đối với fgvc_aircraft (T3), bắt buộc giải mã đầy đủ tên lớp chuẩn hóa khớp
+        aircraft_hierarchy.json (không bao giờ âm thầm ghi chuỗi rỗng).
+      * Cột `y_true`, `y_pred` mặc định ở chế độ `auto`: ghi tên lớp chuẩn hóa cho
+        fgvc_aircraft (khớp trực tiếp parent_map_name của evaluate.py / aggregate_results.py)
+        và ghi chỉ số số nguyên 0..C-1 cho các tập nền phẳng; đồng thời luôn lưu kèm
+        `true_class_id`, `pred_class_id` (số nguyên) và `true_class_name`, `pred_class_name`
+        (chuỗi) ở mọi dataset. Có thể ép tường minh qua `--label-format {auto,id,name}`.
+  - Đo thời gian suy luận theo chuẩn timing.py (warm-up=1, repeats=3) khi có --log-timing.
+  - Mặc định chạy Pilot trên `--split val`, không ghi đè results/results.csv.
 
 Cách chạy từ thư mục gốc dự án:
-  # 1. Tự kiểm tra nhanh trên dữ liệu tổng hợp (không cần kho features/)
   python src/zero_shot.py --self-test
-
-  # 2. Chạy Pilot Zero-shot trên tập validation (P4)
   python src/zero_shot.py --dataset cifar10 --split val --log-out logs/pilot_zero_shot.log
-  python src/zero_shot.py --dataset fgvc_aircraft --level variant --split val
-
-  # 3. Chấm Zero-shot có lưu predictions và đo thời gian (P5/P6)
-  python src/zero_shot.py --dataset flowers102 --split val \
-      --save-preds results/predictions/pilot__flowers102__default__zero_shot__k0__s0.csv \
-      --run-id pilot__flowers102__default__zero_shot__k0__s0 \
-      --log-timing results/timing_pilot.csv
+  python src/zero_shot.py --dataset fgvc_aircraft --level variant --split val \
+      --save-preds results/predictions/pilot__fgvc_aircraft__variant__zero_shot__k0__s0.csv
 """
 
 from __future__ import annotations
@@ -47,30 +45,44 @@ if str(ROOT / "src") not in sys.path:
 
 DEFAULT_LOGIT_SCALE = 100.0
 ALL_DATASETS = ("cifar10", "caltech101", "cifar10_1_v6", "flowers102", "fgvc_aircraft")
+PREDICTION_CSV_FIELDS = (
+    "image_id",
+    "y_true",
+    "y_pred",
+    "true_class_id",
+    "pred_class_id",
+    "true_class_name",
+    "pred_class_name",
+    "top1_logit",
+    "top1_prob",
+    "correct",
+)
 
 
 def _validate_l2_array(
     arr: np.ndarray, expected_dim: int = 512, l2_tol: float = 1e-4, name: str = "features"
 ) -> float:
-    """Kiểm định mảng đặc trưng float32, hữu hạn, chuẩn hóa L2 (đồng bộ evaluate.py)."""
+    """Kiểm định mảng đặc trưng float32, khác rỗng, hữu hạn, chuẩn hóa L2 (đồng bộ evaluate.py)."""
     if arr.dtype != np.float32:
         raise ValueError(f"{name} phải là float32, nhận được {arr.dtype}")
     if arr.ndim != 2 or arr.shape[1] != expected_dim:
         raise ValueError(f"{name} phải có shape (N, {expected_dim}), nhận được {arr.shape}")
+    if arr.shape[0] == 0:
+        raise ValueError(f"{name} không được rỗng (0 mẫu).")
     if not np.all(np.isfinite(arr)):
         raise ValueError(f"{name} chứa giá trị NaN hoặc Inf.")
     norms = np.linalg.norm(arr, axis=1)
-    max_err = float(np.max(np.abs(norms - 1.0))) if len(norms) > 0 else 0.0
+    max_err = float(np.max(np.abs(norms - 1.0)))
     if max_err > l2_tol:
         raise ValueError(f"{name} sai số chuẩn hóa L2 vượt ngưỡng: {max_err:.2e} > {l2_tol:.2e}")
     return max_err
 
 
 def _compute_metrics(
-    y_true: Sequence[int],
-    y_pred: Sequence[int],
+    y_true: Sequence[Any],
+    y_pred: Sequence[Any],
     image_ids: Sequence[str],
-    num_classes: int,
+    classes: Sequence[Any],
 ) -> dict[str, float]:
     """Ưu tiên gọi src/evaluate.py của Khoa để thống nhất thang [0, 100]% toàn dự án."""
     try:
@@ -80,13 +92,19 @@ def _compute_metrics(
             y_true=y_true,
             y_pred=y_pred,
             image_ids=image_ids,
-            classes=list(range(num_classes)),
+            classes=list(classes),
         )
     except ImportError:
-        yt = np.asarray(list(y_true), dtype=np.int64)
-        yp = np.asarray(list(y_pred), dtype=np.int64)
-        top1 = float(np.mean(yt == yp) * 100.0)
-        per_cls = [float(np.mean(yp[yt == c] == c) * 100.0) for c in range(num_classes) if np.any(yt == c)]
+        yt = list(y_true)
+        yp = list(y_pred)
+        if len(yt) == 0:
+            raise ValueError("Danh sách nhãn rỗng.")
+        top1 = float(sum(a == b for a, b in zip(yt, yp)) / len(yt) * 100.0)
+        per_cls = []
+        for c in classes:
+            idxs = [i for i, v in enumerate(yt) if v == c]
+            if idxs:
+                per_cls.append(sum(yp[i] == c for i in idxs) / len(idxs) * 100.0)
         return {
             "top1_acc": top1,
             "mean_per_class_acc": float(np.mean(per_cls)) if per_cls else 0.0,
@@ -161,6 +179,8 @@ def zero_shot_logits(
     W = np.asarray(text_weights, dtype=np.float32)
     if X.ndim != 2 or W.ndim != 2 or X.shape[1] != W.shape[1]:
         raise ValueError(f"Kích thước không tương thích: features={X.shape}, text_weights={W.shape}")
+    if X.shape[0] == 0 or W.shape[0] == 0:
+        raise ValueError(f"Mảng đầu vào rỗng: features={X.shape}, text_weights={W.shape}")
     return (float(logit_scale) * (X @ W.T)).astype(np.float32)
 
 
@@ -230,6 +250,9 @@ def load_classnames(root: Path, dataset: str, level: str) -> list[str]:
         cname_path = root / "splits" / "fgvc_aircraft" / f"classnames_{level}.json"
         if cname_path.is_file():
             return list(json.loads(cname_path.read_text(encoding="utf-8"))["classes"])
+        raise FileNotFoundError(
+            f"Thiếu bảng tên lớp FGVC-Aircraft cho cấp '{level}' ({hier_path} hoặc {cname_path})."
+        )
     if dataset == "flowers102":
         cname_path = root / "splits" / "flowers102" / "classnames.json"
         if cname_path.is_file():
@@ -265,6 +288,10 @@ def load_feature_split(
     else:
         y = data["y"].astype(np.int64)
 
+    if len(X) != len(y) or len(X) != len(image_ids):
+        raise ValueError(
+            f"Lệch số dòng trong {npz_path}: X={len(X)}, y={len(y)}, image_id={len(image_ids)}"
+        )
     return X, y, image_ids
 
 
@@ -289,6 +316,19 @@ def load_text_weights(
     )
 
 
+def resolve_effective_label_format(dataset: str, label_format: str = "auto") -> str:
+    """Quyết định định dạng giá trị cho cột y_true/y_pred:
+    - 'auto': dùng tên lớp chuẩn hóa cho fgvc_aircraft (khớp trực tiếp parent_map_name T3),
+              dùng ID số nguyên cho các dataset phẳng còn lại.
+    - 'id' / 'name': ép tường minh định dạng tương ứng.
+    """
+    if label_format not in ("auto", "id", "name"):
+        raise ValueError(f"label_format không hợp lệ: '{label_format}' (chỉ nhận auto/id/name)")
+    if label_format == "auto":
+        return "name" if dataset == "fgvc_aircraft" else "id"
+    return label_format
+
+
 def save_predictions_csv(
     out_path: Path,
     image_ids: Sequence[str],
@@ -297,31 +337,57 @@ def save_predictions_csv(
     top1_logit: Sequence[float],
     top1_prob: Sequence[float],
     classnames: Sequence[str] | None = None,
+    label_format: str = "id",
+    require_classnames: bool = False,
 ) -> None:
-    """Lưu file dự đoán chi tiết từng ảnh (predictions/{run_id}.csv)."""
+    """Lưu file dự đoán chi tiết từng ảnh (predictions/{run_id}.csv) theo schema chuẩn hóa F1.
+
+    Luôn ghi đầy đủ cặp cột số nguyên (true_class_id, pred_class_id) và cặp cột tên chuỗi
+    (true_class_name, pred_class_name). Cột y_true/y_pred mang giá trị ID hoặc tên tùy
+    theo `label_format` ('id' hoặc 'name').
+    """
+    if label_format not in ("id", "name"):
+        raise ValueError(f"save_predictions_csv chỉ nhận label_format='id' hoặc 'name', nhận '{label_format}'")
+
+    must_have_names = require_classnames or (label_format == "name")
+    if must_have_names and not classnames:
+        raise ValueError("Thiếu danh sách classnames bắt buộc để xuất nhãn chuẩn hóa (T3 / label_format='name').")
+
+    n = len(image_ids)
+    if not (len(y_true) == len(y_pred) == len(top1_logit) == len(top1_prob) == n):
+        raise ValueError("Độ dài các mảng đầu vào của save_predictions_csv không khớp nhau.")
+
     out_path.parent.mkdir(parents=True, exist_ok=True)
-    fields = [
-        "image_id",
-        "y_true",
-        "y_pred",
-        "true_class_name",
-        "pred_class_name",
-        "top1_logit",
-        "top1_prob",
-        "correct",
-    ]
     with out_path.open("w", newline="", encoding="utf-8") as f:
-        w = csv.DictWriter(f, fields)
+        w = csv.DictWriter(f, list(PREDICTION_CSV_FIELDS))
         w.writeheader()
         for iid, yt, yp, lg, pr in zip(image_ids, y_true, y_pred, top1_logit, top1_prob):
             yt_i, yp_i = int(yt), int(yp)
+            if classnames is not None:
+                if not (0 <= yt_i < len(classnames)) or not (0 <= yp_i < len(classnames)):
+                    raise ValueError(
+                        f"Chỉ số lớp ngoài miền [0, {len(classnames) - 1}] tại image_id={iid}: "
+                        f"y_true={yt_i}, y_pred={yp_i}"
+                    )
+                t_name = str(classnames[yt_i]).strip()
+                p_name = str(classnames[yp_i]).strip()
+                if must_have_names and (not t_name or not p_name):
+                    raise ValueError(f"Tên lớp rỗng tại image_id={iid}: y_true={yt_i}, y_pred={yp_i}")
+            else:
+                t_name = ""
+                p_name = ""
+
+            y_true_out: Any = t_name if label_format == "name" else yt_i
+            y_pred_out: Any = p_name if label_format == "name" else yp_i
             w.writerow(
                 {
                     "image_id": iid,
-                    "y_true": yt_i,
-                    "y_pred": yp_i,
-                    "true_class_name": classnames[yt_i] if classnames and 0 <= yt_i < len(classnames) else "",
-                    "pred_class_name": classnames[yp_i] if classnames and 0 <= yp_i < len(classnames) else "",
+                    "y_true": y_true_out,
+                    "y_pred": y_pred_out,
+                    "true_class_id": yt_i,
+                    "pred_class_id": yp_i,
+                    "true_class_name": t_name,
+                    "pred_class_name": p_name,
                     "top1_logit": f"{float(lg):.6f}",
                     "top1_prob": f"{float(pr):.6f}",
                     "correct": int(yt_i == yp_i),
@@ -340,6 +406,7 @@ def evaluate_zero_shot_split(
     save_preds: Path | None = None,
     log_timing_csv: Path | None = None,
     run_id: str | None = None,
+    label_format: str = "auto",
     warmup: int = 1,
     repeats: int = 3,
 ) -> dict[str, Any]:
@@ -351,6 +418,7 @@ def evaluate_zero_shot_split(
     lv = pcfg["level"]
     pid = pcfg["prompt_id"]
     logit_scale = pcfg["logit_scale"]
+    eff_label_format = resolve_effective_label_format(dataset, label_format)
 
     X, y_true, image_ids = load_feature_split(feats_root, dataset, split=split, level=lv)
     W_text, text_path = load_text_weights(
@@ -359,12 +427,20 @@ def evaluate_zero_shot_split(
     _validate_l2_array(X, expected_dim=W_text.shape[1], name=f"{dataset}/{split}.X")
     _validate_l2_array(W_text, expected_dim=W_text.shape[1], name=text_path.name)
 
+    require_names = (dataset == "fgvc_aircraft") or (eff_label_format == "name")
     try:
-        classnames = load_classnames(root, dataset, lv)
+        classnames: list[str] | None = load_classnames(root, dataset, lv)
     except Exception:
+        if require_names:
+            raise
         classnames = None
 
-    # Đo thời gian suy luận bằng warmup + repeats (không đo lại bước validate L2)
+    if classnames is not None and len(classnames) != int(W_text.shape[0]):
+        raise ValueError(
+            f"Số tên lớp ({len(classnames)}) không khớp số hàng text_weights ({W_text.shape[0]}) "
+            f"cho {dataset}/{lv}."
+        )
+
     stats = _measure_infer(
         lambda: predict_zero_shot(X, W_text, logit_scale=logit_scale, validate=False),
         warmup=warmup,
@@ -377,7 +453,7 @@ def evaluate_zero_shot_split(
         y_true=y_true.tolist(),
         y_pred=y_pred.tolist(),
         image_ids=image_ids,
-        num_classes=int(W_text.shape[0]),
+        classes=list(range(int(W_text.shape[0]))),
     )
 
     if save_preds is not None:
@@ -389,6 +465,8 @@ def evaluate_zero_shot_split(
             top1_logit=out["top1_logit"].tolist(),
             top1_prob=out["top1_prob"].tolist(),
             classnames=classnames,
+            label_format=eff_label_format,
+            require_classnames=require_names,
         )
 
     eff_run_id = run_id or f"pilot__{dataset}__{lv}__zero_shot__k0__s0"
@@ -422,6 +500,7 @@ def evaluate_zero_shot_split(
         "prompt_id": pid,
         "prompt_role": pcfg["role"],
         "template": pcfg["template"],
+        "label_format": eff_label_format,
         "logit_scale": logit_scale,
         "num_classes": int(W_text.shape[0]),
         "num_samples": int(metrics["num_samples"]),
@@ -436,15 +515,21 @@ def evaluate_zero_shot_split(
 
 
 def run_self_test() -> None:
-    """Tự kiểm tra logic Zero-shot trên đặc trưng giả lập (không cần kho features/)."""
+    """Tự kiểm tra logic Zero-shot, chặn mảng rỗng, đối chiếu Tip-Adapter và luồng ghi->đọc T3."""
+    import tempfile
+
     rng = np.random.default_rng(2026)
     num_classes, dim = 4, 512
     W = rng.normal(size=(num_classes, dim)).astype(np.float32)
     W /= np.linalg.norm(W, axis=1, keepdims=True)
 
-    # Tạo 6 mẫu mất cân bằng lớp: 3 mẫu lớp 0 (đúng cả 3) và 3 mẫu lớp 1 (2 đúng, 1 sai sang lớp 2)
-    X_list = [W[0], W[0], W[0], W[1], W[1], W[2]]
-    X = np.vstack(X_list).astype(np.float32)
+    try:
+        _validate_l2_array(np.empty((0, dim), dtype=np.float32), expected_dim=dim, name="empty")
+        raise AssertionError("Không chặn mảng 0 mẫu!")
+    except ValueError:
+        pass
+
+    X = np.vstack([W[0], W[0], W[0], W[1], W[1], W[2]]).astype(np.float32)
     y_true = [0, 0, 0, 1, 1, 1]
     image_ids = [f"syn_{i}" for i in range(6)]
 
@@ -454,7 +539,6 @@ def run_self_test() -> None:
     assert np.allclose(pred_out["top1_logit"], 100.0, atol=1e-3), pred_out["top1_logit"]
     assert np.allclose(np.sum(pred_out["probs"], axis=1), 1.0, atol=1e-5)
 
-    # Đối chiếu khớp tuyệt đối với tip_adapter.zero_shot_logits nếu module có sẵn
     try:
         from tip_adapter import zero_shot_logits as tip_zs_logits
 
@@ -463,10 +547,45 @@ def run_self_test() -> None:
     except ImportError:
         pass
 
-    metrics = _compute_metrics(y_true, y_pred, image_ids, num_classes=2)
+    metrics = _compute_metrics(y_true, y_pred, image_ids, classes=[0, 1])
     assert abs(metrics["top1_acc"] - (5.0 / 6.0 * 100.0)) < 1e-5, metrics
     assert abs(metrics["mean_per_class_acc"] - ((100.0 + 200.0 / 3.0) / 2.0)) < 1e-5, metrics
-    print("[SELF-TEST PASS] zero_shot.py hợp lệ: L2 check, logit_scale=100.0, softmax, metrics OK.")
+
+    v_names = ["737-200", "737-300", "A320"]
+    f_names = ["Boeing 737", "A320"]
+    m_names = ["Boeing", "Airbus"]
+    v2f = {"737-200": "Boeing 737", "737-300": "Boeing 737", "A320": "A320"}
+    f2m = {"Boeing 737": "Boeing", "A320": "Airbus"}
+
+    with tempfile.TemporaryDirectory() as td:
+        td_path = Path(td)
+        p_v, p_f, p_m = td_path / "v.csv", td_path / "f.csv", td_path / "m.csv"
+        save_predictions_csv(
+            p_v, ["img0", "img1", "img2"], [0, 1, 2], [0, 0, 2], [90.0, 80.0, 85.0], [0.9, 0.8, 0.85],
+            classnames=v_names, label_format=resolve_effective_label_format("fgvc_aircraft", "auto"),
+            require_classnames=True,
+        )
+        save_predictions_csv(
+            p_f, ["img0", "img1", "img2"], [0, 0, 1], [0, 0, 0], [92.0, 88.0, 70.0], [0.92, 0.88, 0.7],
+            classnames=f_names, label_format=resolve_effective_label_format("fgvc_aircraft", "auto"),
+            require_classnames=True,
+        )
+        save_predictions_csv(
+            p_m, ["img0", "img1", "img2"], [0, 0, 1], [0, 0, 1], [95.0, 91.0, 89.0], [0.95, 0.91, 0.89],
+            classnames=m_names, label_format=resolve_effective_label_format("fgvc_aircraft", "auto"),
+            require_classnames=True,
+        )
+        with p_v.open("r", encoding="utf-8") as fv, p_f.open("r", encoding="utf-8") as ff, p_m.open("r", encoding="utf-8") as fm:
+            rv, rf, rm = list(csv.DictReader(fv)), list(csv.DictReader(ff)), list(csv.DictReader(fm))
+        assert [r["y_pred"] for r in rv] == ["737-200", "737-200", "A320"]
+        assert [int(r["pred_class_id"]) for r in rv] == [0, 0, 2]
+        consistent = sum(
+            v2f[a["y_pred"]] == b["y_pred"] and f2m[b["y_pred"]] == c["y_pred"]
+            for a, b, c in zip(rv, rf, rm)
+        )
+        assert consistent == 2, f"Kỳ vọng 2/3 mẫu nhất quán cây T3, nhận {consistent}"
+
+    print("[SELF-TEST PASS] zero_shot.py hợp lệ: L2/empty check, logit_scale=100.0, metrics và T3 schema F1 OK.")
 
 
 def main() -> int:
@@ -479,6 +598,12 @@ def main() -> int:
     parser.add_argument("--prompts", type=Path, default=None, help="Đường dẫn configs/prompts.yaml")
     parser.add_argument("--features-dir", type=Path, default=None, help="Đường dẫn thư mục features/")
     parser.add_argument("--save-preds", type=Path, default=None, help="Xuất CSV dự đoán từng ảnh")
+    parser.add_argument(
+        "--label-format",
+        default="auto",
+        choices=["auto", "id", "name"],
+        help="Định dạng cột y_true/y_pred trong CSV (auto: 'name' cho fgvc_aircraft, 'id' cho tập khác)",
+    )
     parser.add_argument("--log-out", type=Path, default=None, help="Ghi kết quả JSON ra file log")
     parser.add_argument("--log-timing", type=Path, default=None, help="Ghi thời gian pha infer vào CSV")
     parser.add_argument("--run-id", default=None, help="Mã run_id dùng khi ghi log timing")
@@ -505,13 +630,14 @@ def main() -> int:
         save_preds=args.save_preds,
         log_timing_csv=args.log_timing,
         run_id=args.run_id,
+        label_format=args.label_format,
         warmup=args.warmup,
         repeats=args.repeats,
     )
 
     print(
         f"[ZERO-SHOT] {res['dataset']} ({res['label_level']}) [{res['split']}] "
-        f"| prompt={res['prompt_id']} | N={res['num_samples']} "
+        f"| prompt={res['prompt_id']} | label_fmt={res['label_format']} | N={res['num_samples']} "
         f"| Top-1={res['top1_acc']:.2f}% | MPCA={res['mean_per_class_acc']:.2f}% "
         f"| infer={res['infer_seconds_mean'] * 1000:.3f} ms"
     )
