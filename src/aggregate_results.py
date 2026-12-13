@@ -16,6 +16,8 @@ from __future__ import annotations
 import argparse
 import csv
 import json
+import math
+import re
 import sys
 from collections import defaultdict
 from pathlib import Path
@@ -105,19 +107,142 @@ def _read_existing_results(path: Path | None) -> dict[str, dict[str, str]]:
     return by_id
 
 
+_ID_RE = re.compile(r"\d+")
+SAMPLE_COUNT_FIELDS = ("n_test", "num_samples")  # strict: bảng phải có một trong hai cột số mẫu
+
+
+def _finite_number(raw: Any, field: str, rid: str) -> float:
+    """float(raw) nếu hữu hạn; rỗng, thiếu, không phải số, NaN hay Inf đều là ValueError."""
+    text = "" if raw is None else str(raw).strip()
+    if text == "":
+        raise ValueError(f"Trường {field} rỗng hoặc thiếu tại {rid}")
+    try:
+        value = float(text)
+    except ValueError:
+        raise ValueError(f"Trường {field} không phải số tại {rid}: {text!r}") from None
+    if not math.isfinite(value):
+        raise ValueError(f"Trường {field} không hữu hạn tại {rid}: {text}")
+    return value
+
+
+AIRCRAFT_LEVELS = ("variant", "family", "manufacturer")
+
+
+class GroundTruth:
+    """Nhãn chuẩn của tập test một (dataset, label_level) đọc từ splits/, kèm miền nhãn hợp lệ."""
+
+    def __init__(self, test_labels: dict[str, int], name_to_id: dict[str, int]) -> None:
+        self.test_labels = test_labels  # image_id -> class id
+        self.name_to_id = name_to_id
+        self.valid_ids = set(name_to_id.values())
+
+    def normalize(self, raw: Any, where: str) -> int:
+        """Tên lớp hoặc ID số -> ID chuẩn; ngoài miền thì ValueError."""
+        text = str(raw).strip()
+        if text in self.name_to_id:
+            return self.name_to_id[text]
+        if _ID_RE.fullmatch(text) and int(text) in self.valid_ids:
+            return int(text)
+        raise ValueError(f"{where}: nhãn {text!r} nằm ngoài miền lớp hợp lệ")
+
+
+def load_ground_truth(splits_dir: Path, dataset: str, label_level: str) -> GroundTruth:
+    """Nạp (image_id, nhãn) của split test chuẩn cho hai layout: CSV phẳng (Coarse/OOD) và thư mục Fine/Aircraft.
+
+    Layout phẳng: splits/<dataset>.csv có cột image_id, label, class_name, split. Layout thư mục:
+    splits/<dataset>/*.csv với (class_id, class_name) cho Flowers hoặc (<level>_id, <level>_name) cho Aircraft.
+    Miền nhãn lấy từ mọi dòng của dataset (không chỉ test) để một lớp vắng mặt ở test vẫn là nhãn hợp lệ.
+    """
+    flat = splits_dir / f"{dataset}.csv"
+    if flat.exists():
+        files, id_col, name_col = [flat], "label", "class_name"
+    elif (splits_dir / dataset).is_dir():
+        if dataset == "fgvc_aircraft":
+            if label_level not in AIRCRAFT_LEVELS:
+                raise ValueError(f"label_level của fgvc_aircraft phải thuộc {AIRCRAFT_LEVELS}, nhận {label_level!r}")
+            id_col, name_col = f"{label_level}_id", f"{label_level}_name"
+        else:
+            id_col, name_col = "class_id", "class_name"
+        files = sorted((splits_dir / dataset).glob("*.csv"))
+    else:
+        raise FileNotFoundError(f"Không tìm thấy split của {dataset} trong {splits_dir}")
+
+    test_labels: dict[str, int] = {}
+    name_to_id: dict[str, int] = {}
+    for path in files:
+        for r in read_csv_rows(path):
+            if id_col not in r or name_col not in r:
+                break  # tệp phụ không có cột nhãn (ví dụ val_pool của vài tập)
+            cid = int(r[id_col])
+            if name_to_id.setdefault(r[name_col], cid) != cid:
+                raise ValueError(f"{path.name}: tên lớp {r[name_col]!r} ứng với hai ID khác nhau")
+            if r.get("split") == "test" or path.name == "test.csv":
+                test_labels[r["image_id"]] = cid
+    if not test_labels:
+        raise ValueError(f"Không có dòng test nào cho {dataset}/{label_level} trong {splits_dir}")
+    return GroundTruth(test_labels, name_to_id)
+
+
+def check_against_ground_truth(
+    rid: str, ids: list[str], y_true: list[str], y_pred: list[str], gt: GroundTruth
+) -> tuple[list[int], list[int]]:
+    """Từ chối nếu tập image_id khác test chuẩn, y_true sai nhãn chuẩn hoặc nhãn nằm ngoài miền.
+
+    Trả (y_true, y_pred) đã chuẩn hóa về ID nguyên để tính metric không phụ thuộc cách ghi tên/ID.
+    """
+    if len(set(ids)) != len(ids):
+        raise ValueError(f"{rid}: image_id bị trùng trong tệp dự đoán")
+    missing, extra = set(gt.test_labels) - set(ids), set(ids) - set(gt.test_labels)
+    if missing or extra:
+        raise ValueError(
+            f"{rid}: tập image_id khác test chuẩn (thiếu {len(missing)}, thừa {len(extra)}; "
+            f"ví dụ thiếu {sorted(missing)[:2]}, thừa {sorted(extra)[:2]})"
+        )
+    true_ids = [gt.normalize(v, f"{rid} y_true") for v in y_true]
+    pred_ids = [gt.normalize(v, f"{rid} y_pred") for v in y_pred]
+    wrong = [i for i, t in zip(ids, true_ids) if gt.test_labels[i] != t]
+    if wrong:
+        raise ValueError(f"{rid}: y_true sai nhãn chuẩn ở {len(wrong)}/{len(ids)} ảnh, ví dụ {wrong[:3]}")
+    return true_ids, pred_ids
+
+
 def verify_runs(
     manifest_rows: list[dict[str, str]],
     predictions_dir: Path,
     existing_results_path: Path | None = None,
     require_existing: bool = False,
     tol: float = 1e-4,
+    *,
+    splits_dir: Path | None,
 ) -> dict[str, dict[str, Any]]:
-    """Tính lại độc lập Top-1 và MPCA từ predictions/<run_id>.csv; đối soát nếu có file results."""
+    """Tính lại độc lập Top-1 và MPCA từ predictions/<run_id>.csv; đối soát nếu có file results.
+
+    splits_dir (bắt buộc, không có mặc định): chế độ kiểm chứng thực nghiệm chuẩn. Mỗi tệp dự đoán phải có tập image_id đúng bằng split test
+    trong splits/, y_true khớp nhãn chuẩn 100% và nhãn dự đoán thuộc miền lớp (xem check_against_ground_truth).
+    None là chế độ fixture tổng hợp: chỉ tính lại số học, KHÔNG xác nhận dữ liệu là test thật.
+
+    require_existing (strict): tập run_id của bảng kết quả phải bằng đúng tập run_id của manifest (không thiếu,
+    không thừa; trùng bị _read_existing_results chặn), và mỗi run phải có top1_acc, mean_per_class_acc, số mẫu (n_test hoặc
+    num_samples, phải bằng số dòng predictions), cùng gap_pp với run T2; tất cả khác rỗng và hữu hạn
+    trước khi so sai số. Không strict: trường có mặt mà không hữu hạn vẫn bị từ chối.
+    """
     existing = _read_existing_results(existing_results_path)
     if require_existing and not existing:
         raise FileNotFoundError(f"Không tìm thấy tệp kết quả để đối soát: {existing_results_path}")
+    if require_existing:
+        expected = {r["run_id"] for r in manifest_rows}
+        missing = [r["run_id"] for r in manifest_rows if r["run_id"] not in existing]
+        extra = sorted(set(existing) - expected)
+        if missing:
+            raise ValueError(
+                f"Thiếu {len(missing)}/{len(manifest_rows)} run_id của manifest trong {existing_results_path}: "
+                f"{missing[:5]}"
+            )
+        if extra:
+            raise ValueError(f"Thừa {len(extra)} run_id ngoài manifest trong {existing_results_path}: {extra[:5]}")
 
     verified: dict[str, dict[str, Any]] = {}
+    gt_cache: dict[tuple[str, str], GroundTruth] = {}
     for row in manifest_rows:
         rid = row["run_id"]
         if rid in verified:
@@ -127,18 +252,35 @@ def verify_runs(
             raise FileNotFoundError(f"Thiếu tệp dự đoán cho {rid}: {pred_path}")
 
         ids, y_true, y_pred = load_prediction_csv(pred_path)
+        if splits_dir is not None:
+            key = (row["dataset"], row["label_level"])
+            if key not in gt_cache:
+                gt_cache[key] = load_ground_truth(splits_dir, *key)
+            y_true, y_pred = check_against_ground_truth(rid, ids, y_true, y_pred, gt_cache[key])
         metrics = compute_classification_metrics(y_true, y_pred, image_ids=ids)
 
         if rid in existing:
             ex = existing[rid]
             for key in ("top1_acc", "mean_per_class_acc"):
-                if key in ex and ex[key] != "":
-                    diff = abs(float(ex[key]) - metrics[key])
-                    if diff > tol:
+                if require_existing or ex.get(key, "") != "":
+                    table_value = _finite_number(ex.get(key), key, rid)
+                    if abs(table_value - metrics[key]) > tol:
                         raise ValueError(
                             f"Sai lệch đối soát độc lập tại {rid} ({key}): "
-                            f"bảng={float(ex[key]):.6f} vs tính lại={metrics[key]:.6f}"
+                            f"bảng={table_value:.6f} vs tính lại={metrics[key]:.6f}"
                         )
+            if require_existing:
+                count_field = next((f for f in SAMPLE_COUNT_FIELDS if f in ex), None)
+                if count_field is None:
+                    raise ValueError(f"Bảng kết quả thiếu cột số mẫu {SAMPLE_COUNT_FIELDS} tại {rid}")
+                n_table = _finite_number(ex[count_field], count_field, rid)
+                if n_table != metrics["num_samples"]:
+                    raise ValueError(
+                        f"Số mẫu không khớp tại {rid}: bảng {count_field}={n_table:g} "
+                        f"vs predictions={metrics['num_samples']}"
+                    )
+                if row.get("challenge_id") == "T2":
+                    _finite_number(ex.get("gap_pp"), "gap_pp", rid)
 
         verified[rid] = {
             **row,
@@ -342,6 +484,57 @@ def build_t2_errors(
     return rows
 
 
+_LABEL_PAIRS = (("true_class_id", "pred_class_id"), ("y_true", "y_pred"))
+
+
+def load_named_prediction(path: Path, level: str, hierarchy: dict[str, Any]) -> tuple[list[str], list[str], list[str]]:
+    """Đọc predictions/<run_id>.csv của một cấp T3 và trả (image_id, tên thật, tên dự đoán) theo TÊN lớp.
+
+    Ưu tiên: cặp true_class_name/pred_class_name khi cả hai cột đủ và khác rỗng. Nếu không, thử cặp
+    true_class_id/pred_class_id rồi y_true/y_pred: giá trị là tên lớp thì giữ nguyên (CSV ba cột cũ), là số
+    thì ánh xạ tất định qua hierarchy['levels'][level]['classes'][int(idx)] sau khi kiểm tra miền ID.
+    """
+    with path.open("r", encoding="utf-8", newline="") as f:
+        rows = list(csv.DictReader(f))
+    if not rows:
+        raise ValueError(f"Tệp dự đoán rỗng: {path}")
+    classes = hierarchy["levels"][level]["classes"]
+    known = set(classes)
+    image_ids = [r["image_id"] for r in rows]
+
+    def column(key: str) -> list[str] | None:
+        """Cột đủ và khác rỗng ở mọi dòng, ngược lại None."""
+        values = [(r.get(key) or "").strip() for r in rows]
+        return values if all(values) else None
+
+    def check_names(values: list[str]) -> list[str]:
+        unknown = sorted({v for v in values if v not in known})
+        if unknown:
+            raise ValueError(f"{path.name}: tên lớp ngoài cây cấp {level}: {unknown[:3]}")
+        return values
+
+    true_names, pred_names = column("true_class_name"), column("pred_class_name")
+    if true_names is not None and pred_names is not None:
+        return image_ids, check_names(true_names), check_names(pred_names)
+
+    for true_key, pred_key in _LABEL_PAIRS:
+        true_raw, pred_raw = column(true_key), column(pred_key)
+        if true_raw is None or pred_raw is None:
+            continue
+        values = true_raw + pred_raw
+        if all(v in known for v in values):
+            return image_ids, true_raw, pred_raw
+        if all(_ID_RE.fullmatch(v) for v in values):
+            out_of_range = sorted({int(v) for v in values if int(v) >= len(classes)})
+            if out_of_range:
+                raise ValueError(
+                    f"{path.name}: ID ngoài miền cấp {level} (0..{len(classes) - 1}): {out_of_range[:3]}"
+                )
+            return image_ids, [classes[int(v)] for v in true_raw], [classes[int(v)] for v in pred_raw]
+        raise ValueError(f"{path.name}: nhãn cột {true_key}/{pred_key} không phải tên lớp hay ID số của cấp {level}")
+    raise ValueError(f"{path.name}: không có cặp cột nhãn đầy đủ (tên, ID hoặc y_true/y_pred) cho cấp {level}")
+
+
 def build_hierarchy_metrics(
     baseline_metrics: dict[str, dict[str, Any]],
     challenge_metrics: dict[str, dict[str, Any]],
@@ -349,6 +542,7 @@ def build_hierarchy_metrics(
     hierarchy_json: Path,
 ) -> list[dict[str, Any]]:
     """Ghép 19 bộ ba (Manufacturer, Family, Variant) của T3 và tính 4 độ đo phân cấp."""
+    hierarchy = json.loads(hierarchy_json.read_text(encoding="utf-8"))
     v2f, f2m = load_aircraft_hierarchy_maps(hierarchy_json)
     by_src: dict[tuple[str, str], dict[str, Any]] = {}
     for rec in challenge_metrics.values():
@@ -361,9 +555,11 @@ def build_hierarchy_metrics(
         v_rec = baseline_metrics[vid]
         f_rec = by_src[(vid, "family")]
         m_rec = by_src[(vid, "manufacturer")]
-        ids_v, yt_v, yp_v = load_prediction_csv(predictions_dir / f"{vid}.csv")
-        ids_f, yt_f, yp_f = load_prediction_csv(predictions_dir / f"{f_rec['run_id']}.csv")
-        ids_m, yt_m, yp_m = load_prediction_csv(predictions_dir / f"{m_rec['run_id']}.csv")
+        ids_v, yt_v, yp_v = load_named_prediction(predictions_dir / f"{vid}.csv", "variant", hierarchy)
+        ids_f, yt_f, yp_f = load_named_prediction(predictions_dir / f"{f_rec['run_id']}.csv", "family", hierarchy)
+        ids_m, yt_m, yp_m = load_named_prediction(
+            predictions_dir / f"{m_rec['run_id']}.csv", "manufacturer", hierarchy
+        )
 
         hm = compute_hierarchical_metrics(
             ids_v, yt_v, yp_v,
@@ -404,8 +600,14 @@ def run_aggregation(
     out_dir: Path | None = None,
     hierarchy_json: Path | None = None,
     strict_existing: bool = False,
+    *,
+    splits_dir: Path | None,
 ) -> dict[str, Path]:
-    """Chạy trọn bộ kiểm chứng độc lập 181 dòng và xuất các bảng tổng hợp P7."""
+    """Chạy trọn bộ kiểm chứng độc lập 181 dòng và xuất các bảng tổng hợp P7.
+
+    splits_dir là tham số bắt buộc để người gọi phải chọn rõ: đường dẫn splits/ = kiểm chứng thực nghiệm chuẩn (đối
+    chiếu từng tệp dự đoán với split test); None = fixture tổng hợp, đầu ra KHÔNG phải kết quả thật.
+    """
     out_dir = out_dir or results_dir
     manifest_rows = read_csv_rows(results_dir / "manifest.csv")
     challenge_rows = read_csv_rows(results_dir / "challenge_manifest.csv")
@@ -415,12 +617,14 @@ def run_aggregation(
         predictions_dir,
         existing_results_path=results_dir / "results.csv",
         require_existing=strict_existing,
+        splits_dir=splits_dir,
     )
     challenge_metrics = verify_runs(
         challenge_rows,
         predictions_dir,
         existing_results_path=results_dir / "challenge_results.csv",
         require_existing=strict_existing,
+        splits_dir=splits_dir,
     )
 
     summary_rows = build_baseline_summary(baseline_metrics)
@@ -458,15 +662,26 @@ def main() -> None:
         default=Path("splits/fgvc_aircraft/aircraft_hierarchy.json"),
     )
     parser.add_argument("--strict-existing", action="store_true")
+    parser.add_argument("--splits-dir", type=Path, default=Path("splits"),
+                        help="Thư mục splits/ chứa test chuẩn để đối chiếu từng tệp dự đoán")
+    parser.add_argument("--fixture-mode", action="store_true",
+                        help="Bỏ đối chiếu test chuẩn: chỉ dùng cho dữ liệu tổng hợp, KHÔNG phải kết quả thật")
     args = parser.parse_args()
+    if args.fixture_mode:
+        print("[CẢNH BÁO] --fixture-mode: không đối chiếu test chuẩn, đầu ra không phải kết quả thực nghiệm.",
+              file=sys.stderr)
 
-    outputs = run_aggregation(
-        results_dir=args.results_dir,
-        predictions_dir=args.predictions_dir,
-        out_dir=args.out_dir,
-        hierarchy_json=args.hierarchy_json,
-        strict_existing=args.strict_existing,
-    )
+    try:
+        outputs = run_aggregation(
+            results_dir=args.results_dir,
+            predictions_dir=args.predictions_dir,
+            out_dir=args.out_dir,
+            hierarchy_json=args.hierarchy_json,
+            strict_existing=args.strict_existing,
+            splits_dir=None if args.fixture_mode else args.splits_dir,
+        )
+    except (ValueError, FileNotFoundError) as exc:
+        sys.exit(f"[LỖI] {exc}")  # mã thoát 1 để CI và gate nghiệm thu bắt được
     for name, path in outputs.items():
         print(f"[OK] {name}: {path}")
 

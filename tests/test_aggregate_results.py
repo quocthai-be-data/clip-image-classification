@@ -14,8 +14,22 @@ from pathlib import Path
 REPO_ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(REPO_ROOT / "src"))
 
-from aggregate_results import read_csv_rows, run_aggregation, write_csv_rows
-from evaluate import compute_classification_metrics
+import aggregate_results
+from aggregate_results import (
+    load_ground_truth,
+    load_named_prediction,
+    read_csv_rows,
+    run_aggregation,
+    verify_runs,
+    write_csv_rows,
+)
+from evaluate import compute_classification_metrics, compute_hierarchical_metrics
+from zero_shot import save_predictions_csv
+
+RESULT_FIELDS = ["run_id", "top1_acc", "mean_per_class_acc", "n_test"]
+CHALLENGE_RESULT_FIELDS = RESULT_FIELDS + ["gap_pp"]
+SPLITS_DIR = REPO_ROOT / "splits"
+HIERARCHY_PATH = SPLITS_DIR / "fgvc_aircraft" / "aircraft_hierarchy.json"
 
 
 def _write_pred(path: Path, image_ids: list[str], y_true: list[str], y_pred: list[str]) -> None:
@@ -28,6 +42,8 @@ def _write_pred(path: Path, image_ids: list[str], y_true: list[str], y_pred: lis
 
 
 class TestAggregateResults(unittest.TestCase):
+    """Fixture tổng hợp (4 ảnh giả mỗi run): chạy ở chế độ fixture, KHÔNG đối chiếu test chuẩn, không phải 181 run thật."""
+
     def _build_synthetic_workspace(self, tmp: Path) -> tuple[Path, Path, Path]:
         res_dir = tmp / "results"
         pred_dir = tmp / "predictions"
@@ -87,8 +103,10 @@ class TestAggregateResults(unittest.TestCase):
                 "run_id": rid,
                 "top1_acc": f"{m['top1_acc']:.6f}",
                 "mean_per_class_acc": f"{m['mean_per_class_acc']:.6f}",
+                "n_test": len(img_ids),
             })
 
+        base_top1 = {r["run_id"]: float(r["top1_acc"]) for r in results_rows}
         challenge_results_rows = []
         for row in challenge_rows:
             rid = row["run_id"]
@@ -114,14 +132,12 @@ class TestAggregateResults(unittest.TestCase):
                 "run_id": rid,
                 "top1_acc": f"{m['top1_acc']:.6f}",
                 "mean_per_class_acc": f"{m['mean_per_class_acc']:.6f}",
+                "n_test": len(img_ids),
+                "gap_pp": f"{base_top1[row['source_run_id']] - m['top1_acc']:.6f}" if cid == "T2" else "",
             })
 
-        write_csv_rows(res_dir / "results.csv", ["run_id", "top1_acc", "mean_per_class_acc"], results_rows)
-        write_csv_rows(
-            res_dir / "challenge_results.csv",
-            ["run_id", "top1_acc", "mean_per_class_acc"],
-            challenge_results_rows,
-        )
+        write_csv_rows(res_dir / "results.csv", RESULT_FIELDS, results_rows)
+        write_csv_rows(res_dir / "challenge_results.csv", CHALLENGE_RESULT_FIELDS, challenge_results_rows)
         return res_dir, pred_dir, hierarchy_path
 
     def test_full_181_verification_and_counts(self) -> None:
@@ -134,6 +150,7 @@ class TestAggregateResults(unittest.TestCase):
                 out_dir=res_dir,
                 hierarchy_json=hierarchy_path,
                 strict_existing=True,
+                splits_dir=None,
             )
 
             summary = read_csv_rows(outputs["summary"])
@@ -181,7 +198,7 @@ class TestAggregateResults(unittest.TestCase):
             res_dir, pred_dir, hierarchy_path = self._build_synthetic_workspace(tmp)
             rows = read_csv_rows(res_dir / "results.csv")
             rows[0]["top1_acc"] = "99.900000"
-            write_csv_rows(res_dir / "results.csv", ["run_id", "top1_acc", "mean_per_class_acc"], rows)
+            write_csv_rows(res_dir / "results.csv", RESULT_FIELDS, rows)
 
             with self.assertRaises(ValueError):
                 run_aggregation(
@@ -190,7 +207,311 @@ class TestAggregateResults(unittest.TestCase):
                     out_dir=res_dir,
                     hierarchy_json=hierarchy_path,
                     strict_existing=True,
+                    splits_dir=None,
                 )
+
+
+    # ---- F3: --strict chặt ----
+    def _strict_error(self, mutate, results_name="results.csv", fields=RESULT_FIELDS) -> str:
+        """Dựng workspace hợp lệ, sửa bảng kết quả bằng mutate(rows), chạy strict; trả thông điệp ValueError."""
+        with tempfile.TemporaryDirectory() as td:
+            res_dir, pred_dir, hierarchy_path = self._build_synthetic_workspace(Path(td))
+            rows = read_csv_rows(res_dir / results_name)
+            rows = mutate(rows)
+            write_csv_rows(res_dir / results_name, fields, rows)
+            with self.assertRaises(ValueError) as ctx:
+                run_aggregation(res_dir, pred_dir, res_dir, hierarchy_path, strict_existing=True, splits_dir=None)
+            return str(ctx.exception)
+
+    def test_strict_missing_run_raises(self) -> None:
+        self.assertIn("Thiếu 1/124", self._strict_error(lambda rows: rows[1:]))
+
+    def test_strict_unrelated_only_table_raises(self) -> None:
+        msg = self._strict_error(lambda rows: [{**rows[0], "run_id": "unrelated"}])
+        self.assertIn("Thiếu 124/124", msg)
+
+    def test_strict_extra_run_raises(self) -> None:
+        msg = self._strict_error(lambda rows: rows + [{**rows[0], "run_id": "unrelated"}])
+        self.assertIn("Thừa 1", msg)
+
+    def test_strict_empty_or_absent_metric_raises(self) -> None:
+        def blank(rows):
+            rows[0]["top1_acc"] = ""
+            return rows
+        self.assertIn("rỗng hoặc thiếu", self._strict_error(blank))
+
+    def test_strict_nan_and_inf_raise(self) -> None:
+        for bad in ("nan", "NaN", "inf", "-inf"):
+            def poison(rows, bad=bad):
+                rows[0]["mean_per_class_acc"] = bad
+                return rows
+            self.assertIn("không hữu hạn", self._strict_error(poison), bad)
+
+    def test_strict_missing_sample_count_column_raises(self) -> None:
+        def drop_col(rows):
+            return [{k: v for k, v in r.items() if k != "n_test"} for r in rows]
+        self.assertIn("thiếu cột số mẫu", self._strict_error(drop_col, fields=["run_id", "top1_acc", "mean_per_class_acc"]))
+
+    def test_strict_sample_count_mismatch_raises(self) -> None:
+        def wrong(rows):
+            rows[0]["n_test"] = "5"
+            return rows
+        self.assertIn("Số mẫu không khớp", self._strict_error(wrong))
+
+    def test_strict_t2_gap_must_be_finite(self) -> None:
+        def poison(rows):
+            t2 = next(r for r in rows if r["run_id"].startswith("t2__"))
+            t2["gap_pp"] = ""
+            return rows
+        msg = self._strict_error(poison, "challenge_results.csv", CHALLENGE_RESULT_FIELDS)
+        self.assertIn("gap_pp", msg)
+
+    def test_non_strict_rejects_nan_when_present(self) -> None:
+        with tempfile.TemporaryDirectory() as td:
+            res_dir, pred_dir, hierarchy_path = self._build_synthetic_workspace(Path(td))
+            rows = read_csv_rows(res_dir / "results.csv")
+            rows[0]["top1_acc"] = "nan"
+            write_csv_rows(res_dir / "results.csv", RESULT_FIELDS, rows)
+            with self.assertRaises(ValueError):
+                run_aggregation(res_dir, pred_dir, res_dir, hierarchy_path, strict_existing=False, splits_dir=None)
+
+    def test_cli_exits_nonzero_on_strict_violation(self) -> None:
+        with tempfile.TemporaryDirectory() as td:
+            res_dir, pred_dir, _ = self._build_synthetic_workspace(Path(td))
+            rows = read_csv_rows(res_dir / "results.csv")[1:]
+            write_csv_rows(res_dir / "results.csv", RESULT_FIELDS, rows)
+            argv = ["aggregate_results.py", "--results-dir", str(res_dir), "--predictions-dir", str(pred_dir),
+                    "--hierarchy-json", str(HIERARCHY_PATH), "--strict-existing", "--fixture-mode"]
+            old = sys.argv
+            sys.argv = argv
+            try:
+                with self.assertRaises(SystemExit) as ctx:
+                    aggregate_results.main()
+            finally:
+                sys.argv = old
+            self.assertNotEqual(ctx.exception.code, 0)
+
+
+class TestT3LabelFormats(unittest.TestCase):
+    """F1: reader T3 nhận tên và ID; chuỗi writer -> reader -> compute_hierarchical_metrics cho cả hai."""
+
+    @classmethod
+    def setUpClass(cls) -> None:
+        cls.h = json.loads(HIERARCHY_PATH.read_text(encoding="utf-8"))
+        v2f = cls.h["parent_map_name"]["variant_to_family"]
+        f2m = cls.h["parent_map_name"]["family_to_manufacturer"]
+        cls.v2f, cls.f2m = v2f, f2m
+        by_fam: dict[str, list[str]] = {}
+        for v, f in v2f.items():
+            by_fam.setdefault(f, []).append(v)
+        fam = next(f for f, vs in by_fam.items() if len(vs) >= 2)
+        va, vb = sorted(by_fam[fam])[:2]  # cùng họ, cùng hãng
+        other = next(v for v in sorted(v2f) if f2m[v2f[v]] != f2m[fam])  # khác hãng
+        # mẫu 0: đúng cả 3 tầng; mẫu 1: sai variant (vb->va) nhưng đúng cha; mẫu 2: variant dự đoán thuộc hãng khác
+        # trong khi họ và hãng dự đoán vẫn là cha của nhãn thật: vi phạm cây
+        cls.image_ids = ["i0", "i1", "i2"]
+        cls.true_v = [va, vb, va]
+        cls.pred_v = [va, va, other]
+
+    def _paths(self, variant_names_true, variant_names_pred):
+        v2f, f2m = self.v2f, self.f2m
+        tf = [v2f[v] for v in variant_names_true]
+        tm = [f2m[f] for f in tf]
+        pf = tf[:]  # họ và hãng dự đoán đều đúng ở cả ba mẫu
+        pm = tm[:]
+        return {
+            "variant": (variant_names_true, variant_names_pred),
+            "family": (tf, pf),
+            "manufacturer": (tm, pm),
+        }
+
+    def _write(self, path: Path, level: str, true_names, pred_names, fmt: str) -> None:
+        """names3/ids3: CSV ba cột cũ tự viết; ten_col_*: ghi bằng zero_shot.save_predictions_csv thật."""
+        classes = self.h["levels"][level]["classes"]
+        ti = [classes.index(t) for t in true_names]
+        pi = [classes.index(p) for p in pred_names]
+        if fmt == "ten_col_noname":  # writer thật không có classnames: cột tên rỗng, chỉ còn ID
+            zeros = [0.0] * len(ti)
+            save_predictions_csv(path, self.image_ids, ti, pi, zeros, zeros, classnames=None, label_format="id")
+            return
+        if fmt.startswith("ten_col_"):
+            zeros = [0.0] * len(ti)
+            save_predictions_csv(path, self.image_ids, ti, pi, zeros, zeros, classnames=classes,
+                                 label_format=fmt.removeprefix("ten_col_"), require_classnames=True)
+            return
+        with path.open("w", encoding="utf-8", newline="") as f:
+            w = csv.DictWriter(f, ["image_id", "y_true", "y_pred"])
+            w.writeheader()
+            for iid, t, p, a, b in zip(self.image_ids, true_names, pred_names, ti, pi):
+                w.writerow({"image_id": iid, "y_true": t if fmt == "names3" else a,
+                            "y_pred": p if fmt == "names3" else b})
+
+    def _run(self, fmt: str) -> dict:
+        with tempfile.TemporaryDirectory() as td:
+            out = {}
+            for level, (t, p) in self._paths(self.true_v, self.pred_v).items():
+                path = Path(td) / f"{level}.csv"
+                self._write(path, level, t, p, fmt)
+                out[level] = load_named_prediction(path, level, self.h)
+            (iv, tv, pv), (i_f, tf, pf), (im, tm, pm) = out["variant"], out["family"], out["manufacturer"]
+            return compute_hierarchical_metrics(iv, tv, pv, i_f, tf, pf, im, tm, pm, self.v2f, self.f2m)
+
+    def test_names_and_ids_give_identical_t3_metrics(self) -> None:
+        results = {fmt: self._run(fmt) for fmt in ("names3", "ids3", "ten_col_id", "ten_col_name", "ten_col_noname")}
+        for fmt, hm in results.items():
+            self.assertAlmostEqual(hm["exact_path_acc"], 100 / 3, places=6, msg=fmt)        # chỉ mẫu 0 đúng cả 3 tầng
+            self.assertAlmostEqual(hm["consistency_rate"], 200 / 3, places=6, msg=fmt)      # mẫu 2 vi phạm cây
+            eb = hm["error_breakdown"]
+            self.assertEqual(eb["wrong_variant_right_parent_count"], 2, fmt)                # mẫu 1 và 2
+            self.assertEqual(eb["wrong_parent_count"], 0, fmt)
+            self.assertEqual(eb["hierarchy_violation_count"], 1, fmt)
+        self.assertEqual(len({json.dumps(r, sort_keys=True) for r in results.values()}), 1)
+
+    def test_real_writer_without_classnames_falls_back_to_ids(self) -> None:
+        classes = self.h["levels"]["variant"]["classes"]
+        with tempfile.TemporaryDirectory() as td:
+            path = Path(td) / "v.csv"
+            save_predictions_csv(path, ["i0", "i1"], [3, 4], [3, 7], [0.0, 0.0], [0.0, 0.0], classnames=None)
+            _, t, p = load_named_prediction(path, "variant", self.h)
+            self.assertEqual((t, p), ([classes[3], classes[4]], [classes[3], classes[7]]))
+
+    def test_hierarchy_class_order_matches_ids_in_splits(self) -> None:
+        """classes[idx] chỉ đúng nếu thứ tự trong hierarchy trùng ID mà encode/labels_all.csv dùng."""
+        d = REPO_ROOT / "splits" / "fgvc_aircraft"
+        for level in ("manufacturer", "family", "variant"):
+            names = json.loads((d / f"classnames_{level}.json").read_text(encoding="utf-8"))["classes"]
+            self.assertEqual(self.h["levels"][level]["classes"], names, level)
+        hier = {lv: self.h["levels"][lv]["classes"] for lv in ("manufacturer", "family", "variant")}
+        with (d / "labels_all.csv").open(encoding="utf-8", newline="") as f:
+            for row in csv.DictReader(f):
+                for lv in hier:
+                    self.assertEqual(hier[lv][int(row[f"{lv}_id"])], row[f"{lv}_name"], (row["image_id"], lv))
+
+    def test_empty_name_columns_fall_back_to_ids(self) -> None:
+        with tempfile.TemporaryDirectory() as td:
+            path = Path(td) / "v.csv"
+            classes = self.h["levels"]["variant"]["classes"]
+            with path.open("w", encoding="utf-8", newline="") as f:
+                w = csv.DictWriter(f, ["image_id", "y_true", "y_pred", "true_class_name", "pred_class_name"])
+                w.writeheader()
+                w.writerow({"image_id": "i0", "y_true": 0, "y_pred": 1, "true_class_name": "", "pred_class_name": ""})
+            _, t, p = load_named_prediction(path, "variant", self.h)
+            self.assertEqual((t, p), ([classes[0]], [classes[1]]))
+
+    def test_id_out_of_range_and_unknown_label_raise(self) -> None:
+        n = len(self.h["levels"]["manufacturer"]["classes"])
+        with tempfile.TemporaryDirectory() as td:
+            for body, expect in (("i0,0,%d\n" % n, "ngoài miền"), ("i0,0,not_a_class\n", "không phải tên lớp")):
+                path = Path(td) / "m.csv"
+                path.write_text("image_id,y_true,y_pred\n" + body, encoding="utf-8")
+                with self.assertRaises(ValueError) as ctx:
+                    load_named_prediction(path, "manufacturer", self.h)
+                self.assertIn(expect, str(ctx.exception))
+
+
+class TestGroundTruthVerification(unittest.TestCase):
+    """F4: predictions phải khớp split test chuẩn (image_id, y_true, miền nhãn), không chỉ tự nhất quán."""
+
+    KEYS = (("cifar10", "default"), ("cifar10_1_v6", "default"), ("flowers102", "default"), ("fgvc_aircraft", "family"))
+
+    @classmethod
+    def setUpClass(cls) -> None:
+        cls.gt = {k: load_ground_truth(SPLITS_DIR, *k) for k in cls.KEYS}
+
+    def _verify(self, key, ids, y_true, y_pred):
+        row = {"run_id": "r", "dataset": key[0], "label_level": key[1], "k_shot": "1", "seed": "1"}
+        with tempfile.TemporaryDirectory() as td:
+            _write_pred(Path(td) / "r.csv", ids, y_true, y_pred)
+            return verify_runs([row], Path(td), splits_dir=SPLITS_DIR)["r"]
+
+    def _perfect(self, key, as_names=False):
+        gt = self.gt[key]
+        ids = sorted(gt.test_labels)
+        id_to_name = {v: k for k, v in gt.name_to_id.items()}
+        lab = [id_to_name[gt.test_labels[i]] if as_names else str(gt.test_labels[i]) for i in ids]
+        return ids, lab
+
+    def test_exact_test_set_passes_with_ids_and_names(self) -> None:
+        for key in self.KEYS:
+            for as_names in (False, True):
+                ids, lab = self._perfect(key, as_names)
+                out = self._verify(key, ids, lab, lab)
+                self.assertEqual(out["num_samples"], len(self.gt[key].test_labels), (key, as_names))
+                self.assertAlmostEqual(out["top1_acc"], 100.0)
+
+    def test_test_sizes_match_split_files(self) -> None:
+        self.assertEqual(len(self.gt[("cifar10", "default")].test_labels), 10000)
+        self.assertEqual(len(self.gt[("cifar10_1_v6", "default")].test_labels), 2000)
+        self.assertEqual(len(self.gt[("flowers102", "default")].test_labels), 2463)
+        self.assertEqual(len(self.gt[("fgvc_aircraft", "family")].test_labels), 3333)
+
+    def test_fabricated_single_row_is_rejected(self) -> None:
+        with self.assertRaises(ValueError) as ctx:
+            self._verify(("cifar10", "default"), ["fabricated_id"], ["0"], ["0"])
+        self.assertIn("khác test chuẩn", str(ctx.exception))
+
+    def test_missing_extra_and_duplicate_images_are_rejected(self) -> None:
+        key = ("cifar10", "default")
+        ids, lab = self._perfect(key)
+        with self.assertRaisesRegex(ValueError, "thiếu 1, thừa 0"):
+            self._verify(key, ids[1:], lab[1:], lab[1:])
+        with self.assertRaisesRegex(ValueError, "thiếu 0, thừa 1"):
+            self._verify(key, ids + ["extra_img"], lab + ["0"], lab + ["0"])
+        with self.assertRaisesRegex(ValueError, "trùng"):
+            self._verify(key, ids + ids[:1], lab + lab[:1], lab + lab[:1])
+
+    def test_wrong_ground_truth_is_rejected(self) -> None:
+        key = ("cifar10", "default")
+        ids, lab = self._perfect(key)
+        bad = lab[:]
+        bad[0] = str((int(bad[0]) + 1) % 10)
+        with self.assertRaisesRegex(ValueError, "sai nhãn chuẩn ở 1/10000"):
+            self._verify(key, ids, bad, lab)
+
+    def test_out_of_domain_labels_are_rejected(self) -> None:
+        key = ("cifar10", "default")
+        ids, lab = self._perfect(key)
+        for bad_pred in ("10", "not_a_class"):
+            pred = lab[:]
+            pred[0] = bad_pred
+            with self.assertRaisesRegex(ValueError, "ngoài miền"):
+                self._verify(key, ids, lab, pred)
+
+    def test_wrong_level_labels_are_rejected(self) -> None:
+        key = ("fgvc_aircraft", "family")
+        ids, _ = self._perfect(key)
+        variant_names = load_ground_truth(SPLITS_DIR, "fgvc_aircraft", "variant")
+        v_lab = [{v: k for k, v in variant_names.name_to_id.items()}[variant_names.test_labels[i]] for i in ids]
+        with self.assertRaisesRegex(ValueError, "ngoài miền"):
+            self._verify(key, ids, v_lab, v_lab)
+
+    def test_unknown_dataset_and_level_raise(self) -> None:
+        with self.assertRaises(FileNotFoundError):
+            load_ground_truth(SPLITS_DIR, "no_such_dataset", "default")
+        with self.assertRaises(ValueError):
+            load_ground_truth(SPLITS_DIR, "fgvc_aircraft", "default")
+
+    def test_library_callers_must_choose_splits_dir_explicitly(self) -> None:
+        """Không có mặc định: gọi thiếu splits_dir là TypeError, không im lặng bỏ qua đối chiếu test chuẩn."""
+        with self.assertRaises(TypeError):
+            run_aggregation(Path("results"), Path("predictions"))
+        with self.assertRaises(TypeError):
+            verify_runs([], Path("predictions"))
+
+    def test_default_cli_mode_rejects_the_synthetic_fixture(self) -> None:
+        with tempfile.TemporaryDirectory() as td:
+            res_dir, pred_dir, _ = TestAggregateResults()._build_synthetic_workspace(Path(td))
+            argv = ["aggregate_results.py", "--results-dir", str(res_dir), "--predictions-dir", str(pred_dir),
+                    "--hierarchy-json", str(HIERARCHY_PATH), "--splits-dir", str(SPLITS_DIR)]
+            old = sys.argv
+            sys.argv = argv
+            try:
+                with self.assertRaises(SystemExit) as ctx:
+                    aggregate_results.main()
+            finally:
+                sys.argv = old
+            self.assertNotEqual(ctx.exception.code, 0)
+            self.assertIn("test chuẩn", str(ctx.exception.code))
 
 
 if __name__ == "__main__":
