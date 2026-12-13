@@ -43,16 +43,25 @@ for r in res["rows"]:
     cold = LogisticRegression(solver="lbfgs", max_iter=1000, random_state=2026, C=r["C"]).fit(X, y)
     assert np.mean(cold.predict(Xt) == predict(r, classes, Xt)) >= 0.99, r["C"]
 
-# 3. metrics on an unbalanced case: Top-1 = 3/4, mean per-class = (2/3 + 1) / 2
+# 3. metrics are percentages in [0, 100] like evaluate/Tip/Zero-shot; unbalanced case: Top-1 = 3/4,
+#    mean per-class = (2/3 + 1) / 2
 p, t = np.array([0, 0, 1, 1]), np.array([0, 0, 0, 1])
-assert top1(p, t) == 0.75 and abs(mpca(p, t) - 5 / 6) < 1e-12
+assert top1(p, t) == 75.0 and abs(mpca(p, t) - 100 * 5 / 6) < 1e-9
+assert all(0 <= r["val_top1"] <= 100 and 0 <= r["val_mpca"] <= 100 for r in res["rows"])
+from evaluate import compute_classification_metrics
+m = compute_classification_metrics(yv, predict(best, classes, Xv))
+assert best["val_top1"] == m["top1_acc"] and best["val_mpca"] == m["mean_per_class_acc"]  # same code, same numbers
 
 # 4. selection rule: Top-1, then mean per-class accuracy, then smaller C (float noise must not decide)
 row = lambda C, t, m: {"C": C, "val_top1": t, "val_mpca": m}
-assert choose([row(1, 0.5, 0.4), row(10, 0.6, 0.1), row(100, 0.4, 0.9)])["C"] == 10
-assert choose([row(1, 0.5, 0.4), row(10, 0.5, 0.6), row(100, 0.5, 0.5)])["C"] == 10
-assert choose([row(0.1, 0.5, 0.5), row(1, 0.5, 0.5), row(10, 0.5, 0.5)])["C"] == 0.1
-assert choose([row(0.1, 0.5, 0.6141330891330891), row(1, 0.5, 0.6141330891330892)])["C"] == 0.1
+assert choose([row(1, 50.0, 40.0), row(10, 60.0, 10.0), row(100, 40.0, 90.0)])["C"] == 10
+assert choose([row(1, 50.0, 40.0), row(10, 50.0, 60.0), row(100, 50.0, 50.0)])["C"] == 10
+assert choose([row(0.1, 50.0, 50.0), row(1, 50.0, 50.0), row(10, 50.0, 50.0)])["C"] == 0.1
+assert choose([row(0.1, 50.0, 61.41330891330891), row(1, 50.0, 61.41330891330892)])["C"] == 0.1
+# near-tie in Top-1 itself: float noise must not pick the larger C (the other rows are equal)
+assert choose([row(0.1, 50.0, 50.0), row(1, 50.00000000000001, 50.0)])["C"] == 0.1
+assert choose([row(0.1, 50.0, 50.0), row(1, 50.0001, 50.0)])["C"] == 1  # a real difference still wins
+
 
 # 5. deterministic
 again = sweep_c(X, y, Xv, yv)
@@ -92,4 +101,28 @@ except ValueError:
     pass
 else:
     raise SystemExit("expected ValueError for a 2-class problem")
+# 10. feature contract on support AND validation: float32, (N, 512), N > 0, finite, L2 <= 1e-4, one label per row
+def rejects(fn, label):
+    try:
+        fn()
+    except ValueError:
+        return
+    raise SystemExit(f"expected ValueError for {label}")
+
+
+bad_cases = {
+    "float64": X.astype(np.float64),
+    "D=4": X[:, :4].copy(),
+    "L2 norm 2": X * 2,
+    "NaN": np.where(np.arange(X.size).reshape(X.shape) == 0, np.nan, X).astype(np.float32),
+    "Inf": np.where(np.arange(X.size).reshape(X.shape) == 0, np.inf, X).astype(np.float32),
+    "empty": X[:0],
+}
+for label, bad in bad_cases.items():
+    rejects(lambda: sweep_c(bad, y[: len(bad)], Xv, yv), f"support {label}")
+    rejects(lambda: sweep_c(X, y, bad, yv[: len(bad)]), f"validation {label}")
+rejects(lambda: sweep_c(X, y[:-1], Xv, yv), "support label count")
+rejects(lambda: sweep_c(X, y, Xv, yv[:-1]), "validation label count")
+rejects(lambda: sweep_c(X, y.reshape(-1, 1), Xv, yv), "2-D support labels")
+sweep_c(X, y, Xv, yv)  # a valid call still passes after all the rejected ones
 print("all linear probe checks passed")
