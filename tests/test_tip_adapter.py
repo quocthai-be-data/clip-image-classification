@@ -12,12 +12,14 @@ Chạy:
 from __future__ import annotations
 
 import json
+import subprocess
 import sys
 import tempfile
 import unittest
 from pathlib import Path
 
 import numpy as np
+import yaml
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
@@ -138,6 +140,78 @@ class TestTipAdapter(unittest.TestCase):
             )
             self.assertEqual(h_metrics["num_samples"], 200)
             self.assertGreaterEqual(h_metrics["level_acc_variant"], 90.0)
+
+    def test_package_import_from_repo_root_and_tie_decimals_sync_with_protocol(self) -> None:
+        proc = subprocess.run(
+            [
+                sys.executable,
+                "-c",
+                "from src.tip_adapter import tune_tip_adapter, run_tip_adapter_experiment, TIE_DECIMALS; print(TIE_DECIMALS)",
+            ],
+            cwd=str(ROOT),
+            capture_output=True,
+            text=True,
+        )
+        self.assertEqual(proc.returncode, 0, msg=proc.stderr)
+        tie_decimals = int(proc.stdout.strip())
+
+        proto = yaml.safe_load((ROOT / "configs" / "protocol.yaml").read_text(encoding="utf-8"))
+        lp = proto["methods"]["linear_probe"]
+        tip = proto["methods"]["tip_adapter"]
+        self.assertEqual(tie_decimals, 9)
+        self.assertEqual(lp["tie_round_decimals"], tie_decimals)
+        self.assertEqual(tip["tie_round_decimals"], tie_decimals)
+        self.assertEqual(
+            lp["selection_order"],
+            ["top1_val", "mean_per_class_val", "smaller_c"],
+        )
+        self.assertEqual(
+            tip["selection_order"],
+            ["top1_val", "mean_per_class_val", "smaller_alpha", "smaller_beta"],
+        )
+
+    def test_tie_breaker_prefers_higher_mpca_over_smaller_alpha_on_imbalanced_val(self) -> None:
+        dim = 512
+        e0 = np.zeros(dim, dtype=np.float32)
+        e0[0] = 1.0
+        e1 = np.zeros(dim, dtype=np.float32)
+        e1[1] = 1.0
+
+        def unit(vec: np.ndarray) -> np.ndarray:
+            return (vec / np.linalg.norm(vec)).astype(np.float32)
+
+        x0_flip = np.zeros(dim, dtype=np.float32)
+        x0_flip[0], x0_flip[1], x0_flip[2] = 0.52, 0.48, 0.70710677
+        x0_flip = unit(x0_flip)
+
+        x1_fix = np.zeros(dim, dtype=np.float32)
+        x1_fix[0], x1_fix[1], x1_fix[3] = 0.51, 0.49, 0.70710677
+        x1_fix = unit(x1_fix)
+
+        tw = np.vstack([e0, e1]).astype(np.float32)
+        sup_x = np.vstack([e0, x0_flip, x1_fix]).astype(np.float32)
+        sup_y = [0, 1, 1]
+        cache = build_cache(sup_x, sup_y, num_classes=2)
+
+        # Val: 4 lớp 0 (e0,e0,e0,x0_flip) + 2 lớp 1 (e0, x1_fix)
+        # alpha=0 -> Top-1 = 4/6, MPCA = (4/4 + 0/2)/2 = 50.0%
+        # alpha=5 -> Top-1 = 4/6, MPCA = (3/4 + 1/2)/2 = 62.5% -> phải chọn alpha=5.0
+        val_x = np.vstack([e0, e0, e0, x0_flip, e0, x1_fix]).astype(np.float32)
+        val_y = [0, 0, 0, 0, 1, 1]
+
+        res = tune_tip_adapter(val_x, val_y, cache, tw, alpha_grid=(0.0, 5.0), beta_grid=(2.0,))
+        self.assertEqual(res["best_alpha"], 5.0)
+        self.assertAlmostEqual(res["best_val_top1_acc"], 400.0 / 6.0, places=5)
+        self.assertAlmostEqual(res["best_val_mean_per_class_acc"], 62.5, places=5)
+
+    def test_build_cache_rejects_float64_and_invalid_grid(self) -> None:
+        sup_f, sup_y, val_f, val_y, _, _, tw = self._make_synthetic_dataset(seed=9, num_classes=3)
+        with self.assertRaises(ValueError):
+            build_cache(sup_f.astype(np.float64), sup_y, num_classes=3)
+
+        cache = build_cache(sup_f, sup_y, num_classes=3)
+        with self.assertRaises(ValueError):
+            tune_tip_adapter(val_f, val_y, cache, tw, alpha_grid=(0.0, 1.0), beta_grid=(0.0,))
 
 
 if __name__ == "__main__":
