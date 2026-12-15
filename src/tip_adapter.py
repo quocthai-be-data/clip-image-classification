@@ -11,11 +11,16 @@ Tuân thủ nghiêm ngặt protocol.yaml:
 from __future__ import annotations
 
 import json
+import sys
 from dataclasses import dataclass
 from pathlib import Path
 from typing import Any, Sequence
 
 import numpy as np
+
+_SRC_DIR = str(Path(__file__).resolve().parent)
+if _SRC_DIR not in sys.path:
+    sys.path.insert(0, _SRC_DIR)
 
 from evaluate import compute_classification_metrics, validate_feature_array
 
@@ -23,6 +28,7 @@ from evaluate import compute_classification_metrics, validate_feature_array
 DEFAULT_ALPHA_GRID = (0.0, 0.5, 1.0, 2.0, 4.0)
 DEFAULT_BETA_GRID = (1.0, 2.0, 4.0, 8.0, 16.0)
 DEFAULT_LOGIT_SCALE = 100.0
+TIE_DECIMALS = 9
 
 
 @dataclass(frozen=True)
@@ -45,10 +51,10 @@ class TipAdapterCache:
 
     @classmethod
     def load(cls, path: Path) -> "TipAdapterCache":
-        data = np.load(path)
-        keys = data["keys"].astype(np.float32)
-        values = data["values"].astype(np.float32)
-        num_classes = int(data["num_classes"][0])
+        with np.load(path, allow_pickle=False) as data:
+            keys = data["keys"].astype(np.float32)
+            values = data["values"].astype(np.float32)
+            num_classes = int(data["num_classes"][0])
         return cls(keys=keys, values=values, num_classes=num_classes, feature_dim=int(keys.shape[1]))
 
 
@@ -59,7 +65,9 @@ def build_cache(
     l2_tolerance: float = 1e-4,
 ) -> TipAdapterCache:
     """Dựng bộ nhớ đệm Key-Value từ đặc trưng CLIP đóng băng của tập support."""
-    feats = np.asarray(train_features, dtype=np.float32)
+    feats = np.asarray(train_features)
+    if feats.ndim != 2:
+        raise ValueError(f"support_features: shape phải là 2D (N, D), nhận được {feats.shape}")
     validate_feature_array(feats, expected_dim=feats.shape[1], l2_tolerance=l2_tolerance, name="support_features")
     labels = np.asarray(list(train_labels), dtype=np.int64)
     if labels.shape[0] != feats.shape[0]:
@@ -138,24 +146,44 @@ def tune_tip_adapter(
     logit_scale: float = DEFAULT_LOGIT_SCALE,
 ) -> dict[str, Any]:
     """Duyệt lưới (alpha, beta) trên tập Validation và chọn theo quy tắc phá hòa của nhóm."""
+    alphas = sorted(float(a) for a in alpha_grid)
+    betas = sorted(float(b) for b in beta_grid)
+    if not alphas or not betas:
+        raise ValueError("alpha_grid và beta_grid không được rỗng.")
+    if any(a < 0.0 for a in alphas):
+        raise ValueError(f"Mọi giá trị alpha phải >= 0, nhận được {alphas}.")
+    if any(b <= 0.0 for b in betas):
+        raise ValueError(f"Mọi giá trị beta phải > 0, nhận được {betas}.")
+
+    val_x = np.asarray(val_features)
+    validate_feature_array(val_x, expected_dim=cache.feature_dim, name="val_features")
+    weights = np.asarray(text_weights)
+    validate_feature_array(weights, expected_dim=cache.feature_dim, name="text_weights")
+    if weights.shape[0] != cache.num_classes:
+        raise ValueError(f"text_weights có {weights.shape[0]} lớp != cache.num_classes ({cache.num_classes}).")
+
+    val_y = list(val_labels)
+    if len(val_y) != val_x.shape[0]:
+        raise ValueError(f"Số nhãn val ({len(val_y)}) không khớp số mẫu ({val_x.shape[0]}).")
+
     max_alpha0_diff = verify_alpha_zero_boundary(
-        val_features, cache, text_weights, beta=float(beta_grid[0]), logit_scale=logit_scale
+        val_x, cache, weights, beta=betas[0], logit_scale=logit_scale
     )
 
-    zs = zero_shot_logits(val_features, text_weights, logit_scale=logit_scale)
-    affinity = np.clip(np.asarray(val_features, dtype=np.float32) @ cache.keys.T, -1.0, 1.0)
-    val_y = list(val_labels)
+    zs = zero_shot_logits(val_x, weights, logit_scale=logit_scale)
+    affinity = np.clip(val_x @ cache.keys.T, -1.0, 1.0)
+    classes = list(range(cache.num_classes))
 
     records: list[dict[str, Any]] = []
     best_record: dict[str, Any] | None = None
     best_sort_key: tuple[float, float, float, float] | None = None
 
-    for beta in sorted(float(b) for b in beta_grid):
+    for beta in betas:
         cache_term = (np.exp(-beta * (1.0 - affinity)).astype(np.float32) @ cache.values).astype(np.float32)
-        for alpha in sorted(float(a) for a in alpha_grid):
+        for alpha in alphas:
             logits = zs if alpha == 0.0 else (alpha * cache_term + zs)
             preds = np.argmax(logits, axis=1).tolist()
-            metrics = compute_classification_metrics(val_y, preds)
+            metrics = compute_classification_metrics(val_y, preds, classes=classes)
             rec = {
                 "alpha": alpha,
                 "beta": beta,
@@ -166,8 +194,8 @@ def tune_tip_adapter(
 
             # Tối đa hóa (top1, mean_per_class), hòa ưu tiên alpha nhỏ hơn rồi beta nhỏ hơn
             sort_key = (
-                round(metrics["top1_acc"], 8),
-                round(metrics["mean_per_class_acc"], 8),
+                round(metrics["top1_acc"], TIE_DECIMALS),
+                round(metrics["mean_per_class_acc"], TIE_DECIMALS),
                 -alpha,
                 -beta,
             )
@@ -219,8 +247,14 @@ def run_tip_adapter_experiment(
         save_tuning_path.parent.mkdir(parents=True, exist_ok=True)
         save_tuning_path.write_text(json.dumps(tuning, ensure_ascii=False, indent=2), encoding="utf-8")
 
+    test_x = np.asarray(test_features)
+    validate_feature_array(test_x, expected_dim=cache.feature_dim, name="test_features")
+    test_y = list(test_labels)
+    if len(test_y) != test_x.shape[0]:
+        raise ValueError(f"Số nhãn test ({len(test_y)}) không khớp số mẫu ({test_x.shape[0]}).")
+
     test_logits = tip_adapter_logits(
-        features=test_features,
+        features=test_x,
         cache=cache,
         text_weights=text_weights,
         alpha=tuning["best_alpha"],
@@ -228,7 +262,9 @@ def run_tip_adapter_experiment(
         logit_scale=logit_scale,
     )
     test_preds = np.argmax(test_logits, axis=1).tolist()
-    test_metrics = compute_classification_metrics(list(test_labels), test_preds)
+    test_metrics = compute_classification_metrics(
+        test_y, test_preds, classes=list(range(cache.num_classes))
+    )
 
     return {
         "best_alpha": tuning["best_alpha"],

@@ -13,11 +13,19 @@ from __future__ import annotations
 import argparse
 import csv
 import json
+import re
+import sys
 from collections import Counter
 from pathlib import Path
 from typing import Any, Sequence
 
 import numpy as np
+
+
+REQUIRED_NPZ_KEYS = ("X", "y", "image_id")
+AIRCRAFT_LEVEL_NPZ_KEYS = ("y_variant", "y_family", "y_manufacturer")
+AIRCRAFT_LEVELS = ("variant", "family", "manufacturer")
+_INT_ID_RE = re.compile(r"^-?\d+$")
 
 
 def _to_1d_array(values: Sequence[Any], name: str) -> np.ndarray:
@@ -334,6 +342,8 @@ def validate_feature_array(
     name: str = "features",
 ) -> dict[str, Any]:
     """Kiểm định tensor đặc trưng CLIP: float32, D=512, hữu hạn, chuẩn hóa L2."""
+    if not isinstance(features, np.ndarray):
+        raise ValueError(f"{name}: phải là numpy.ndarray, nhận được {type(features).__name__}")
     if features.dtype != np.float32:
         raise ValueError(f"{name}: dtype phải là float32, nhận được {features.dtype}")
     if features.ndim != 2 or features.shape[1] != expected_dim:
@@ -358,31 +368,164 @@ def validate_feature_array(
     }
 
 
+def validate_feature_npz(
+    npz_path: Path,
+    expected_dim: int = 512,
+    l2_tolerance: float = 1e-4,
+) -> dict[str, Any]:
+    """Kiểm định tệp đặc trưng ảnh/nhãn đóng gói .npz do encode.py xuất."""
+    with np.load(npz_path, allow_pickle=False) as data:
+        keys = set(data.files)
+        missing = [k for k in REQUIRED_NPZ_KEYS if k not in keys]
+        if missing:
+            raise ValueError(f"{npz_path}: thiếu khóa bắt buộc trong .npz: {missing}")
+
+        report = validate_feature_array(
+            data["X"],
+            expected_dim=expected_dim,
+            l2_tolerance=l2_tolerance,
+            name=str(npz_path),
+        )
+        n_rows = report["num_samples"]
+
+        y_arr = data["y"]
+        if y_arr.ndim != 1 or len(y_arr) != n_rows:
+            raise ValueError(f"{npz_path}: mảng 'y' phải có shape ({n_rows},), nhận được {y_arr.shape}")
+        if not np.issubdtype(y_arr.dtype, np.integer):
+            raise ValueError(f"{npz_path}: 'y' phải có dtype số nguyên, nhận được {y_arr.dtype}")
+
+        id_arr = data["image_id"]
+        if id_arr.ndim != 1 or len(id_arr) != n_rows:
+            raise ValueError(
+                f"{npz_path}: mảng 'image_id' phải có shape ({n_rows},), nhận được {id_arr.shape}"
+            )
+        id_strs = [str(v).strip() for v in id_arr.tolist()]
+        if any(not s for s in id_strs):
+            raise ValueError(f"{npz_path}: 'image_id' chứa giá trị rỗng.")
+        if len(set(id_strs)) != n_rows:
+            raise ValueError(f"{npz_path}: 'image_id' bị trùng lặp.")
+
+        for level_key in AIRCRAFT_LEVEL_NPZ_KEYS:
+            if level_key in keys:
+                lvl_arr = data[level_key]
+                if lvl_arr.ndim != 1 or len(lvl_arr) != n_rows:
+                    raise ValueError(
+                        f"{npz_path}: mảng '{level_key}' phải có shape ({n_rows},), nhận được {lvl_arr.shape}"
+                    )
+                if not np.issubdtype(lvl_arr.dtype, np.integer):
+                    raise ValueError(
+                        f"{npz_path}: '{level_key}' phải có dtype số nguyên, nhận được {lvl_arr.dtype}"
+                    )
+
+        report["format"] = "npz"
+        report["keys"] = sorted(keys)
+        return report
+
+
 def validate_features_dir(features_dir: Path, expected_dim: int = 512, l2_tolerance: float = 1e-4) -> list[dict[str, Any]]:
     if not features_dir.exists():
         raise FileNotFoundError(f"Không tìm thấy thư mục đặc trưng: {features_dir}")
-    reports = []
-    for npy_path in sorted(features_dir.rglob("*.npy")):
-        arr = np.load(npy_path)
-        reports.append(
-            validate_feature_array(
-                arr, expected_dim=expected_dim, l2_tolerance=l2_tolerance, name=str(npy_path)
+    reports: list[dict[str, Any]] = []
+    feature_files = sorted(
+        p for p in features_dir.rglob("*") if p.is_file() and p.suffix.lower() in {".npy", ".npz"}
+    )
+    for feat_path in feature_files:
+        if feat_path.suffix.lower() == ".npy":
+            arr = np.load(feat_path, allow_pickle=False)
+            report = validate_feature_array(
+                arr, expected_dim=expected_dim, l2_tolerance=l2_tolerance, name=str(feat_path)
             )
-        )
+            report["format"] = "npy"
+            reports.append(report)
+        else:
+            reports.append(
+                validate_feature_npz(
+                    feat_path, expected_dim=expected_dim, l2_tolerance=l2_tolerance
+                )
+            )
     if not reports:
-        raise FileNotFoundError(f"Không có tệp .npy nào trong {features_dir}")
+        raise FileNotFoundError(f"Không có tệp .npy hoặc .npz nào trong {features_dir}")
     return reports
 
 
-def load_prediction_csv(path: Path) -> tuple[list[str], list[str], list[str]]:
+def resolve_hierarchy_labels(
+    labels: Sequence[str],
+    level: str,
+    hierarchy_json: Path,
+) -> list[str]:
+    """Ánh xạ danh sách nhãn ID số sang tên lớp chuẩn hóa cho cấp FGVC-Aircraft."""
+    if level not in AIRCRAFT_LEVELS:
+        raise ValueError(f"level không hợp lệ cho Aircraft: {level!r} (chỉ chấp nhận {AIRCRAFT_LEVELS}).")
+    data = json.loads(hierarchy_json.read_text(encoding="utf-8"))
+    classes = data["levels"][level]["classes"]
+    resolved: list[str] = []
+    for raw in labels:
+        text = str(raw).strip()
+        if not text:
+            raise ValueError(f"Nhãn rỗng khi ánh xạ cấp {level} từ {hierarchy_json}.")
+        if _INT_ID_RE.match(text):
+            idx = int(text)
+            if idx < 0 or idx >= len(classes):
+                raise ValueError(
+                    f"class_id={idx} vượt ngoài miền [0, {len(classes) - 1}] của cấp {level}."
+                )
+            resolved.append(str(classes[idx]))
+        else:
+            resolved.append(text)
+    return resolved
+
+
+def load_prediction_csv(
+    path: Path,
+    prefer_class_names: bool = False,
+    *,
+    level: str | None = None,
+    hierarchy_json: Path | None = None,
+) -> tuple[list[str], list[str], list[str]]:
+    """Đọc CSV dự đoán 3 cột hoặc schema 10 cột chuẩn hóa, giữ nguyên ngữ cảnh nhãn."""
+    if (level is None) != (hierarchy_json is None):
+        raise ValueError("Cần truyền đồng thời cả `level` và `hierarchy_json` để ánh xạ class_id sang tên lớp.")
+
     with path.open("r", encoding="utf-8", newline="") as f:
-        rows = list(csv.DictReader(f))
+        reader = csv.DictReader(f)
+        fieldnames = set(reader.fieldnames or [])
+        rows = list(reader)
+
     if not rows:
         raise ValueError(f"Tệp dự đoán rỗng: {path}")
-    ids = [r["image_id"] for r in rows]
-    y_true = [r["y_true"] for r in rows]
-    y_pred = [r["y_pred"] for r in rows]
-    return ids, y_true, y_pred
+    for req_col in ("image_id", "y_true", "y_pred"):
+        if req_col not in fieldnames:
+            raise ValueError(f"{path}: thiếu cột bắt buộc '{req_col}'.")
+
+    ids = [str(r["image_id"]) for r in rows]
+    raw_true = [str(r["y_true"]) for r in rows]
+    raw_pred = [str(r["y_pred"]) for r in rows]
+
+    has_name_pair = {"true_class_name", "pred_class_name"}.issubset(fieldnames)
+    if prefer_class_names and has_name_pair:
+        true_names = [str(r.get("true_class_name") or "").strip() for r in rows]
+        pred_names = [str(r.get("pred_class_name") or "").strip() for r in rows]
+        if all(true_names) and all(pred_names):
+            return ids, true_names, pred_names
+
+    if level is not None and hierarchy_json is not None:
+        has_id_pair = {"true_class_id", "pred_class_id"}.issubset(fieldnames)
+        if has_id_pair:
+            true_ids = [str(r.get("true_class_id") or "").strip() for r in rows]
+            pred_ids = [str(r.get("pred_class_id") or "").strip() for r in rows]
+            if all(true_ids) and all(pred_ids):
+                return (
+                    ids,
+                    resolve_hierarchy_labels(true_ids, level=level, hierarchy_json=hierarchy_json),
+                    resolve_hierarchy_labels(pred_ids, level=level, hierarchy_json=hierarchy_json),
+                )
+        return (
+            ids,
+            resolve_hierarchy_labels(raw_true, level=level, hierarchy_json=hierarchy_json),
+            resolve_hierarchy_labels(raw_pred, level=level, hierarchy_json=hierarchy_json),
+        )
+
+    return ids, raw_true, raw_pred
 
 
 def main() -> None:
@@ -393,7 +536,10 @@ def main() -> None:
     args = parser.parse_args()
 
     if args.check_features is not None:
-        reports = validate_features_dir(args.check_features, expected_dim=args.dim, l2_tolerance=args.tol)
+        try:
+            reports = validate_features_dir(args.check_features, expected_dim=args.dim, l2_tolerance=args.tol)
+        except (FileNotFoundError, ValueError) as exc:
+            sys.exit(f"[LỖI] {exc}")
         print(f"[OK] Đã kiểm tra {len(reports)} tệp đặc trưng hợp lệ.")
         for r in reports:
             print(f"  - {r['name']}: shape=({r['num_samples']}, {r['dim']}), max_l2_err={r['max_l2_error']:.2e}")

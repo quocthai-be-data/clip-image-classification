@@ -16,7 +16,11 @@ Chạy:
 
 from __future__ import annotations
 
+import csv
+import json
+import subprocess
 import sys
+import tempfile
 import unittest
 from pathlib import Path
 
@@ -31,8 +35,12 @@ from evaluate import (
     compute_gain_pp,
     compute_hierarchical_metrics,
     compute_ood_gap_pp,
+    load_aircraft_hierarchy_maps,
+    load_prediction_csv,
     summarize_across_seeds,
     validate_feature_array,
+    validate_feature_npz,
+    validate_features_dir,
 )
 
 
@@ -141,6 +149,207 @@ class TestEvaluateMetrics(unittest.TestCase):
             validate_feature_array(normed.astype(np.float64))
         with self.assertRaises(ValueError):
             validate_feature_array(raw)  # chưa chuẩn hóa L2
+
+    def test_validate_features_dir_accepts_npy_and_aircraft_npz(self) -> None:
+        rng = np.random.default_rng(7)
+        raw = rng.normal(size=(4, 512)).astype(np.float32)
+        normed = (raw / np.linalg.norm(raw, axis=1, keepdims=True)).astype(np.float32)
+
+        with tempfile.TemporaryDirectory() as tmp:
+            fdir = Path(tmp)
+            np.save(fdir / "text_variant.npy", normed)
+            np.savez(
+                fdir / "test.npz",
+                X=normed,
+                y=np.array([0, 1, 2, 3], dtype=np.int64),
+                image_id=np.array(["img_0", "img_1", "img_2", "img_3"]),
+                y_variant=np.array([0, 1, 2, 3], dtype=np.int64),
+                y_family=np.array([0, 0, 1, 1], dtype=np.int64),
+                y_manufacturer=np.array([0, 0, 0, 1], dtype=np.int64),
+            )
+            reports = validate_features_dir(fdir, expected_dim=512, l2_tolerance=1e-4)
+            self.assertEqual(len(reports), 2)
+            formats = {Path(r["name"]).name: r["format"] for r in reports}
+            self.assertEqual(formats, {"test.npz": "npz", "text_variant.npy": "npy"})
+
+    def test_validate_features_dir_and_cli_reject_bad_npz_even_with_valid_npy(self) -> None:
+        rng = np.random.default_rng(11)
+        raw = rng.normal(size=(4, 512)).astype(np.float32)
+        normed = (raw / np.linalg.norm(raw, axis=1, keepdims=True)).astype(np.float32)
+
+        with tempfile.TemporaryDirectory() as tmp:
+            fdir = Path(tmp)
+            np.save(fdir / "text_valid.npy", normed)
+
+            # 1) NPZ chứa NaN cùng thư mục có text .npy hợp lệ -> phải fail cả API lẫn CLI
+            nan_x = normed.copy()
+            nan_x[2, 10] = np.nan
+            bad_npz = fdir / "test.npz"
+            np.savez(
+                bad_npz,
+                X=nan_x,
+                y=np.array([0, 1, 2, 3], dtype=np.int64),
+                image_id=np.array(["a", "b", "c", "d"]),
+            )
+            with self.assertRaises(ValueError):
+                validate_features_dir(fdir)
+
+            proc = subprocess.run(
+                [sys.executable, str(ROOT / "src" / "evaluate.py"), "--check-features", str(fdir)],
+                cwd=str(ROOT),
+                capture_output=True,
+                text=True,
+            )
+            self.assertNotEqual(proc.returncode, 0)
+
+            # 2) Sai dtype, sai L2, lệch số hàng, trùng image_id, thiếu key
+            np.savez(
+                bad_npz,
+                X=normed.astype(np.float64),
+                y=np.array([0, 1, 2, 3], dtype=np.int64),
+                image_id=np.array(["a", "b", "c", "d"]),
+            )
+            with self.assertRaises(ValueError):
+                validate_feature_npz(bad_npz)
+
+            np.savez(
+                bad_npz,
+                X=(normed * 2.0).astype(np.float32),
+                y=np.array([0, 1, 2, 3], dtype=np.int64),
+                image_id=np.array(["a", "b", "c", "d"]),
+            )
+            with self.assertRaises(ValueError):
+                validate_feature_npz(bad_npz)
+
+            np.savez(
+                bad_npz,
+                X=normed,
+                y=np.array([0, 1, 2], dtype=np.int64),
+                image_id=np.array(["a", "b", "c", "d"]),
+            )
+            with self.assertRaises(ValueError):
+                validate_feature_npz(bad_npz)
+
+            np.savez(
+                bad_npz,
+                X=normed,
+                y=np.array([0, 1, 2, 3], dtype=np.int64),
+                image_id=np.array(["a", "b", "c", "d"]),
+                y_family=np.array([0, 0, 1], dtype=np.int64),
+            )
+            with self.assertRaises(ValueError):
+                validate_feature_npz(bad_npz)
+
+            np.savez(
+                bad_npz,
+                X=normed,
+                y=np.array([0, 1, 2, 3], dtype=np.int64),
+                image_id=np.array(["a", "a", "c", "d"]),
+            )
+            with self.assertRaises(ValueError):
+                validate_feature_npz(bad_npz)
+
+            np.savez(bad_npz, X=normed, y=np.array([0, 1, 2, 3], dtype=np.int64))
+            with self.assertRaises(ValueError):
+                validate_feature_npz(bad_npz)
+
+    def test_load_prediction_csv_three_col_and_ten_col_t3_mapping(self) -> None:
+        hier_path = ROOT / "splits" / "fgvc_aircraft" / "aircraft_hierarchy.json"
+        hier = json.loads(hier_path.read_text(encoding="utf-8"))
+        v2f, f2m = load_aircraft_hierarchy_maps(hier_path)
+
+        v_name = hier["levels"]["variant"]["classes"][0]
+        f_name = v2f[v_name]
+        m_name = f2m[f_name]
+        v_id = hier["levels"]["variant"]["class_to_id"][v_name]
+        f_id = hier["levels"]["family"]["class_to_id"][f_name]
+        m_id = hier["levels"]["manufacturer"]["class_to_id"][m_name]
+
+        with tempfile.TemporaryDirectory() as tmp:
+            tdir = Path(tmp)
+
+            # 1) CSV 3 cột chuẩn cũ
+            csv3 = tdir / "pred3.csv"
+            with csv3.open("w", encoding="utf-8", newline="") as f:
+                w = csv.writer(f)
+                w.writerow(["image_id", "y_true", "y_pred"])
+                w.writerow(["img1", v_name, v_name])
+            ids3, yt3, yp3 = load_prediction_csv(csv3)
+            self.assertEqual((ids3, yt3, yp3), (["img1"], [v_name], [v_name]))
+
+            # 2) CSV 10 cột có đầy đủ class_name -> prefer_class_names=True ưu tiên cột tên
+            csv10_names = tdir / "pred10_names.csv"
+            with csv10_names.open("w", encoding="utf-8", newline="") as f:
+                w = csv.writer(f)
+                w.writerow(
+                    [
+                        "image_id",
+                        "y_true",
+                        "y_pred",
+                        "true_class_id",
+                        "pred_class_id",
+                        "true_class_name",
+                        "pred_class_name",
+                        "top1_logit",
+                        "top1_prob",
+                        "correct",
+                    ]
+                )
+                w.writerow(["img1", str(v_id), str(v_id), str(v_id), str(v_id), v_name, v_name, "25.0", "0.9", "1"])
+
+            self.assertEqual(
+                load_prediction_csv(csv10_names, prefer_class_names=False),
+                (["img1"], [str(v_id)], [str(v_id)]),
+            )
+            self.assertEqual(
+                load_prediction_csv(csv10_names, prefer_class_names=True),
+                (["img1"], [v_name], [v_name]),
+            )
+
+            # 3) CSV 10 cột thiếu class_name, chỉ có ID -> không âm thầm đổi số thành tên nếu thiếu ngữ cảnh
+            csv10_ids_v = tdir / "pred10_ids_v.csv"
+            csv10_ids_f = tdir / "pred10_ids_f.csv"
+            csv10_ids_m = tdir / "pred10_ids_m.csv"
+            for out_p, cid in [(csv10_ids_v, v_id), (csv10_ids_f, f_id), (csv10_ids_m, m_id)]:
+                with out_p.open("w", encoding="utf-8", newline="") as f:
+                    w = csv.writer(f)
+                    w.writerow(
+                        [
+                            "image_id",
+                            "y_true",
+                            "y_pred",
+                            "true_class_id",
+                            "pred_class_id",
+                            "true_class_name",
+                            "pred_class_name",
+                            "top1_logit",
+                            "top1_prob",
+                            "correct",
+                        ]
+                    )
+                    w.writerow(["img1", str(cid), str(cid), str(cid), str(cid), "", "", "20.0", "0.8", "1"])
+
+            self.assertEqual(
+                load_prediction_csv(csv10_ids_v, prefer_class_names=True),
+                (["img1"], [str(v_id)], [str(v_id)]),
+            )
+
+            # Có đầy đủ ngữ cảnh level + hierarchy_json -> ánh xạ xác định và chạy T3 thành công
+            iv, tv, pv = load_prediction_csv(
+                csv10_ids_v, prefer_class_names=True, level="variant", hierarchy_json=hier_path
+            )
+            i_f, tf, pf = load_prediction_csv(
+                csv10_ids_f, prefer_class_names=True, level="family", hierarchy_json=hier_path
+            )
+            im, tm, pm = load_prediction_csv(
+                csv10_ids_m, prefer_class_names=True, level="manufacturer", hierarchy_json=hier_path
+            )
+            t3 = compute_hierarchical_metrics(iv, tv, pv, i_f, tf, pf, im, tm, pm, v2f, f2m)
+            self.assertAlmostEqual(t3["exact_path_acc"], 100.0)
+            self.assertAlmostEqual(t3["consistency_rate"], 100.0)
+
+            with self.assertRaises(ValueError):
+                load_prediction_csv(csv10_ids_v, prefer_class_names=True, level="variant")
 
 
 if __name__ == "__main__":

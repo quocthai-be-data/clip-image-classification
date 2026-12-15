@@ -71,7 +71,9 @@ methods:
     warm_start: true
     c_grid: [0.001, 0.01, 0.1, 1.0, 10.0, 100.0]
     selection_metric: "top1_val"
-    tie_breaker: "smaller_c"
+    selection_order: ["top1_val", "mean_per_class_val", "smaller_c"]
+    tie_breaker: ["mean_per_class_val", "smaller_c"]
+    tie_round_decimals: 9
 
   tip_adapter:
     type: "training_free"
@@ -80,7 +82,9 @@ methods:
     alpha_grid: [0.0, 0.5, 1.0, 2.0, 4.0]
     beta_grid: [1.0, 2.0, 4.0, 8.0, 16.0]
     selection_metric: "top1_val"
-    tie_breaker: ["smaller_alpha", "smaller_beta"]
+    selection_order: ["top1_val", "mean_per_class_val", "smaller_alpha", "smaller_beta"]
+    tie_breaker: ["mean_per_class_val", "smaller_alpha", "smaller_beta"]
+    tie_round_decimals: 9
     boundary_check_alpha_zero: true
 
 evaluation:
