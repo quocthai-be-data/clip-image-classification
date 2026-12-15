@@ -23,7 +23,7 @@ datasets:
     levels:
       default:
         primary_prompt_id: "p_coarse_default"
-        classnames_hash: null  # Chốt tự động khi chạy: python src/check_splits.py --write-hashes
+        classnames_hash: "bb3914949cecedee6d1257f7f5fdb8f43fa3b2c8095fd1763161caf1b873fe59"  # Chốt tự động khi chạy: python src/check_splits.py --write-hashes
         prompts:
           p_coarse_default:
             role: "primary"
@@ -44,7 +44,7 @@ datasets:
     levels:
       default:
         primary_prompt_id: "p_coarse_default"
-        classnames_hash: null
+        classnames_hash: "bb3914949cecedee6d1257f7f5fdb8f43fa3b2c8095fd1763161caf1b873fe59"
         prompts:
           p_coarse_default:
             role: "primary"
@@ -66,7 +66,7 @@ datasets:
     levels:
       default:
         primary_prompt_id: "p_coarse_default"
-        classnames_hash: null
+        classnames_hash: "84f9ff49dce58ae6e74754fd578f6dd6bb9c1b711758e7c3da3888216d0630ca"
         prompts:
           p_coarse_default:
             role: "primary"
@@ -86,7 +86,7 @@ datasets:
     levels:
       default:
         primary_prompt_id: "p_flower_default"
-        classnames_hash: null
+        classnames_hash: "0d27092c2140383d4f002dc99d20c184d58ffdc454e5f4d12f0475b4e23480ee"
         prompts:
           p_flower_default:
             role: "primary"
@@ -108,7 +108,7 @@ datasets:
         num_classes: 100
         classnames_source: "splits/fgvc_aircraft/classnames_variant.json"
         primary_prompt_id: "p_aircraft_variant"
-        classnames_hash: null
+        classnames_hash: "e1c9e72060e63d526dce032008262a95f573b02e802be7be42f0cb6ccd5b4217"
         prompts:
           p_aircraft_variant:
             role: "primary"
@@ -124,7 +124,7 @@ datasets:
         num_classes: 70
         classnames_source: "splits/fgvc_aircraft/classnames_family.json"
         primary_prompt_id: "p_aircraft_family"
-        classnames_hash: null
+        classnames_hash: "d6f39506842330e7039be18b29d297a55c9d1708fade6f8fd305fd9d729d934e"
         prompts:
           p_aircraft_family:
             role: "primary"
@@ -137,7 +137,7 @@ datasets:
         num_classes: 30
         classnames_source: "splits/fgvc_aircraft/classnames_manufacturer.json"
         primary_prompt_id: "p_aircraft_manufacturer"
-        classnames_hash: null
+        classnames_hash: "4fa0c3925145f2efb48207bc333c844c66a8685aa4cd453cfbafdd666cee3607"
         prompts:
           p_aircraft_manufacturer:
             role: "primary"
