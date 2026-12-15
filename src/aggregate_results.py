@@ -372,6 +372,43 @@ def build_ood_gap(
     return rows
 
 
+GAP_TOLERANCE_PP = 1e-4  # điểm phần trăm; cùng mặc định với tol của verify_runs
+
+
+def verify_t2_gap_pp(
+    challenge_metrics: dict[str, dict[str, Any]],
+    baseline_metrics: dict[str, dict[str, Any]],
+    challenge_results_path: Path | None,
+    tol: float = GAP_TOLERANCE_PP,
+) -> int:
+    """Đối soát gap_pp của bảng T2 với Acc_ID - Acc_OOD tính lại từ predictions, ghép theo source_run_id.
+
+    Run T2 có gap_pp trong bảng thì phải hữu hạn và lệch không quá tol (điểm phần trăm) so với giá trị tính lại.
+    Gap âm là hợp lệ (OOD cao hơn ID). Trả số run đã đối soát. Ô gap_pp trống ở chế độ không strict thì bỏ qua;
+    strict đã bắt buộc gap_pp có mặt trong verify_runs.
+    """
+    existing = _read_existing_results(challenge_results_path)
+    checked = 0
+    for rid, rec in challenge_metrics.items():
+        if rec["challenge_id"] != "T2" or rid not in existing:
+            continue
+        raw = existing[rid].get("gap_pp")
+        if raw is None or str(raw).strip() == "":
+            continue
+        table_gap = _finite_number(raw, "gap_pp", rid)
+        src = baseline_metrics.get(rec["source_run_id"])
+        if src is None:
+            raise ValueError(f"{rid}: source_run_id={rec['source_run_id']} không có trong manifest nền")
+        expected = compute_ood_gap_pp(src["top1_acc"], rec["top1_acc"])
+        if abs(table_gap - expected) > tol:
+            raise ValueError(
+                f"Sai lệch đối soát gap_pp tại {rid}: bảng={table_gap:.6f} vs tính lại "
+                f"{src['top1_acc']:.6f} - {rec['top1_acc']:.6f} = {expected:.6f} (ngưỡng {tol:g} pp)"
+            )
+        checked += 1
+    return checked
+
+
 def build_challenge_summary(
     challenge_metrics: dict[str, dict[str, Any]],
     ood_gap_rows: list[dict[str, Any]],
@@ -626,6 +663,8 @@ def run_aggregation(
         require_existing=strict_existing,
         splits_dir=splits_dir,
     )
+
+    verify_t2_gap_pp(challenge_metrics, baseline_metrics, results_dir / "challenge_results.csv")
 
     summary_rows = build_baseline_summary(baseline_metrics)
     ood_gap_rows = build_ood_gap(challenge_metrics, baseline_metrics)

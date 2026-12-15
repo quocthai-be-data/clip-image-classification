@@ -21,6 +21,7 @@ from aggregate_results import (
     read_csv_rows,
     run_aggregation,
     verify_runs,
+    verify_t2_gap_pp,
     write_csv_rows,
 )
 from evaluate import compute_classification_metrics, compute_hierarchical_metrics
@@ -265,6 +266,92 @@ class TestAggregateResults(unittest.TestCase):
             return rows
         msg = self._strict_error(poison, "challenge_results.csv", CHALLENGE_RESULT_FIELDS)
         self.assertIn("gap_pp", msg)
+
+    # ---- F3 (đợt 2): gap_pp của T2 phải khớp Acc_ID - Acc_OOD tính lại ----
+    ZS_T2 = "t2__cifar10_1_v6__default__zero_shot__k0__s0"
+
+    def test_strict_t2_gap_finite_but_wrong_raises(self) -> None:
+        """Tái hiện review: gap_pp của run Zero-shot T2 đổi từ 0 thành 999, predictions giữ nguyên."""
+        def tamper(rows):
+            row = next(r for r in rows if r["run_id"] == self.ZS_T2)
+            self.assertAlmostEqual(float(row["gap_pp"]), 0.0)  # fixture: ID 50% và OOD 50%
+            row["gap_pp"] = "999"
+            return rows
+        msg = self._strict_error(tamper, "challenge_results.csv", CHALLENGE_RESULT_FIELDS)
+        self.assertIn("gap_pp", msg)
+        self.assertIn(self.ZS_T2, msg)
+
+    def test_every_t2_gap_is_reconciled_not_only_the_first(self) -> None:
+        for victim in ("t2__cifar10_1_v6__default__linear_probe__k16__s1", "t2__cifar10_1_v6__default__tip_adapter__k4__s2"):
+            def tamper(rows, victim=victim):
+                next(r for r in rows if r["run_id"] == victim)["gap_pp"] = "-7.5"
+                return rows
+            self.assertIn(victim, self._strict_error(tamper, "challenge_results.csv", CHALLENGE_RESULT_FIELDS))
+
+    def test_valid_fixture_gaps_pass(self) -> None:
+        with tempfile.TemporaryDirectory() as td:
+            res_dir, pred_dir, hierarchy_path = self._build_synthetic_workspace(Path(td))
+            run_aggregation(res_dir, pred_dir, res_dir, hierarchy_path, strict_existing=True, splits_dir=None)
+
+    def test_non_strict_wrong_gap_raises_and_blank_gap_is_skipped(self) -> None:
+        with tempfile.TemporaryDirectory() as td:
+            res_dir, pred_dir, hierarchy_path = self._build_synthetic_workspace(Path(td))
+            rows = read_csv_rows(res_dir / "challenge_results.csv")
+            next(r for r in rows if r["run_id"] == self.ZS_T2)["gap_pp"] = ""
+            write_csv_rows(res_dir / "challenge_results.csv", CHALLENGE_RESULT_FIELDS, rows)
+            run_aggregation(res_dir, pred_dir, res_dir, hierarchy_path, strict_existing=False, splits_dir=None)
+            next(r for r in rows if r["run_id"] == self.ZS_T2)["gap_pp"] = "999"
+            write_csv_rows(res_dir / "challenge_results.csv", CHALLENGE_RESULT_FIELDS, rows)
+            with self.assertRaisesRegex(ValueError, "gap_pp"):
+                run_aggregation(res_dir, pred_dir, res_dir, hierarchy_path, strict_existing=False, splits_dir=None)
+
+    def test_cli_exits_nonzero_on_wrong_gap(self) -> None:
+        with tempfile.TemporaryDirectory() as td:
+            res_dir, pred_dir, _ = self._build_synthetic_workspace(Path(td))
+            rows = read_csv_rows(res_dir / "challenge_results.csv")
+            next(r for r in rows if r["run_id"] == self.ZS_T2)["gap_pp"] = "999"
+            write_csv_rows(res_dir / "challenge_results.csv", CHALLENGE_RESULT_FIELDS, rows)
+            argv = ["aggregate_results.py", "--results-dir", str(res_dir), "--predictions-dir", str(pred_dir),
+                    "--hierarchy-json", str(HIERARCHY_PATH), "--strict-existing", "--fixture-mode"]
+            old = sys.argv
+            sys.argv = argv
+            try:
+                with self.assertRaises(SystemExit) as ctx:
+                    aggregate_results.main()
+            finally:
+                sys.argv = old
+            self.assertNotEqual(ctx.exception.code, 0)
+            self.assertIn("gap_pp", str(ctx.exception.code))
+
+    def _gap_check(self, table_gap: str, id_acc: float, ood_acc: float, tol: float = 1e-4, src_id: str = "src") -> int:
+        base = {"src": {"top1_acc": id_acc}}
+        chal = {"t2": {"challenge_id": "T2", "source_run_id": src_id, "top1_acc": ood_acc}}
+        with tempfile.TemporaryDirectory() as td:
+            path = Path(td) / "challenge_results.csv"
+            write_csv_rows(path, ["run_id", "gap_pp"], [{"run_id": "t2", "gap_pp": table_gap}])
+            return verify_t2_gap_pp(chal, base, path, tol=tol)
+
+    def test_gap_reconciliation_positive_negative_and_zero(self) -> None:
+        self.assertEqual(self._gap_check("10", 80.0, 70.0), 1)      # ID cao hơn OOD
+        self.assertEqual(self._gap_check("-10", 70.0, 80.0), 1)     # gap âm hợp lệ: OOD cao hơn ID
+        self.assertEqual(self._gap_check("0", 55.5, 55.5), 1)
+        with self.assertRaisesRegex(ValueError, "gap_pp"):
+            self._gap_check("10", 70.0, 80.0)                        # sai dấu
+
+    def test_gap_tolerance_boundary(self) -> None:
+        self.assertEqual(self._gap_check("10.00005", 80.0, 70.0), 1)             # lệch 5e-5, dưới ngưỡng mặc định 1e-4
+        with self.assertRaises(ValueError):
+            self._gap_check("10.0002", 80.0, 70.0)                               # lệch 2e-4 > 1e-4
+        self.assertEqual(self._gap_check("10.25", 80.0, 70.0, tol=0.25), 1)      # đúng biên: lệch = tol thì nhận
+        with self.assertRaises(ValueError):
+            self._gap_check("10.5", 80.0, 70.0, tol=0.25)                        # vượt biên
+
+    def test_gap_reconciliation_rejects_unknown_source_and_non_finite(self) -> None:
+        with self.assertRaisesRegex(ValueError, "source_run_id"):
+            self._gap_check("10", 80.0, 70.0, src_id="missing_source")
+        for bad in ("nan", "inf"):
+            with self.assertRaisesRegex(ValueError, "hữu hạn"):
+                self._gap_check(bad, 80.0, 70.0)
 
     def test_non_strict_rejects_nan_when_present(self) -> None:
         with tempfile.TemporaryDirectory() as td:
