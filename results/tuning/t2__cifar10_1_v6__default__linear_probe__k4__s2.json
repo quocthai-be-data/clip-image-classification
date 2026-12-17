@@ -1,0 +1,10 @@
+{
+  "run_id": "t2__cifar10_1_v6__default__linear_probe__k4__s2",
+  "method": "linear_probe",
+  "reused_without_refit": true,
+  "source_run_id": "base__cifar10__default__linear_probe__k4__s2",
+  "source_weights_file": "D:\\KHTN\\Year_3\\Period 1\\XLA\\Project-CLIP\\clip-image-classification\\results\\tuning\\base__cifar10__default__linear_probe__k4__s2.npz",
+  "best_C": 0.1,
+  "val_top1_acc": 85.0,
+  "val_mean_per_class_acc": 85.0
+}

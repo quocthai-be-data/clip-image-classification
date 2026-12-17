@@ -1,0 +1,2464 @@
+image_id,y_true,y_pred,true_class_id,pred_class_id,true_class_name,pred_class_name,top1_logit,top1_prob,correct
+image_00001,76,76,76,76,passion flower,passion flower,8.741652,0.957005,1
+image_00003,76,76,76,76,passion flower,passion flower,7.619092,0.794037,1
+image_00006,76,76,76,76,passion flower,passion flower,10.292620,0.986658,1
+image_00007,76,76,76,76,passion flower,passion flower,9.138485,0.960879,1
+image_00008,76,76,76,76,passion flower,passion flower,9.077292,0.954732,1
+image_00017,76,76,76,76,passion flower,passion flower,8.699347,0.921372,1
+image_00025,76,76,76,76,passion flower,passion flower,9.393728,0.944329,1
+image_00026,76,76,76,76,passion flower,passion flower,8.607345,0.922614,1
+image_00027,76,76,76,76,passion flower,passion flower,6.829757,0.450476,1
+image_00031,76,76,76,76,passion flower,passion flower,8.427014,0.940430,1
+image_00035,76,76,76,76,passion flower,passion flower,8.876368,0.922005,1
+image_00048,76,76,76,76,passion flower,passion flower,7.550498,0.758842,1
+image_00054,76,76,76,76,passion flower,passion flower,8.902615,0.914172,1
+image_00056,76,76,76,76,passion flower,passion flower,9.418701,0.959016,1
+image_00057,76,76,76,76,passion flower,passion flower,8.599225,0.944053,1
+image_00059,76,76,76,76,passion flower,passion flower,8.996934,0.957024,1
+image_00060,76,76,76,76,passion flower,passion flower,9.045616,0.933493,1
+image_00066,76,76,76,76,passion flower,passion flower,8.523264,0.911837,1
+image_00069,76,76,76,76,passion flower,passion flower,8.261501,0.842515,1
+image_00075,76,76,76,76,passion flower,passion flower,8.647374,0.933398,1
+image_00076,76,76,76,76,passion flower,passion flower,9.589855,0.967032,1
+image_00082,76,76,76,76,passion flower,passion flower,7.885423,0.892678,1
+image_00086,76,76,76,76,passion flower,passion flower,7.824797,0.888534,1
+image_00089,76,76,76,76,passion flower,passion flower,7.266263,0.814569,1
+image_00098,76,76,76,76,passion flower,passion flower,7.938333,0.900267,1
+image_00100,76,76,76,76,passion flower,passion flower,8.851997,0.936343,1
+image_00107,76,76,76,76,passion flower,passion flower,7.901880,0.868939,1
+image_00109,76,76,76,76,passion flower,passion flower,8.436233,0.871539,1
+image_00111,76,76,76,76,passion flower,passion flower,10.077053,0.980132,1
+image_00113,76,76,76,76,passion flower,passion flower,8.020238,0.774919,1
+image_00115,76,76,76,76,passion flower,passion flower,8.134016,0.836515,1
+image_00116,76,76,76,76,passion flower,passion flower,7.738118,0.795306,1
+image_00118,76,76,76,76,passion flower,passion flower,8.649000,0.941072,1
+image_00121,76,76,76,76,passion flower,passion flower,4.063258,0.132136,1
+image_00125,76,76,76,76,passion flower,passion flower,9.385756,0.961489,1
+image_00127,76,76,76,76,passion flower,passion flower,8.245208,0.769961,1
+image_00129,76,76,76,76,passion flower,passion flower,7.020233,0.784947,1
+image_00130,76,76,76,76,passion flower,passion flower,7.756537,0.814214,1
+image_00136,76,76,76,76,passion flower,passion flower,9.756313,0.975863,1
+image_00139,76,76,76,76,passion flower,passion flower,7.552720,0.791004,1
+image_00142,76,76,76,76,passion flower,passion flower,8.324718,0.916738,1
+image_00143,76,76,76,76,passion flower,passion flower,7.471904,0.786283,1
+image_00146,76,76,76,76,passion flower,passion flower,8.098269,0.882792,1
+image_00152,76,76,76,76,passion flower,passion flower,9.863375,0.981059,1
+image_00156,76,76,76,76,passion flower,passion flower,8.590798,0.920540,1
+image_00162,76,76,76,76,passion flower,passion flower,8.421718,0.926743,1
+image_00165,76,76,76,76,passion flower,passion flower,9.647181,0.965631,1
+image_00167,76,81,76,81,passion flower,clematis,6.955530,0.528991,0
+image_00172,76,76,76,76,passion flower,passion flower,10.058491,0.981658,1
+image_00174,76,76,76,76,passion flower,passion flower,9.101123,0.953077,1
+image_00176,76,76,76,76,passion flower,passion flower,8.646574,0.935164,1
+image_00179,76,76,76,76,passion flower,passion flower,6.978573,0.765671,1
+image_00185,76,76,76,76,passion flower,passion flower,6.193633,0.510330,1
+image_00186,76,76,76,76,passion flower,passion flower,6.153730,0.448806,1
+image_00195,76,76,76,76,passion flower,passion flower,8.618258,0.933096,1
+image_00196,76,76,76,76,passion flower,passion flower,7.969937,0.846528,1
+image_00197,76,76,76,76,passion flower,passion flower,8.559143,0.910186,1
+image_00202,76,76,76,76,passion flower,passion flower,9.575813,0.965288,1
+image_00206,76,76,76,76,passion flower,passion flower,8.572751,0.905722,1
+image_00214,76,76,76,76,passion flower,passion flower,8.863557,0.944946,1
+image_00215,76,76,76,76,passion flower,passion flower,8.756164,0.949975,1
+image_00217,76,76,76,76,passion flower,passion flower,6.376333,0.588628,1
+image_00220,76,76,76,76,passion flower,passion flower,9.518670,0.951801,1
+image_00226,76,76,76,76,passion flower,passion flower,5.270225,0.345446,1
+image_00227,76,81,76,81,passion flower,clematis,7.510093,0.551247,0
+image_00229,76,76,76,76,passion flower,passion flower,8.794570,0.944724,1
+image_00231,76,76,76,76,passion flower,passion flower,9.063941,0.954379,1
+image_00233,76,76,76,76,passion flower,passion flower,8.351548,0.849410,1
+image_00237,76,76,76,76,passion flower,passion flower,7.395249,0.679596,1
+image_00238,76,76,76,76,passion flower,passion flower,8.792875,0.947545,1
+image_00239,76,76,76,76,passion flower,passion flower,8.837171,0.938794,1
+image_00243,76,76,76,76,passion flower,passion flower,7.156140,0.627560,1
+image_00244,76,76,76,76,passion flower,passion flower,7.427804,0.784496,1
+image_00247,76,76,76,76,passion flower,passion flower,8.399971,0.905015,1
+image_00248,76,76,76,76,passion flower,passion flower,6.210209,0.671828,1
+image_00256,72,72,72,72,water lily,water lily,9.052104,0.840590,1
+image_00261,72,72,72,72,water lily,water lily,8.820590,0.869057,1
+image_00262,72,72,72,72,water lily,water lily,9.787417,0.956336,1
+image_00268,72,72,72,72,water lily,water lily,7.561784,0.601726,1
+image_00273,72,72,72,72,water lily,water lily,9.147965,0.932368,1
+image_00276,72,72,72,72,water lily,water lily,7.439050,0.878395,1
+image_00277,72,72,72,72,water lily,water lily,7.650624,0.710375,1
+image_00278,72,72,72,72,water lily,water lily,8.735234,0.920403,1
+image_00286,72,72,72,72,water lily,water lily,9.096232,0.932832,1
+image_00292,72,72,72,72,water lily,water lily,8.693318,0.736234,1
+image_00294,72,72,72,72,water lily,water lily,9.514614,0.899492,1
+image_00295,72,72,72,72,water lily,water lily,9.035523,0.892805,1
+image_00301,72,72,72,72,water lily,water lily,7.481936,0.624624,1
+image_00303,72,72,72,72,water lily,water lily,10.141826,0.967126,1
+image_00304,72,72,72,72,water lily,water lily,10.075942,0.952089,1
+image_00306,72,72,72,72,water lily,water lily,8.410947,0.854453,1
+image_00312,72,72,72,72,water lily,water lily,9.082555,0.804327,1
+image_00317,72,72,72,72,water lily,water lily,8.243234,0.715886,1
+image_00320,72,72,72,72,water lily,water lily,8.648623,0.893391,1
+image_00324,72,72,72,72,water lily,water lily,9.562171,0.886018,1
+image_00327,72,72,72,72,water lily,water lily,6.890503,0.646681,1
+image_00335,72,72,72,72,water lily,water lily,9.065324,0.894747,1
+image_00337,72,72,72,72,water lily,water lily,7.770317,0.766013,1
+image_00338,72,72,72,72,water lily,water lily,7.811793,0.854905,1
+image_00340,72,72,72,72,water lily,water lily,9.251416,0.949202,1
+image_00346,72,72,72,72,water lily,water lily,9.027802,0.937784,1
+image_00348,72,72,72,72,water lily,water lily,8.807746,0.897458,1
+image_00349,72,72,72,72,water lily,water lily,6.654661,0.647247,1
+image_00351,72,72,72,72,water lily,water lily,10.119155,0.985991,1
+image_00354,72,72,72,72,water lily,water lily,8.173945,0.707779,1
+image_00361,72,72,72,72,water lily,water lily,8.826864,0.907798,1
+image_00362,72,72,72,72,water lily,water lily,9.505929,0.950546,1
+image_00376,72,72,72,72,water lily,water lily,8.843517,0.925789,1
+image_00378,72,72,72,72,water lily,water lily,7.823882,0.760410,1
+image_00379,72,72,72,72,water lily,water lily,9.028871,0.896883,1
+image_00381,72,72,72,72,water lily,water lily,8.240858,0.809352,1
+image_00382,72,72,72,72,water lily,water lily,7.950324,0.786639,1
+image_00388,72,72,72,72,water lily,water lily,8.076914,0.807784,1
+image_00389,72,72,72,72,water lily,water lily,9.253451,0.900325,1
+image_00392,72,72,72,72,water lily,water lily,9.733490,0.957091,1
+image_00396,72,72,72,72,water lily,water lily,10.063805,0.969297,1
+image_00398,72,72,72,72,water lily,water lily,9.495564,0.930449,1
+image_00403,72,72,72,72,water lily,water lily,9.195239,0.883130,1
+image_00404,72,77,72,77,water lily,lotus,7.752449,0.728977,0
+image_00408,72,72,72,72,water lily,water lily,9.803556,0.924496,1
+image_00409,72,72,72,72,water lily,water lily,8.341938,0.929983,1
+image_00410,72,72,72,72,water lily,water lily,8.117955,0.678353,1
+image_00411,72,72,72,72,water lily,water lily,8.312940,0.901224,1
+image_00413,72,72,72,72,water lily,water lily,7.263158,0.687297,1
+image_00422,72,72,72,72,water lily,water lily,8.468089,0.844384,1
+image_00423,72,72,72,72,water lily,water lily,8.553164,0.864469,1
+image_00424,72,72,72,72,water lily,water lily,8.496283,0.887891,1
+image_00425,72,72,72,72,water lily,water lily,8.435052,0.899070,1
+image_00428,72,72,72,72,water lily,water lily,8.181520,0.778027,1
+image_00432,72,72,72,72,water lily,water lily,10.235198,0.985318,1
+image_00438,72,72,72,72,water lily,water lily,7.882110,0.889297,1
+image_00439,72,72,72,72,water lily,water lily,9.519284,0.914534,1
+image_00445,72,72,72,72,water lily,water lily,8.966432,0.926099,1
+image_00448,87,87,87,87,cyclamen,cyclamen,8.083447,0.823435,1
+image_00450,87,87,87,87,cyclamen,cyclamen,7.345690,0.794778,1
+image_00451,87,87,87,87,cyclamen,cyclamen,8.613373,0.915860,1
+image_00464,87,87,87,87,cyclamen,cyclamen,7.400541,0.790858,1
+image_00465,87,87,87,87,cyclamen,cyclamen,8.795875,0.948313,1
+image_00468,87,87,87,87,cyclamen,cyclamen,8.575290,0.935535,1
+image_00471,87,87,87,87,cyclamen,cyclamen,8.979871,0.946719,1
+image_00472,87,87,87,87,cyclamen,cyclamen,8.522182,0.844574,1
+image_00473,87,87,87,87,cyclamen,cyclamen,7.127861,0.732394,1
+image_00478,87,87,87,87,cyclamen,cyclamen,6.137022,0.522345,1
+image_00482,87,87,87,87,cyclamen,cyclamen,5.795449,0.521051,1
+image_00484,87,87,87,87,cyclamen,cyclamen,8.638614,0.947471,1
+image_00485,87,87,87,87,cyclamen,cyclamen,8.096553,0.897911,1
+image_00486,87,87,87,87,cyclamen,cyclamen,8.305303,0.865417,1
+image_00490,87,87,87,87,cyclamen,cyclamen,6.085197,0.485779,1
+image_00491,87,87,87,87,cyclamen,cyclamen,6.702457,0.691436,1
+image_00498,87,87,87,87,cyclamen,cyclamen,5.675143,0.329732,1
+image_00501,87,87,87,87,cyclamen,cyclamen,7.347744,0.768197,1
+image_00514,87,87,87,87,cyclamen,cyclamen,5.501812,0.304363,1
+image_00515,87,87,87,87,cyclamen,cyclamen,7.303413,0.700230,1
+image_00516,87,87,87,87,cyclamen,cyclamen,9.015171,0.935898,1
+image_00520,87,87,87,87,cyclamen,cyclamen,9.016777,0.949974,1
+image_00521,87,87,87,87,cyclamen,cyclamen,7.024885,0.777424,1
+image_00524,87,87,87,87,cyclamen,cyclamen,8.232355,0.899988,1
+image_00525,87,87,87,87,cyclamen,cyclamen,7.500531,0.821476,1
+image_00527,87,87,87,87,cyclamen,cyclamen,4.640998,0.153550,1
+image_00529,87,87,87,87,cyclamen,cyclamen,7.499086,0.865062,1
+image_00532,87,87,87,87,cyclamen,cyclamen,6.393115,0.547510,1
+image_00534,87,87,87,87,cyclamen,cyclamen,4.571540,0.189155,1
+image_00537,87,87,87,87,cyclamen,cyclamen,8.197708,0.879686,1
+image_00538,87,87,87,87,cyclamen,cyclamen,7.262038,0.745964,1
+image_00541,87,87,87,87,cyclamen,cyclamen,9.282370,0.966140,1
+image_00545,87,87,87,87,cyclamen,cyclamen,6.512342,0.540995,1
+image_00548,87,87,87,87,cyclamen,cyclamen,9.496390,0.974537,1
+image_00551,87,87,87,87,cyclamen,cyclamen,6.489120,0.639251,1
+image_00553,87,87,87,87,cyclamen,cyclamen,6.892359,0.754520,1
+image_00561,87,87,87,87,cyclamen,cyclamen,8.077022,0.808854,1
+image_00562,87,87,87,87,cyclamen,cyclamen,5.399589,0.327475,1
+image_00566,87,66,87,66,cyclamen,spring crocus,4.571344,0.158996,0
+image_00572,87,87,87,87,cyclamen,cyclamen,6.021742,0.382187,1
+image_00574,87,38,87,38,cyclamen,siam tulip,6.947392,0.569520,0
+image_00576,87,87,87,87,cyclamen,cyclamen,4.528908,0.186597,1
+image_00580,87,87,87,87,cyclamen,cyclamen,5.991107,0.511495,1
+image_00581,87,87,87,87,cyclamen,cyclamen,7.397474,0.810762,1
+image_00587,87,87,87,87,cyclamen,cyclamen,7.292710,0.766046,1
+image_00596,87,87,87,87,cyclamen,cyclamen,8.300384,0.889313,1
+image_00599,88,88,88,88,watercress,watercress,6.413282,0.644137,1
+image_00603,88,82,88,82,watercress,hibiscus,5.692352,0.274931,0
+image_00605,88,88,88,88,watercress,watercress,7.115770,0.633104,1
+image_00608,88,88,88,88,watercress,watercress,9.069575,0.899025,1
+image_00618,88,88,88,88,watercress,watercress,8.188272,0.878534,1
+image_00619,88,88,88,88,watercress,watercress,7.653969,0.846864,1
+image_00621,88,88,88,88,watercress,watercress,6.183891,0.374900,1
+image_00623,88,88,88,88,watercress,watercress,8.950919,0.922661,1
+image_00628,88,88,88,88,watercress,watercress,7.919277,0.814735,1
+image_00630,88,88,88,88,watercress,watercress,7.641466,0.801508,1
+image_00633,88,88,88,88,watercress,watercress,8.457949,0.869325,1
+image_00635,88,88,88,88,watercress,watercress,7.086868,0.719986,1
+image_00640,88,88,88,88,watercress,watercress,8.091516,0.839306,1
+image_00641,88,88,88,88,watercress,watercress,8.302965,0.871400,1
+image_00642,88,88,88,88,watercress,watercress,7.515629,0.807706,1
+image_00646,88,88,88,88,watercress,watercress,6.365874,0.602083,1
+image_00649,88,88,88,88,watercress,watercress,6.900399,0.733606,1
+image_00650,88,88,88,88,watercress,watercress,7.363380,0.635042,1
+image_00652,88,88,88,88,watercress,watercress,8.335493,0.892691,1
+image_00659,88,88,88,88,watercress,watercress,7.572033,0.792307,1
+image_00660,88,88,88,88,watercress,watercress,6.600264,0.636251,1
+image_00661,88,88,88,88,watercress,watercress,7.613159,0.819101,1
+image_00662,88,88,88,88,watercress,watercress,9.286345,0.938914,1
+image_00663,88,88,88,88,watercress,watercress,8.412302,0.892220,1
+image_00664,88,88,88,88,watercress,watercress,7.538977,0.841217,1
+image_00666,88,88,88,88,watercress,watercress,7.865975,0.864083,1
+image_00667,88,88,88,88,watercress,watercress,7.794050,0.836221,1
+image_00669,88,88,88,88,watercress,watercress,6.719188,0.709399,1
+image_00670,88,88,88,88,watercress,watercress,6.944099,0.620428,1
+image_00673,88,88,88,88,watercress,watercress,8.402046,0.892786,1
+image_00677,88,88,88,88,watercress,watercress,7.180249,0.763229,1
+image_00681,88,88,88,88,watercress,watercress,7.399580,0.778578,1
+image_00689,88,88,88,88,watercress,watercress,7.371077,0.801000,1
+image_00694,88,88,88,88,watercress,watercress,7.317280,0.684437,1
+image_00695,88,88,88,88,watercress,watercress,7.239695,0.739098,1
+image_00699,88,88,88,88,watercress,watercress,7.864916,0.841540,1
+image_00702,88,88,88,88,watercress,watercress,8.972233,0.932606,1
+image_00708,88,88,88,88,watercress,watercress,7.323668,0.758706,1
+image_00710,88,88,88,88,watercress,watercress,6.441785,0.588836,1
+image_00711,88,88,88,88,watercress,watercress,9.450377,0.956000,1
+image_00712,88,88,88,88,watercress,watercress,9.004967,0.949523,1
+image_00722,88,88,88,88,watercress,watercress,7.209804,0.673040,1
+image_00732,88,88,88,88,watercress,watercress,7.467177,0.768510,1
+image_00733,88,88,88,88,watercress,watercress,8.923750,0.938343,1
+image_00734,88,88,88,88,watercress,watercress,8.068045,0.908352,1
+image_00737,88,88,88,88,watercress,watercress,6.673162,0.622521,1
+image_00741,88,88,88,88,watercress,watercress,9.185884,0.949656,1
+image_00751,88,88,88,88,watercress,watercress,7.072833,0.679397,1
+image_00755,88,88,88,88,watercress,watercress,4.258017,0.134766,1
+image_00756,88,88,88,88,watercress,watercress,8.504248,0.894335,1
+image_00757,88,94,88,94,watercress,bougainvillea,4.536191,0.197058,0
+image_00758,88,88,88,88,watercress,watercress,8.868295,0.904759,1
+image_00761,88,88,88,88,watercress,watercress,8.558523,0.931126,1
+image_00765,88,88,88,88,watercress,watercress,6.208531,0.510676,1
+image_00766,88,88,88,88,watercress,watercress,4.791826,0.249513,1
+image_00788,80,80,80,80,frangipani,frangipani,8.692522,0.892948,1
+image_00793,80,80,80,80,frangipani,frangipani,10.583832,0.977759,1
+image_00798,80,80,80,80,frangipani,frangipani,7.241027,0.770603,1
+image_00799,80,80,80,80,frangipani,frangipani,10.106918,0.970050,1
+image_00800,80,80,80,80,frangipani,frangipani,9.182955,0.933796,1
+image_00814,80,80,80,80,frangipani,frangipani,9.216797,0.928330,1
+image_00823,80,80,80,80,frangipani,frangipani,11.236979,0.987455,1
+image_00824,80,80,80,80,frangipani,frangipani,6.482856,0.567751,1
+image_00825,80,73,80,73,frangipani,rose,6.008837,0.473983,0
+image_00829,80,80,80,80,frangipani,frangipani,7.729964,0.827126,1
+image_00834,80,80,80,80,frangipani,frangipani,8.863365,0.892219,1
+image_00837,80,80,80,80,frangipani,frangipani,5.774261,0.254716,1
+image_00840,80,80,80,80,frangipani,frangipani,8.275842,0.896035,1
+image_00841,80,80,80,80,frangipani,frangipani,9.182526,0.909337,1
+image_00843,80,80,80,80,frangipani,frangipani,8.506361,0.859602,1
+image_00844,80,80,80,80,frangipani,frangipani,7.058527,0.723558,1
+image_00847,80,80,80,80,frangipani,frangipani,5.017507,0.298268,1
+image_00849,80,80,80,80,frangipani,frangipani,9.053814,0.947248,1
+image_00850,80,80,80,80,frangipani,frangipani,8.560308,0.899488,1
+image_00855,80,80,80,80,frangipani,frangipani,9.238674,0.940800,1
+image_00857,80,80,80,80,frangipani,frangipani,9.588818,0.954990,1
+image_00858,80,80,80,80,frangipani,frangipani,9.468649,0.949780,1
+image_00862,80,80,80,80,frangipani,frangipani,8.259749,0.875228,1
+image_00865,80,80,80,80,frangipani,frangipani,10.905205,0.976749,1
+image_00866,80,80,80,80,frangipani,frangipani,9.787045,0.952196,1
+image_00872,80,80,80,80,frangipani,frangipani,6.061015,0.479307,1
+image_00874,80,80,80,80,frangipani,frangipani,9.925779,0.947941,1
+image_00875,80,80,80,80,frangipani,frangipani,7.407348,0.770329,1
+image_00881,80,80,80,80,frangipani,frangipani,8.025518,0.841051,1
+image_00883,80,80,80,80,frangipani,frangipani,10.708096,0.982190,1
+image_00884,80,80,80,80,frangipani,frangipani,6.921634,0.485793,1
+image_00891,80,80,80,80,frangipani,frangipani,7.083502,0.657199,1
+image_00892,80,80,80,80,frangipani,frangipani,8.547068,0.903554,1
+image_00897,80,6,80,6,frangipani,moon orchid,4.226804,0.138864,0
+image_00900,80,80,80,80,frangipani,frangipani,10.255651,0.976379,1
+image_00904,80,80,80,80,frangipani,frangipani,10.155640,0.971079,1
+image_00905,80,80,80,80,frangipani,frangipani,9.457262,0.953352,1
+image_00906,80,80,80,80,frangipani,frangipani,9.597046,0.924181,1
+image_00909,80,80,80,80,frangipani,frangipani,7.075608,0.629838,1
+image_00911,80,80,80,80,frangipani,frangipani,9.065619,0.887512,1
+image_00914,80,80,80,80,frangipani,frangipani,7.767898,0.846671,1
+image_00916,80,80,80,80,frangipani,frangipani,9.663445,0.959616,1
+image_00919,80,80,80,80,frangipani,frangipani,7.564880,0.857454,1
+image_00921,80,80,80,80,frangipani,frangipani,6.547072,0.627875,1
+image_00923,80,80,80,80,frangipani,frangipani,6.101040,0.396539,1
+image_00924,80,80,80,80,frangipani,frangipani,10.280527,0.973376,1
+image_00934,80,80,80,80,frangipani,frangipani,10.046738,0.970632,1
+image_00936,80,80,80,80,frangipani,frangipani,7.090620,0.750043,1
+image_00941,80,80,80,80,frangipani,frangipani,8.939587,0.822131,1
+image_00946,80,80,80,80,frangipani,frangipani,7.885243,0.707907,1
+image_00953,45,45,45,45,wallflower,wallflower,6.926661,0.624226,1
+image_00955,45,45,45,45,wallflower,wallflower,7.245436,0.726637,1
+image_00957,45,45,45,45,wallflower,wallflower,8.703901,0.938774,1
+image_00958,45,45,45,45,wallflower,wallflower,7.895421,0.858566,1
+image_00960,45,45,45,45,wallflower,wallflower,7.915339,0.861943,1
+image_00962,45,45,45,45,wallflower,wallflower,6.183597,0.619105,1
+image_00964,45,45,45,45,wallflower,wallflower,9.541210,0.972228,1
+image_00965,45,45,45,45,wallflower,wallflower,8.561949,0.886634,1
+image_00970,45,45,45,45,wallflower,wallflower,7.504542,0.836808,1
+image_00971,45,45,45,45,wallflower,wallflower,8.664184,0.932020,1
+image_00972,45,45,45,45,wallflower,wallflower,6.988419,0.624566,1
+image_00979,45,45,45,45,wallflower,wallflower,9.242880,0.954177,1
+image_00985,45,45,45,45,wallflower,wallflower,8.915783,0.894197,1
+image_00991,45,45,45,45,wallflower,wallflower,8.233187,0.901832,1
+image_00992,45,45,45,45,wallflower,wallflower,10.338914,0.983842,1
+image_00998,45,45,45,45,wallflower,wallflower,8.258173,0.882946,1
+image_00999,45,45,45,45,wallflower,wallflower,8.542062,0.935003,1
+image_01009,45,45,45,45,wallflower,wallflower,7.558037,0.782037,1
+image_01011,45,45,45,45,wallflower,wallflower,8.549755,0.871259,1
+image_01013,45,45,45,45,wallflower,wallflower,6.366784,0.553261,1
+image_01015,45,45,45,45,wallflower,wallflower,6.032714,0.506009,1
+image_01016,45,45,45,45,wallflower,wallflower,7.578024,0.819049,1
+image_01027,45,45,45,45,wallflower,wallflower,8.881755,0.890911,1
+image_01030,45,45,45,45,wallflower,wallflower,7.770595,0.852615,1
+image_01036,45,45,45,45,wallflower,wallflower,8.286192,0.901968,1
+image_01037,45,45,45,45,wallflower,wallflower,10.003114,0.968239,1
+image_01041,45,45,45,45,wallflower,wallflower,7.109013,0.629082,1
+image_01048,45,45,45,45,wallflower,wallflower,7.612877,0.665948,1
+image_01052,45,45,45,45,wallflower,wallflower,9.352764,0.891060,1
+image_01055,45,45,45,45,wallflower,wallflower,7.606918,0.834964,1
+image_01056,45,45,45,45,wallflower,wallflower,7.742236,0.688845,1
+image_01060,45,45,45,45,wallflower,wallflower,7.899183,0.810568,1
+image_01061,45,45,45,45,wallflower,wallflower,9.176153,0.885141,1
+image_01067,45,45,45,45,wallflower,wallflower,8.295204,0.875969,1
+image_01075,45,45,45,45,wallflower,wallflower,7.763882,0.715159,1
+image_01078,45,45,45,45,wallflower,wallflower,9.227404,0.926509,1
+image_01080,45,45,45,45,wallflower,wallflower,10.220053,0.951862,1
+image_01081,45,45,45,45,wallflower,wallflower,7.614633,0.743026,1
+image_01083,45,45,45,45,wallflower,wallflower,8.643658,0.892487,1
+image_01084,45,45,45,45,wallflower,wallflower,7.516901,0.796282,1
+image_01087,45,45,45,45,wallflower,wallflower,9.871859,0.949125,1
+image_01090,45,45,45,45,wallflower,wallflower,7.737531,0.789201,1
+image_01096,45,45,45,45,wallflower,wallflower,9.330324,0.960873,1
+image_01097,45,45,45,45,wallflower,wallflower,7.919576,0.801976,1
+image_01098,45,45,45,45,wallflower,wallflower,9.782356,0.965878,1
+image_01101,45,45,45,45,wallflower,wallflower,9.306046,0.946643,1
+image_01103,45,45,45,45,wallflower,wallflower,6.462433,0.509303,1
+image_01104,45,45,45,45,wallflower,wallflower,9.781315,0.973994,1
+image_01109,45,45,45,45,wallflower,wallflower,7.655653,0.696290,1
+image_01110,45,45,45,45,wallflower,wallflower,9.083818,0.945288,1
+image_01111,45,45,45,45,wallflower,wallflower,9.265633,0.932655,1
+image_01113,45,45,45,45,wallflower,wallflower,9.474829,0.924022,1
+image_01116,45,45,45,45,wallflower,wallflower,9.557846,0.957203,1
+image_01122,45,45,45,45,wallflower,wallflower,8.144885,0.822372,1
+image_01125,45,45,45,45,wallflower,wallflower,7.225775,0.610411,1
+image_01126,45,45,45,45,wallflower,wallflower,8.468395,0.891241,1
+image_01132,45,45,45,45,wallflower,wallflower,8.660927,0.911326,1
+image_01137,45,45,45,45,wallflower,wallflower,9.729934,0.931966,1
+image_01139,45,45,45,45,wallflower,wallflower,9.184274,0.913081,1
+image_01144,73,73,73,73,rose,rose,8.315516,0.899665,1
+image_01145,73,73,73,73,rose,rose,8.339102,0.917931,1
+image_01153,73,73,73,73,rose,rose,8.233468,0.916337,1
+image_01160,73,73,73,73,rose,rose,9.259832,0.955335,1
+image_01161,73,73,73,73,rose,rose,6.891045,0.487853,1
+image_01162,73,73,73,73,rose,rose,9.475873,0.961264,1
+image_01163,73,73,73,73,rose,rose,7.219088,0.756875,1
+image_01173,73,73,73,73,rose,rose,6.636781,0.644897,1
+image_01176,73,73,73,73,rose,rose,7.666321,0.867575,1
+image_01191,73,73,73,73,rose,rose,7.990502,0.897167,1
+image_01194,73,73,73,73,rose,rose,8.932276,0.829020,1
+image_01199,73,73,73,73,rose,rose,6.561163,0.645844,1
+image_01203,73,73,73,73,rose,rose,10.120901,0.985091,1
+image_01207,73,73,73,73,rose,rose,9.010563,0.923470,1
+image_01208,73,73,73,73,rose,rose,7.686610,0.825007,1
+image_01213,73,73,73,73,rose,rose,7.756451,0.830464,1
+image_01215,73,73,73,73,rose,rose,8.617154,0.951036,1
+image_01218,73,73,73,73,rose,rose,7.670650,0.799034,1
+image_01219,73,73,73,73,rose,rose,8.718903,0.931299,1
+image_01220,73,73,73,73,rose,rose,7.936289,0.874973,1
+image_01221,73,73,73,73,rose,rose,7.665301,0.876204,1
+image_01223,73,73,73,73,rose,rose,7.694036,0.819024,1
+image_01233,73,73,73,73,rose,rose,6.857501,0.711571,1
+image_01236,73,73,73,73,rose,rose,8.118860,0.762496,1
+image_01240,73,73,73,73,rose,rose,8.622440,0.947894,1
+image_01241,73,73,73,73,rose,rose,7.798623,0.857462,1
+image_01246,73,73,73,73,rose,rose,9.668066,0.980933,1
+image_01247,73,73,73,73,rose,rose,6.907947,0.666450,1
+image_01248,73,73,73,73,rose,rose,6.838927,0.787990,1
+image_01251,73,73,73,73,rose,rose,9.358363,0.957579,1
+image_01258,73,73,73,73,rose,rose,8.416039,0.905854,1
+image_01260,73,73,73,73,rose,rose,8.144387,0.888113,1
+image_01266,73,73,73,73,rose,rose,6.687095,0.731202,1
+image_01267,73,73,73,73,rose,rose,7.525634,0.795615,1
+image_01269,73,73,73,73,rose,rose,9.342093,0.961477,1
+image_01273,73,73,73,73,rose,rose,7.158301,0.759932,1
+image_01274,73,73,73,73,rose,rose,6.600187,0.541471,1
+image_01279,73,73,73,73,rose,rose,8.274530,0.888387,1
+image_01282,73,73,73,73,rose,rose,7.863727,0.844294,1
+image_01284,73,73,73,73,rose,rose,9.565580,0.959976,1
+image_01293,73,73,73,73,rose,rose,9.438686,0.966228,1
+image_01295,73,73,73,73,rose,rose,8.864822,0.957278,1
+image_01296,73,73,73,73,rose,rose,8.221078,0.905750,1
+image_01298,73,73,73,73,rose,rose,10.111080,0.987764,1
+image_01302,73,73,73,73,rose,rose,7.549845,0.799374,1
+image_01305,73,73,73,73,rose,rose,7.698553,0.736352,1
+image_01306,73,73,73,73,rose,rose,9.382753,0.956671,1
+image_01310,73,73,73,73,rose,rose,6.806133,0.611964,1
+image_01311,73,73,73,73,rose,rose,8.770195,0.945153,1
+image_01312,73,73,73,73,rose,rose,8.616791,0.944292,1
+image_01313,73,73,73,73,rose,rose,7.379317,0.755289,1
+image_01316,50,50,50,50,petunia,petunia,6.973742,0.671384,1
+image_01328,50,50,50,50,petunia,petunia,5.618998,0.348240,1
+image_01339,50,50,50,50,petunia,petunia,6.068467,0.459112,1
+image_01340,50,50,50,50,petunia,petunia,5.605487,0.301976,1
+image_01347,50,50,50,50,petunia,petunia,4.157996,0.153630,1
+image_01351,50,50,50,50,petunia,petunia,6.589492,0.471049,1
+image_01352,50,50,50,50,petunia,petunia,6.621693,0.530721,1
+image_01359,50,31,50,31,petunia,garden phlox,5.343115,0.233549,0
+image_01360,50,50,50,50,petunia,petunia,3.959419,0.119063,1
+image_01363,50,50,50,50,petunia,petunia,5.813532,0.413318,1
+image_01368,50,50,50,50,petunia,petunia,6.567895,0.473052,1
+image_01372,50,50,50,50,petunia,petunia,5.233418,0.330226,1
+image_01375,50,50,50,50,petunia,petunia,5.786096,0.422165,1
+image_01377,50,50,50,50,petunia,petunia,6.541178,0.607312,1
+image_01379,50,50,50,50,petunia,petunia,4.975505,0.196175,1
+image_01382,50,50,50,50,petunia,petunia,6.489260,0.645811,1
+image_01383,50,50,50,50,petunia,petunia,8.375401,0.938387,1
+image_01384,50,50,50,50,petunia,petunia,7.106563,0.771428,1
+image_01385,50,50,50,50,petunia,petunia,9.141198,0.967468,1
+image_01390,50,50,50,50,petunia,petunia,6.324072,0.636072,1
+image_01392,50,50,50,50,petunia,petunia,5.934254,0.475153,1
+image_01400,50,50,50,50,petunia,petunia,9.042541,0.964905,1
+image_01402,50,50,50,50,petunia,petunia,10.025186,0.987598,1
+image_01408,50,50,50,50,petunia,petunia,8.972347,0.962435,1
+image_01418,50,50,50,50,petunia,petunia,5.849420,0.387589,1
+image_01419,50,50,50,50,petunia,petunia,6.082406,0.518754,1
+image_01426,50,50,50,50,petunia,petunia,9.029740,0.963975,1
+image_01429,50,50,50,50,petunia,petunia,8.429164,0.928359,1
+image_01434,50,50,50,50,petunia,petunia,7.229632,0.807818,1
+image_01436,50,50,50,50,petunia,petunia,7.231291,0.811254,1
+image_01438,50,50,50,50,petunia,petunia,7.682476,0.899997,1
+image_01439,50,50,50,50,petunia,petunia,7.399266,0.820579,1
+image_01441,50,50,50,50,petunia,petunia,7.123197,0.757388,1
+image_01443,50,50,50,50,petunia,petunia,7.656363,0.897997,1
+image_01444,50,50,50,50,petunia,petunia,7.157881,0.813080,1
+image_01450,50,50,50,50,petunia,petunia,7.960151,0.896095,1
+image_01452,50,50,50,50,petunia,petunia,6.066664,0.603961,1
+image_01453,50,50,50,50,petunia,petunia,7.978336,0.912002,1
+image_01457,50,50,50,50,petunia,petunia,7.311778,0.727267,1
+image_01461,50,50,50,50,petunia,petunia,7.916725,0.875014,1
+image_01462,50,50,50,50,petunia,petunia,7.382949,0.861288,1
+image_01467,50,50,50,50,petunia,petunia,8.117559,0.913679,1
+image_01469,50,50,50,50,petunia,petunia,5.080290,0.308779,1
+image_01473,50,50,50,50,petunia,petunia,6.236808,0.477090,1
+image_01474,50,50,50,50,petunia,petunia,6.665838,0.611808,1
+image_01475,50,63,50,63,petunia,silverbush,5.940151,0.420502,0
+image_01476,50,50,50,50,petunia,petunia,7.922643,0.803699,1
+image_01482,50,100,50,100,petunia,trumpet creeper,4.720810,0.176568,0
+image_01491,43,43,43,43,poinsettia,poinsettia,6.993240,0.600841,1
+image_01495,43,43,43,43,poinsettia,poinsettia,8.289544,0.949078,1
+image_01496,43,43,43,43,poinsettia,poinsettia,5.573411,0.345384,1
+image_01497,43,43,43,43,poinsettia,poinsettia,10.611411,0.987849,1
+image_01503,43,43,43,43,poinsettia,poinsettia,9.672078,0.955132,1
+image_01504,43,43,43,43,poinsettia,poinsettia,10.565565,0.987529,1
+image_01505,43,43,43,43,poinsettia,poinsettia,10.174066,0.988116,1
+image_01508,43,43,43,43,poinsettia,poinsettia,8.457080,0.924961,1
+image_01511,43,43,43,43,poinsettia,poinsettia,9.613225,0.978098,1
+image_01521,43,43,43,43,poinsettia,poinsettia,11.601811,0.995609,1
+image_01522,43,100,43,100,poinsettia,trumpet creeper,4.376682,0.175331,0
+image_01525,43,43,43,43,poinsettia,poinsettia,8.472274,0.945427,1
+image_01531,43,43,43,43,poinsettia,poinsettia,8.657228,0.929882,1
+image_01536,43,43,43,43,poinsettia,poinsettia,10.116701,0.981924,1
+image_01545,43,43,43,43,poinsettia,poinsettia,10.679629,0.987818,1
+image_01551,43,43,43,43,poinsettia,poinsettia,8.756925,0.955986,1
+image_01556,43,43,43,43,poinsettia,poinsettia,8.262355,0.819794,1
+image_01558,43,43,43,43,poinsettia,poinsettia,9.848136,0.935152,1
+image_01561,43,43,43,43,poinsettia,poinsettia,8.604516,0.900111,1
+image_01562,43,43,43,43,poinsettia,poinsettia,11.023490,0.991275,1
+image_01563,43,43,43,43,poinsettia,poinsettia,10.386803,0.977036,1
+image_01566,43,43,43,43,poinsettia,poinsettia,9.912115,0.970267,1
+image_01567,43,43,43,43,poinsettia,poinsettia,9.954509,0.977769,1
+image_01571,43,43,43,43,poinsettia,poinsettia,8.765214,0.914360,1
+image_01573,43,43,43,43,poinsettia,poinsettia,10.048178,0.984174,1
+image_01576,43,43,43,43,poinsettia,poinsettia,10.744358,0.988258,1
+image_01577,43,43,43,43,poinsettia,poinsettia,11.001037,0.992040,1
+image_01581,43,43,43,43,poinsettia,poinsettia,8.178383,0.861814,1
+image_01584,81,81,81,81,clematis,clematis,7.120759,0.660960,1
+image_01585,81,81,81,81,clematis,clematis,9.300067,0.955502,1
+image_01586,81,81,81,81,clematis,clematis,8.144355,0.831075,1
+image_01587,81,81,81,81,clematis,clematis,5.801591,0.385292,1
+image_01593,81,81,81,81,clematis,clematis,7.352428,0.727115,1
+image_01597,81,81,81,81,clematis,clematis,5.763507,0.479503,1
+image_01603,81,68,81,68,clematis,windflower,5.844861,0.381123,0
+image_01604,81,81,81,81,clematis,clematis,7.822235,0.770685,1
+image_01606,81,81,81,81,clematis,clematis,10.280100,0.987239,1
+image_01607,81,81,81,81,clematis,clematis,6.467592,0.508876,1
+image_01613,81,81,81,81,clematis,clematis,5.636147,0.478220,1
+image_01615,81,81,81,81,clematis,clematis,9.364429,0.926935,1
+image_01616,81,81,81,81,clematis,clematis,6.951714,0.737006,1
+image_01620,81,81,81,81,clematis,clematis,8.090742,0.852967,1
+image_01632,81,81,81,81,clematis,clematis,5.940829,0.496059,1
+image_01634,81,81,81,81,clematis,clematis,6.880299,0.728249,1
+image_01637,81,83,81,83,clematis,columbine,4.364397,0.141754,0
+image_01638,81,81,81,81,clematis,clematis,6.650392,0.526493,1
+image_01642,81,81,81,81,clematis,clematis,8.236533,0.898799,1
+image_01643,81,81,81,81,clematis,clematis,6.013304,0.542806,1
+image_01648,81,81,81,81,clematis,clematis,9.157059,0.930430,1
+image_01651,81,81,81,81,clematis,clematis,5.902130,0.365653,1
+image_01652,81,81,81,81,clematis,clematis,8.649717,0.901138,1
+image_01653,81,81,81,81,clematis,clematis,8.111321,0.836342,1
+image_01665,81,81,81,81,clematis,clematis,6.858902,0.655062,1
+image_01667,81,81,81,81,clematis,clematis,3.538214,0.108268,1
+image_01669,81,81,81,81,clematis,clematis,8.052221,0.846650,1
+image_01672,81,81,81,81,clematis,clematis,8.130899,0.801362,1
+image_01679,81,81,81,81,clematis,clematis,8.560846,0.899476,1
+image_01682,81,81,81,81,clematis,clematis,8.797015,0.930153,1
+image_01686,81,81,81,81,clematis,clematis,9.423073,0.946639,1
+image_01691,81,81,81,81,clematis,clematis,6.743931,0.656189,1
+image_01693,81,81,81,81,clematis,clematis,8.694736,0.868177,1
+image_01695,81,81,81,81,clematis,clematis,8.765560,0.913898,1
+image_01697,82,82,82,82,hibiscus,hibiscus,9.749179,0.930070,1
+image_01703,82,82,82,82,hibiscus,hibiscus,8.160276,0.837133,1
+image_01705,82,82,82,82,hibiscus,hibiscus,9.062032,0.923210,1
+image_01706,82,82,82,82,hibiscus,hibiscus,7.264231,0.510795,1
+image_01712,82,82,82,82,hibiscus,hibiscus,6.677495,0.618324,1
+image_01713,82,82,82,82,hibiscus,hibiscus,8.501489,0.880889,1
+image_01715,82,82,82,82,hibiscus,hibiscus,6.699440,0.514795,1
+image_01721,82,82,82,82,hibiscus,hibiscus,6.701469,0.604913,1
+image_01724,82,82,82,82,hibiscus,hibiscus,7.689990,0.719773,1
+image_01726,82,82,82,82,hibiscus,hibiscus,6.715586,0.449670,1
+image_01728,82,82,82,82,hibiscus,hibiscus,5.418643,0.400690,1
+image_01731,82,82,82,82,hibiscus,hibiscus,7.240584,0.663209,1
+image_01732,82,82,82,82,hibiscus,hibiscus,8.670161,0.874027,1
+image_01740,82,82,82,82,hibiscus,hibiscus,10.100512,0.964728,1
+image_01745,82,82,82,82,hibiscus,hibiscus,6.374310,0.597129,1
+image_01746,82,82,82,82,hibiscus,hibiscus,7.106577,0.604394,1
+image_01750,82,82,82,82,hibiscus,hibiscus,8.783488,0.919918,1
+image_01754,82,82,82,82,hibiscus,hibiscus,7.630358,0.681191,1
+image_01755,82,82,82,82,hibiscus,hibiscus,7.039153,0.690081,1
+image_01761,82,82,82,82,hibiscus,hibiscus,8.492955,0.892652,1
+image_01762,82,82,82,82,hibiscus,hibiscus,8.110290,0.831845,1
+image_01764,82,82,82,82,hibiscus,hibiscus,9.471192,0.933928,1
+image_01765,82,82,82,82,hibiscus,hibiscus,8.522695,0.860585,1
+image_01766,82,82,82,82,hibiscus,hibiscus,9.232310,0.938860,1
+image_01768,82,82,82,82,hibiscus,hibiscus,5.531669,0.335847,1
+image_01769,82,82,82,82,hibiscus,hibiscus,6.922382,0.504274,1
+image_01770,82,82,82,82,hibiscus,hibiscus,6.820530,0.719007,1
+image_01775,82,82,82,82,hibiscus,hibiscus,7.931822,0.838723,1
+image_01776,82,82,82,82,hibiscus,hibiscus,9.292343,0.943460,1
+image_01781,82,82,82,82,hibiscus,hibiscus,9.590867,0.958323,1
+image_01782,82,82,82,82,hibiscus,hibiscus,8.578708,0.890104,1
+image_01787,82,82,82,82,hibiscus,hibiscus,6.835528,0.532903,1
+image_01798,82,82,82,82,hibiscus,hibiscus,5.718264,0.484258,1
+image_01802,82,82,82,82,hibiscus,hibiscus,7.119879,0.580588,1
+image_01805,82,82,82,82,hibiscus,hibiscus,7.419166,0.776143,1
+image_01810,82,82,82,82,hibiscus,hibiscus,5.610963,0.336000,1
+image_01811,82,85,82,85,hibiscus,tree mallow,5.500249,0.265406,0
+image_01815,82,82,82,82,hibiscus,hibiscus,6.312628,0.475424,1
+image_01822,82,0,82,0,hibiscus,pink primrose,5.071863,0.210496,0
+image_01831,77,77,77,77,lotus,lotus,6.697614,0.652855,1
+image_01832,77,77,77,77,lotus,lotus,7.163782,0.706509,1
+image_01835,77,77,77,77,lotus,lotus,7.122455,0.712413,1
+image_01836,77,77,77,77,lotus,lotus,7.847894,0.706206,1
+image_01838,77,77,77,77,lotus,lotus,6.467225,0.423870,1
+image_01839,77,77,77,77,lotus,lotus,6.502400,0.553034,1
+image_01849,77,77,77,77,lotus,lotus,8.020946,0.697222,1
+image_01851,77,77,77,77,lotus,lotus,8.768212,0.920788,1
+image_01852,77,77,77,77,lotus,lotus,8.401809,0.827556,1
+image_01856,77,77,77,77,lotus,lotus,7.966677,0.882284,1
+image_01858,77,77,77,77,lotus,lotus,7.451383,0.768326,1
+image_01860,77,77,77,77,lotus,lotus,6.494145,0.633268,1
+image_01870,77,77,77,77,lotus,lotus,7.275505,0.571106,1
+image_01873,77,77,77,77,lotus,lotus,7.636995,0.586855,1
+image_01874,77,77,77,77,lotus,lotus,8.176918,0.682769,1
+image_01876,77,77,77,77,lotus,lotus,8.132215,0.819822,1
+image_01881,77,77,77,77,lotus,lotus,8.295756,0.798154,1
+image_01883,77,77,77,77,lotus,lotus,6.858468,0.475312,1
+image_01891,77,77,77,77,lotus,lotus,8.450626,0.768741,1
+image_01892,77,77,77,77,lotus,lotus,9.466774,0.957633,1
+image_01893,77,77,77,77,lotus,lotus,8.208049,0.559009,1
+image_01895,77,77,77,77,lotus,lotus,7.503383,0.720515,1
+image_01902,77,77,77,77,lotus,lotus,8.316942,0.844919,1
+image_01903,77,77,77,77,lotus,lotus,7.960165,0.874377,1
+image_01911,77,77,77,77,lotus,lotus,5.652290,0.346015,1
+image_01913,77,77,77,77,lotus,lotus,6.988203,0.742091,1
+image_01920,77,77,77,77,lotus,lotus,8.371564,0.773756,1
+image_01922,77,77,77,77,lotus,lotus,8.536948,0.849004,1
+image_01927,77,77,77,77,lotus,lotus,8.525375,0.918190,1
+image_01928,77,77,77,77,lotus,lotus,7.376190,0.626223,1
+image_01932,77,77,77,77,lotus,lotus,8.671565,0.915638,1
+image_01933,77,77,77,77,lotus,lotus,7.825138,0.532689,1
+image_01935,77,77,77,77,lotus,lotus,9.335303,0.938566,1
+image_01936,77,77,77,77,lotus,lotus,6.866195,0.660545,1
+image_01943,77,77,77,77,lotus,lotus,8.715331,0.753011,1
+image_01945,77,77,77,77,lotus,lotus,8.545330,0.749761,1
+image_01952,77,77,77,77,lotus,lotus,6.609836,0.552418,1
+image_01953,77,77,77,77,lotus,lotus,8.774491,0.792737,1
+image_01955,77,77,77,77,lotus,lotus,9.378388,0.895195,1
+image_01958,77,77,77,77,lotus,lotus,9.388341,0.891940,1
+image_01962,77,77,77,77,lotus,lotus,8.200228,0.702220,1
+image_01963,77,38,77,38,lotus,siam tulip,5.160295,0.223351,0
+image_01968,79,74,79,74,anthurium,thorn apple,5.007610,0.148810,0
+image_01970,79,79,79,79,anthurium,anthurium,6.935689,0.693839,1
+image_01973,79,79,79,79,anthurium,anthurium,7.806803,0.751106,1
+image_01974,79,79,79,79,anthurium,anthurium,8.467019,0.856287,1
+image_01976,79,79,79,79,anthurium,anthurium,9.537295,0.912235,1
+image_01980,79,79,79,79,anthurium,anthurium,9.020308,0.920910,1
+image_01981,79,79,79,79,anthurium,anthurium,7.947734,0.874810,1
+image_01985,79,79,79,79,anthurium,anthurium,8.038515,0.816210,1
+image_01990,79,79,79,79,anthurium,anthurium,9.629749,0.968853,1
+image_01994,79,79,79,79,anthurium,anthurium,5.637131,0.393144,1
+image_01997,79,79,79,79,anthurium,anthurium,8.351418,0.885845,1
+image_01998,79,79,79,79,anthurium,anthurium,6.019413,0.413770,1
+image_01999,79,79,79,79,anthurium,anthurium,8.078363,0.831457,1
+image_02000,79,79,79,79,anthurium,anthurium,6.876425,0.596328,1
+image_02001,79,79,79,79,anthurium,anthurium,8.081896,0.877830,1
+image_02002,79,79,79,79,anthurium,anthurium,8.473833,0.900125,1
+image_02004,79,79,79,79,anthurium,anthurium,9.146873,0.948825,1
+image_02007,79,79,79,79,anthurium,anthurium,6.551600,0.618605,1
+image_02010,79,79,79,79,anthurium,anthurium,9.122881,0.954682,1
+image_02016,79,79,79,79,anthurium,anthurium,8.582588,0.920833,1
+image_02020,79,79,79,79,anthurium,anthurium,7.806642,0.751510,1
+image_02025,79,79,79,79,anthurium,anthurium,7.823300,0.865144,1
+image_02029,79,79,79,79,anthurium,anthurium,10.105436,0.979692,1
+image_02030,79,79,79,79,anthurium,anthurium,6.724149,0.671541,1
+image_02033,79,79,79,79,anthurium,anthurium,8.393158,0.887327,1
+image_02034,79,79,79,79,anthurium,anthurium,9.217202,0.961021,1
+image_02046,79,79,79,79,anthurium,anthurium,7.410630,0.781537,1
+image_02054,79,79,79,79,anthurium,anthurium,7.041587,0.584606,1
+image_02055,79,79,79,79,anthurium,anthurium,7.484378,0.797545,1
+image_02056,79,79,79,79,anthurium,anthurium,6.748460,0.730637,1
+image_02060,79,79,79,79,anthurium,anthurium,7.876653,0.808952,1
+image_02068,79,79,79,79,anthurium,anthurium,7.046317,0.602141,1
+image_02078,74,74,74,74,thorn apple,thorn apple,5.874324,0.516299,1
+image_02090,74,74,74,74,thorn apple,thorn apple,7.291790,0.788900,1
+image_02093,74,74,74,74,thorn apple,thorn apple,8.929859,0.890571,1
+image_02103,74,74,74,74,thorn apple,thorn apple,9.808187,0.962086,1
+image_02107,74,74,74,74,thorn apple,thorn apple,9.575052,0.961866,1
+image_02112,74,74,74,74,thorn apple,thorn apple,6.230890,0.397097,1
+image_02119,74,74,74,74,thorn apple,thorn apple,9.912197,0.945299,1
+image_02122,74,74,74,74,thorn apple,thorn apple,8.900594,0.929583,1
+image_02126,74,74,74,74,thorn apple,thorn apple,9.185291,0.954332,1
+image_02129,74,74,74,74,thorn apple,thorn apple,8.160215,0.838934,1
+image_02130,74,74,74,74,thorn apple,thorn apple,9.249869,0.939700,1
+image_02132,74,74,74,74,thorn apple,thorn apple,8.390994,0.859498,1
+image_02133,74,74,74,74,thorn apple,thorn apple,7.050916,0.666668,1
+image_02134,74,74,74,74,thorn apple,thorn apple,9.176991,0.923471,1
+image_02136,74,74,74,74,thorn apple,thorn apple,7.637199,0.843504,1
+image_02138,74,74,74,74,thorn apple,thorn apple,9.457710,0.956948,1
+image_02139,74,74,74,74,thorn apple,thorn apple,9.553400,0.957039,1
+image_02141,74,74,74,74,thorn apple,thorn apple,8.295732,0.884288,1
+image_02142,74,74,74,74,thorn apple,thorn apple,8.716903,0.905789,1
+image_02143,74,74,74,74,thorn apple,thorn apple,8.679403,0.872383,1
+image_02145,74,74,74,74,thorn apple,thorn apple,8.111053,0.879850,1
+image_02146,74,74,74,74,thorn apple,thorn apple,9.137001,0.953044,1
+image_02151,74,74,74,74,thorn apple,thorn apple,9.415977,0.964453,1
+image_02153,74,74,74,74,thorn apple,thorn apple,10.236938,0.980898,1
+image_02155,74,74,74,74,thorn apple,thorn apple,10.437519,0.963993,1
+image_02156,74,74,74,74,thorn apple,thorn apple,9.125951,0.950996,1
+image_02158,74,74,74,74,thorn apple,thorn apple,8.748569,0.902252,1
+image_02159,74,74,74,74,thorn apple,thorn apple,8.596723,0.847346,1
+image_02163,74,74,74,74,thorn apple,thorn apple,9.312656,0.968157,1
+image_02166,74,50,74,50,thorn apple,petunia,4.675185,0.179551,0
+image_02171,74,74,74,74,thorn apple,thorn apple,9.192861,0.925352,1
+image_02173,74,74,74,74,thorn apple,thorn apple,8.372727,0.898608,1
+image_02174,74,74,74,74,thorn apple,thorn apple,5.146958,0.320083,1
+image_02175,74,74,74,74,thorn apple,thorn apple,8.020323,0.865786,1
+image_02185,74,74,74,74,thorn apple,thorn apple,9.471994,0.945754,1
+image_02188,74,74,74,74,thorn apple,thorn apple,8.853291,0.927309,1
+image_02190,40,40,40,40,barbeton daisy,barbeton daisy,8.390471,0.844637,1
+image_02195,40,40,40,40,barbeton daisy,barbeton daisy,5.888612,0.375220,1
+image_02200,40,40,40,40,barbeton daisy,barbeton daisy,9.568022,0.967383,1
+image_02202,40,40,40,40,barbeton daisy,barbeton daisy,6.415644,0.502585,1
+image_02203,40,40,40,40,barbeton daisy,barbeton daisy,6.567210,0.434750,1
+image_02217,40,40,40,40,barbeton daisy,barbeton daisy,8.817753,0.956413,1
+image_02218,40,40,40,40,barbeton daisy,barbeton daisy,5.457790,0.408212,1
+image_02222,40,40,40,40,barbeton daisy,barbeton daisy,6.870780,0.685206,1
+image_02224,40,40,40,40,barbeton daisy,barbeton daisy,6.872229,0.713359,1
+image_02226,40,40,40,40,barbeton daisy,barbeton daisy,7.856659,0.841346,1
+image_02228,40,40,40,40,barbeton daisy,barbeton daisy,8.489637,0.858589,1
+image_02229,40,40,40,40,barbeton daisy,barbeton daisy,6.465366,0.563128,1
+image_02232,40,40,40,40,barbeton daisy,barbeton daisy,8.065441,0.820311,1
+image_02236,40,40,40,40,barbeton daisy,barbeton daisy,7.953854,0.718704,1
+image_02243,40,40,40,40,barbeton daisy,barbeton daisy,9.157423,0.929184,1
+image_02244,40,40,40,40,barbeton daisy,barbeton daisy,5.776379,0.435738,1
+image_02251,40,4,40,4,barbeton daisy,english marigold,6.409917,0.365480,0
+image_02253,40,40,40,40,barbeton daisy,barbeton daisy,8.958900,0.946720,1
+image_02254,40,40,40,40,barbeton daisy,barbeton daisy,7.948704,0.831898,1
+image_02259,40,40,40,40,barbeton daisy,barbeton daisy,7.185768,0.566626,1
+image_02263,40,40,40,40,barbeton daisy,barbeton daisy,8.960945,0.931487,1
+image_02266,40,40,40,40,barbeton daisy,barbeton daisy,7.971776,0.872163,1
+image_02270,40,4,40,4,barbeton daisy,english marigold,5.338858,0.216067,0
+image_02271,40,40,40,40,barbeton daisy,barbeton daisy,7.230832,0.514083,1
+image_02273,40,40,40,40,barbeton daisy,barbeton daisy,7.593174,0.813623,1
+image_02284,40,40,40,40,barbeton daisy,barbeton daisy,6.197717,0.552066,1
+image_02285,40,40,40,40,barbeton daisy,barbeton daisy,6.931259,0.385599,1
+image_02286,40,40,40,40,barbeton daisy,barbeton daisy,7.145920,0.565933,1
+image_02291,40,40,40,40,barbeton daisy,barbeton daisy,7.688400,0.832046,1
+image_02292,40,40,40,40,barbeton daisy,barbeton daisy,8.899834,0.946743,1
+image_02296,40,40,40,40,barbeton daisy,barbeton daisy,5.637351,0.313011,1
+image_02300,40,40,40,40,barbeton daisy,barbeton daisy,9.263130,0.961694,1
+image_02304,40,40,40,40,barbeton daisy,barbeton daisy,7.744952,0.862661,1
+image_02306,40,40,40,40,barbeton daisy,barbeton daisy,8.524320,0.917092,1
+image_02307,40,40,40,40,barbeton daisy,barbeton daisy,6.498094,0.414527,1
+image_02309,40,40,40,40,barbeton daisy,barbeton daisy,5.809093,0.488256,1
+image_02314,40,40,40,40,barbeton daisy,barbeton daisy,5.600224,0.499368,1
+image_02315,40,40,40,40,barbeton daisy,barbeton daisy,7.870740,0.829293,1
+image_02320,42,100,42,100,sword lily,trumpet creeper,4.089581,0.099172,0
+image_02325,42,42,42,42,sword lily,sword lily,10.033479,0.963687,1
+image_02327,42,8,42,8,sword lily,monkshood,6.668869,0.407216,0
+image_02330,42,42,42,42,sword lily,sword lily,6.894032,0.734285,1
+image_02338,42,42,42,42,sword lily,sword lily,6.732325,0.546829,1
+image_02340,42,42,42,42,sword lily,sword lily,7.473795,0.744504,1
+image_02346,42,67,42,67,sword lily,bearded iris,7.021793,0.517580,0
+image_02347,42,42,42,42,sword lily,sword lily,6.463295,0.321715,1
+image_02348,42,89,42,89,sword lily,canna lily,4.817830,0.250313,0
+image_02351,42,89,42,89,sword lily,canna lily,7.009703,0.575602,0
+image_02354,42,89,42,89,sword lily,canna lily,7.357565,0.472105,0
+image_02357,42,42,42,42,sword lily,sword lily,4.631805,0.170465,1
+image_02358,42,42,42,42,sword lily,sword lily,5.758140,0.437551,1
+image_02359,42,42,42,42,sword lily,sword lily,6.387718,0.407483,1
+image_02360,42,42,42,42,sword lily,sword lily,7.023246,0.593449,1
+image_02361,42,3,42,3,sword lily,sweet pea,4.879598,0.157498,0
+image_02364,42,42,42,42,sword lily,sword lily,7.616302,0.547159,1
+image_02365,42,42,42,42,sword lily,sword lily,6.948957,0.674977,1
+image_02370,42,42,42,42,sword lily,sword lily,6.504565,0.455238,1
+image_02371,42,100,42,100,sword lily,trumpet creeper,6.018719,0.445857,0
+image_02374,42,42,42,42,sword lily,sword lily,6.790440,0.667902,1
+image_02378,42,42,42,42,sword lily,sword lily,6.462973,0.430965,1
+image_02380,42,90,42,90,sword lily,hippeastrum,3.821655,0.115002,0
+image_02384,42,42,42,42,sword lily,sword lily,7.927357,0.859461,1
+image_02389,42,89,42,89,sword lily,canna lily,5.864215,0.322841,0
+image_02393,42,42,42,42,sword lily,sword lily,5.970806,0.311145,1
+image_02394,42,42,42,42,sword lily,sword lily,7.890704,0.788861,1
+image_02399,42,42,42,42,sword lily,sword lily,5.103857,0.292987,1
+image_02400,42,42,42,42,sword lily,sword lily,5.100141,0.170225,1
+image_02402,42,67,42,67,sword lily,bearded iris,7.710317,0.415699,0
+image_02408,42,42,42,42,sword lily,sword lily,6.610952,0.496560,1
+image_02413,42,42,42,42,sword lily,sword lily,6.457390,0.563794,1
+image_02424,42,42,42,42,sword lily,sword lily,9.984433,0.957284,1
+image_02427,42,42,42,42,sword lily,sword lily,5.402079,0.242050,1
+image_02429,42,42,42,42,sword lily,sword lily,5.987600,0.458408,1
+image_02436,42,42,42,42,sword lily,sword lily,7.968211,0.780209,1
+image_02440,42,42,42,42,sword lily,sword lily,8.289165,0.771958,1
+image_02441,42,84,42,84,sword lily,desert-rose,5.585199,0.256387,0
+image_02442,42,90,42,90,sword lily,hippeastrum,5.002415,0.169060,0
+image_02448,75,75,75,75,morning glory,morning glory,7.863644,0.825430,1
+image_02452,75,75,75,75,morning glory,morning glory,6.003418,0.404477,1
+image_02455,75,75,75,75,morning glory,morning glory,7.171395,0.580787,1
+image_02463,75,75,75,75,morning glory,morning glory,8.117021,0.843570,1
+image_02464,75,75,75,75,morning glory,morning glory,8.725967,0.905023,1
+image_02466,75,75,75,75,morning glory,morning glory,7.187827,0.689394,1
+image_02469,75,75,75,75,morning glory,morning glory,5.200813,0.320081,1
+image_02471,75,75,75,75,morning glory,morning glory,7.599422,0.743050,1
+image_02472,75,75,75,75,morning glory,morning glory,4.813585,0.165330,1
+image_02475,75,75,75,75,morning glory,morning glory,6.627211,0.554786,1
+image_02481,75,75,75,75,morning glory,morning glory,8.234269,0.877598,1
+image_02485,75,75,75,75,morning glory,morning glory,8.499959,0.899875,1
+image_02491,75,75,75,75,morning glory,morning glory,6.783462,0.599147,1
+image_02492,75,75,75,75,morning glory,morning glory,6.125616,0.303765,1
+image_02501,75,75,75,75,morning glory,morning glory,10.268846,0.972308,1
+image_02502,75,75,75,75,morning glory,morning glory,6.972688,0.700783,1
+image_02506,75,75,75,75,morning glory,morning glory,5.991425,0.452503,1
+image_02508,75,75,75,75,morning glory,morning glory,7.774340,0.771756,1
+image_02511,75,75,75,75,morning glory,morning glory,5.699722,0.284745,1
+image_02515,75,85,75,85,morning glory,tree mallow,6.687687,0.352443,0
+image_02519,75,75,75,75,morning glory,morning glory,9.650762,0.930166,1
+image_02520,75,75,75,75,morning glory,morning glory,7.000859,0.706706,1
+image_02522,75,75,75,75,morning glory,morning glory,9.518197,0.968201,1
+image_02531,75,75,75,75,morning glory,morning glory,7.906089,0.812447,1
+image_02538,75,97,75,97,morning glory,mexican petunia,5.298263,0.197252,0
+image_02540,75,75,75,75,morning glory,morning glory,7.557212,0.734583,1
+image_02543,75,75,75,75,morning glory,morning glory,8.652886,0.862841,1
+image_02546,75,74,75,74,morning glory,thorn apple,7.276255,0.672044,0
+image_02547,75,75,75,75,morning glory,morning glory,8.829452,0.901811,1
+image_02548,75,75,75,75,morning glory,morning glory,6.869474,0.655254,1
+image_02551,75,75,75,75,morning glory,morning glory,7.907217,0.806594,1
+image_02552,75,75,75,75,morning glory,morning glory,6.898522,0.621899,1
+image_02553,83,83,83,83,columbine,columbine,7.730212,0.834807,1
+image_02557,83,83,83,83,columbine,columbine,7.247410,0.684593,1
+image_02562,83,83,83,83,columbine,columbine,8.826872,0.860066,1
+image_02563,83,83,83,83,columbine,columbine,9.068933,0.896480,1
+image_02565,83,83,83,83,columbine,columbine,7.848769,0.757656,1
+image_02572,83,83,83,83,columbine,columbine,5.848363,0.350359,1
+image_02574,83,83,83,83,columbine,columbine,7.217228,0.732994,1
+image_02577,83,83,83,83,columbine,columbine,8.520939,0.908104,1
+image_02578,83,83,83,83,columbine,columbine,8.359605,0.827592,1
+image_02584,83,83,83,83,columbine,columbine,8.239794,0.873705,1
+image_02594,83,83,83,83,columbine,columbine,8.657856,0.920808,1
+image_02598,83,51,83,51,columbine,wild pansy,6.893500,0.542613,0
+image_02603,83,83,83,83,columbine,columbine,7.404984,0.631393,1
+image_02610,83,83,83,83,columbine,columbine,8.698101,0.672848,1
+image_02613,83,83,83,83,columbine,columbine,6.411615,0.472835,1
+image_02614,83,83,83,83,columbine,columbine,8.219929,0.880012,1
+image_02616,83,83,83,83,columbine,columbine,7.280663,0.779433,1
+image_02617,83,83,83,83,columbine,columbine,7.211089,0.680590,1
+image_02619,83,83,83,83,columbine,columbine,7.716689,0.873521,1
+image_02625,83,83,83,83,columbine,columbine,7.271264,0.766671,1
+image_02627,83,83,83,83,columbine,columbine,5.519730,0.409083,1
+image_02628,83,83,83,83,columbine,columbine,8.836752,0.920621,1
+image_02629,83,83,83,83,columbine,columbine,6.093652,0.374793,1
+image_02633,83,83,83,83,columbine,columbine,7.215246,0.788476,1
+image_02635,83,83,83,83,columbine,columbine,8.218847,0.896062,1
+image_02637,83,83,83,83,columbine,columbine,7.955805,0.787006,1
+image_02639,57,57,57,57,geranium,geranium,9.542185,0.956219,1
+image_02645,57,57,57,57,geranium,geranium,9.604667,0.957694,1
+image_02654,57,57,57,57,geranium,geranium,9.608831,0.940462,1
+image_02658,57,57,57,57,geranium,geranium,8.070229,0.859907,1
+image_02660,57,57,57,57,geranium,geranium,9.139721,0.956362,1
+image_02661,57,57,57,57,geranium,geranium,9.403271,0.954486,1
+image_02665,57,57,57,57,geranium,geranium,8.270304,0.830375,1
+image_02675,57,57,57,57,geranium,geranium,8.921462,0.952969,1
+image_02678,57,57,57,57,geranium,geranium,7.798971,0.782422,1
+image_02682,57,57,57,57,geranium,geranium,9.705806,0.963578,1
+image_02685,57,57,57,57,geranium,geranium,9.729649,0.956904,1
+image_02687,57,57,57,57,geranium,geranium,8.815785,0.936352,1
+image_02693,57,57,57,57,geranium,geranium,9.093427,0.928755,1
+image_02695,57,57,57,57,geranium,geranium,9.709158,0.967829,1
+image_02696,57,57,57,57,geranium,geranium,9.086618,0.946465,1
+image_02697,57,57,57,57,geranium,geranium,9.834078,0.960249,1
+image_02698,57,57,57,57,geranium,geranium,9.656199,0.963344,1
+image_02703,57,57,57,57,geranium,geranium,9.753099,0.970955,1
+image_02704,57,57,57,57,geranium,geranium,10.122805,0.979029,1
+image_02705,57,57,57,57,geranium,geranium,9.952493,0.960604,1
+image_02707,57,57,57,57,geranium,geranium,10.086874,0.972358,1
+image_02709,57,57,57,57,geranium,geranium,9.604885,0.963467,1
+image_02714,57,57,57,57,geranium,geranium,7.900280,0.825064,1
+image_02717,57,57,57,57,geranium,geranium,9.137064,0.952482,1
+image_02718,57,57,57,57,geranium,geranium,8.979605,0.925319,1
+image_02722,57,57,57,57,geranium,geranium,9.524076,0.957546,1
+image_02725,57,57,57,57,geranium,geranium,9.816090,0.964787,1
+image_02726,57,57,57,57,geranium,geranium,8.467730,0.920341,1
+image_02730,57,57,57,57,geranium,geranium,9.271444,0.913088,1
+image_02738,57,57,57,57,geranium,geranium,8.817968,0.934632,1
+image_02739,57,57,57,57,geranium,geranium,9.137062,0.924942,1
+image_02740,57,57,57,57,geranium,geranium,8.839077,0.915048,1
+image_02748,57,57,57,57,geranium,geranium,8.508545,0.928943,1
+image_02750,57,57,57,57,geranium,geranium,8.679861,0.898418,1
+image_02754,55,55,55,55,bishop of llandaff,bishop of llandaff,8.042663,0.897502,1
+image_02765,55,55,55,55,bishop of llandaff,bishop of llandaff,6.602314,0.708895,1
+image_02766,55,55,55,55,bishop of llandaff,bishop of llandaff,8.510454,0.940613,1
+image_02768,55,55,55,55,bishop of llandaff,bishop of llandaff,7.854004,0.867122,1
+image_02772,55,55,55,55,bishop of llandaff,bishop of llandaff,7.592038,0.839187,1
+image_02775,55,55,55,55,bishop of llandaff,bishop of llandaff,8.850048,0.960801,1
+image_02776,55,55,55,55,bishop of llandaff,bishop of llandaff,8.009555,0.881028,1
+image_02788,55,55,55,55,bishop of llandaff,bishop of llandaff,8.290165,0.922708,1
+image_02790,55,55,55,55,bishop of llandaff,bishop of llandaff,8.836943,0.955354,1
+image_02791,55,55,55,55,bishop of llandaff,bishop of llandaff,9.199564,0.964005,1
+image_02793,55,55,55,55,bishop of llandaff,bishop of llandaff,8.263388,0.927947,1
+image_02796,55,55,55,55,bishop of llandaff,bishop of llandaff,7.636441,0.867815,1
+image_02802,55,55,55,55,bishop of llandaff,bishop of llandaff,7.138114,0.779167,1
+image_02803,55,55,55,55,bishop of llandaff,bishop of llandaff,8.916132,0.923792,1
+image_02810,55,55,55,55,bishop of llandaff,bishop of llandaff,8.364499,0.938854,1
+image_02811,55,55,55,55,bishop of llandaff,bishop of llandaff,8.195082,0.926828,1
+image_02815,55,55,55,55,bishop of llandaff,bishop of llandaff,9.636885,0.981063,1
+image_02816,55,55,55,55,bishop of llandaff,bishop of llandaff,8.258706,0.930821,1
+image_02821,55,55,55,55,bishop of llandaff,bishop of llandaff,8.012083,0.905392,1
+image_02824,55,55,55,55,bishop of llandaff,bishop of llandaff,8.954664,0.889698,1
+image_02827,55,55,55,55,bishop of llandaff,bishop of llandaff,8.525097,0.947214,1
+image_02834,55,55,55,55,bishop of llandaff,bishop of llandaff,7.289051,0.834810,1
+image_02835,55,55,55,55,bishop of llandaff,bishop of llandaff,8.314894,0.937804,1
+image_02837,55,55,55,55,bishop of llandaff,bishop of llandaff,8.809155,0.934617,1
+image_02844,55,55,55,55,bishop of llandaff,bishop of llandaff,8.485210,0.927082,1
+image_02847,55,55,55,55,bishop of llandaff,bishop of llandaff,7.176296,0.810512,1
+image_02849,55,55,55,55,bishop of llandaff,bishop of llandaff,8.977440,0.959063,1
+image_02853,55,55,55,55,bishop of llandaff,bishop of llandaff,9.098776,0.958813,1
+image_02854,55,55,55,55,bishop of llandaff,bishop of llandaff,8.258189,0.916950,1
+image_02855,55,55,55,55,bishop of llandaff,bishop of llandaff,9.937097,0.981076,1
+image_02856,55,55,55,55,bishop of llandaff,bishop of llandaff,10.009081,0.983278,1
+image_02857,55,55,55,55,bishop of llandaff,bishop of llandaff,8.781801,0.937729,1
+image_02858,55,55,55,55,bishop of llandaff,bishop of llandaff,7.809437,0.860821,1
+image_02863,85,85,85,85,tree mallow,tree mallow,7.468344,0.854900,1
+image_02870,85,85,85,85,tree mallow,tree mallow,8.001633,0.835231,1
+image_02873,85,85,85,85,tree mallow,tree mallow,8.331375,0.832478,1
+image_02882,85,85,85,85,tree mallow,tree mallow,7.888520,0.854266,1
+image_02883,85,85,85,85,tree mallow,tree mallow,8.070417,0.860167,1
+image_02884,85,85,85,85,tree mallow,tree mallow,6.713167,0.426593,1
+image_02889,85,85,85,85,tree mallow,tree mallow,8.500366,0.879324,1
+image_02890,85,85,85,85,tree mallow,tree mallow,8.009579,0.806681,1
+image_02895,85,85,85,85,tree mallow,tree mallow,7.186682,0.657730,1
+image_02899,85,85,85,85,tree mallow,tree mallow,7.775315,0.709235,1
+image_02900,85,85,85,85,tree mallow,tree mallow,8.366356,0.920977,1
+image_02905,85,85,85,85,tree mallow,tree mallow,5.600940,0.305178,1
+image_02906,85,85,85,85,tree mallow,tree mallow,7.676297,0.631231,1
+image_02908,85,85,85,85,tree mallow,tree mallow,6.591992,0.646190,1
+image_02912,85,85,85,85,tree mallow,tree mallow,8.165540,0.813287,1
+image_02914,85,85,85,85,tree mallow,tree mallow,8.181602,0.836995,1
+image_02916,85,85,85,85,tree mallow,tree mallow,6.433183,0.404719,1
+image_02922,59,59,59,59,pink-yellow dahlia,pink-yellow dahlia,7.790939,0.887398,1
+image_02928,59,59,59,59,pink-yellow dahlia,pink-yellow dahlia,7.784103,0.901439,1
+image_02932,59,59,59,59,pink-yellow dahlia,pink-yellow dahlia,8.088243,0.900141,1
+image_02938,59,59,59,59,pink-yellow dahlia,pink-yellow dahlia,7.856938,0.887256,1
+image_02945,59,59,59,59,pink-yellow dahlia,pink-yellow dahlia,8.631512,0.945559,1
+image_02946,59,59,59,59,pink-yellow dahlia,pink-yellow dahlia,7.996697,0.884511,1
+image_02950,59,59,59,59,pink-yellow dahlia,pink-yellow dahlia,8.956796,0.940462,1
+image_02955,59,59,59,59,pink-yellow dahlia,pink-yellow dahlia,8.672841,0.955993,1
+image_02964,59,59,59,59,pink-yellow dahlia,pink-yellow dahlia,7.522883,0.875700,1
+image_02967,59,59,59,59,pink-yellow dahlia,pink-yellow dahlia,8.991195,0.963857,1
+image_02969,59,59,59,59,pink-yellow dahlia,pink-yellow dahlia,7.066787,0.807554,1
+image_02970,59,59,59,59,pink-yellow dahlia,pink-yellow dahlia,7.254996,0.738430,1
+image_02972,59,59,59,59,pink-yellow dahlia,pink-yellow dahlia,7.789233,0.885103,1
+image_02975,59,59,59,59,pink-yellow dahlia,pink-yellow dahlia,8.450261,0.935543,1
+image_02976,59,59,59,59,pink-yellow dahlia,pink-yellow dahlia,7.116516,0.802056,1
+image_02977,59,59,59,59,pink-yellow dahlia,pink-yellow dahlia,8.524814,0.942575,1
+image_02978,59,59,59,59,pink-yellow dahlia,pink-yellow dahlia,9.271773,0.965047,1
+image_02981,59,59,59,59,pink-yellow dahlia,pink-yellow dahlia,8.897388,0.957627,1
+image_02986,59,59,59,59,pink-yellow dahlia,pink-yellow dahlia,8.457767,0.936026,1
+image_02990,59,59,59,59,pink-yellow dahlia,pink-yellow dahlia,4.781926,0.327819,1
+image_02992,59,59,59,59,pink-yellow dahlia,pink-yellow dahlia,9.030419,0.938334,1
+image_02993,59,59,59,59,pink-yellow dahlia,pink-yellow dahlia,8.001985,0.933738,1
+image_02998,59,59,59,59,pink-yellow dahlia,pink-yellow dahlia,7.267034,0.857749,1
+image_03002,59,59,59,59,pink-yellow dahlia,pink-yellow dahlia,8.561185,0.932388,1
+image_03003,59,59,59,59,pink-yellow dahlia,pink-yellow dahlia,6.551557,0.583611,1
+image_03004,59,59,59,59,pink-yellow dahlia,pink-yellow dahlia,8.696751,0.941723,1
+image_03005,59,59,59,59,pink-yellow dahlia,pink-yellow dahlia,7.527100,0.852875,1
+image_03010,59,59,59,59,pink-yellow dahlia,pink-yellow dahlia,7.993376,0.901078,1
+image_03011,59,59,59,59,pink-yellow dahlia,pink-yellow dahlia,7.704488,0.870662,1
+image_03017,59,59,59,59,pink-yellow dahlia,pink-yellow dahlia,8.399310,0.917690,1
+image_03018,59,59,59,59,pink-yellow dahlia,pink-yellow dahlia,8.125772,0.914178,1
+image_03019,59,59,59,59,pink-yellow dahlia,pink-yellow dahlia,8.163367,0.908174,1
+image_03021,59,59,59,59,pink-yellow dahlia,pink-yellow dahlia,6.994020,0.769031,1
+image_03029,91,91,91,91,bee balm,bee balm,9.783044,0.960925,1
+image_03032,91,91,91,91,bee balm,bee balm,8.941251,0.834337,1
+image_03034,91,91,91,91,bee balm,bee balm,8.636332,0.917598,1
+image_03042,91,91,91,91,bee balm,bee balm,6.632289,0.417786,1
+image_03043,91,91,91,91,bee balm,bee balm,9.075358,0.958646,1
+image_03044,91,37,91,37,bee balm,great masterwort,7.424541,0.602479,0
+image_03048,91,91,91,91,bee balm,bee balm,8.006651,0.768634,1
+image_03054,91,91,91,91,bee balm,bee balm,7.992871,0.847385,1
+image_03056,91,91,91,91,bee balm,bee balm,8.557818,0.881115,1
+image_03060,91,91,91,91,bee balm,bee balm,8.850154,0.933170,1
+image_03061,91,91,91,91,bee balm,bee balm,8.168098,0.862688,1
+image_03064,91,91,91,91,bee balm,bee balm,7.955194,0.811941,1
+image_03065,91,91,91,91,bee balm,bee balm,9.042264,0.935905,1
+image_03066,91,91,91,91,bee balm,bee balm,6.609149,0.662746,1
+image_03068,91,91,91,91,bee balm,bee balm,7.217350,0.426499,1
+image_03070,91,37,91,37,bee balm,great masterwort,7.493271,0.415776,0
+image_03073,91,91,91,91,bee balm,bee balm,7.583405,0.818801,1
+image_03082,91,91,91,91,bee balm,bee balm,6.651217,0.580950,1
+image_03085,91,91,91,91,bee balm,bee balm,9.845262,0.964839,1
+image_03088,91,91,91,91,bee balm,bee balm,8.286675,0.904037,1
+image_03096,10,10,10,10,snapdragon,snapdragon,6.905515,0.450290,1
+image_03097,10,10,10,10,snapdragon,snapdragon,8.930073,0.929550,1
+image_03099,10,10,10,10,snapdragon,snapdragon,6.009470,0.446743,1
+image_03103,10,10,10,10,snapdragon,snapdragon,8.587220,0.900411,1
+image_03108,10,10,10,10,snapdragon,snapdragon,6.776428,0.348713,1
+image_03111,10,10,10,10,snapdragon,snapdragon,6.734111,0.459652,1
+image_03112,10,100,10,100,snapdragon,trumpet creeper,3.645237,0.107650,0
+image_03120,10,10,10,10,snapdragon,snapdragon,6.851651,0.567657,1
+image_03129,10,10,10,10,snapdragon,snapdragon,8.371859,0.843971,1
+image_03131,10,10,10,10,snapdragon,snapdragon,9.000046,0.819388,1
+image_03136,10,10,10,10,snapdragon,snapdragon,6.956575,0.496773,1
+image_03142,10,10,10,10,snapdragon,snapdragon,7.618828,0.767722,1
+image_03152,10,10,10,10,snapdragon,snapdragon,6.932991,0.528281,1
+image_03153,10,10,10,10,snapdragon,snapdragon,7.611486,0.800491,1
+image_03154,10,10,10,10,snapdragon,snapdragon,4.662484,0.197610,1
+image_03155,10,10,10,10,snapdragon,snapdragon,7.625007,0.822171,1
+image_03159,10,10,10,10,snapdragon,snapdragon,8.370857,0.847064,1
+image_03162,10,10,10,10,snapdragon,snapdragon,7.674469,0.675227,1
+image_03163,10,10,10,10,snapdragon,snapdragon,8.298336,0.822390,1
+image_03164,10,10,10,10,snapdragon,snapdragon,7.877944,0.825712,1
+image_03165,10,10,10,10,snapdragon,snapdragon,5.394419,0.245096,1
+image_03166,10,10,10,10,snapdragon,snapdragon,8.678912,0.923157,1
+image_03167,10,10,10,10,snapdragon,snapdragon,8.166777,0.835994,1
+image_03168,10,10,10,10,snapdragon,snapdragon,6.969563,0.664793,1
+image_03179,10,10,10,10,snapdragon,snapdragon,7.343853,0.767299,1
+image_03181,10,10,10,10,snapdragon,snapdragon,7.790649,0.658391,1
+image_03182,64,64,64,64,californian poppy,californian poppy,6.625567,0.485780,1
+image_03189,64,64,64,64,californian poppy,californian poppy,9.570194,0.964224,1
+image_03190,64,63,64,63,californian poppy,silverbush,6.087340,0.386554,0
+image_03195,64,64,64,64,californian poppy,californian poppy,8.975447,0.923563,1
+image_03198,64,64,64,64,californian poppy,californian poppy,9.931532,0.980158,1
+image_03200,64,64,64,64,californian poppy,californian poppy,8.722435,0.934308,1
+image_03201,64,64,64,64,californian poppy,californian poppy,6.849835,0.693413,1
+image_03204,64,64,64,64,californian poppy,californian poppy,7.058136,0.632205,1
+image_03208,64,64,64,64,californian poppy,californian poppy,8.154103,0.876615,1
+image_03209,64,64,64,64,californian poppy,californian poppy,8.352816,0.846580,1
+image_03210,64,64,64,64,californian poppy,californian poppy,8.611698,0.906873,1
+image_03211,64,64,64,64,californian poppy,californian poppy,9.261759,0.937703,1
+image_03214,64,64,64,64,californian poppy,californian poppy,8.347212,0.900083,1
+image_03215,64,64,64,64,californian poppy,californian poppy,9.573056,0.947326,1
+image_03219,64,64,64,64,californian poppy,californian poppy,9.124052,0.929026,1
+image_03221,64,64,64,64,californian poppy,californian poppy,9.453159,0.941427,1
+image_03223,64,64,64,64,californian poppy,californian poppy,9.288109,0.919526,1
+image_03227,64,64,64,64,californian poppy,californian poppy,9.729188,0.951590,1
+image_03228,64,64,64,64,californian poppy,californian poppy,6.720872,0.484573,1
+image_03230,64,64,64,64,californian poppy,californian poppy,9.427005,0.936087,1
+image_03235,64,64,64,64,californian poppy,californian poppy,9.970507,0.955635,1
+image_03236,64,64,64,64,californian poppy,californian poppy,10.090187,0.942199,1
+image_03239,64,64,64,64,californian poppy,californian poppy,7.999129,0.851013,1
+image_03242,64,64,64,64,californian poppy,californian poppy,7.584883,0.799507,1
+image_03243,64,64,64,64,californian poppy,californian poppy,8.503459,0.871265,1
+image_03247,64,64,64,64,californian poppy,californian poppy,8.949097,0.914923,1
+image_03248,64,64,64,64,californian poppy,californian poppy,9.137544,0.917943,1
+image_03263,64,69,64,69,californian poppy,tree poppy,3.806273,0.110100,0
+image_03274,64,64,64,64,californian poppy,californian poppy,8.078824,0.750856,1
+image_03278,64,64,64,64,californian poppy,californian poppy,8.217519,0.853113,1
+image_03279,64,64,64,64,californian poppy,californian poppy,9.702346,0.953866,1
+image_03286,7,7,7,7,bird of paradise,bird of paradise,9.304441,0.914102,1
+image_03287,7,7,7,7,bird of paradise,bird of paradise,10.218266,0.980631,1
+image_03289,7,7,7,7,bird of paradise,bird of paradise,9.216244,0.928813,1
+image_03291,7,7,7,7,bird of paradise,bird of paradise,9.497312,0.949959,1
+image_03294,7,7,7,7,bird of paradise,bird of paradise,9.951904,0.963753,1
+image_03300,7,7,7,7,bird of paradise,bird of paradise,7.929643,0.835933,1
+image_03301,7,7,7,7,bird of paradise,bird of paradise,9.530312,0.948904,1
+image_03302,7,7,7,7,bird of paradise,bird of paradise,7.004889,0.732368,1
+image_03306,7,7,7,7,bird of paradise,bird of paradise,7.612203,0.766551,1
+image_03313,7,7,7,7,bird of paradise,bird of paradise,7.402849,0.822484,1
+image_03315,7,7,7,7,bird of paradise,bird of paradise,9.000832,0.940047,1
+image_03323,7,7,7,7,bird of paradise,bird of paradise,8.867402,0.930208,1
+image_03332,7,7,7,7,bird of paradise,bird of paradise,9.167006,0.856303,1
+image_03334,7,7,7,7,bird of paradise,bird of paradise,9.953546,0.964675,1
+image_03336,7,7,7,7,bird of paradise,bird of paradise,9.714094,0.929479,1
+image_03342,7,7,7,7,bird of paradise,bird of paradise,10.194980,0.962608,1
+image_03345,7,7,7,7,bird of paradise,bird of paradise,8.024427,0.836472,1
+image_03346,7,7,7,7,bird of paradise,bird of paradise,9.208419,0.942033,1
+image_03349,7,7,7,7,bird of paradise,bird of paradise,9.451674,0.927694,1
+image_03351,7,7,7,7,bird of paradise,bird of paradise,7.796813,0.829525,1
+image_03355,7,7,7,7,bird of paradise,bird of paradise,7.934127,0.841574,1
+image_03358,7,7,7,7,bird of paradise,bird of paradise,8.849909,0.930366,1
+image_03364,7,7,7,7,bird of paradise,bird of paradise,9.320660,0.947850,1
+image_03365,7,7,7,7,bird of paradise,bird of paradise,9.682068,0.962185,1
+image_03366,7,7,7,7,bird of paradise,bird of paradise,6.873253,0.663765,1
+image_03367,7,7,7,7,bird of paradise,bird of paradise,9.768476,0.884953,1
+image_03370,22,22,22,22,fritillary,fritillary,6.639719,0.531562,1
+image_03377,22,22,22,22,fritillary,fritillary,6.822032,0.592017,1
+image_03378,22,22,22,22,fritillary,fritillary,5.355705,0.263981,1
+image_03379,22,22,22,22,fritillary,fritillary,8.199533,0.895749,1
+image_03383,22,22,22,22,fritillary,fritillary,5.837463,0.287510,1
+image_03384,22,22,22,22,fritillary,fritillary,10.930006,0.987905,1
+image_03390,22,22,22,22,fritillary,fritillary,10.488796,0.980852,1
+image_03393,22,22,22,22,fritillary,fritillary,8.007759,0.840095,1
+image_03397,22,22,22,22,fritillary,fritillary,9.513453,0.956811,1
+image_03398,22,22,22,22,fritillary,fritillary,8.445784,0.863723,1
+image_03400,22,22,22,22,fritillary,fritillary,9.101406,0.899328,1
+image_03406,22,22,22,22,fritillary,fritillary,9.900043,0.954638,1
+image_03408,22,22,22,22,fritillary,fritillary,6.297370,0.418467,1
+image_03412,22,22,22,22,fritillary,fritillary,9.915798,0.967461,1
+image_03424,22,22,22,22,fritillary,fritillary,7.961965,0.770636,1
+image_03426,22,22,22,22,fritillary,fritillary,7.993285,0.880356,1
+image_03427,22,22,22,22,fritillary,fritillary,9.309072,0.910268,1
+image_03428,22,22,22,22,fritillary,fritillary,9.973043,0.976182,1
+image_03434,22,22,22,22,fritillary,fritillary,9.724598,0.959255,1
+image_03436,22,22,22,22,fritillary,fritillary,9.964880,0.969724,1
+image_03440,22,22,22,22,fritillary,fritillary,8.591478,0.917597,1
+image_03441,22,22,22,22,fritillary,fritillary,6.945131,0.608431,1
+image_03442,22,22,22,22,fritillary,fritillary,7.672649,0.771515,1
+image_03450,22,22,22,22,fritillary,fritillary,9.883400,0.977242,1
+image_03452,22,22,22,22,fritillary,fritillary,10.338554,0.980339,1
+image_03458,22,41,22,41,fritillary,daffodil,6.494572,0.474139,0
+image_03459,22,22,22,22,fritillary,fritillary,9.492363,0.948510,1
+image_03463,29,29,29,29,sweet william,sweet william,7.841493,0.765770,1
+image_03464,29,31,29,31,sweet william,garden phlox,4.310214,0.150409,0
+image_03465,29,30,29,30,sweet william,carnation,5.047135,0.271984,0
+image_03466,29,0,29,0,sweet william,pink primrose,5.251034,0.240376,0
+image_03468,29,29,29,29,sweet william,sweet william,5.160440,0.263817,1
+image_03477,29,29,29,29,sweet william,sweet william,6.523441,0.439135,1
+image_03478,29,31,29,31,sweet william,garden phlox,6.591345,0.514593,0
+image_03483,29,29,29,29,sweet william,sweet william,9.323340,0.951984,1
+image_03486,29,29,29,29,sweet william,sweet william,8.316092,0.907369,1
+image_03488,29,29,29,29,sweet william,sweet william,8.380019,0.862202,1
+image_03494,29,29,29,29,sweet william,sweet william,4.812388,0.320931,1
+image_03495,29,29,29,29,sweet william,sweet william,4.555045,0.226212,1
+image_03500,29,29,29,29,sweet william,sweet william,7.927613,0.851164,1
+image_03510,29,29,29,29,sweet william,sweet william,8.648177,0.937950,1
+image_03512,29,29,29,29,sweet william,sweet william,8.022504,0.816763,1
+image_03520,29,29,29,29,sweet william,sweet william,6.400984,0.521944,1
+image_03521,29,29,29,29,sweet william,sweet william,9.306687,0.958656,1
+image_03524,29,29,29,29,sweet william,sweet william,7.852282,0.804679,1
+image_03525,29,29,29,29,sweet william,sweet william,6.902946,0.582406,1
+image_03526,29,29,29,29,sweet william,sweet william,7.241158,0.690463,1
+image_03527,29,29,29,29,sweet william,sweet william,9.954120,0.975650,1
+image_03532,29,29,29,29,sweet william,sweet william,9.034927,0.948243,1
+image_03533,29,29,29,29,sweet william,sweet william,6.682555,0.473178,1
+image_03538,29,29,29,29,sweet william,sweet william,9.403771,0.967201,1
+image_03539,29,29,29,29,sweet william,sweet william,8.501636,0.721044,1
+image_03541,29,2,29,2,sweet william,canterbury bells,5.515242,0.269674,0
+image_03548,71,71,71,71,azalea,azalea,8.957725,0.936996,1
+image_03549,71,71,71,71,azalea,azalea,8.038218,0.885732,1
+image_03552,71,71,71,71,azalea,azalea,8.562806,0.928916,1
+image_03554,71,71,71,71,azalea,azalea,6.302510,0.530439,1
+image_03556,71,71,71,71,azalea,azalea,7.330560,0.679061,1
+image_03558,71,31,71,31,azalea,garden phlox,5.647122,0.248158,0
+image_03559,71,71,71,71,azalea,azalea,8.410016,0.919596,1
+image_03568,71,71,71,71,azalea,azalea,7.103099,0.679373,1
+image_03574,71,71,71,71,azalea,azalea,7.844556,0.836634,1
+image_03578,71,71,71,71,azalea,azalea,5.955043,0.348312,1
+image_03587,71,71,71,71,azalea,azalea,7.602128,0.769362,1
+image_03589,71,71,71,71,azalea,azalea,5.056777,0.265896,1
+image_03590,71,71,71,71,azalea,azalea,7.407113,0.646956,1
+image_03593,71,71,71,71,azalea,azalea,7.832452,0.748054,1
+image_03594,71,71,71,71,azalea,azalea,5.670393,0.365406,1
+image_03596,71,71,71,71,azalea,azalea,7.804365,0.865322,1
+image_03598,71,71,71,71,azalea,azalea,5.436208,0.352195,1
+image_03601,71,100,71,100,azalea,trumpet creeper,5.632195,0.233756,0
+image_03603,71,71,71,71,azalea,azalea,7.501184,0.772290,1
+image_03608,71,71,71,71,azalea,azalea,6.218680,0.535631,1
+image_03610,71,71,71,71,azalea,azalea,4.289820,0.151763,1
+image_03617,71,71,71,71,azalea,azalea,6.472245,0.586214,1
+image_03620,71,71,71,71,azalea,azalea,7.113257,0.742720,1
+image_03621,71,71,71,71,azalea,azalea,6.690944,0.731897,1
+image_03623,71,71,71,71,azalea,azalea,6.901375,0.739922,1
+image_03624,71,71,71,71,azalea,azalea,5.731833,0.343226,1
+image_03625,71,71,71,71,azalea,azalea,5.889078,0.519747,1
+image_03627,71,71,71,71,azalea,azalea,6.461339,0.518749,1
+image_03634,71,71,71,71,azalea,azalea,5.927327,0.530628,1
+image_03641,52,52,52,52,primula,primula,7.784533,0.844553,1
+image_03643,52,52,52,52,primula,primula,6.684577,0.494757,1
+image_03645,52,52,52,52,primula,primula,7.389810,0.710759,1
+image_03646,52,52,52,52,primula,primula,8.099617,0.839850,1
+image_03651,52,52,52,52,primula,primula,7.289103,0.633637,1
+image_03660,52,52,52,52,primula,primula,9.108366,0.937001,1
+image_03661,52,52,52,52,primula,primula,6.345600,0.421159,1
+image_03663,52,52,52,52,primula,primula,6.363142,0.633231,1
+image_03665,52,52,52,52,primula,primula,7.118566,0.453513,1
+image_03666,52,52,52,52,primula,primula,6.963130,0.674573,1
+image_03669,52,52,52,52,primula,primula,6.276906,0.552096,1
+image_03670,52,52,52,52,primula,primula,7.250474,0.746035,1
+image_03673,52,52,52,52,primula,primula,8.748720,0.930094,1
+image_03681,52,52,52,52,primula,primula,9.419743,0.939222,1
+image_03689,52,52,52,52,primula,primula,7.206218,0.765284,1
+image_03691,52,52,52,52,primula,primula,6.450019,0.522092,1
+image_03693,52,52,52,52,primula,primula,5.748669,0.386692,1
+image_03695,52,52,52,52,primula,primula,7.203549,0.687473,1
+image_03697,52,44,52,44,primula,bolero deep blue,5.611339,0.381020,0
+image_03699,52,52,52,52,primula,primula,8.943497,0.920677,1
+image_03706,52,52,52,52,primula,primula,8.632181,0.881108,1
+image_03707,52,52,52,52,primula,primula,4.903044,0.251118,1
+image_03708,52,52,52,52,primula,primula,8.100592,0.907899,1
+image_03709,52,52,52,52,primula,primula,7.402752,0.689866,1
+image_03723,52,52,52,52,primula,primula,8.916307,0.907054,1
+image_03727,52,52,52,52,primula,primula,9.686335,0.967631,1
+image_03729,52,52,52,52,primula,primula,8.707014,0.925794,1
+image_03732,52,52,52,52,primula,primula,6.305460,0.537324,1
+image_03737,36,36,36,36,cape flower,cape flower,6.891937,0.602148,1
+image_03740,36,36,36,36,cape flower,cape flower,8.187367,0.854438,1
+image_03741,36,36,36,36,cape flower,cape flower,9.693486,0.950849,1
+image_03744,36,36,36,36,cape flower,cape flower,9.244456,0.929250,1
+image_03748,36,36,36,36,cape flower,cape flower,8.951467,0.909812,1
+image_03760,36,36,36,36,cape flower,cape flower,8.740656,0.877752,1
+image_03763,36,36,36,36,cape flower,cape flower,6.334467,0.478200,1
+image_03768,36,36,36,36,cape flower,cape flower,8.343871,0.851493,1
+image_03771,36,36,36,36,cape flower,cape flower,8.056052,0.860667,1
+image_03774,36,36,36,36,cape flower,cape flower,8.087448,0.855418,1
+image_03777,36,36,36,36,cape flower,cape flower,8.527682,0.922593,1
+image_03778,36,36,36,36,cape flower,cape flower,9.163864,0.943298,1
+image_03779,36,36,36,36,cape flower,cape flower,8.061607,0.891868,1
+image_03782,36,36,36,36,cape flower,cape flower,8.476928,0.896267,1
+image_03783,36,36,36,36,cape flower,cape flower,8.643513,0.920235,1
+image_03788,36,36,36,36,cape flower,cape flower,9.611668,0.940537,1
+image_03789,36,36,36,36,cape flower,cape flower,8.934753,0.922642,1
+image_03790,36,36,36,36,cape flower,cape flower,9.389155,0.949157,1
+image_03793,36,36,36,36,cape flower,cape flower,10.084281,0.963327,1
+image_03794,36,36,36,36,cape flower,cape flower,9.851438,0.958708,1
+image_03801,36,36,36,36,cape flower,cape flower,10.095014,0.969251,1
+image_03804,36,36,36,36,cape flower,cape flower,8.885920,0.946655,1
+image_03805,36,36,36,36,cape flower,cape flower,9.171859,0.924124,1
+image_03810,36,36,36,36,cape flower,cape flower,9.401103,0.931987,1
+image_03811,36,36,36,36,cape flower,cape flower,8.638004,0.935442,1
+image_03816,36,36,36,36,cape flower,cape flower,8.619647,0.934613,1
+image_03817,36,36,36,36,cape flower,cape flower,8.583182,0.892184,1
+image_03825,36,36,36,36,cape flower,cape flower,8.653359,0.912857,1
+image_03827,36,36,36,36,cape flower,cape flower,7.851358,0.694518,1
+image_03829,16,16,16,16,purple coneflower,purple coneflower,8.067195,0.866609,1
+image_03830,16,16,16,16,purple coneflower,purple coneflower,9.454648,0.961987,1
+image_03831,16,16,16,16,purple coneflower,purple coneflower,8.929492,0.916882,1
+image_03834,16,16,16,16,purple coneflower,purple coneflower,9.472247,0.962245,1
+image_03835,16,16,16,16,purple coneflower,purple coneflower,9.863062,0.973437,1
+image_03837,16,16,16,16,purple coneflower,purple coneflower,9.473065,0.964949,1
+image_03841,16,16,16,16,purple coneflower,purple coneflower,9.601395,0.955644,1
+image_03845,16,16,16,16,purple coneflower,purple coneflower,8.368137,0.877335,1
+image_03858,16,16,16,16,purple coneflower,purple coneflower,8.929125,0.935805,1
+image_03865,16,16,16,16,purple coneflower,purple coneflower,9.344962,0.947584,1
+image_03868,16,16,16,16,purple coneflower,purple coneflower,9.083300,0.933884,1
+image_03869,16,16,16,16,purple coneflower,purple coneflower,9.383120,0.958057,1
+image_03871,16,16,16,16,purple coneflower,purple coneflower,8.203090,0.910519,1
+image_03872,16,16,16,16,purple coneflower,purple coneflower,10.066554,0.976819,1
+image_03876,16,16,16,16,purple coneflower,purple coneflower,8.981579,0.958864,1
+image_03877,16,16,16,16,purple coneflower,purple coneflower,8.379374,0.915258,1
+image_03878,16,16,16,16,purple coneflower,purple coneflower,8.144685,0.906008,1
+image_03882,16,16,16,16,purple coneflower,purple coneflower,8.628055,0.927883,1
+image_03884,16,16,16,16,purple coneflower,purple coneflower,8.893007,0.927101,1
+image_03885,16,16,16,16,purple coneflower,purple coneflower,9.601937,0.970851,1
+image_03887,16,16,16,16,purple coneflower,purple coneflower,8.618917,0.911748,1
+image_03896,16,16,16,16,purple coneflower,purple coneflower,10.554464,0.982566,1
+image_03899,16,16,16,16,purple coneflower,purple coneflower,8.987030,0.943112,1
+image_03905,16,16,16,16,purple coneflower,purple coneflower,9.240829,0.948272,1
+image_03909,16,16,16,16,purple coneflower,purple coneflower,8.661319,0.912885,1
+image_03912,16,16,16,16,purple coneflower,purple coneflower,7.945302,0.870595,1
+image_03913,50,50,50,50,petunia,petunia,6.014730,0.271853,1
+image_03914,50,85,50,85,petunia,tree mallow,6.068913,0.463157,0
+image_03916,50,0,50,0,petunia,pink primrose,4.584041,0.139769,0
+image_03917,50,50,50,50,petunia,petunia,5.664045,0.268743,1
+image_03922,50,50,50,50,petunia,petunia,6.551356,0.646635,1
+image_03929,50,50,50,50,petunia,petunia,5.612692,0.469702,1
+image_03930,50,29,50,29,petunia,sweet william,5.986938,0.300360,0
+image_03937,50,50,50,50,petunia,petunia,6.305553,0.428192,1
+image_03942,50,85,50,85,petunia,tree mallow,4.985595,0.257337,0
+image_03943,50,50,50,50,petunia,petunia,5.152938,0.197399,1
+image_03944,50,85,50,85,petunia,tree mallow,6.149762,0.460890,0
+image_03945,50,85,50,85,petunia,tree mallow,7.115485,0.611862,0
+image_03946,50,75,50,75,petunia,morning glory,5.314239,0.284078,0
+image_03947,50,85,50,85,petunia,tree mallow,4.316112,0.115317,0
+image_03949,50,50,50,50,petunia,petunia,4.258842,0.156768,1
+image_03951,50,50,50,50,petunia,petunia,5.531409,0.515322,1
+image_03955,50,50,50,50,petunia,petunia,6.241356,0.514153,1
+image_03956,50,50,50,50,petunia,petunia,4.252242,0.117780,1
+image_03958,50,31,50,31,petunia,garden phlox,6.847830,0.621262,0
+image_03960,50,31,50,31,petunia,garden phlox,6.797765,0.466638,0
+image_03962,50,85,50,85,petunia,tree mallow,5.871730,0.348309,0
+image_03965,50,0,50,0,petunia,pink primrose,5.047786,0.284034,0
+image_03969,50,85,50,85,petunia,tree mallow,6.445385,0.382317,0
+image_03970,50,31,50,31,petunia,garden phlox,6.075105,0.485608,0
+image_03981,50,31,50,31,petunia,garden phlox,5.536028,0.333776,0
+image_03983,50,31,50,31,petunia,garden phlox,7.466422,0.737314,0
+image_03985,50,31,50,31,petunia,garden phlox,5.014875,0.216641,0
+image_03986,50,50,50,50,petunia,petunia,5.764071,0.325980,1
+image_03988,50,97,50,97,petunia,mexican petunia,6.145055,0.249401,0
+image_03998,11,11,11,11,colt's foot,colt's foot,7.046626,0.748346,1
+image_03999,11,11,11,11,colt's foot,colt's foot,9.258321,0.946378,1
+image_04000,11,11,11,11,colt's foot,colt's foot,9.166230,0.948525,1
+image_04004,11,11,11,11,colt's foot,colt's foot,7.652288,0.539330,1
+image_04006,11,11,11,11,colt's foot,colt's foot,9.907852,0.865467,1
+image_04007,11,11,11,11,colt's foot,colt's foot,9.013874,0.709855,1
+image_04008,11,11,11,11,colt's foot,colt's foot,7.315027,0.639433,1
+image_04012,11,11,11,11,colt's foot,colt's foot,6.071355,0.483116,1
+image_04013,11,11,11,11,colt's foot,colt's foot,7.883809,0.517243,1
+image_04014,11,11,11,11,colt's foot,colt's foot,9.847054,0.970257,1
+image_04022,11,11,11,11,colt's foot,colt's foot,6.111407,0.405788,1
+image_04024,11,11,11,11,colt's foot,colt's foot,10.038457,0.906980,1
+image_04026,11,11,11,11,colt's foot,colt's foot,8.441337,0.795996,1
+image_04038,11,11,11,11,colt's foot,colt's foot,8.053337,0.606076,1
+image_04043,11,11,11,11,colt's foot,colt's foot,11.122404,0.986834,1
+image_04047,11,11,11,11,colt's foot,colt's foot,10.027023,0.965497,1
+image_04049,11,11,11,11,colt's foot,colt's foot,9.546230,0.928490,1
+image_04050,11,11,11,11,colt's foot,colt's foot,9.709862,0.863825,1
+image_04053,11,11,11,11,colt's foot,colt's foot,7.952065,0.488551,1
+image_04056,11,11,11,11,colt's foot,colt's foot,8.620864,0.567999,1
+image_04068,11,11,11,11,colt's foot,colt's foot,9.134270,0.839742,1
+image_04069,11,11,11,11,colt's foot,colt's foot,9.412508,0.893517,1
+image_04074,11,11,11,11,colt's foot,colt's foot,7.760795,0.570922,1
+image_04075,11,49,11,49,colt's foot,common dandelion,8.115277,0.593318,0
+image_04077,11,11,11,11,colt's foot,colt's foot,9.953192,0.959820,1
+image_04080,11,11,11,11,colt's foot,colt's foot,7.637624,0.451015,1
+image_04087,28,28,28,28,artichoke,artichoke,9.019976,0.904494,1
+image_04094,28,28,28,28,artichoke,artichoke,7.723219,0.689405,1
+image_04095,28,13,28,13,artichoke,spear thistle,7.904635,0.565964,0
+image_04096,28,28,28,28,artichoke,artichoke,8.441833,0.850772,1
+image_04097,28,28,28,28,artichoke,artichoke,8.264511,0.805628,1
+image_04103,28,28,28,28,artichoke,artichoke,7.186691,0.654325,1
+image_04105,28,28,28,28,artichoke,artichoke,9.404452,0.900316,1
+image_04106,28,28,28,28,artichoke,artichoke,8.706266,0.902253,1
+image_04110,28,28,28,28,artichoke,artichoke,9.183172,0.926744,1
+image_04113,28,28,28,28,artichoke,artichoke,8.781939,0.879928,1
+image_04118,28,28,28,28,artichoke,artichoke,8.551738,0.797926,1
+image_04121,28,28,28,28,artichoke,artichoke,9.434372,0.950761,1
+image_04124,28,28,28,28,artichoke,artichoke,7.820661,0.829218,1
+image_04126,28,28,28,28,artichoke,artichoke,8.758583,0.938097,1
+image_04128,28,28,28,28,artichoke,artichoke,9.470768,0.950226,1
+image_04133,28,28,28,28,artichoke,artichoke,10.013389,0.955861,1
+image_04134,28,28,28,28,artichoke,artichoke,7.620848,0.687125,1
+image_04135,28,28,28,28,artichoke,artichoke,7.926708,0.862573,1
+image_04137,28,28,28,28,artichoke,artichoke,9.274341,0.917239,1
+image_04142,28,28,28,28,artichoke,artichoke,8.116555,0.831091,1
+image_04143,28,28,28,28,artichoke,artichoke,9.190435,0.920838,1
+image_04146,28,28,28,28,artichoke,artichoke,9.937781,0.967470,1
+image_04150,28,28,28,28,artichoke,artichoke,7.633594,0.738221,1
+image_04159,51,51,51,51,wild pansy,wild pansy,8.888520,0.933657,1
+image_04162,51,51,51,51,wild pansy,wild pansy,8.956289,0.951507,1
+image_04165,51,51,51,51,wild pansy,wild pansy,8.460413,0.914805,1
+image_04168,51,51,51,51,wild pansy,wild pansy,7.366488,0.766923,1
+image_04172,51,51,51,51,wild pansy,wild pansy,8.398745,0.910275,1
+image_04173,51,51,51,51,wild pansy,wild pansy,8.556584,0.897572,1
+image_04180,51,51,51,51,wild pansy,wild pansy,8.102139,0.910995,1
+image_04187,51,51,51,51,wild pansy,wild pansy,8.086196,0.879784,1
+image_04191,51,51,51,51,wild pansy,wild pansy,7.238251,0.722645,1
+image_04194,51,51,51,51,wild pansy,wild pansy,6.762441,0.684177,1
+image_04195,51,51,51,51,wild pansy,wild pansy,7.595945,0.822786,1
+image_04198,51,51,51,51,wild pansy,wild pansy,6.973805,0.700536,1
+image_04201,51,51,51,51,wild pansy,wild pansy,8.219559,0.859647,1
+image_04202,51,51,51,51,wild pansy,wild pansy,8.022076,0.848595,1
+image_04203,51,51,51,51,wild pansy,wild pansy,8.077899,0.895455,1
+image_04204,51,51,51,51,wild pansy,wild pansy,6.842870,0.655379,1
+image_04207,51,51,51,51,wild pansy,wild pansy,7.570460,0.727658,1
+image_04208,51,51,51,51,wild pansy,wild pansy,5.734271,0.397259,1
+image_04209,51,51,51,51,wild pansy,wild pansy,7.935786,0.869191,1
+image_04210,51,51,51,51,wild pansy,wild pansy,7.317187,0.686936,1
+image_04211,51,51,51,51,wild pansy,wild pansy,7.710873,0.790261,1
+image_04214,51,51,51,51,wild pansy,wild pansy,7.773517,0.832295,1
+image_04219,51,51,51,51,wild pansy,wild pansy,8.808211,0.913893,1
+image_04232,51,51,51,51,wild pansy,wild pansy,7.118165,0.547760,1
+image_04234,51,51,51,51,wild pansy,wild pansy,7.872867,0.710199,1
+image_04241,51,51,51,51,wild pansy,wild pansy,8.686332,0.930045,1
+image_04245,17,17,17,17,peruvian lily,peruvian lily,7.833395,0.891159,1
+image_04249,17,14,17,14,peruvian lily,yellow iris,5.474061,0.296836,0
+image_04250,17,17,17,17,peruvian lily,peruvian lily,5.433703,0.372883,1
+image_04255,17,17,17,17,peruvian lily,peruvian lily,6.869236,0.659202,1
+image_04257,17,17,17,17,peruvian lily,peruvian lily,7.061415,0.773227,1
+image_04259,17,17,17,17,peruvian lily,peruvian lily,7.004317,0.673503,1
+image_04260,17,17,17,17,peruvian lily,peruvian lily,7.124265,0.783621,1
+image_04265,17,17,17,17,peruvian lily,peruvian lily,6.805964,0.786588,1
+image_04266,17,90,17,90,peruvian lily,hippeastrum,6.227368,0.432989,0
+image_04270,17,0,17,0,peruvian lily,pink primrose,6.073636,0.414251,0
+image_04271,17,17,17,17,peruvian lily,peruvian lily,7.777710,0.820731,1
+image_04277,17,17,17,17,peruvian lily,peruvian lily,7.326269,0.697622,1
+image_04283,17,17,17,17,peruvian lily,peruvian lily,6.484405,0.460257,1
+image_04284,17,17,17,17,peruvian lily,peruvian lily,8.493421,0.863449,1
+image_04285,17,17,17,17,peruvian lily,peruvian lily,7.917364,0.912314,1
+image_04288,17,17,17,17,peruvian lily,peruvian lily,8.301133,0.932119,1
+image_04289,17,17,17,17,peruvian lily,peruvian lily,6.516191,0.734725,1
+image_04293,17,17,17,17,peruvian lily,peruvian lily,7.267181,0.864385,1
+image_04297,17,17,17,17,peruvian lily,peruvian lily,5.368407,0.328025,1
+image_04300,17,17,17,17,peruvian lily,peruvian lily,5.467143,0.285609,1
+image_04307,17,17,17,17,peruvian lily,peruvian lily,7.159494,0.671864,1
+image_04310,17,17,17,17,peruvian lily,peruvian lily,6.981525,0.772810,1
+image_04314,17,17,17,17,peruvian lily,peruvian lily,5.677476,0.500260,1
+image_04318,17,17,17,17,peruvian lily,peruvian lily,6.314281,0.666803,1
+image_04321,17,17,17,17,peruvian lily,peruvian lily,6.385246,0.639286,1
+image_04328,35,35,35,35,ruby-lipped cattleya,ruby-lipped cattleya,7.451499,0.669038,1
+image_04330,35,35,35,35,ruby-lipped cattleya,ruby-lipped cattleya,8.835750,0.852695,1
+image_04332,35,35,35,35,ruby-lipped cattleya,ruby-lipped cattleya,9.574323,0.950680,1
+image_04334,35,35,35,35,ruby-lipped cattleya,ruby-lipped cattleya,9.226634,0.929506,1
+image_04336,35,35,35,35,ruby-lipped cattleya,ruby-lipped cattleya,9.747670,0.937519,1
+image_04337,35,6,35,6,ruby-lipped cattleya,moon orchid,8.717490,0.714347,0
+image_04338,35,35,35,35,ruby-lipped cattleya,ruby-lipped cattleya,8.921351,0.902741,1
+image_04339,35,35,35,35,ruby-lipped cattleya,ruby-lipped cattleya,8.645606,0.876348,1
+image_04342,35,35,35,35,ruby-lipped cattleya,ruby-lipped cattleya,4.282919,0.166256,1
+image_04349,35,35,35,35,ruby-lipped cattleya,ruby-lipped cattleya,7.343006,0.782418,1
+image_04351,35,35,35,35,ruby-lipped cattleya,ruby-lipped cattleya,8.893957,0.915876,1
+image_04358,35,35,35,35,ruby-lipped cattleya,ruby-lipped cattleya,9.839038,0.965910,1
+image_04359,35,35,35,35,ruby-lipped cattleya,ruby-lipped cattleya,9.851037,0.942842,1
+image_04361,35,35,35,35,ruby-lipped cattleya,ruby-lipped cattleya,9.481882,0.914946,1
+image_04364,35,35,35,35,ruby-lipped cattleya,ruby-lipped cattleya,9.676096,0.878920,1
+image_04365,35,35,35,35,ruby-lipped cattleya,ruby-lipped cattleya,9.647620,0.919863,1
+image_04369,35,35,35,35,ruby-lipped cattleya,ruby-lipped cattleya,8.210285,0.763884,1
+image_04378,35,35,35,35,ruby-lipped cattleya,ruby-lipped cattleya,10.057547,0.947906,1
+image_04381,35,35,35,35,ruby-lipped cattleya,ruby-lipped cattleya,8.178062,0.846001,1
+image_04383,35,35,35,35,ruby-lipped cattleya,ruby-lipped cattleya,8.704558,0.733199,1
+image_04385,35,35,35,35,ruby-lipped cattleya,ruby-lipped cattleya,10.438764,0.971708,1
+image_04387,35,35,35,35,ruby-lipped cattleya,ruby-lipped cattleya,9.963592,0.937308,1
+image_04403,89,89,89,89,canna lily,canna lily,6.824650,0.460950,1
+image_04405,89,89,89,89,canna lily,canna lily,7.765378,0.785418,1
+image_04414,89,89,89,89,canna lily,canna lily,6.719211,0.600607,1
+image_04415,89,89,89,89,canna lily,canna lily,8.140990,0.874514,1
+image_04417,89,89,89,89,canna lily,canna lily,6.156168,0.476369,1
+image_04419,89,45,89,45,canna lily,wallflower,4.007689,0.142615,0
+image_04421,89,89,89,89,canna lily,canna lily,6.462391,0.601889,1
+image_04422,89,89,89,89,canna lily,canna lily,7.166770,0.558180,1
+image_04425,89,89,89,89,canna lily,canna lily,5.719564,0.322026,1
+image_04428,89,89,89,89,canna lily,canna lily,5.455168,0.300954,1
+image_04429,89,89,89,89,canna lily,canna lily,8.047406,0.766300,1
+image_04435,89,89,89,89,canna lily,canna lily,9.242384,0.936231,1
+image_04436,89,89,89,89,canna lily,canna lily,8.193169,0.858661,1
+image_04439,89,89,89,89,canna lily,canna lily,6.954422,0.706470,1
+image_04442,89,89,89,89,canna lily,canna lily,8.302959,0.868572,1
+image_04447,89,89,89,89,canna lily,canna lily,7.266514,0.659809,1
+image_04460,89,89,89,89,canna lily,canna lily,7.047887,0.666609,1
+image_04465,89,89,89,89,canna lily,canna lily,6.990394,0.672867,1
+image_04469,89,17,89,17,canna lily,peruvian lily,4.249712,0.175901,0
+image_04471,89,89,89,89,canna lily,canna lily,7.713271,0.766610,1
+image_04474,89,89,89,89,canna lily,canna lily,6.281565,0.608574,1
+image_04475,89,89,89,89,canna lily,canna lily,8.727076,0.925462,1
+image_04477,89,100,89,100,canna lily,trumpet creeper,6.641492,0.406346,0
+image_04478,89,89,89,89,canna lily,canna lily,7.194630,0.598800,1
+image_04487,70,70,70,70,gazania,gazania,8.058946,0.816706,1
+image_04495,70,70,70,70,gazania,gazania,8.290185,0.894435,1
+image_04496,70,70,70,70,gazania,gazania,8.337748,0.909266,1
+image_04498,70,70,70,70,gazania,gazania,6.805346,0.626548,1
+image_04501,70,70,70,70,gazania,gazania,7.548457,0.750553,1
+image_04503,70,70,70,70,gazania,gazania,8.554197,0.703461,1
+image_04506,70,70,70,70,gazania,gazania,6.559659,0.402691,1
+image_04509,70,70,70,70,gazania,gazania,7.934962,0.872672,1
+image_04510,70,70,70,70,gazania,gazania,8.157766,0.870931,1
+image_04513,70,70,70,70,gazania,gazania,8.266604,0.891259,1
+image_04520,70,70,70,70,gazania,gazania,7.083979,0.759247,1
+image_04525,70,70,70,70,gazania,gazania,8.209471,0.884251,1
+image_04527,70,70,70,70,gazania,gazania,9.046680,0.904171,1
+image_04529,70,70,70,70,gazania,gazania,8.165269,0.876323,1
+image_04530,70,70,70,70,gazania,gazania,8.465992,0.783723,1
+image_04535,70,70,70,70,gazania,gazania,7.414371,0.719272,1
+image_04536,70,70,70,70,gazania,gazania,8.278346,0.718539,1
+image_04542,70,70,70,70,gazania,gazania,5.688761,0.344779,1
+image_04545,70,99,70,99,gazania,blanket flower,6.192225,0.390674,0
+image_04549,70,70,70,70,gazania,gazania,8.987588,0.930521,1
+image_04552,70,70,70,70,gazania,gazania,8.955961,0.879927,1
+image_04553,70,70,70,70,gazania,gazania,8.107176,0.708430,1
+image_04555,70,70,70,70,gazania,gazania,8.025054,0.897813,1
+image_04563,39,39,39,39,lenten rose,lenten rose,7.884934,0.863870,1
+image_04566,39,96,39,96,lenten rose,mallow,6.416871,0.416508,0
+image_04569,39,93,39,93,lenten rose,foxglove,5.317071,0.259137,0
+image_04572,39,39,39,39,lenten rose,lenten rose,8.449514,0.866035,1
+image_04575,39,39,39,39,lenten rose,lenten rose,7.796728,0.702817,1
+image_04576,39,39,39,39,lenten rose,lenten rose,8.665688,0.874630,1
+image_04580,39,39,39,39,lenten rose,lenten rose,8.232888,0.882852,1
+image_04585,39,39,39,39,lenten rose,lenten rose,5.005489,0.290212,1
+image_04588,39,39,39,39,lenten rose,lenten rose,9.227322,0.849826,1
+image_04591,39,86,39,86,lenten rose,magnolia,5.203227,0.247393,0
+image_04593,39,39,39,39,lenten rose,lenten rose,6.765914,0.601039,1
+image_04594,39,39,39,39,lenten rose,lenten rose,7.553432,0.633312,1
+image_04600,39,39,39,39,lenten rose,lenten rose,10.040970,0.963326,1
+image_04603,39,39,39,39,lenten rose,lenten rose,7.381901,0.594810,1
+image_04605,39,39,39,39,lenten rose,lenten rose,7.040633,0.728355,1
+image_04608,39,39,39,39,lenten rose,lenten rose,9.523169,0.893581,1
+image_04610,39,39,39,39,lenten rose,lenten rose,6.641464,0.578544,1
+image_04614,39,39,39,39,lenten rose,lenten rose,8.273972,0.849601,1
+image_04622,39,39,39,39,lenten rose,lenten rose,9.746868,0.944356,1
+image_04623,39,39,39,39,lenten rose,lenten rose,5.213128,0.264750,1
+image_04626,47,47,47,47,buttercup,buttercup,9.741459,0.923000,1
+image_04628,47,47,47,47,buttercup,buttercup,9.764605,0.938312,1
+image_04631,47,47,47,47,buttercup,buttercup,9.816069,0.929640,1
+image_04635,47,47,47,47,buttercup,buttercup,8.182872,0.782082,1
+image_04640,47,47,47,47,buttercup,buttercup,9.173937,0.877361,1
+image_04645,47,47,47,47,buttercup,buttercup,9.785545,0.950821,1
+image_04649,47,47,47,47,buttercup,buttercup,8.378981,0.691544,1
+image_04651,47,47,47,47,buttercup,buttercup,9.212575,0.847692,1
+image_04654,47,47,47,47,buttercup,buttercup,7.923373,0.791158,1
+image_04657,47,47,47,47,buttercup,buttercup,6.641854,0.474984,1
+image_04663,47,47,47,47,buttercup,buttercup,8.280796,0.869343,1
+image_04664,47,47,47,47,buttercup,buttercup,8.104952,0.784264,1
+image_04666,47,47,47,47,buttercup,buttercup,8.985247,0.888114,1
+image_04672,47,47,47,47,buttercup,buttercup,7.644996,0.799817,1
+image_04673,47,47,47,47,buttercup,buttercup,5.197651,0.324367,1
+image_04679,47,47,47,47,buttercup,buttercup,7.776755,0.761151,1
+image_04680,47,47,47,47,buttercup,buttercup,6.479871,0.454143,1
+image_04690,47,47,47,47,buttercup,buttercup,7.824873,0.815673,1
+image_04693,47,47,47,47,buttercup,buttercup,7.227988,0.611995,1
+image_04694,47,47,47,47,buttercup,buttercup,8.435732,0.693975,1
+image_04695,47,47,47,47,buttercup,buttercup,8.515516,0.763809,1
+image_04696,54,54,54,54,pelargonium,pelargonium,7.972771,0.880652,1
+image_04698,54,54,54,54,pelargonium,pelargonium,7.866446,0.759395,1
+image_04701,54,54,54,54,pelargonium,pelargonium,8.004629,0.802209,1
+image_04703,54,54,54,54,pelargonium,pelargonium,7.134538,0.736891,1
+image_04707,54,54,54,54,pelargonium,pelargonium,7.679459,0.749483,1
+image_04716,54,54,54,54,pelargonium,pelargonium,8.346801,0.892990,1
+image_04723,54,54,54,54,pelargonium,pelargonium,6.698074,0.552477,1
+image_04726,54,54,54,54,pelargonium,pelargonium,8.533255,0.830631,1
+image_04729,54,54,54,54,pelargonium,pelargonium,8.398804,0.846263,1
+image_04732,54,54,54,54,pelargonium,pelargonium,7.305207,0.534245,1
+image_04734,54,54,54,54,pelargonium,pelargonium,8.751771,0.889724,1
+image_04735,54,54,54,54,pelargonium,pelargonium,7.563017,0.762305,1
+image_04737,54,54,54,54,pelargonium,pelargonium,7.558118,0.830289,1
+image_04739,54,54,54,54,pelargonium,pelargonium,7.521091,0.750430,1
+image_04744,54,54,54,54,pelargonium,pelargonium,7.345832,0.707775,1
+image_04745,54,54,54,54,pelargonium,pelargonium,8.210230,0.855020,1
+image_04746,54,54,54,54,pelargonium,pelargonium,8.292453,0.879636,1
+image_04757,54,54,54,54,pelargonium,pelargonium,7.683475,0.806844,1
+image_04759,54,54,54,54,pelargonium,pelargonium,7.967273,0.807908,1
+image_04760,54,54,54,54,pelargonium,pelargonium,8.337019,0.865223,1
+image_04763,54,54,54,54,pelargonium,pelargonium,7.003334,0.661661,1
+image_04767,84,84,84,84,desert-rose,desert-rose,5.988359,0.581047,1
+image_04769,84,84,84,84,desert-rose,desert-rose,6.959295,0.576315,1
+image_04774,84,84,84,84,desert-rose,desert-rose,8.396903,0.828603,1
+image_04775,84,84,84,84,desert-rose,desert-rose,7.205862,0.679712,1
+image_04782,84,84,84,84,desert-rose,desert-rose,6.173259,0.485059,1
+image_04784,84,84,84,84,desert-rose,desert-rose,7.524622,0.829280,1
+image_04786,84,84,84,84,desert-rose,desert-rose,5.286249,0.331786,1
+image_04789,84,84,84,84,desert-rose,desert-rose,8.859472,0.950204,1
+image_04791,84,84,84,84,desert-rose,desert-rose,7.402982,0.686380,1
+image_04793,84,84,84,84,desert-rose,desert-rose,8.109471,0.878795,1
+image_04798,84,84,84,84,desert-rose,desert-rose,7.880960,0.754122,1
+image_04811,84,84,84,84,desert-rose,desert-rose,5.983021,0.428344,1
+image_04815,84,84,84,84,desert-rose,desert-rose,7.635587,0.782843,1
+image_04818,84,84,84,84,desert-rose,desert-rose,7.962545,0.875595,1
+image_04822,84,84,84,84,desert-rose,desert-rose,6.296247,0.502627,1
+image_04823,84,29,84,29,desert-rose,sweet william,6.610026,0.345882,0
+image_04825,84,84,84,84,desert-rose,desert-rose,5.159543,0.252279,1
+image_04829,90,90,90,90,hippeastrum,hippeastrum,5.703029,0.472476,1
+image_04830,90,90,90,90,hippeastrum,hippeastrum,6.666802,0.685804,1
+image_04832,90,90,90,90,hippeastrum,hippeastrum,6.832681,0.666853,1
+image_04834,90,90,90,90,hippeastrum,hippeastrum,10.164343,0.979985,1
+image_04835,90,90,90,90,hippeastrum,hippeastrum,7.213864,0.539463,1
+image_04852,90,90,90,90,hippeastrum,hippeastrum,9.301452,0.956382,1
+image_04858,90,90,90,90,hippeastrum,hippeastrum,8.786046,0.889966,1
+image_04860,90,90,90,90,hippeastrum,hippeastrum,7.254515,0.735924,1
+image_04863,90,90,90,90,hippeastrum,hippeastrum,9.160472,0.950570,1
+image_04866,90,90,90,90,hippeastrum,hippeastrum,9.314039,0.938147,1
+image_04867,90,90,90,90,hippeastrum,hippeastrum,9.643020,0.959443,1
+image_04868,90,90,90,90,hippeastrum,hippeastrum,9.320228,0.953562,1
+image_04869,90,90,90,90,hippeastrum,hippeastrum,8.814750,0.906925,1
+image_04873,90,90,90,90,hippeastrum,hippeastrum,10.139153,0.978539,1
+image_04875,90,42,90,42,hippeastrum,sword lily,5.719472,0.358990,0
+image_04879,90,90,90,90,hippeastrum,hippeastrum,4.812215,0.220108,1
+image_04883,90,90,90,90,hippeastrum,hippeastrum,7.131246,0.659256,1
+image_04886,90,90,90,90,hippeastrum,hippeastrum,7.718144,0.837109,1
+image_04888,90,90,90,90,hippeastrum,hippeastrum,9.468530,0.954950,1
+image_04889,90,90,90,90,hippeastrum,hippeastrum,8.702520,0.896210,1
+image_04893,90,90,90,90,hippeastrum,hippeastrum,9.739234,0.971185,1
+image_04901,19,19,19,19,giant white arum lily,giant white arum lily,6.799967,0.489391,1
+image_04904,19,19,19,19,giant white arum lily,giant white arum lily,5.025855,0.341073,1
+image_04909,19,19,19,19,giant white arum lily,giant white arum lily,6.864472,0.654992,1
+image_04917,19,19,19,19,giant white arum lily,giant white arum lily,7.344618,0.787101,1
+image_04918,19,19,19,19,giant white arum lily,giant white arum lily,6.698690,0.708722,1
+image_04919,19,19,19,19,giant white arum lily,giant white arum lily,6.352391,0.539559,1
+image_04923,19,19,19,19,giant white arum lily,giant white arum lily,5.698381,0.307611,1
+image_04924,19,19,19,19,giant white arum lily,giant white arum lily,8.161512,0.880851,1
+image_04925,19,19,19,19,giant white arum lily,giant white arum lily,6.672195,0.637028,1
+image_04928,19,19,19,19,giant white arum lily,giant white arum lily,8.371025,0.880986,1
+image_04930,19,19,19,19,giant white arum lily,giant white arum lily,7.607656,0.804535,1
+image_04934,19,19,19,19,giant white arum lily,giant white arum lily,6.934620,0.704397,1
+image_04935,19,19,19,19,giant white arum lily,giant white arum lily,6.346941,0.604359,1
+image_04936,19,19,19,19,giant white arum lily,giant white arum lily,6.865451,0.670126,1
+image_04938,19,19,19,19,giant white arum lily,giant white arum lily,6.623367,0.560595,1
+image_04942,19,19,19,19,giant white arum lily,giant white arum lily,7.981797,0.821706,1
+image_04949,19,19,19,19,giant white arum lily,giant white arum lily,6.677378,0.568427,1
+image_04954,46,46,46,46,marigold,marigold,8.704926,0.878327,1
+image_04956,46,46,46,46,marigold,marigold,8.428395,0.918352,1
+image_04961,46,46,46,46,marigold,marigold,8.576745,0.834528,1
+image_04964,46,46,46,46,marigold,marigold,8.325998,0.900904,1
+image_04965,46,46,46,46,marigold,marigold,9.172318,0.934048,1
+image_04966,46,46,46,46,marigold,marigold,8.792913,0.871981,1
+image_04968,46,46,46,46,marigold,marigold,9.016507,0.931161,1
+image_04975,46,46,46,46,marigold,marigold,9.359694,0.959766,1
+image_04979,46,46,46,46,marigold,marigold,8.155641,0.918792,1
+image_04986,46,46,46,46,marigold,marigold,7.734965,0.706102,1
+image_04987,46,46,46,46,marigold,marigold,8.648994,0.916038,1
+image_04994,46,46,46,46,marigold,marigold,8.832052,0.932078,1
+image_04998,46,46,46,46,marigold,marigold,9.421789,0.958977,1
+image_04999,46,46,46,46,marigold,marigold,7.556312,0.772332,1
+image_05003,46,46,46,46,marigold,marigold,7.187525,0.593805,1
+image_05006,46,46,46,46,marigold,marigold,9.184738,0.952732,1
+image_05007,46,46,46,46,marigold,marigold,7.243006,0.777349,1
+image_05011,46,46,46,46,marigold,marigold,6.969636,0.558089,1
+image_05014,46,46,46,46,marigold,marigold,8.253775,0.900409,1
+image_05015,46,46,46,46,marigold,marigold,8.603296,0.926004,1
+image_05020,58,58,58,58,orange dahlia,orange dahlia,8.122609,0.863067,1
+image_05024,58,58,58,58,orange dahlia,orange dahlia,8.071998,0.850705,1
+image_05029,58,58,58,58,orange dahlia,orange dahlia,9.107335,0.948571,1
+image_05033,58,58,58,58,orange dahlia,orange dahlia,8.774465,0.921129,1
+image_05035,58,58,58,58,orange dahlia,orange dahlia,9.077514,0.956689,1
+image_05038,58,58,58,58,orange dahlia,orange dahlia,8.715585,0.936278,1
+image_05041,58,58,58,58,orange dahlia,orange dahlia,7.361705,0.826282,1
+image_05046,58,58,58,58,orange dahlia,orange dahlia,7.549036,0.815177,1
+image_05049,58,58,58,58,orange dahlia,orange dahlia,8.161115,0.866262,1
+image_05050,58,58,58,58,orange dahlia,orange dahlia,9.102131,0.963111,1
+image_05055,58,58,58,58,orange dahlia,orange dahlia,7.062357,0.733873,1
+image_05056,58,58,58,58,orange dahlia,orange dahlia,9.160933,0.933522,1
+image_05060,58,58,58,58,orange dahlia,orange dahlia,9.051644,0.965110,1
+image_05064,58,58,58,58,orange dahlia,orange dahlia,8.181058,0.881643,1
+image_05071,58,58,58,58,orange dahlia,orange dahlia,8.801040,0.933039,1
+image_05073,58,58,58,58,orange dahlia,orange dahlia,7.789368,0.832535,1
+image_05074,58,58,58,58,orange dahlia,orange dahlia,8.637500,0.928931,1
+image_05076,58,58,58,58,orange dahlia,orange dahlia,8.888274,0.946740,1
+image_05078,58,58,58,58,orange dahlia,orange dahlia,8.428428,0.921819,1
+image_05083,58,58,58,58,orange dahlia,orange dahlia,7.317380,0.726926,1
+image_05088,1,1,1,1,hard-leaved pocket orchid,hard-leaved pocket orchid,10.808704,0.985719,1
+image_05089,1,1,1,1,hard-leaved pocket orchid,hard-leaved pocket orchid,7.571161,0.771895,1
+image_05095,1,1,1,1,hard-leaved pocket orchid,hard-leaved pocket orchid,10.849496,0.981508,1
+image_05100,1,1,1,1,hard-leaved pocket orchid,hard-leaved pocket orchid,9.834965,0.972140,1
+image_05106,1,1,1,1,hard-leaved pocket orchid,hard-leaved pocket orchid,8.041051,0.808558,1
+image_05114,1,1,1,1,hard-leaved pocket orchid,hard-leaved pocket orchid,10.469300,0.969997,1
+image_05115,1,1,1,1,hard-leaved pocket orchid,hard-leaved pocket orchid,10.277158,0.982557,1
+image_05116,1,1,1,1,hard-leaved pocket orchid,hard-leaved pocket orchid,8.361775,0.808270,1
+image_05117,1,1,1,1,hard-leaved pocket orchid,hard-leaved pocket orchid,10.561325,0.978054,1
+image_05119,1,1,1,1,hard-leaved pocket orchid,hard-leaved pocket orchid,10.886953,0.980970,1
+image_05121,1,1,1,1,hard-leaved pocket orchid,hard-leaved pocket orchid,9.164536,0.905162,1
+image_05124,1,1,1,1,hard-leaved pocket orchid,hard-leaved pocket orchid,10.115325,0.956169,1
+image_05128,1,1,1,1,hard-leaved pocket orchid,hard-leaved pocket orchid,8.267186,0.778404,1
+image_05129,1,1,1,1,hard-leaved pocket orchid,hard-leaved pocket orchid,10.442434,0.975788,1
+image_05133,1,1,1,1,hard-leaved pocket orchid,hard-leaved pocket orchid,10.335801,0.932615,1
+image_05135,1,1,1,1,hard-leaved pocket orchid,hard-leaved pocket orchid,9.490462,0.951967,1
+image_05136,1,1,1,1,hard-leaved pocket orchid,hard-leaved pocket orchid,9.802695,0.969500,1
+image_05144,1,1,1,1,hard-leaved pocket orchid,hard-leaved pocket orchid,10.971190,0.975848,1
+image_05147,4,4,4,4,english marigold,english marigold,7.498165,0.704752,1
+image_05154,4,4,4,4,english marigold,english marigold,8.529229,0.938660,1
+image_05156,4,70,4,70,english marigold,gazania,6.365110,0.304845,0
+image_05161,4,4,4,4,english marigold,english marigold,6.864695,0.705532,1
+image_05164,4,4,4,4,english marigold,english marigold,5.550709,0.382468,1
+image_05165,4,4,4,4,english marigold,english marigold,7.808763,0.788256,1
+image_05166,4,4,4,4,english marigold,english marigold,7.851829,0.858135,1
+image_05172,4,4,4,4,english marigold,english marigold,5.766983,0.334879,1
+image_05174,4,4,4,4,english marigold,english marigold,7.573726,0.731533,1
+image_05185,4,70,4,70,english marigold,gazania,5.726516,0.337574,0
+image_05189,4,4,4,4,english marigold,english marigold,6.730385,0.676512,1
+image_05194,4,4,4,4,english marigold,english marigold,6.395944,0.552125,1
+image_05195,4,4,4,4,english marigold,english marigold,6.421757,0.539518,1
+image_05197,4,4,4,4,english marigold,english marigold,6.709010,0.555752,1
+image_05200,4,4,4,4,english marigold,english marigold,7.135825,0.641272,1
+image_05205,4,4,4,4,english marigold,english marigold,7.597146,0.815021,1
+image_05206,4,4,4,4,english marigold,english marigold,5.742002,0.396110,1
+image_05208,4,4,4,4,english marigold,english marigold,7.554704,0.829001,1
+image_05209,4,4,4,4,english marigold,english marigold,8.277568,0.885579,1
+image_05211,4,4,4,4,english marigold,english marigold,7.463757,0.708596,1
+image_05213,27,27,27,27,stemless gentian,stemless gentian,5.533867,0.395235,1
+image_05214,27,27,27,27,stemless gentian,stemless gentian,9.026833,0.921745,1
+image_05218,27,27,27,27,stemless gentian,stemless gentian,7.715026,0.780196,1
+image_05219,27,27,27,27,stemless gentian,stemless gentian,9.056099,0.921014,1
+image_05236,27,27,27,27,stemless gentian,stemless gentian,8.396947,0.888947,1
+image_05238,27,27,27,27,stemless gentian,stemless gentian,8.837042,0.930743,1
+image_05241,27,27,27,27,stemless gentian,stemless gentian,7.424850,0.707225,1
+image_05244,27,27,27,27,stemless gentian,stemless gentian,9.311173,0.964218,1
+image_05245,27,27,27,27,stemless gentian,stemless gentian,8.696827,0.918203,1
+image_05246,27,27,27,27,stemless gentian,stemless gentian,7.513330,0.741441,1
+image_05248,27,27,27,27,stemless gentian,stemless gentian,9.074334,0.953472,1
+image_05251,27,27,27,27,stemless gentian,stemless gentian,6.646383,0.504912,1
+image_05261,27,27,27,27,stemless gentian,stemless gentian,6.164305,0.361722,1
+image_05263,27,27,27,27,stemless gentian,stemless gentian,9.480400,0.976513,1
+image_05264,27,27,27,27,stemless gentian,stemless gentian,8.572295,0.912219,1
+image_05268,27,27,27,27,stemless gentian,stemless gentian,9.462625,0.960613,1
+image_05269,27,27,27,27,stemless gentian,stemless gentian,8.570318,0.866183,1
+image_05270,27,27,27,27,stemless gentian,stemless gentian,10.266070,0.977552,1
+image_05272,27,27,27,27,stemless gentian,stemless gentian,8.886951,0.893031,1
+image_05276,27,27,27,27,stemless gentian,stemless gentian,7.494403,0.832103,1
+image_05282,69,69,69,69,tree poppy,tree poppy,7.678639,0.870858,1
+image_05283,69,69,69,69,tree poppy,tree poppy,8.474274,0.950933,1
+image_05291,69,69,69,69,tree poppy,tree poppy,6.342780,0.433269,1
+image_05296,69,69,69,69,tree poppy,tree poppy,6.613937,0.715061,1
+image_05299,69,69,69,69,tree poppy,tree poppy,6.529747,0.539329,1
+image_05301,69,69,69,69,tree poppy,tree poppy,9.089806,0.959710,1
+image_05302,69,69,69,69,tree poppy,tree poppy,7.720765,0.881829,1
+image_05306,69,69,69,69,tree poppy,tree poppy,8.665021,0.919190,1
+image_05307,69,69,69,69,tree poppy,tree poppy,8.584481,0.921433,1
+image_05309,69,69,69,69,tree poppy,tree poppy,9.148823,0.958562,1
+image_05310,69,69,69,69,tree poppy,tree poppy,8.801185,0.883069,1
+image_05311,69,69,69,69,tree poppy,tree poppy,9.233510,0.941145,1
+image_05313,69,69,69,69,tree poppy,tree poppy,8.294357,0.829674,1
+image_05314,69,69,69,69,tree poppy,tree poppy,8.501202,0.862990,1
+image_05315,69,69,69,69,tree poppy,tree poppy,6.559071,0.610420,1
+image_05318,69,69,69,69,tree poppy,tree poppy,8.140073,0.899826,1
+image_05325,69,69,69,69,tree poppy,tree poppy,8.607161,0.889443,1
+image_05327,69,69,69,69,tree poppy,tree poppy,7.925276,0.842225,1
+image_05328,69,69,69,69,tree poppy,tree poppy,8.794408,0.930646,1
+image_05343,21,21,21,21,pincushion flower,pincushion flower,10.005710,0.971037,1
+image_05349,21,21,21,21,pincushion flower,pincushion flower,9.721416,0.972904,1
+image_05354,21,21,21,21,pincushion flower,pincushion flower,5.835332,0.529932,1
+image_05358,21,21,21,21,pincushion flower,pincushion flower,7.715840,0.569992,1
+image_05361,21,21,21,21,pincushion flower,pincushion flower,7.333195,0.791443,1
+image_05362,21,21,21,21,pincushion flower,pincushion flower,7.669332,0.488341,1
+image_05364,21,21,21,21,pincushion flower,pincushion flower,8.758276,0.843859,1
+image_05368,21,21,21,21,pincushion flower,pincushion flower,9.440269,0.952078,1
+image_05371,21,21,21,21,pincushion flower,pincushion flower,6.717140,0.632630,1
+image_05376,21,21,21,21,pincushion flower,pincushion flower,8.771716,0.923025,1
+image_05377,21,21,21,21,pincushion flower,pincushion flower,7.412435,0.694261,1
+image_05380,21,21,21,21,pincushion flower,pincushion flower,7.335675,0.798428,1
+image_05382,21,21,21,21,pincushion flower,pincushion flower,8.127242,0.867723,1
+image_05383,21,21,21,21,pincushion flower,pincushion flower,9.204980,0.953893,1
+image_05385,21,21,21,21,pincushion flower,pincushion flower,8.379535,0.915232,1
+image_05394,21,21,21,21,pincushion flower,pincushion flower,8.501980,0.925942,1
+image_05397,21,21,21,21,pincushion flower,pincushion flower,8.859440,0.879395,1
+image_05400,53,53,53,53,sunflower,sunflower,7.289752,0.723388,1
+image_05401,53,53,53,53,sunflower,sunflower,7.671255,0.780521,1
+image_05402,53,53,53,53,sunflower,sunflower,8.204659,0.841528,1
+image_05408,53,53,53,53,sunflower,sunflower,8.018867,0.752808,1
+image_05409,53,53,53,53,sunflower,sunflower,10.794736,0.990485,1
+image_05417,53,53,53,53,sunflower,sunflower,9.271695,0.928433,1
+image_05418,53,53,53,53,sunflower,sunflower,8.683739,0.892530,1
+image_05419,53,53,53,53,sunflower,sunflower,10.346578,0.985960,1
+image_05427,53,53,53,53,sunflower,sunflower,7.943798,0.778189,1
+image_05428,53,53,53,53,sunflower,sunflower,8.585185,0.885299,1
+image_05431,53,53,53,53,sunflower,sunflower,7.991799,0.800261,1
+image_05438,53,53,53,53,sunflower,sunflower,9.826505,0.962479,1
+image_05441,53,53,53,53,sunflower,sunflower,7.446644,0.606092,1
+image_05443,53,53,53,53,sunflower,sunflower,7.360671,0.658184,1
+image_05450,53,53,53,53,sunflower,sunflower,6.712004,0.657286,1
+image_05451,53,53,53,53,sunflower,sunflower,8.090090,0.867434,1
+image_05452,53,53,53,53,sunflower,sunflower,8.056952,0.879774,1
+image_05455,53,53,53,53,sunflower,sunflower,10.134954,0.958140,1
+image_05456,53,53,53,53,sunflower,sunflower,8.713927,0.906959,1
+image_05461,86,86,86,86,magnolia,magnolia,7.290626,0.739746,1
+image_05466,86,86,86,86,magnolia,magnolia,6.569534,0.542340,1
+image_05467,86,86,86,86,magnolia,magnolia,7.738983,0.782237,1
+image_05468,86,86,86,86,magnolia,magnolia,8.229154,0.900313,1
+image_05473,86,86,86,86,magnolia,magnolia,6.423640,0.470823,1
+image_05479,86,86,86,86,magnolia,magnolia,8.896810,0.931566,1
+image_05485,86,86,86,86,magnolia,magnolia,8.284240,0.876888,1
+image_05488,86,86,86,86,magnolia,magnolia,4.401113,0.187061,1
+image_05493,86,86,86,86,magnolia,magnolia,8.081678,0.866247,1
+image_05494,86,86,86,86,magnolia,magnolia,6.837600,0.481986,1
+image_05500,86,86,86,86,magnolia,magnolia,8.442832,0.909015,1
+image_05508,86,86,86,86,magnolia,magnolia,8.305495,0.876510,1
+image_05509,86,86,86,86,magnolia,magnolia,6.056541,0.497645,1
+image_05512,86,86,86,86,magnolia,magnolia,7.619894,0.644005,1
+image_05513,86,86,86,86,magnolia,magnolia,7.306179,0.669551,1
+image_05519,86,86,86,86,magnolia,magnolia,6.760495,0.622143,1
+image_05521,86,86,86,86,magnolia,magnolia,7.423428,0.822752,1
+image_05522,86,86,86,86,magnolia,magnolia,8.369847,0.901897,1
+image_05523,65,65,65,65,osteospermum,osteospermum,8.995852,0.937150,1
+image_05529,65,65,65,65,osteospermum,osteospermum,8.772436,0.899170,1
+image_05535,65,65,65,65,osteospermum,osteospermum,7.626634,0.753611,1
+image_05537,65,65,65,65,osteospermum,osteospermum,7.238473,0.679590,1
+image_05542,65,65,65,65,osteospermum,osteospermum,8.198326,0.872607,1
+image_05543,65,65,65,65,osteospermum,osteospermum,8.807016,0.910055,1
+image_05547,65,65,65,65,osteospermum,osteospermum,8.482538,0.896402,1
+image_05549,65,65,65,65,osteospermum,osteospermum,8.656271,0.900754,1
+image_05564,65,65,65,65,osteospermum,osteospermum,8.897236,0.929899,1
+image_05565,65,65,65,65,osteospermum,osteospermum,8.733103,0.885020,1
+image_05567,65,65,65,65,osteospermum,osteospermum,8.232773,0.887483,1
+image_05568,65,65,65,65,osteospermum,osteospermum,7.200394,0.719264,1
+image_05570,65,65,65,65,osteospermum,osteospermum,7.721497,0.700500,1
+image_05571,65,65,65,65,osteospermum,osteospermum,7.937641,0.827170,1
+image_05573,65,65,65,65,osteospermum,osteospermum,9.019176,0.934381,1
+image_05576,65,65,65,65,osteospermum,osteospermum,7.926939,0.875796,1
+image_05578,65,65,65,65,osteospermum,osteospermum,8.507835,0.901028,1
+image_05579,65,65,65,65,osteospermum,osteospermum,8.948874,0.941526,1
+image_05582,65,65,65,65,osteospermum,osteospermum,7.762310,0.846319,1
+image_05584,31,31,31,31,garden phlox,garden phlox,8.646085,0.925261,1
+image_05587,31,31,31,31,garden phlox,garden phlox,8.939973,0.947059,1
+image_05591,31,31,31,31,garden phlox,garden phlox,7.939510,0.809105,1
+image_05601,31,31,31,31,garden phlox,garden phlox,5.479678,0.334329,1
+image_05603,31,56,31,56,garden phlox,gaura,6.242985,0.612286,0
+image_05604,31,31,31,31,garden phlox,garden phlox,7.382302,0.780034,1
+image_05605,31,31,31,31,garden phlox,garden phlox,9.495318,0.961314,1
+image_05607,31,31,31,31,garden phlox,garden phlox,9.376260,0.958479,1
+image_05608,31,31,31,31,garden phlox,garden phlox,7.345537,0.861400,1
+image_05614,31,31,31,31,garden phlox,garden phlox,8.256452,0.892488,1
+image_05615,31,31,31,31,garden phlox,garden phlox,8.085648,0.916953,1
+image_05616,31,31,31,31,garden phlox,garden phlox,10.812863,0.990367,1
+image_05621,31,29,31,29,garden phlox,sweet william,5.935215,0.308105,0
+image_05622,31,31,31,31,garden phlox,garden phlox,6.273420,0.444330,1
+image_05630,3,3,3,3,sweet pea,sweet pea,4.948207,0.230860,1
+image_05631,3,8,3,8,sweet pea,monkshood,6.958819,0.468755,0
+image_05637,3,3,3,3,sweet pea,sweet pea,7.855037,0.528959,1
+image_05638,3,3,3,3,sweet pea,sweet pea,9.028906,0.804654,1
+image_05640,3,3,3,3,sweet pea,sweet pea,7.995544,0.797807,1
+image_05646,3,10,3,10,sweet pea,snapdragon,6.113738,0.437110,0
+image_05648,3,3,3,3,sweet pea,sweet pea,8.684846,0.899689,1
+image_05655,3,73,3,73,sweet pea,rose,4.955089,0.248505,0
+image_05656,3,38,3,38,sweet pea,siam tulip,5.293861,0.336878,0
+image_05658,3,3,3,3,sweet pea,sweet pea,4.552980,0.172759,1
+image_05660,3,2,3,2,sweet pea,canterbury bells,4.848853,0.206389,0
+image_05661,3,3,3,3,sweet pea,sweet pea,5.876214,0.411200,1
+image_05665,3,3,3,3,sweet pea,sweet pea,12.215794,0.996649,1
+image_05673,3,3,3,3,sweet pea,sweet pea,7.552423,0.580455,1
+image_05675,3,3,3,3,sweet pea,sweet pea,8.467302,0.861492,1
+image_05677,3,3,3,3,sweet pea,sweet pea,7.838037,0.700647,1
+image_05680,3,3,3,3,sweet pea,sweet pea,5.906137,0.545201,1
+image_05686,41,41,41,41,daffodil,daffodil,8.619789,0.925025,1
+image_05689,41,41,41,41,daffodil,daffodil,8.558764,0.898622,1
+image_05693,41,41,41,41,daffodil,daffodil,8.969976,0.907902,1
+image_05694,41,41,41,41,daffodil,daffodil,9.460522,0.957978,1
+image_05703,41,41,41,41,daffodil,daffodil,9.761852,0.969215,1
+image_05705,41,41,41,41,daffodil,daffodil,9.374706,0.951889,1
+image_05710,41,41,41,41,daffodil,daffodil,8.332775,0.880605,1
+image_05714,41,41,41,41,daffodil,daffodil,9.326689,0.974571,1
+image_05716,41,41,41,41,daffodil,daffodil,7.999496,0.636787,1
+image_05718,41,41,41,41,daffodil,daffodil,8.409620,0.925879,1
+image_05720,41,41,41,41,daffodil,daffodil,9.682573,0.974256,1
+image_05724,41,41,41,41,daffodil,daffodil,9.673092,0.979882,1
+image_05725,41,41,41,41,daffodil,daffodil,9.232187,0.940983,1
+image_05728,41,41,41,41,daffodil,daffodil,8.464844,0.935168,1
+image_05735,41,41,41,41,daffodil,daffodil,8.286253,0.882138,1
+image_05738,41,14,41,14,daffodil,yellow iris,7.142022,0.689050,0
+image_05743,41,41,41,41,daffodil,daffodil,9.122446,0.948806,1
+image_05747,12,12,12,12,king protea,king protea,7.222253,0.508336,1
+image_05748,12,12,12,12,king protea,king protea,7.510473,0.796446,1
+image_05752,12,12,12,12,king protea,king protea,9.400069,0.956679,1
+image_05753,12,12,12,12,king protea,king protea,5.779430,0.320634,1
+image_05758,12,12,12,12,king protea,king protea,10.409486,0.977861,1
+image_05762,12,12,12,12,king protea,king protea,6.446885,0.400200,1
+image_05765,12,12,12,12,king protea,king protea,7.596585,0.815227,1
+image_05766,12,12,12,12,king protea,king protea,9.005290,0.943745,1
+image_05772,12,12,12,12,king protea,king protea,9.358454,0.942532,1
+image_05774,12,12,12,12,king protea,king protea,9.883814,0.972303,1
+image_05775,12,12,12,12,king protea,king protea,9.239116,0.925113,1
+image_05777,12,12,12,12,king protea,king protea,9.682548,0.932104,1
+image_05782,12,12,12,12,king protea,king protea,7.523081,0.744087,1
+image_05783,12,12,12,12,king protea,king protea,7.017326,0.646999,1
+image_05788,12,12,12,12,king protea,king protea,8.264287,0.844238,1
+image_05796,37,37,37,37,great masterwort,great masterwort,9.532051,0.933168,1
+image_05802,37,37,37,37,great masterwort,great masterwort,8.072289,0.804149,1
+image_05805,37,37,37,37,great masterwort,great masterwort,8.863314,0.902617,1
+image_05809,37,37,37,37,great masterwort,great masterwort,8.041075,0.838209,1
+image_05811,37,37,37,37,great masterwort,great masterwort,6.297341,0.559995,1
+image_05814,37,37,37,37,great masterwort,great masterwort,9.188762,0.933314,1
+image_05818,37,37,37,37,great masterwort,great masterwort,8.892372,0.879862,1
+image_05821,37,37,37,37,great masterwort,great masterwort,8.482647,0.895372,1
+image_05823,37,37,37,37,great masterwort,great masterwort,8.367780,0.862247,1
+image_05824,37,37,37,37,great masterwort,great masterwort,7.732574,0.739174,1
+image_05826,37,37,37,37,great masterwort,great masterwort,9.305827,0.927458,1
+image_05833,37,37,37,37,great masterwort,great masterwort,7.849643,0.794121,1
+image_05834,37,37,37,37,great masterwort,great masterwort,8.878358,0.903750,1
+image_05841,37,37,37,37,great masterwort,great masterwort,8.732723,0.898857,1
+image_05842,37,37,37,37,great masterwort,great masterwort,8.180495,0.845258,1
+image_05844,37,37,37,37,great masterwort,great masterwort,7.591413,0.691857,1
+image_05846,37,37,37,37,great masterwort,great masterwort,8.759520,0.886408,1
+image_05849,62,62,62,62,black-eyed susan,black-eyed susan,9.366208,0.935906,1
+image_05857,62,62,62,62,black-eyed susan,black-eyed susan,9.626365,0.948037,1
+image_05858,62,62,62,62,black-eyed susan,black-eyed susan,8.070702,0.798057,1
+image_05859,62,62,62,62,black-eyed susan,black-eyed susan,9.849668,0.962557,1
+image_05862,62,62,62,62,black-eyed susan,black-eyed susan,9.622374,0.960347,1
+image_05863,62,62,62,62,black-eyed susan,black-eyed susan,10.394411,0.974699,1
+image_05864,62,62,62,62,black-eyed susan,black-eyed susan,9.466999,0.949539,1
+image_05867,62,62,62,62,black-eyed susan,black-eyed susan,9.415790,0.957202,1
+image_05869,62,62,62,62,black-eyed susan,black-eyed susan,9.140459,0.935836,1
+image_05871,62,62,62,62,black-eyed susan,black-eyed susan,10.352008,0.977909,1
+image_05877,62,62,62,62,black-eyed susan,black-eyed susan,9.650956,0.950971,1
+image_05878,62,62,62,62,black-eyed susan,black-eyed susan,10.004952,0.963757,1
+image_05880,62,62,62,62,black-eyed susan,black-eyed susan,9.523125,0.940818,1
+image_05889,62,62,62,62,black-eyed susan,black-eyed susan,9.260050,0.951163,1
+image_05893,62,62,62,62,black-eyed susan,black-eyed susan,9.583306,0.958510,1
+image_05901,62,62,62,62,black-eyed susan,black-eyed susan,8.446226,0.903083,1
+image_05903,67,8,67,8,bearded iris,monkshood,6.002447,0.359469,0
+image_05908,67,67,67,67,bearded iris,bearded iris,9.065557,0.903870,1
+image_05909,67,67,67,67,bearded iris,bearded iris,7.013462,0.562475,1
+image_05910,67,67,67,67,bearded iris,bearded iris,7.879163,0.623759,1
+image_05912,67,67,67,67,bearded iris,bearded iris,8.865764,0.884333,1
+image_05916,67,67,67,67,bearded iris,bearded iris,8.793580,0.922718,1
+image_05927,67,67,67,67,bearded iris,bearded iris,10.064751,0.953711,1
+image_05929,67,67,67,67,bearded iris,bearded iris,9.904612,0.924177,1
+image_05930,67,67,67,67,bearded iris,bearded iris,8.296821,0.550985,1
+image_05938,67,67,67,67,bearded iris,bearded iris,10.007277,0.968533,1
+image_05942,67,67,67,67,bearded iris,bearded iris,8.808738,0.920570,1
+image_05948,67,67,67,67,bearded iris,bearded iris,8.847266,0.636104,1
+image_05949,67,67,67,67,bearded iris,bearded iris,6.360155,0.438763,1
+image_05950,67,67,67,67,bearded iris,bearded iris,9.587369,0.759535,1
+image_05951,67,89,67,89,bearded iris,canna lily,7.485109,0.456234,0
+image_05953,67,67,67,67,bearded iris,bearded iris,7.083710,0.519595,1
+image_05958,68,68,68,68,windflower,windflower,8.960196,0.834575,1
+image_05959,68,68,68,68,windflower,windflower,6.730454,0.633304,1
+image_05960,68,68,68,68,windflower,windflower,10.970853,0.980166,1
+image_05964,68,68,68,68,windflower,windflower,10.616143,0.969246,1
+image_05965,68,68,68,68,windflower,windflower,9.801718,0.905353,1
+image_05967,68,68,68,68,windflower,windflower,10.092512,0.936866,1
+image_05972,68,68,68,68,windflower,windflower,9.912803,0.951755,1
+image_05982,68,68,68,68,windflower,windflower,6.205567,0.477885,1
+image_05983,68,68,68,68,windflower,windflower,9.190342,0.886683,1
+image_05984,68,68,68,68,windflower,windflower,10.131577,0.951158,1
+image_05985,68,68,68,68,windflower,windflower,8.369495,0.872422,1
+image_05992,68,68,68,68,windflower,windflower,8.878993,0.851351,1
+image_05993,68,68,68,68,windflower,windflower,7.862380,0.816214,1
+image_05996,68,68,68,68,windflower,windflower,7.871387,0.765158,1
+image_06001,68,68,68,68,windflower,windflower,8.520372,0.873828,1
+image_06005,68,68,68,68,windflower,windflower,8.889113,0.625723,1
+image_06016,92,92,92,92,ball moss,ball moss,6.120525,0.367872,1
+image_06017,92,92,92,92,ball moss,ball moss,6.228762,0.439444,1
+image_06018,92,92,92,92,ball moss,ball moss,7.609843,0.870056,1
+image_06019,92,92,92,92,ball moss,ball moss,6.992336,0.744312,1
+image_06026,92,92,92,92,ball moss,ball moss,6.060548,0.667443,1
+image_06027,92,92,92,92,ball moss,ball moss,7.419123,0.806300,1
+image_06034,92,92,92,92,ball moss,ball moss,10.855573,0.992185,1
+image_06038,92,92,92,92,ball moss,ball moss,7.993262,0.864291,1
+image_06040,92,92,92,92,ball moss,ball moss,7.613904,0.834610,1
+image_06043,92,92,92,92,ball moss,ball moss,7.607345,0.856104,1
+image_06044,92,92,92,92,ball moss,ball moss,7.128562,0.769938,1
+image_06046,92,92,92,92,ball moss,ball moss,9.554635,0.960309,1
+image_06047,92,92,92,92,ball moss,ball moss,6.904016,0.784915,1
+image_06049,13,13,13,13,spear thistle,spear thistle,9.828913,0.932618,1
+image_06051,13,13,13,13,spear thistle,spear thistle,10.709967,0.966770,1
+image_06060,13,13,13,13,spear thistle,spear thistle,11.236300,0.979990,1
+image_06063,13,13,13,13,spear thistle,spear thistle,8.691925,0.768765,1
+image_06064,13,13,13,13,spear thistle,spear thistle,10.279272,0.925886,1
+image_06067,13,13,13,13,spear thistle,spear thistle,9.522919,0.865308,1
+image_06072,13,13,13,13,spear thistle,spear thistle,11.357571,0.975493,1
+image_06077,13,13,13,13,spear thistle,spear thistle,8.688894,0.881712,1
+image_06078,13,13,13,13,spear thistle,spear thistle,10.104383,0.953914,1
+image_06079,13,13,13,13,spear thistle,spear thistle,9.554131,0.930077,1
+image_06083,13,13,13,13,spear thistle,spear thistle,8.584078,0.893310,1
+image_06084,13,13,13,13,spear thistle,spear thistle,10.089180,0.938577,1
+image_06090,13,13,13,13,spear thistle,spear thistle,10.587967,0.969970,1
+image_06093,13,13,13,13,spear thistle,spear thistle,10.507105,0.971719,1
+image_06097,63,63,63,63,silverbush,silverbush,9.378391,0.959759,1
+image_06099,63,63,63,63,silverbush,silverbush,9.407246,0.971998,1
+image_06100,63,63,63,63,silverbush,silverbush,8.755290,0.906751,1
+image_06106,63,63,63,63,silverbush,silverbush,8.932353,0.958138,1
+image_06109,63,63,63,63,silverbush,silverbush,7.837714,0.786446,1
+image_06110,63,63,63,63,silverbush,silverbush,8.579352,0.953125,1
+image_06111,63,63,63,63,silverbush,silverbush,8.513450,0.920924,1
+image_06113,63,63,63,63,silverbush,silverbush,7.645366,0.877709,1
+image_06115,63,63,63,63,silverbush,silverbush,7.656949,0.836878,1
+image_06118,63,63,63,63,silverbush,silverbush,8.078347,0.881883,1
+image_06126,63,63,63,63,silverbush,silverbush,7.937007,0.899301,1
+image_06130,63,63,63,63,silverbush,silverbush,8.167381,0.927492,1
+image_06137,63,63,63,63,silverbush,silverbush,8.320284,0.879815,1
+image_06138,63,63,63,63,silverbush,silverbush,7.355539,0.848407,1
+image_06146,63,63,63,63,silverbush,silverbush,8.450445,0.932128,1
+image_06147,63,63,63,63,silverbush,silverbush,8.035737,0.876114,1
+image_06149,18,18,18,18,balloon flower,balloon flower,7.023229,0.677543,1
+image_06150,18,18,18,18,balloon flower,balloon flower,6.873747,0.744257,1
+image_06151,18,18,18,18,balloon flower,balloon flower,8.965614,0.928815,1
+image_06152,18,18,18,18,balloon flower,balloon flower,7.433325,0.696462,1
+image_06156,18,18,18,18,balloon flower,balloon flower,6.502326,0.637903,1
+image_06159,18,18,18,18,balloon flower,balloon flower,8.031959,0.812652,1
+image_06160,18,18,18,18,balloon flower,balloon flower,6.886169,0.700505,1
+image_06164,18,18,18,18,balloon flower,balloon flower,7.988970,0.852748,1
+image_06165,18,15,18,15,balloon flower,globe-flower,4.628661,0.156427,0
+image_06169,18,18,18,18,balloon flower,balloon flower,6.711641,0.681914,1
+image_06172,18,18,18,18,balloon flower,balloon flower,7.444498,0.817519,1
+image_06181,18,18,18,18,balloon flower,balloon flower,9.194260,0.936893,1
+image_06187,18,18,18,18,balloon flower,balloon flower,9.082900,0.941281,1
+image_06195,18,18,18,18,balloon flower,balloon flower,7.460850,0.722568,1
+image_06197,18,18,18,18,balloon flower,balloon flower,7.334967,0.801778,1
+image_06203,48,48,48,48,oxeye daisy,oxeye daisy,10.078325,0.973394,1
+image_06205,48,48,48,48,oxeye daisy,oxeye daisy,10.060383,0.969683,1
+image_06208,48,48,48,48,oxeye daisy,oxeye daisy,8.738320,0.880525,1
+image_06211,48,48,48,48,oxeye daisy,oxeye daisy,9.511011,0.943802,1
+image_06213,48,48,48,48,oxeye daisy,oxeye daisy,9.342883,0.931466,1
+image_06216,48,48,48,48,oxeye daisy,oxeye daisy,7.774455,0.746689,1
+image_06217,48,48,48,48,oxeye daisy,oxeye daisy,7.810936,0.806270,1
+image_06221,48,48,48,48,oxeye daisy,oxeye daisy,8.466657,0.902359,1
+image_06224,48,48,48,48,oxeye daisy,oxeye daisy,9.021855,0.915436,1
+image_06231,48,48,48,48,oxeye daisy,oxeye daisy,9.235853,0.896547,1
+image_06233,48,48,48,48,oxeye daisy,oxeye daisy,9.322065,0.932945,1
+image_06235,48,48,48,48,oxeye daisy,oxeye daisy,9.435654,0.954300,1
+image_06236,48,48,48,48,oxeye daisy,oxeye daisy,8.769041,0.896828,1
+image_06243,48,48,48,48,oxeye daisy,oxeye daisy,7.907421,0.858743,1
+image_06245,48,48,48,48,oxeye daisy,oxeye daisy,9.033236,0.919382,1
+image_06249,60,60,60,60,cautleya spicata,cautleya spicata,9.103867,0.939181,1
+image_06253,60,60,60,60,cautleya spicata,cautleya spicata,9.471153,0.953128,1
+image_06255,60,60,60,60,cautleya spicata,cautleya spicata,9.912258,0.962470,1
+image_06260,60,60,60,60,cautleya spicata,cautleya spicata,8.727524,0.899581,1
+image_06264,60,60,60,60,cautleya spicata,cautleya spicata,10.344919,0.967965,1
+image_06267,60,60,60,60,cautleya spicata,cautleya spicata,8.520571,0.882983,1
+image_06270,60,60,60,60,cautleya spicata,cautleya spicata,9.648403,0.949761,1
+image_06272,60,60,60,60,cautleya spicata,cautleya spicata,9.170597,0.939087,1
+image_06277,60,60,60,60,cautleya spicata,cautleya spicata,9.530472,0.949250,1
+image_06283,60,60,60,60,cautleya spicata,cautleya spicata,8.522154,0.840348,1
+image_06285,60,60,60,60,cautleya spicata,cautleya spicata,9.740484,0.955923,1
+image_06287,60,60,60,60,cautleya spicata,cautleya spicata,10.295986,0.969958,1
+image_06289,60,60,60,60,cautleya spicata,cautleya spicata,9.566214,0.960664,1
+image_06291,60,60,60,60,cautleya spicata,cautleya spicata,9.125402,0.932422,1
+image_06295,60,60,60,60,cautleya spicata,cautleya spicata,9.468260,0.923575,1
+image_06298,49,49,49,49,common dandelion,common dandelion,10.080172,0.952012,1
+image_06300,49,49,49,49,common dandelion,common dandelion,8.837696,0.824626,1
+image_06308,49,49,49,49,common dandelion,common dandelion,8.328968,0.856726,1
+image_06309,49,49,49,49,common dandelion,common dandelion,10.402921,0.953863,1
+image_06315,49,49,49,49,common dandelion,common dandelion,9.926097,0.935859,1
+image_06318,49,49,49,49,common dandelion,common dandelion,9.487255,0.915035,1
+image_06322,49,49,49,49,common dandelion,common dandelion,8.709255,0.867596,1
+image_06326,49,49,49,49,common dandelion,common dandelion,8.929747,0.914941,1
+image_06329,49,49,49,49,common dandelion,common dandelion,8.800890,0.908456,1
+image_06330,49,49,49,49,common dandelion,common dandelion,8.029642,0.838114,1
+image_06337,49,49,49,49,common dandelion,common dandelion,7.843345,0.810259,1
+image_06345,49,11,49,11,common dandelion,colt's foot,7.876602,0.457736,0
+image_06346,14,14,14,14,yellow iris,yellow iris,8.136346,0.726228,1
+image_06355,14,14,14,14,yellow iris,yellow iris,6.931373,0.758511,1
+image_06361,14,14,14,14,yellow iris,yellow iris,8.979739,0.939258,1
+image_06362,14,14,14,14,yellow iris,yellow iris,8.705709,0.887365,1
+image_06367,14,14,14,14,yellow iris,yellow iris,8.390118,0.918121,1
+image_06368,14,14,14,14,yellow iris,yellow iris,9.352645,0.965275,1
+image_06369,14,14,14,14,yellow iris,yellow iris,7.763747,0.867988,1
+image_06373,14,14,14,14,yellow iris,yellow iris,7.088977,0.770242,1
+image_06374,14,41,14,41,yellow iris,daffodil,5.544853,0.351458,0
+image_06375,14,14,14,14,yellow iris,yellow iris,7.355628,0.718886,1
+image_06379,14,41,14,41,yellow iris,daffodil,6.873060,0.633049,0
+image_06388,14,89,14,89,yellow iris,canna lily,5.195712,0.324282,0
+image_06390,14,14,14,14,yellow iris,yellow iris,9.820045,0.967421,1
+image_06393,14,14,14,14,yellow iris,yellow iris,9.619725,0.973367,1
+image_06394,14,14,14,14,yellow iris,yellow iris,8.899449,0.915183,1
+image_06400,8,8,8,8,monkshood,monkshood,8.664073,0.880629,1
+image_06407,8,8,8,8,monkshood,monkshood,8.822394,0.881103,1
+image_06408,8,8,8,8,monkshood,monkshood,7.515437,0.713993,1
+image_06410,8,8,8,8,monkshood,monkshood,8.214146,0.836250,1
+image_06412,8,8,8,8,monkshood,monkshood,8.542677,0.903522,1
+image_06413,8,8,8,8,monkshood,monkshood,7.808513,0.750134,1
+image_06414,8,8,8,8,monkshood,monkshood,8.624013,0.918475,1
+image_06420,8,8,8,8,monkshood,monkshood,10.171732,0.966375,1
+image_06421,8,2,8,2,monkshood,canterbury bells,6.305553,0.374437,0
+image_06422,8,8,8,8,monkshood,monkshood,7.956606,0.843469,1
+image_06427,8,8,8,8,monkshood,monkshood,9.179101,0.928749,1
+image_06428,8,8,8,8,monkshood,monkshood,8.726610,0.876909,1
+image_06430,8,8,8,8,monkshood,monkshood,7.456011,0.749296,1
+image_06432,8,8,8,8,monkshood,monkshood,7.259593,0.791976,1
+image_06441,32,32,32,32,love in the mist,love in the mist,6.434596,0.531091,1
+image_06443,32,32,32,32,love in the mist,love in the mist,5.286567,0.393203,1
+image_06446,32,32,32,32,love in the mist,love in the mist,7.855226,0.809887,1
+image_06448,32,32,32,32,love in the mist,love in the mist,8.404338,0.926163,1
+image_06449,32,32,32,32,love in the mist,love in the mist,8.449005,0.920352,1
+image_06457,32,32,32,32,love in the mist,love in the mist,8.456411,0.914156,1
+image_06459,32,32,32,32,love in the mist,love in the mist,8.608682,0.910723,1
+image_06464,32,32,32,32,love in the mist,love in the mist,7.506270,0.720012,1
+image_06468,32,32,32,32,love in the mist,love in the mist,8.143517,0.917635,1
+image_06471,32,32,32,32,love in the mist,love in the mist,6.858221,0.746941,1
+image_06472,32,32,32,32,love in the mist,love in the mist,8.628969,0.930181,1
+image_06475,32,32,32,32,love in the mist,love in the mist,7.500595,0.675737,1
+image_06479,32,32,32,32,love in the mist,love in the mist,8.325683,0.927171,1
+image_06486,32,32,32,32,love in the mist,love in the mist,6.882826,0.607379,1
+image_06487,25,25,25,25,corn poppy,corn poppy,9.945645,0.982235,1
+image_06491,25,25,25,25,corn poppy,corn poppy,6.698255,0.668703,1
+image_06492,25,25,25,25,corn poppy,corn poppy,9.829329,0.983263,1
+image_06502,25,25,25,25,corn poppy,corn poppy,8.062604,0.915328,1
+image_06503,25,25,25,25,corn poppy,corn poppy,9.364036,0.967712,1
+image_06511,25,25,25,25,corn poppy,corn poppy,8.848328,0.951889,1
+image_06512,25,25,25,25,corn poppy,corn poppy,10.501824,0.990682,1
+image_06513,25,25,25,25,corn poppy,corn poppy,6.680161,0.701303,1
+image_06514,25,25,25,25,corn poppy,corn poppy,7.317387,0.856774,1
+image_06517,25,25,25,25,corn poppy,corn poppy,9.521090,0.975444,1
+image_06522,25,25,25,25,corn poppy,corn poppy,10.080648,0.989896,1
+image_06523,25,25,25,25,corn poppy,corn poppy,9.163588,0.959279,1
+image_06527,25,25,25,25,corn poppy,corn poppy,9.774727,0.982280,1
+image_06529,49,49,49,49,common dandelion,common dandelion,8.544374,0.816646,1
+image_06539,49,49,49,49,common dandelion,common dandelion,10.204880,0.945822,1
+image_06541,49,49,49,49,common dandelion,common dandelion,9.750594,0.937997,1
+image_06545,49,49,49,49,common dandelion,common dandelion,9.480817,0.922711,1
+image_06546,49,49,49,49,common dandelion,common dandelion,10.112511,0.921909,1
+image_06550,49,49,49,49,common dandelion,common dandelion,9.484961,0.892189,1
+image_06551,49,49,49,49,common dandelion,common dandelion,9.379930,0.942040,1
+image_06553,49,49,49,49,common dandelion,common dandelion,10.573615,0.975363,1
+image_06556,49,49,49,49,common dandelion,common dandelion,9.393675,0.941501,1
+image_06558,49,49,49,49,common dandelion,common dandelion,9.067915,0.924635,1
+image_06563,49,49,49,49,common dandelion,common dandelion,8.196447,0.739205,1
+image_06565,49,49,49,49,common dandelion,common dandelion,7.956793,0.812265,1
+image_06566,49,49,49,49,common dandelion,common dandelion,9.480821,0.951085,1
+image_06568,49,49,49,49,common dandelion,common dandelion,8.682869,0.885220,1
+image_06569,49,49,49,49,common dandelion,common dandelion,7.763789,0.574687,1
+image_06570,49,49,49,49,common dandelion,common dandelion,9.345801,0.773201,1
+image_06572,24,24,24,24,grape hyacinth,grape hyacinth,9.470489,0.955013,1
+image_06576,24,24,24,24,grape hyacinth,grape hyacinth,9.350397,0.896486,1
+image_06584,24,24,24,24,grape hyacinth,grape hyacinth,10.209108,0.977570,1
+image_06585,24,24,24,24,grape hyacinth,grape hyacinth,9.056057,0.906555,1
+image_06586,24,24,24,24,grape hyacinth,grape hyacinth,8.620914,0.906229,1
+image_06588,24,24,24,24,grape hyacinth,grape hyacinth,8.907642,0.911588,1
+image_06593,24,24,24,24,grape hyacinth,grape hyacinth,8.902323,0.942917,1
+image_06594,24,24,24,24,grape hyacinth,grape hyacinth,7.414683,0.778592,1
+image_06596,24,24,24,24,grape hyacinth,grape hyacinth,6.651159,0.699433,1
+image_06601,24,24,24,24,grape hyacinth,grape hyacinth,6.794727,0.527586,1
+image_06605,24,24,24,24,grape hyacinth,grape hyacinth,8.558136,0.886248,1
+image_06607,24,24,24,24,grape hyacinth,grape hyacinth,7.442820,0.788086,1
+image_06608,24,24,24,24,grape hyacinth,grape hyacinth,9.293200,0.934253,1
+image_06612,2,8,2,8,canterbury bells,monkshood,6.286444,0.400796,0
+image_06613,2,2,2,2,canterbury bells,canterbury bells,5.936355,0.321000,1
+image_06619,2,8,2,8,canterbury bells,monkshood,6.464841,0.328479,0
+image_06623,2,6,2,6,canterbury bells,moon orchid,4.583172,0.255863,0
+image_06624,2,2,2,2,canterbury bells,canterbury bells,7.459212,0.854819,1
+image_06625,2,8,2,8,canterbury bells,monkshood,6.436238,0.390769,0
+image_06628,2,2,2,2,canterbury bells,canterbury bells,7.670487,0.728810,1
+image_06635,2,8,2,8,canterbury bells,monkshood,5.899918,0.285675,0
+image_06636,2,8,2,8,canterbury bells,monkshood,7.675897,0.743873,0
+image_06637,2,2,2,2,canterbury bells,canterbury bells,6.757597,0.388923,1
+image_06638,2,2,2,2,canterbury bells,canterbury bells,7.448539,0.749030,1
+image_06645,2,2,2,2,canterbury bells,canterbury bells,5.686073,0.309502,1
+image_06654,15,15,15,15,globe-flower,globe-flower,9.029327,0.959796,1
+image_06663,15,15,15,15,globe-flower,globe-flower,8.475412,0.915716,1
+image_06665,15,15,15,15,globe-flower,globe-flower,9.297615,0.970765,1
+image_06666,15,15,15,15,globe-flower,globe-flower,6.411488,0.552839,1
+image_06667,15,15,15,15,globe-flower,globe-flower,6.181664,0.352404,1
+image_06669,15,15,15,15,globe-flower,globe-flower,6.532776,0.599878,1
+image_06670,15,15,15,15,globe-flower,globe-flower,7.094581,0.642553,1
+image_06674,15,15,15,15,globe-flower,globe-flower,8.799133,0.952018,1
+image_06677,15,15,15,15,globe-flower,globe-flower,7.474303,0.709136,1
+image_06679,15,15,15,15,globe-flower,globe-flower,4.982242,0.277491,1
+image_06680,15,15,15,15,globe-flower,globe-flower,8.030790,0.883899,1
+image_06682,15,15,15,15,globe-flower,globe-flower,9.800066,0.984332,1
+image_06692,15,15,15,15,globe-flower,globe-flower,8.812580,0.915567,1
+image_06696,78,78,78,78,toad lily,toad lily,7.621735,0.824231,1
+image_06699,78,78,78,78,toad lily,toad lily,9.037887,0.885511,1
+image_06705,78,78,78,78,toad lily,toad lily,8.561171,0.928738,1
+image_06706,78,78,78,78,toad lily,toad lily,8.954754,0.918587,1
+image_06709,78,78,78,78,toad lily,toad lily,7.490309,0.759478,1
+image_06717,78,78,78,78,toad lily,toad lily,8.105047,0.880317,1
+image_06718,78,78,78,78,toad lily,toad lily,8.643374,0.915077,1
+image_06719,78,78,78,78,toad lily,toad lily,8.934141,0.858850,1
+image_06722,78,78,78,78,toad lily,toad lily,9.017612,0.945404,1
+image_06724,78,78,78,78,toad lily,toad lily,10.313187,0.973975,1
+image_06725,78,78,78,78,toad lily,toad lily,9.352107,0.929603,1
+image_06731,78,78,78,78,toad lily,toad lily,6.292736,0.493295,1
+image_06733,78,78,78,78,toad lily,toad lily,8.660460,0.776563,1
+image_06735,0,0,0,0,pink primrose,pink primrose,6.495710,0.599338,1
+image_06736,0,0,0,0,pink primrose,pink primrose,8.169409,0.912508,1
+image_06740,0,0,0,0,pink primrose,pink primrose,8.537345,0.932065,1
+image_06743,0,0,0,0,pink primrose,pink primrose,7.309114,0.804258,1
+image_06748,0,0,0,0,pink primrose,pink primrose,6.882358,0.722202,1
+image_06750,0,0,0,0,pink primrose,pink primrose,8.089817,0.861804,1
+image_06756,0,0,0,0,pink primrose,pink primrose,6.951940,0.770860,1
+image_06759,0,0,0,0,pink primrose,pink primrose,8.794933,0.944735,1
+image_06760,0,0,0,0,pink primrose,pink primrose,6.594783,0.630290,1
+image_06763,0,0,0,0,pink primrose,pink primrose,6.824857,0.659783,1
+image_06765,0,29,0,29,pink primrose,sweet william,6.272209,0.312863,0
+image_06769,0,0,0,0,pink primrose,pink primrose,5.823885,0.358514,1
+image_06774,20,20,20,20,fire lily,fire lily,6.845520,0.638248,1
+image_06778,20,20,20,20,fire lily,fire lily,7.979484,0.915858,1
+image_06783,20,20,20,20,fire lily,fire lily,7.289028,0.826308,1
+image_06784,20,20,20,20,fire lily,fire lily,10.246589,0.977825,1
+image_06789,20,20,20,20,fire lily,fire lily,8.597436,0.932258,1
+image_06790,20,20,20,20,fire lily,fire lily,7.224620,0.797570,1
+image_06796,20,20,20,20,fire lily,fire lily,6.076884,0.571225,1
+image_06799,20,20,20,20,fire lily,fire lily,7.251487,0.658981,1
+image_06800,20,89,20,89,fire lily,canna lily,4.564619,0.275144,0
+image_06801,20,20,20,20,fire lily,fire lily,7.541580,0.746282,1
+image_06802,20,20,20,20,fire lily,fire lily,7.677357,0.779354,1
+image_06806,20,20,20,20,fire lily,fire lily,6.429946,0.639969,1
+image_06817,23,23,23,23,red ginger,red ginger,9.969953,0.944012,1
+image_06820,23,23,23,23,red ginger,red ginger,10.207856,0.955540,1
+image_06822,23,23,23,23,red ginger,red ginger,10.273440,0.979211,1
+image_06826,23,23,23,23,red ginger,red ginger,8.928710,0.850043,1
+image_06829,23,23,23,23,red ginger,red ginger,8.970589,0.812518,1
+image_06835,23,23,23,23,red ginger,red ginger,8.460671,0.892906,1
+image_06836,23,23,23,23,red ginger,red ginger,9.271923,0.872171,1
+image_06838,23,23,23,23,red ginger,red ginger,5.216008,0.319164,1
+image_06843,23,23,23,23,red ginger,red ginger,6.249276,0.498639,1
+image_06845,23,23,23,23,red ginger,red ginger,9.217181,0.846060,1
+image_06848,23,23,23,23,red ginger,red ginger,9.263637,0.931456,1
+image_06853,26,26,26,26,prince of wales feathers,prince of wales feathers,8.908195,0.849902,1
+image_06861,26,26,26,26,prince of wales feathers,prince of wales feathers,8.704148,0.926529,1
+image_06862,26,26,26,26,prince of wales feathers,prince of wales feathers,9.171810,0.950720,1
+image_06863,26,26,26,26,prince of wales feathers,prince of wales feathers,8.627912,0.921472,1
+image_06869,26,26,26,26,prince of wales feathers,prince of wales feathers,9.367899,0.928979,1
+image_06870,26,26,26,26,prince of wales feathers,prince of wales feathers,9.375488,0.946035,1
+image_06871,26,26,26,26,prince of wales feathers,prince of wales feathers,8.464207,0.910474,1
+image_06874,26,26,26,26,prince of wales feathers,prince of wales feathers,7.479687,0.817509,1
+image_06878,26,26,26,26,prince of wales feathers,prince of wales feathers,10.106647,0.975516,1
+image_06882,26,26,26,26,prince of wales feathers,prince of wales feathers,9.513451,0.970445,1
+image_06885,26,26,26,26,prince of wales feathers,prince of wales feathers,9.851440,0.950479,1
+image_06887,26,26,26,26,prince of wales feathers,prince of wales feathers,8.205746,0.771362,1
+image_06891,30,30,30,30,carnation,carnation,6.006802,0.548652,1
+image_06898,30,30,30,30,carnation,carnation,5.750397,0.419151,1
+image_06901,30,30,30,30,carnation,carnation,9.201033,0.952400,1
+image_06905,30,30,30,30,carnation,carnation,6.184873,0.498011,1
+image_06906,30,30,30,30,carnation,carnation,7.597976,0.798165,1
+image_06909,30,30,30,30,carnation,carnation,8.664508,0.897323,1
+image_06911,30,30,30,30,carnation,carnation,6.340904,0.401638,1
+image_06914,30,30,30,30,carnation,carnation,7.279518,0.804221,1
+image_06917,30,30,30,30,carnation,carnation,8.100663,0.852702,1
+image_06918,30,30,30,30,carnation,carnation,8.774479,0.943439,1
+image_06919,30,30,30,30,carnation,carnation,8.052125,0.783123,1
+image_06921,30,30,30,30,carnation,carnation,9.350433,0.958655,1
+image_06924,30,30,30,30,carnation,carnation,10.369222,0.978168,1
+image_06930,33,33,33,33,mexican aster,mexican aster,8.011248,0.862609,1
+image_06935,33,33,33,33,mexican aster,mexican aster,7.903578,0.861290,1
+image_06938,33,33,33,33,mexican aster,mexican aster,7.262963,0.658673,1
+image_06942,33,33,33,33,mexican aster,mexican aster,6.477027,0.642783,1
+image_06943,33,33,33,33,mexican aster,mexican aster,7.931832,0.866964,1
+image_06944,33,33,33,33,mexican aster,mexican aster,6.720184,0.696141,1
+image_06947,33,33,33,33,mexican aster,mexican aster,7.715473,0.837436,1
+image_06948,33,33,33,33,mexican aster,mexican aster,7.025617,0.658262,1
+image_06950,33,33,33,33,mexican aster,mexican aster,4.996976,0.215863,1
+image_06956,33,33,33,33,mexican aster,mexican aster,7.226180,0.769473,1
+image_06958,33,33,33,33,mexican aster,mexican aster,7.433260,0.793020,1
+image_06968,33,33,33,33,mexican aster,mexican aster,8.211782,0.880037,1
+image_06971,34,34,34,34,alpine sea holly,alpine sea holly,10.375792,0.937160,1
+image_06972,34,34,34,34,alpine sea holly,alpine sea holly,8.046426,0.808365,1
+image_06977,34,34,34,34,alpine sea holly,alpine sea holly,9.906181,0.901340,1
+image_06980,34,34,34,34,alpine sea holly,alpine sea holly,7.926209,0.675370,1
+image_06985,34,34,34,34,alpine sea holly,alpine sea holly,8.722142,0.869273,1
+image_06988,34,34,34,34,alpine sea holly,alpine sea holly,8.946319,0.864441,1
+image_06989,34,34,34,34,alpine sea holly,alpine sea holly,8.114902,0.727716,1
+image_06990,34,34,34,34,alpine sea holly,alpine sea holly,9.418326,0.955905,1
+image_06992,34,34,34,34,alpine sea holly,alpine sea holly,8.579468,0.831378,1
+image_06994,34,34,34,34,alpine sea holly,alpine sea holly,9.360435,0.920638,1
+image_06998,34,34,34,34,alpine sea holly,alpine sea holly,9.058784,0.879522,1
+image_07001,34,34,34,34,alpine sea holly,alpine sea holly,10.112497,0.940030,1
+image_07009,38,38,38,38,siam tulip,siam tulip,6.768573,0.586139,1
+image_07012,38,38,38,38,siam tulip,siam tulip,8.021166,0.869427,1
+image_07014,38,38,38,38,siam tulip,siam tulip,6.642967,0.652227,1
+image_07020,38,38,38,38,siam tulip,siam tulip,5.877385,0.474734,1
+image_07023,38,38,38,38,siam tulip,siam tulip,9.242253,0.964200,1
+image_07026,38,38,38,38,siam tulip,siam tulip,6.255600,0.584303,1
+image_07028,38,38,38,38,siam tulip,siam tulip,7.430572,0.748145,1
+image_07029,38,38,38,38,siam tulip,siam tulip,7.552567,0.854480,1
+image_07030,38,38,38,38,siam tulip,siam tulip,8.490557,0.914014,1
+image_07033,38,38,38,38,siam tulip,siam tulip,8.677643,0.948319,1
+image_07036,38,38,38,38,siam tulip,siam tulip,7.436308,0.801680,1
+image_07041,38,38,38,38,siam tulip,siam tulip,8.730146,0.847514,1
+image_07043,38,38,38,38,siam tulip,siam tulip,5.922190,0.359316,1
+image_07046,66,66,66,66,spring crocus,spring crocus,6.483904,0.468690,1
+image_07055,66,66,66,66,spring crocus,spring crocus,9.946650,0.976665,1
+image_07056,66,66,66,66,spring crocus,spring crocus,7.896690,0.860520,1
+image_07057,66,66,66,66,spring crocus,spring crocus,7.455985,0.811817,1
+image_07058,66,66,66,66,spring crocus,spring crocus,6.489915,0.665548,1
+image_07060,66,66,66,66,spring crocus,spring crocus,8.358260,0.849340,1
+image_07066,66,66,66,66,spring crocus,spring crocus,6.347063,0.450763,1
+image_07073,66,66,66,66,spring crocus,spring crocus,6.976758,0.476113,1
+image_07074,66,66,66,66,spring crocus,spring crocus,7.849275,0.877721,1
+image_07075,66,66,66,66,spring crocus,spring crocus,8.542404,0.926575,1
+image_07081,66,66,66,66,spring crocus,spring crocus,7.800275,0.807214,1
+image_07083,66,66,66,66,spring crocus,spring crocus,8.451258,0.916361,1
+image_07084,66,66,66,66,spring crocus,spring crocus,7.538192,0.612464,1
+image_07087,9,9,9,9,globe thistle,globe thistle,9.975336,0.921845,1
+image_07091,9,9,9,9,globe thistle,globe thistle,9.297163,0.888688,1
+image_07100,9,9,9,9,globe thistle,globe thistle,8.602735,0.709437,1
+image_07101,9,9,9,9,globe thistle,globe thistle,7.664026,0.720372,1
+image_07104,9,9,9,9,globe thistle,globe thistle,9.788651,0.942643,1
+image_07108,9,9,9,9,globe thistle,globe thistle,9.667706,0.895612,1
+image_07110,9,9,9,9,globe thistle,globe thistle,9.224313,0.831647,1
+image_07111,9,9,9,9,globe thistle,globe thistle,8.327321,0.816649,1
+image_07113,9,9,9,9,globe thistle,globe thistle,7.714040,0.722457,1
+image_07115,9,9,9,9,globe thistle,globe thistle,11.148774,0.987548,1
+image_07118,9,9,9,9,globe thistle,globe thistle,8.928617,0.881318,1
+image_07121,9,9,9,9,globe thistle,globe thistle,7.888899,0.761012,1
+image_07125,44,44,44,44,bolero deep blue,bolero deep blue,7.461754,0.846289,1
+image_07128,44,44,44,44,bolero deep blue,bolero deep blue,7.422030,0.832148,1
+image_07129,44,0,44,0,bolero deep blue,pink primrose,6.596071,0.382395,0
+image_07131,44,44,44,44,bolero deep blue,bolero deep blue,6.281785,0.563288,1
+image_07138,44,44,44,44,bolero deep blue,bolero deep blue,5.661489,0.319588,1
+image_07139,44,44,44,44,bolero deep blue,bolero deep blue,8.442226,0.936640,1
+image_07142,44,44,44,44,bolero deep blue,bolero deep blue,6.898929,0.738842,1
+image_07143,44,44,44,44,bolero deep blue,bolero deep blue,7.972892,0.914037,1
+image_07144,44,2,44,2,bolero deep blue,canterbury bells,5.345003,0.287727,0
+image_07147,44,44,44,44,bolero deep blue,bolero deep blue,7.723037,0.822368,1
+image_07153,44,44,44,44,bolero deep blue,bolero deep blue,7.499389,0.868318,1
+image_07157,44,44,44,44,bolero deep blue,bolero deep blue,6.913190,0.755952,1
+image_07164,5,5,5,5,tiger lily,tiger lily,9.744924,0.964098,1
+image_07167,5,5,5,5,tiger lily,tiger lily,9.848573,0.967034,1
+image_07168,5,5,5,5,tiger lily,tiger lily,9.792802,0.971363,1
+image_07176,5,5,5,5,tiger lily,tiger lily,10.086306,0.969214,1
+image_07177,5,5,5,5,tiger lily,tiger lily,10.830720,0.990752,1
+image_07181,5,5,5,5,tiger lily,tiger lily,8.901149,0.938893,1
+image_07183,5,22,5,22,tiger lily,fritillary,5.310719,0.283765,0
+image_07190,5,5,5,5,tiger lily,tiger lily,9.114931,0.881381,1
+image_07191,5,5,5,5,tiger lily,tiger lily,6.795825,0.525816,1
+image_07192,5,5,5,5,tiger lily,tiger lily,7.959802,0.773922,1
+image_07197,5,5,5,5,tiger lily,tiger lily,5.153962,0.309628,1
+image_07198,5,5,5,5,tiger lily,tiger lily,6.239807,0.404188,1
+image_07199,5,5,5,5,tiger lily,tiger lily,6.785022,0.504524,1
+image_07204,6,6,6,6,moon orchid,moon orchid,8.318742,0.702155,1
+image_07205,6,6,6,6,moon orchid,moon orchid,7.818073,0.794168,1
+image_07208,6,6,6,6,moon orchid,moon orchid,7.739455,0.747445,1
+image_07211,6,6,6,6,moon orchid,moon orchid,8.414828,0.798804,1
+image_07216,6,6,6,6,moon orchid,moon orchid,4.508446,0.166340,1
+image_07217,6,6,6,6,moon orchid,moon orchid,8.066624,0.844513,1
+image_07219,6,6,6,6,moon orchid,moon orchid,6.887270,0.671092,1
+image_07220,6,6,6,6,moon orchid,moon orchid,8.735410,0.899841,1
+image_07229,6,6,6,6,moon orchid,moon orchid,7.873311,0.805815,1
+image_07230,6,6,6,6,moon orchid,moon orchid,8.493023,0.915680,1
+image_07232,6,6,6,6,moon orchid,moon orchid,8.441800,0.860879,1
+image_07234,56,56,56,56,gaura,gaura,8.402669,0.919103,1
+image_07241,56,56,56,56,gaura,gaura,7.988724,0.849443,1
+image_07242,56,56,56,56,gaura,gaura,7.788912,0.864125,1
+image_07243,56,56,56,56,gaura,gaura,9.339873,0.969482,1
+image_07244,56,56,56,56,gaura,gaura,8.788624,0.951273,1
+image_07245,56,56,56,56,gaura,gaura,8.326945,0.933266,1
+image_07246,56,56,56,56,gaura,gaura,8.975579,0.928140,1
+image_07248,56,56,56,56,gaura,gaura,8.603099,0.912408,1
+image_07256,56,56,56,56,gaura,gaura,7.694498,0.896324,1
+image_07259,56,56,56,56,gaura,gaura,8.677714,0.906039,1
+image_07265,56,56,56,56,gaura,gaura,8.042890,0.926297,1
+image_07267,56,56,56,56,gaura,gaura,8.334239,0.915594,1
+image_07270,61,61,61,61,japanese anemone,japanese anemone,8.632187,0.914330,1
+image_07272,61,61,61,61,japanese anemone,japanese anemone,8.559675,0.871849,1
+image_07273,61,61,61,61,japanese anemone,japanese anemone,9.363607,0.959234,1
+image_07276,61,61,61,61,japanese anemone,japanese anemone,8.461311,0.894175,1
+image_07283,61,61,61,61,japanese anemone,japanese anemone,8.873308,0.893533,1
+image_07285,36,36,36,36,cape flower,cape flower,8.894969,0.889251,1
+image_07291,36,36,36,36,cape flower,cape flower,10.117964,0.975717,1
+image_07296,36,36,36,36,cape flower,cape flower,8.380373,0.891160,1
+image_07299,89,89,89,89,canna lily,canna lily,7.183198,0.762527,1
+image_07301,84,84,84,84,desert-rose,desert-rose,6.337657,0.503434,1
+image_07306,93,93,93,93,foxglove,foxglove,9.614305,0.931826,1
+image_07322,93,93,93,93,foxglove,foxglove,7.147253,0.676476,1
+image_07326,93,93,93,93,foxglove,foxglove,6.490495,0.650330,1
+image_07328,93,93,93,93,foxglove,foxglove,10.235244,0.985084,1
+image_07332,93,93,93,93,foxglove,foxglove,9.280444,0.952726,1
+image_07334,93,93,93,93,foxglove,foxglove,7.781880,0.865082,1
+image_07335,93,93,93,93,foxglove,foxglove,6.384693,0.602371,1
+image_07336,93,93,93,93,foxglove,foxglove,9.288141,0.958399,1
+image_07342,93,93,93,93,foxglove,foxglove,7.662637,0.758407,1
+image_07345,93,93,93,93,foxglove,foxglove,8.871819,0.951721,1
+image_07346,93,10,93,10,foxglove,snapdragon,8.430199,0.563122,0
+image_07353,93,93,93,93,foxglove,foxglove,4.087920,0.146476,1
+image_07355,93,93,93,93,foxglove,foxglove,9.601829,0.971015,1
+image_07361,93,93,93,93,foxglove,foxglove,6.962931,0.570034,1
+image_07362,93,93,93,93,foxglove,foxglove,9.617938,0.958583,1
+image_07366,93,93,93,93,foxglove,foxglove,5.814953,0.330203,1
+image_07369,93,3,93,3,foxglove,sweet pea,5.480881,0.273407,0
+image_07374,93,93,93,93,foxglove,foxglove,6.841285,0.766326,1
+image_07375,93,93,93,93,foxglove,foxglove,6.745548,0.604179,1
+image_07377,93,93,93,93,foxglove,foxglove,7.909811,0.838286,1
+image_07380,93,93,93,93,foxglove,foxglove,7.213701,0.819909,1
+image_07381,93,93,93,93,foxglove,foxglove,8.190166,0.887666,1
+image_07387,93,93,93,93,foxglove,foxglove,8.896103,0.921576,1
+image_07388,93,93,93,93,foxglove,foxglove,7.433031,0.633638,1
+image_07391,93,93,93,93,foxglove,foxglove,6.996783,0.599108,1
+image_07400,93,93,93,93,foxglove,foxglove,7.131360,0.776355,1
+image_07403,93,93,93,93,foxglove,foxglove,6.178195,0.552493,1
+image_07405,93,93,93,93,foxglove,foxglove,9.655868,0.952934,1
+image_07407,93,93,93,93,foxglove,foxglove,7.645550,0.783585,1
+image_07409,93,93,93,93,foxglove,foxglove,7.937145,0.831365,1
+image_07417,93,93,93,93,foxglove,foxglove,8.347025,0.882622,1
+image_07419,93,54,93,54,foxglove,pelargonium,5.719751,0.347394,0
+image_07424,93,93,93,93,foxglove,foxglove,7.386719,0.802428,1
+image_07425,93,93,93,93,foxglove,foxglove,6.456227,0.371340,1
+image_07426,93,93,93,93,foxglove,foxglove,7.491794,0.777086,1
+image_07431,93,93,93,93,foxglove,foxglove,9.050125,0.961711,1
+image_07433,93,93,93,93,foxglove,foxglove,9.852858,0.977589,1
+image_07437,93,93,93,93,foxglove,foxglove,7.433741,0.753797,1
+image_07439,93,93,93,93,foxglove,foxglove,8.963309,0.958093,1
+image_07440,93,93,93,93,foxglove,foxglove,6.518055,0.591157,1
+image_07442,93,93,93,93,foxglove,foxglove,8.546181,0.917620,1
+image_07443,93,93,93,93,foxglove,foxglove,8.121075,0.786132,1
+image_07444,93,93,93,93,foxglove,foxglove,7.515279,0.848006,1
+image_07446,93,93,93,93,foxglove,foxglove,7.539157,0.765275,1
+image_07449,93,93,93,93,foxglove,foxglove,6.096570,0.540692,1
+image_07450,93,93,93,93,foxglove,foxglove,6.350580,0.603389,1
+image_07451,93,93,93,93,foxglove,foxglove,8.577503,0.840145,1
+image_07456,93,93,93,93,foxglove,foxglove,9.691487,0.958341,1
+image_07457,93,93,93,93,foxglove,foxglove,6.830081,0.605071,1
+image_07467,94,94,94,94,bougainvillea,bougainvillea,6.560317,0.688595,1
+image_07468,94,94,94,94,bougainvillea,bougainvillea,7.300771,0.783262,1
+image_07479,94,94,94,94,bougainvillea,bougainvillea,7.486631,0.762141,1
+image_07482,94,94,94,94,bougainvillea,bougainvillea,6.738300,0.762552,1
+image_07484,94,94,94,94,bougainvillea,bougainvillea,5.775252,0.377634,1
+image_07488,94,94,94,94,bougainvillea,bougainvillea,8.285641,0.892940,1
+image_07493,94,94,94,94,bougainvillea,bougainvillea,6.302996,0.402555,1
+image_07494,94,94,94,94,bougainvillea,bougainvillea,5.017216,0.282187,1
+image_07496,94,94,94,94,bougainvillea,bougainvillea,8.822362,0.946344,1
+image_07506,94,94,94,94,bougainvillea,bougainvillea,9.141616,0.958313,1
+image_07514,94,94,94,94,bougainvillea,bougainvillea,7.529126,0.818197,1
+image_07515,94,94,94,94,bougainvillea,bougainvillea,7.925131,0.818897,1
+image_07518,94,94,94,94,bougainvillea,bougainvillea,5.176431,0.244101,1
+image_07519,94,94,94,94,bougainvillea,bougainvillea,8.445868,0.952869,1
+image_07521,94,94,94,94,bougainvillea,bougainvillea,7.879092,0.820555,1
+image_07526,94,94,94,94,bougainvillea,bougainvillea,7.426162,0.860116,1
+image_07529,94,94,94,94,bougainvillea,bougainvillea,7.572437,0.814149,1
+image_07533,94,94,94,94,bougainvillea,bougainvillea,3.943840,0.146047,1
+image_07535,94,100,94,100,bougainvillea,trumpet creeper,6.541585,0.550308,0
+image_07536,94,94,94,94,bougainvillea,bougainvillea,5.614571,0.377157,1
+image_07537,94,94,94,94,bougainvillea,bougainvillea,8.131951,0.901576,1
+image_07539,94,94,94,94,bougainvillea,bougainvillea,6.179881,0.500053,1
+image_07541,94,94,94,94,bougainvillea,bougainvillea,6.611402,0.617545,1
+image_07542,94,94,94,94,bougainvillea,bougainvillea,8.006283,0.891224,1
+image_07544,94,94,94,94,bougainvillea,bougainvillea,8.896981,0.954664,1
+image_07546,94,94,94,94,bougainvillea,bougainvillea,7.625827,0.766213,1
+image_07551,94,79,94,79,bougainvillea,anthurium,4.789923,0.157831,0
+image_07560,94,94,94,94,bougainvillea,bougainvillea,8.249070,0.918087,1
+image_07564,94,94,94,94,bougainvillea,bougainvillea,6.977775,0.714741,1
+image_07566,94,94,94,94,bougainvillea,bougainvillea,6.485137,0.583301,1
+image_07570,94,94,94,94,bougainvillea,bougainvillea,6.885179,0.715492,1
+image_07572,94,94,94,94,bougainvillea,bougainvillea,6.330444,0.478463,1
+image_07577,94,94,94,94,bougainvillea,bougainvillea,7.323829,0.853831,1
+image_07584,94,94,94,94,bougainvillea,bougainvillea,8.179948,0.916820,1
+image_07585,94,94,94,94,bougainvillea,bougainvillea,6.940553,0.672309,1
+image_07588,94,94,94,94,bougainvillea,bougainvillea,6.774850,0.602232,1
+image_07589,94,94,94,94,bougainvillea,bougainvillea,8.036300,0.790134,1
+image_07592,94,94,94,94,bougainvillea,bougainvillea,7.264163,0.776379,1
+image_07594,95,95,95,95,camellia,camellia,5.932486,0.503909,1
+image_07595,95,95,95,95,camellia,camellia,7.435386,0.759189,1
+image_07600,95,95,95,95,camellia,camellia,6.499701,0.566678,1
+image_07603,95,95,95,95,camellia,camellia,7.937428,0.861921,1
+image_07606,95,95,95,95,camellia,camellia,5.264616,0.254868,1
+image_07607,95,95,95,95,camellia,camellia,5.920034,0.408602,1
+image_07609,95,95,95,95,camellia,camellia,8.999376,0.938330,1
+image_07611,95,95,95,95,camellia,camellia,6.596200,0.674456,1
+image_07613,95,95,95,95,camellia,camellia,6.177055,0.469147,1
+image_07614,95,95,95,95,camellia,camellia,8.911684,0.943602,1
+image_07617,95,95,95,95,camellia,camellia,8.924341,0.954638,1
+image_07618,95,95,95,95,camellia,camellia,7.858145,0.818410,1
+image_07621,95,95,95,95,camellia,camellia,6.821701,0.728899,1
+image_07622,95,95,95,95,camellia,camellia,7.064847,0.781392,1
+image_07628,95,95,95,95,camellia,camellia,9.452156,0.956649,1
+image_07630,95,95,95,95,camellia,camellia,8.303150,0.852026,1
+image_07632,95,95,95,95,camellia,camellia,8.033964,0.865772,1
+image_07641,95,95,95,95,camellia,camellia,7.777435,0.791458,1
+image_07642,95,95,95,95,camellia,camellia,6.732206,0.676158,1
+image_07644,95,95,95,95,camellia,camellia,7.149755,0.710565,1
+image_07650,95,95,95,95,camellia,camellia,7.215599,0.750441,1
+image_07655,95,95,95,95,camellia,camellia,8.922073,0.928120,1
+image_07659,95,95,95,95,camellia,camellia,7.468226,0.728084,1
+image_07665,95,95,95,95,camellia,camellia,9.935274,0.970674,1
+image_07671,95,95,95,95,camellia,camellia,6.332964,0.500624,1
+image_07678,95,96,95,96,camellia,mallow,6.738224,0.526415,0
+image_07684,95,79,95,79,camellia,anthurium,4.131591,0.150482,0
+image_07686,96,96,96,96,mallow,mallow,6.981070,0.631709,1
+image_07688,96,96,96,96,mallow,mallow,6.044208,0.490119,1
+image_07693,96,85,96,85,mallow,tree mallow,3.915224,0.097354,0
+image_07700,96,96,96,96,mallow,mallow,6.365515,0.437446,1
+image_07703,96,96,96,96,mallow,mallow,6.616051,0.501460,1
+image_07705,96,96,96,96,mallow,mallow,7.582467,0.685642,1
+image_07707,96,96,96,96,mallow,mallow,7.057806,0.703521,1
+image_07711,96,96,96,96,mallow,mallow,4.869619,0.235776,1
+image_07715,96,96,96,96,mallow,mallow,7.379170,0.790740,1
+image_07719,96,96,96,96,mallow,mallow,8.527882,0.635141,1
+image_07723,96,96,96,96,mallow,mallow,5.706409,0.335734,1
+image_07724,96,96,96,96,mallow,mallow,6.711446,0.398817,1
+image_07726,96,96,96,96,mallow,mallow,6.826475,0.715390,1
+image_07727,96,96,96,96,mallow,mallow,6.402376,0.534079,1
+image_07732,96,96,96,96,mallow,mallow,9.371498,0.954870,1
+image_07734,96,96,96,96,mallow,mallow,8.290529,0.796828,1
+image_07737,96,96,96,96,mallow,mallow,7.572762,0.453356,1
+image_07739,96,96,96,96,mallow,mallow,8.374849,0.906653,1
+image_07743,96,96,96,96,mallow,mallow,6.654375,0.585132,1
+image_07744,96,96,96,96,mallow,mallow,5.970081,0.523395,1
+image_07755,97,97,97,97,mexican petunia,mexican petunia,6.204608,0.524891,1
+image_07764,97,97,97,97,mexican petunia,mexican petunia,9.603016,0.949508,1
+image_07766,97,97,97,97,mexican petunia,mexican petunia,7.311593,0.614091,1
+image_07771,97,97,97,97,mexican petunia,mexican petunia,7.395521,0.760577,1
+image_07775,97,97,97,97,mexican petunia,mexican petunia,8.845181,0.896852,1
+image_07776,97,97,97,97,mexican petunia,mexican petunia,7.300070,0.696717,1
+image_07778,97,97,97,97,mexican petunia,mexican petunia,7.444499,0.814753,1
+image_07779,97,97,97,97,mexican petunia,mexican petunia,7.921212,0.909575,1
+image_07781,97,97,97,97,mexican petunia,mexican petunia,9.230556,0.950911,1
+image_07782,97,97,97,97,mexican petunia,mexican petunia,8.388668,0.916208,1
+image_07783,97,97,97,97,mexican petunia,mexican petunia,7.882361,0.829500,1
+image_07785,97,97,97,97,mexican petunia,mexican petunia,7.488726,0.813586,1
+image_07786,97,97,97,97,mexican petunia,mexican petunia,8.696517,0.926683,1
+image_07789,97,97,97,97,mexican petunia,mexican petunia,9.087760,0.911871,1
+image_07792,97,97,97,97,mexican petunia,mexican petunia,6.846119,0.659758,1
+image_07797,97,97,97,97,mexican petunia,mexican petunia,8.297763,0.891912,1
+image_07798,97,97,97,97,mexican petunia,mexican petunia,6.788729,0.687055,1
+image_07803,97,97,97,97,mexican petunia,mexican petunia,5.342488,0.439453,1
+image_07805,97,97,97,97,mexican petunia,mexican petunia,8.113914,0.869069,1
+image_07809,97,97,97,97,mexican petunia,mexican petunia,7.639579,0.816908,1
+image_07811,97,97,97,97,mexican petunia,mexican petunia,9.038762,0.930797,1
+image_07813,97,94,97,94,mexican petunia,bougainvillea,4.408802,0.200385,0
+image_07821,97,97,97,97,mexican petunia,mexican petunia,6.751940,0.719144,1
+image_07822,97,97,97,97,mexican petunia,mexican petunia,7.905182,0.809644,1
+image_07829,97,97,97,97,mexican petunia,mexican petunia,9.353755,0.952215,1
+image_07835,98,98,98,98,bromelia,bromelia,8.676237,0.902555,1
+image_07840,98,98,98,98,bromelia,bromelia,8.652523,0.830431,1
+image_07844,98,98,98,98,bromelia,bromelia,8.623266,0.854267,1
+image_07845,98,98,98,98,bromelia,bromelia,9.123150,0.916860,1
+image_07852,98,98,98,98,bromelia,bromelia,7.730475,0.824881,1
+image_07854,98,98,98,98,bromelia,bromelia,8.878658,0.833021,1
+image_07864,98,98,98,98,bromelia,bromelia,8.660734,0.876628,1
+image_07865,98,98,98,98,bromelia,bromelia,9.675329,0.929603,1
+image_07871,98,98,98,98,bromelia,bromelia,8.534536,0.899092,1
+image_07872,98,98,98,98,bromelia,bromelia,9.248079,0.931523,1
+image_07875,98,98,98,98,bromelia,bromelia,8.376450,0.871832,1
+image_07877,98,98,98,98,bromelia,bromelia,10.275866,0.965794,1
+image_07878,98,98,98,98,bromelia,bromelia,7.770735,0.751554,1
+image_07883,98,98,98,98,bromelia,bromelia,9.183607,0.914537,1
+image_07887,98,98,98,98,bromelia,bromelia,8.457775,0.883961,1
+image_07891,98,98,98,98,bromelia,bromelia,9.013672,0.916394,1
+image_07897,99,99,99,99,blanket flower,blanket flower,8.742210,0.823609,1
+image_07899,99,99,99,99,blanket flower,blanket flower,7.771484,0.769519,1
+image_07901,99,99,99,99,blanket flower,blanket flower,9.191909,0.935404,1
+image_07906,99,99,99,99,blanket flower,blanket flower,8.966005,0.881175,1
+image_07908,99,99,99,99,blanket flower,blanket flower,9.280794,0.940438,1
+image_07909,99,99,99,99,blanket flower,blanket flower,9.010622,0.941254,1
+image_07914,99,99,99,99,blanket flower,blanket flower,6.944443,0.696357,1
+image_07920,99,99,99,99,blanket flower,blanket flower,6.876741,0.704663,1
+image_07927,99,99,99,99,blanket flower,blanket flower,7.178351,0.733578,1
+image_07931,99,99,99,99,blanket flower,blanket flower,9.481030,0.925776,1
+image_07932,99,99,99,99,blanket flower,blanket flower,8.833335,0.944878,1
+image_07934,99,99,99,99,blanket flower,blanket flower,7.425052,0.621365,1
+image_07935,99,99,99,99,blanket flower,blanket flower,8.083443,0.788797,1
+image_07938,99,99,99,99,blanket flower,blanket flower,8.628028,0.864609,1
+image_07939,99,99,99,99,blanket flower,blanket flower,9.308861,0.902192,1
+image_07943,100,100,100,100,trumpet creeper,trumpet creeper,6.115363,0.442187,1
+image_07944,100,100,100,100,trumpet creeper,trumpet creeper,6.658365,0.657474,1
+image_07948,100,100,100,100,trumpet creeper,trumpet creeper,7.614624,0.453938,1
+image_07953,100,100,100,100,trumpet creeper,trumpet creeper,4.697675,0.272479,1
+image_07961,100,100,100,100,trumpet creeper,trumpet creeper,5.810829,0.495543,1
+image_07962,100,100,100,100,trumpet creeper,trumpet creeper,6.754781,0.594907,1
+image_07963,100,100,100,100,trumpet creeper,trumpet creeper,5.918238,0.352103,1
+image_07964,100,100,100,100,trumpet creeper,trumpet creeper,7.071290,0.636323,1
+image_07966,100,100,100,100,trumpet creeper,trumpet creeper,8.819500,0.856800,1
+image_07969,100,100,100,100,trumpet creeper,trumpet creeper,7.347402,0.672201,1
+image_07970,100,100,100,100,trumpet creeper,trumpet creeper,6.713699,0.679875,1
+image_07971,100,100,100,100,trumpet creeper,trumpet creeper,5.454808,0.345173,1
+image_07974,100,100,100,100,trumpet creeper,trumpet creeper,7.105005,0.715224,1
+image_07981,100,100,100,100,trumpet creeper,trumpet creeper,6.967824,0.654845,1
+image_07984,100,100,100,100,trumpet creeper,trumpet creeper,8.647383,0.915459,1
+image_07990,100,82,100,82,trumpet creeper,hibiscus,7.471621,0.461894,0
+image_07994,100,100,100,100,trumpet creeper,trumpet creeper,7.175015,0.784178,1
+image_08002,101,101,101,101,blackberry lily,blackberry lily,8.831740,0.924272,1
+image_08004,101,101,101,101,blackberry lily,blackberry lily,8.089969,0.820210,1
+image_08006,101,101,101,101,blackberry lily,blackberry lily,8.117743,0.891224,1
+image_08012,101,101,101,101,blackberry lily,blackberry lily,9.658935,0.971408,1
+image_08013,101,101,101,101,blackberry lily,blackberry lily,7.250427,0.702763,1
+image_08014,101,101,101,101,blackberry lily,blackberry lily,7.810345,0.655326,1
+image_08020,101,101,101,101,blackberry lily,blackberry lily,9.585319,0.954237,1
+image_08021,101,101,101,101,blackberry lily,blackberry lily,8.318109,0.873776,1
+image_08022,101,101,101,101,blackberry lily,blackberry lily,9.216210,0.928587,1
+image_08024,101,90,101,90,blackberry lily,hippeastrum,7.221158,0.633093,0
+image_08025,101,101,101,101,blackberry lily,blackberry lily,7.498345,0.726392,1
+image_08035,101,101,101,101,blackberry lily,blackberry lily,7.874561,0.835919,1
+image_08041,101,101,101,101,blackberry lily,blackberry lily,8.854350,0.915110,1
+image_08044,101,101,101,101,blackberry lily,blackberry lily,7.596803,0.794308,1
+image_08048,23,23,23,23,red ginger,red ginger,6.596244,0.394164,1
+image_08052,23,23,23,23,red ginger,red ginger,7.606158,0.541330,1
+image_08055,90,90,90,90,hippeastrum,hippeastrum,6.823904,0.621439,1
+image_08061,90,90,90,90,hippeastrum,hippeastrum,7.481639,0.803844,1
+image_08062,98,98,98,98,bromelia,bromelia,8.511918,0.900494,1
+image_08063,98,98,98,98,bromelia,bromelia,8.503519,0.921408,1
+image_08066,30,30,30,30,carnation,carnation,7.949811,0.853885,1
+image_08068,30,30,30,30,carnation,carnation,8.154295,0.915568,1
+image_08069,30,84,30,84,carnation,desert-rose,4.892577,0.178845,0
+image_08090,9,9,9,9,globe thistle,globe thistle,10.412948,0.964989,1
+image_08091,9,9,9,9,globe thistle,globe thistle,7.764552,0.749240,1
+image_08100,6,6,6,6,moon orchid,moon orchid,9.286710,0.875408,1
+image_08111,5,5,5,5,tiger lily,tiger lily,8.044222,0.803370,1
+image_08113,92,92,92,92,ball moss,ball moss,6.156406,0.536142,1
+image_08120,56,56,56,56,gaura,gaura,6.733631,0.392311,1
+image_08126,56,56,56,56,gaura,gaura,7.124907,0.780432,1
+image_08128,56,56,56,56,gaura,gaura,5.837770,0.475093,1
+image_08132,56,56,56,56,gaura,gaura,6.925942,0.683072,1
+image_08141,56,56,56,56,gaura,gaura,8.370928,0.891326,1
+image_08143,56,56,56,56,gaura,gaura,6.903069,0.802772,1
+image_08146,56,56,56,56,gaura,gaura,7.010220,0.745076,1
+image_08150,56,56,56,56,gaura,gaura,7.167086,0.802169,1
+image_08151,61,95,61,95,japanese anemone,camellia,5.994411,0.360382,0
+image_08156,61,61,61,61,japanese anemone,japanese anemone,6.760282,0.572395,1
+image_08159,61,61,61,61,japanese anemone,japanese anemone,7.906738,0.783219,1
+image_08160,61,61,61,61,japanese anemone,japanese anemone,7.742522,0.868859,1
+image_08169,61,61,61,61,japanese anemone,japanese anemone,9.498928,0.922805,1
+image_08172,61,61,61,61,japanese anemone,japanese anemone,8.033284,0.852935,1
+image_08178,61,61,61,61,japanese anemone,japanese anemone,9.459589,0.939917,1
+image_08179,61,61,61,61,japanese anemone,japanese anemone,6.154090,0.375608,1
+image_08182,61,61,61,61,japanese anemone,japanese anemone,6.452864,0.540217,1
+image_08184,61,61,61,61,japanese anemone,japanese anemone,8.502232,0.740331,1
+image_08189,61,95,61,95,japanese anemone,camellia,6.331868,0.408202,0

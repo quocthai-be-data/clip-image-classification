@@ -1,0 +1,54 @@
+{
+  "run_id": "base__flowers102__default__linear_probe__k2__s2",
+  "method": "linear_probe",
+  "reused_without_refit": false,
+  "best_C": 100.0,
+  "val_top1_acc": 78.18627450980392,
+  "val_mean_per_class_acc": 78.18627450980392,
+  "weights_file": "D:\\KHTN\\Year_3\\Period 1\\XLA\\Project-CLIP\\clip-image-classification\\results\\tuning\\base__flowers102__default__linear_probe__k2__s2.npz",
+  "log_csv_file": "D:\\KHTN\\Year_3\\Period 1\\XLA\\Project-CLIP\\clip-image-classification\\results\\tuning\\base__flowers102__default__linear_probe__k2__s2_log.csv",
+  "grid_results": [
+    {
+      "C": 0.001,
+      "val_top1": 70.58823529411765,
+      "val_mpca": 70.58823529411765,
+      "n_iter": 1,
+      "converged": true
+    },
+    {
+      "C": 0.01,
+      "val_top1": 70.58823529411765,
+      "val_mpca": 70.58823529411765,
+      "n_iter": 1,
+      "converged": true
+    },
+    {
+      "C": 0.1,
+      "val_top1": 74.26470588235294,
+      "val_mpca": 74.26470588235294,
+      "n_iter": 3,
+      "converged": true
+    },
+    {
+      "C": 1.0,
+      "val_top1": 71.81372549019608,
+      "val_mpca": 71.81372549019608,
+      "n_iter": 5,
+      "converged": true
+    },
+    {
+      "C": 10.0,
+      "val_top1": 75.98039215686273,
+      "val_mpca": 75.98039215686275,
+      "n_iter": 13,
+      "converged": true
+    },
+    {
+      "C": 100.0,
+      "val_top1": 78.18627450980392,
+      "val_mpca": 78.18627450980392,
+      "n_iter": 12,
+      "converged": true
+    }
+  ]
+}
