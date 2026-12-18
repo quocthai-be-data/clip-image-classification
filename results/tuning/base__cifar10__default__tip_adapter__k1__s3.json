@@ -1,0 +1,163 @@
+{
+  "run_id": "base__cifar10__default__tip_adapter__k1__s3",
+  "method": "tip_adapter",
+  "reused_without_refit": false,
+  "cache_file": "D:\\HK1-Year3\\XLAV\\Project\\results\\tuning\\base__cifar10__default__tip_adapter__k1__s3_cache.npz",
+  "best_alpha": 0.0,
+  "best_beta": 1.0,
+  "best_val_top1_acc": 92.5,
+  "best_val_mean_per_class_acc": 92.5,
+  "alpha_zero_max_diff": 0.0,
+  "grid_results": [
+    {
+      "alpha": 0.0,
+      "beta": 1.0,
+      "val_top1_acc": 92.5,
+      "val_mean_per_class_acc": 92.5
+    },
+    {
+      "alpha": 0.5,
+      "beta": 1.0,
+      "val_top1_acc": 92.5,
+      "val_mean_per_class_acc": 92.5
+    },
+    {
+      "alpha": 1.0,
+      "beta": 1.0,
+      "val_top1_acc": 92.5,
+      "val_mean_per_class_acc": 92.5
+    },
+    {
+      "alpha": 2.0,
+      "beta": 1.0,
+      "val_top1_acc": 92.5,
+      "val_mean_per_class_acc": 92.5
+    },
+    {
+      "alpha": 4.0,
+      "beta": 1.0,
+      "val_top1_acc": 92.5,
+      "val_mean_per_class_acc": 92.5
+    },
+    {
+      "alpha": 0.0,
+      "beta": 2.0,
+      "val_top1_acc": 92.5,
+      "val_mean_per_class_acc": 92.5
+    },
+    {
+      "alpha": 0.5,
+      "beta": 2.0,
+      "val_top1_acc": 92.5,
+      "val_mean_per_class_acc": 92.5
+    },
+    {
+      "alpha": 1.0,
+      "beta": 2.0,
+      "val_top1_acc": 92.5,
+      "val_mean_per_class_acc": 92.5
+    },
+    {
+      "alpha": 2.0,
+      "beta": 2.0,
+      "val_top1_acc": 92.5,
+      "val_mean_per_class_acc": 92.5
+    },
+    {
+      "alpha": 4.0,
+      "beta": 2.0,
+      "val_top1_acc": 90.0,
+      "val_mean_per_class_acc": 90.0
+    },
+    {
+      "alpha": 0.0,
+      "beta": 4.0,
+      "val_top1_acc": 92.5,
+      "val_mean_per_class_acc": 92.5
+    },
+    {
+      "alpha": 0.5,
+      "beta": 4.0,
+      "val_top1_acc": 92.5,
+      "val_mean_per_class_acc": 92.5
+    },
+    {
+      "alpha": 1.0,
+      "beta": 4.0,
+      "val_top1_acc": 92.5,
+      "val_mean_per_class_acc": 92.5
+    },
+    {
+      "alpha": 2.0,
+      "beta": 4.0,
+      "val_top1_acc": 92.5,
+      "val_mean_per_class_acc": 92.5
+    },
+    {
+      "alpha": 4.0,
+      "beta": 4.0,
+      "val_top1_acc": 90.0,
+      "val_mean_per_class_acc": 90.0
+    },
+    {
+      "alpha": 0.0,
+      "beta": 8.0,
+      "val_top1_acc": 92.5,
+      "val_mean_per_class_acc": 92.5
+    },
+    {
+      "alpha": 0.5,
+      "beta": 8.0,
+      "val_top1_acc": 92.5,
+      "val_mean_per_class_acc": 92.5
+    },
+    {
+      "alpha": 1.0,
+      "beta": 8.0,
+      "val_top1_acc": 92.5,
+      "val_mean_per_class_acc": 92.5
+    },
+    {
+      "alpha": 2.0,
+      "beta": 8.0,
+      "val_top1_acc": 92.5,
+      "val_mean_per_class_acc": 92.5
+    },
+    {
+      "alpha": 4.0,
+      "beta": 8.0,
+      "val_top1_acc": 90.0,
+      "val_mean_per_class_acc": 90.0
+    },
+    {
+      "alpha": 0.0,
+      "beta": 16.0,
+      "val_top1_acc": 92.5,
+      "val_mean_per_class_acc": 92.5
+    },
+    {
+      "alpha": 0.5,
+      "beta": 16.0,
+      "val_top1_acc": 92.5,
+      "val_mean_per_class_acc": 92.5
+    },
+    {
+      "alpha": 1.0,
+      "beta": 16.0,
+      "val_top1_acc": 92.5,
+      "val_mean_per_class_acc": 92.5
+    },
+    {
+      "alpha": 2.0,
+      "beta": 16.0,
+      "val_top1_acc": 92.5,
+      "val_mean_per_class_acc": 92.5
+    },
+    {
+      "alpha": 4.0,
+      "beta": 16.0,
+      "val_top1_acc": 92.5,
+      "val_mean_per_class_acc": 92.5
+    }
+  ]
+}

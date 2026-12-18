@@ -1,0 +1,2464 @@
+image_id,y_true,y_pred,true_class_id,pred_class_id,true_class_name,pred_class_name,top1_logit,top1_prob,correct
+image_00001,76,76,76,76,passion flower,passion flower,36.899139,0.981483,1
+image_00003,76,76,76,76,passion flower,passion flower,33.540043,0.385672,1
+image_00006,76,76,76,76,passion flower,passion flower,36.859959,0.989225,1
+image_00007,76,76,76,76,passion flower,passion flower,34.567780,0.981014,1
+image_00008,76,76,76,76,passion flower,passion flower,35.848362,0.976602,1
+image_00017,76,76,76,76,passion flower,passion flower,37.545296,0.990378,1
+image_00025,76,76,76,76,passion flower,passion flower,36.020725,0.979257,1
+image_00026,76,76,76,76,passion flower,passion flower,38.096931,0.990878,1
+image_00027,76,76,76,76,passion flower,passion flower,33.712860,0.695182,1
+image_00031,76,76,76,76,passion flower,passion flower,35.239967,0.810748,1
+image_00035,76,76,76,76,passion flower,passion flower,34.711723,0.876421,1
+image_00048,76,76,76,76,passion flower,passion flower,34.874908,0.510533,1
+image_00054,76,76,76,76,passion flower,passion flower,34.559540,0.916156,1
+image_00056,76,76,76,76,passion flower,passion flower,35.098526,0.911736,1
+image_00057,76,76,76,76,passion flower,passion flower,35.700127,0.978512,1
+image_00059,76,76,76,76,passion flower,passion flower,33.643890,0.790350,1
+image_00060,76,76,76,76,passion flower,passion flower,34.481411,0.929688,1
+image_00066,76,76,76,76,passion flower,passion flower,35.145916,0.824367,1
+image_00069,76,76,76,76,passion flower,passion flower,33.168285,0.864900,1
+image_00075,76,76,76,76,passion flower,passion flower,35.527214,0.863616,1
+image_00076,76,76,76,76,passion flower,passion flower,36.474136,0.985640,1
+image_00082,76,76,76,76,passion flower,passion flower,36.304142,0.966065,1
+image_00086,76,76,76,76,passion flower,passion flower,35.555840,0.876131,1
+image_00089,76,36,76,36,passion flower,cape flower,33.044243,0.333619,0
+image_00098,76,76,76,76,passion flower,passion flower,35.312775,0.989124,1
+image_00100,76,76,76,76,passion flower,passion flower,34.396393,0.942359,1
+image_00107,76,76,76,76,passion flower,passion flower,36.740681,0.943100,1
+image_00109,76,76,76,76,passion flower,passion flower,35.488419,0.964306,1
+image_00111,76,76,76,76,passion flower,passion flower,37.915001,0.997109,1
+image_00113,76,76,76,76,passion flower,passion flower,35.486343,0.797558,1
+image_00115,76,76,76,76,passion flower,passion flower,35.938847,0.785508,1
+image_00116,76,76,76,76,passion flower,passion flower,35.706009,0.935740,1
+image_00118,76,76,76,76,passion flower,passion flower,36.298668,0.981738,1
+image_00121,76,76,76,76,passion flower,passion flower,32.245190,0.321315,1
+image_00125,76,76,76,76,passion flower,passion flower,35.637878,0.980335,1
+image_00127,76,76,76,76,passion flower,passion flower,35.988613,0.898006,1
+image_00129,76,76,76,76,passion flower,passion flower,34.523041,0.988675,1
+image_00130,76,76,76,76,passion flower,passion flower,34.926460,0.782317,1
+image_00136,76,76,76,76,passion flower,passion flower,36.977776,0.959215,1
+image_00139,76,76,76,76,passion flower,passion flower,32.675850,0.386136,1
+image_00142,76,76,76,76,passion flower,passion flower,34.063622,0.863875,1
+image_00143,76,76,76,76,passion flower,passion flower,33.593109,0.742825,1
+image_00146,76,44,76,44,passion flower,bolero deep blue,35.542274,0.549686,0
+image_00152,76,76,76,76,passion flower,passion flower,37.137871,0.991292,1
+image_00156,76,76,76,76,passion flower,passion flower,34.112041,0.761459,1
+image_00162,76,76,76,76,passion flower,passion flower,33.708405,0.899489,1
+image_00165,76,76,76,76,passion flower,passion flower,38.307663,0.989256,1
+image_00167,76,76,76,76,passion flower,passion flower,35.533737,0.663148,1
+image_00172,76,76,76,76,passion flower,passion flower,35.520420,0.980800,1
+image_00174,76,76,76,76,passion flower,passion flower,37.735516,0.959085,1
+image_00176,76,76,76,76,passion flower,passion flower,34.799404,0.989754,1
+image_00179,76,76,76,76,passion flower,passion flower,32.129452,0.338386,1
+image_00185,76,76,76,76,passion flower,passion flower,33.310978,0.969514,1
+image_00186,76,76,76,76,passion flower,passion flower,35.069729,0.345728,1
+image_00195,76,76,76,76,passion flower,passion flower,36.510784,0.982787,1
+image_00196,76,76,76,76,passion flower,passion flower,36.752937,0.981735,1
+image_00197,76,76,76,76,passion flower,passion flower,33.916718,0.887670,1
+image_00202,76,76,76,76,passion flower,passion flower,36.602169,0.948683,1
+image_00206,76,76,76,76,passion flower,passion flower,36.840561,0.987041,1
+image_00214,76,76,76,76,passion flower,passion flower,34.720028,0.862794,1
+image_00215,76,76,76,76,passion flower,passion flower,35.444912,0.952053,1
+image_00217,76,76,76,76,passion flower,passion flower,36.809917,0.925625,1
+image_00220,76,76,76,76,passion flower,passion flower,33.502495,0.927892,1
+image_00226,76,76,76,76,passion flower,passion flower,34.483116,0.783137,1
+image_00227,76,76,76,76,passion flower,passion flower,33.654667,0.636171,1
+image_00229,76,76,76,76,passion flower,passion flower,34.453430,0.969608,1
+image_00231,76,76,76,76,passion flower,passion flower,36.733128,0.994604,1
+image_00233,76,76,76,76,passion flower,passion flower,35.551746,0.985653,1
+image_00237,76,76,76,76,passion flower,passion flower,34.273647,0.834632,1
+image_00238,76,76,76,76,passion flower,passion flower,33.572506,0.871596,1
+image_00239,76,76,76,76,passion flower,passion flower,35.182465,0.987705,1
+image_00243,76,76,76,76,passion flower,passion flower,34.168461,0.555202,1
+image_00244,76,76,76,76,passion flower,passion flower,31.932455,0.389982,1
+image_00247,76,76,76,76,passion flower,passion flower,36.520332,0.964462,1
+image_00248,76,76,76,76,passion flower,passion flower,34.304375,0.903206,1
+image_00256,72,72,72,72,water lily,water lily,34.543659,0.679457,1
+image_00261,72,72,72,72,water lily,water lily,34.526001,0.748796,1
+image_00262,72,72,72,72,water lily,water lily,35.371899,0.739572,1
+image_00268,72,77,72,77,water lily,lotus,35.758991,0.731342,0
+image_00273,72,72,72,72,water lily,water lily,36.193478,0.716884,1
+image_00276,72,72,72,72,water lily,water lily,34.419575,0.888281,1
+image_00277,72,72,72,72,water lily,water lily,33.215912,0.541794,1
+image_00278,72,72,72,72,water lily,water lily,35.249874,0.588196,1
+image_00286,72,72,72,72,water lily,water lily,34.103657,0.793059,1
+image_00292,72,77,72,77,water lily,lotus,34.628643,0.524958,0
+image_00294,72,72,72,72,water lily,water lily,34.708294,0.672113,1
+image_00295,72,72,72,72,water lily,water lily,33.233250,0.692524,1
+image_00301,72,72,72,72,water lily,water lily,35.042030,0.619883,1
+image_00303,72,72,72,72,water lily,water lily,34.293766,0.778246,1
+image_00304,72,72,72,72,water lily,water lily,34.651661,0.501968,1
+image_00306,72,77,72,77,water lily,lotus,34.287083,0.597304,0
+image_00312,72,72,72,72,water lily,water lily,33.177063,0.512439,1
+image_00317,72,72,72,72,water lily,water lily,34.510727,0.554382,1
+image_00320,72,72,72,72,water lily,water lily,35.681320,0.702576,1
+image_00324,72,72,72,72,water lily,water lily,34.722637,0.617276,1
+image_00327,72,72,72,72,water lily,water lily,32.784870,0.781168,1
+image_00335,72,72,72,72,water lily,water lily,35.664196,0.589657,1
+image_00337,72,77,72,77,water lily,lotus,35.536427,0.533958,0
+image_00338,72,72,72,72,water lily,water lily,33.123817,0.903462,1
+image_00340,72,72,72,72,water lily,water lily,37.139828,0.855351,1
+image_00346,72,72,72,72,water lily,water lily,35.778606,0.820075,1
+image_00348,72,72,72,72,water lily,water lily,35.314022,0.533615,1
+image_00349,72,72,72,72,water lily,water lily,33.260109,0.598681,1
+image_00351,72,72,72,72,water lily,water lily,35.132778,0.868908,1
+image_00354,72,72,72,72,water lily,water lily,34.308350,0.675805,1
+image_00361,72,72,72,72,water lily,water lily,34.964062,0.665041,1
+image_00362,72,72,72,72,water lily,water lily,34.946499,0.733412,1
+image_00376,72,72,72,72,water lily,water lily,36.976841,0.670597,1
+image_00378,72,77,72,77,water lily,lotus,34.178284,0.501153,0
+image_00379,72,72,72,72,water lily,water lily,34.736774,0.651158,1
+image_00381,72,72,72,72,water lily,water lily,35.906921,0.534679,1
+image_00382,72,72,72,72,water lily,water lily,35.703724,0.645482,1
+image_00388,72,72,72,72,water lily,water lily,35.144524,0.624053,1
+image_00389,72,72,72,72,water lily,water lily,34.022839,0.736573,1
+image_00392,72,72,72,72,water lily,water lily,36.568016,0.773214,1
+image_00396,72,72,72,72,water lily,water lily,34.788177,0.781813,1
+image_00398,72,72,72,72,water lily,water lily,35.672310,0.601115,1
+image_00403,72,72,72,72,water lily,water lily,34.810028,0.529965,1
+image_00404,72,77,72,77,water lily,lotus,34.999573,0.539350,0
+image_00408,72,72,72,72,water lily,water lily,33.879482,0.647078,1
+image_00409,72,72,72,72,water lily,water lily,35.575363,0.759452,1
+image_00410,72,72,72,72,water lily,water lily,33.570030,0.570712,1
+image_00411,72,72,72,72,water lily,water lily,32.595905,0.876820,1
+image_00413,72,77,72,77,water lily,lotus,36.016651,0.482069,0
+image_00422,72,72,72,72,water lily,water lily,33.088200,0.555110,1
+image_00423,72,72,72,72,water lily,water lily,35.838974,0.769546,1
+image_00424,72,72,72,72,water lily,water lily,33.732845,0.584194,1
+image_00425,72,72,72,72,water lily,water lily,35.824482,0.719496,1
+image_00428,72,77,72,77,water lily,lotus,36.081684,0.570810,0
+image_00432,72,72,72,72,water lily,water lily,34.352722,0.856665,1
+image_00438,72,72,72,72,water lily,water lily,33.805923,0.779162,1
+image_00439,72,72,72,72,water lily,water lily,34.199017,0.690810,1
+image_00445,72,72,72,72,water lily,water lily,33.807041,0.758513,1
+image_00448,87,87,87,87,cyclamen,cyclamen,36.895947,0.978888,1
+image_00450,87,87,87,87,cyclamen,cyclamen,32.752708,0.737392,1
+image_00451,87,87,87,87,cyclamen,cyclamen,36.051891,0.616641,1
+image_00464,87,87,87,87,cyclamen,cyclamen,33.576862,0.934036,1
+image_00465,87,87,87,87,cyclamen,cyclamen,32.648552,0.904333,1
+image_00468,87,87,87,87,cyclamen,cyclamen,34.130737,0.829841,1
+image_00471,87,87,87,87,cyclamen,cyclamen,36.430332,0.975208,1
+image_00472,87,87,87,87,cyclamen,cyclamen,34.206520,0.853360,1
+image_00473,87,87,87,87,cyclamen,cyclamen,37.311752,0.978254,1
+image_00478,87,87,87,87,cyclamen,cyclamen,36.046452,0.939137,1
+image_00482,87,87,87,87,cyclamen,cyclamen,34.129726,0.910795,1
+image_00484,87,87,87,87,cyclamen,cyclamen,37.952862,0.998794,1
+image_00485,87,87,87,87,cyclamen,cyclamen,35.949604,0.994685,1
+image_00486,87,87,87,87,cyclamen,cyclamen,38.303253,0.998287,1
+image_00490,87,87,87,87,cyclamen,cyclamen,32.351189,0.804972,1
+image_00491,87,87,87,87,cyclamen,cyclamen,32.355762,0.276348,1
+image_00498,87,66,87,66,cyclamen,spring crocus,32.945938,0.478269,0
+image_00501,87,87,87,87,cyclamen,cyclamen,32.715591,0.422035,1
+image_00514,87,87,87,87,cyclamen,cyclamen,33.226517,0.409831,1
+image_00515,87,87,87,87,cyclamen,cyclamen,33.112831,0.485190,1
+image_00516,87,87,87,87,cyclamen,cyclamen,34.901306,0.941873,1
+image_00520,87,66,87,66,cyclamen,spring crocus,34.368248,0.632651,0
+image_00521,87,87,87,87,cyclamen,cyclamen,38.886982,0.970148,1
+image_00524,87,87,87,87,cyclamen,cyclamen,32.047157,0.953111,1
+image_00525,87,87,87,87,cyclamen,cyclamen,38.298588,0.995493,1
+image_00527,87,38,87,38,cyclamen,siam tulip,28.803679,0.164226,0
+image_00529,87,87,87,87,cyclamen,cyclamen,35.176849,0.966183,1
+image_00532,87,87,87,87,cyclamen,cyclamen,34.009212,0.275230,1
+image_00534,87,87,87,87,cyclamen,cyclamen,33.684895,0.727946,1
+image_00537,87,87,87,87,cyclamen,cyclamen,33.688580,0.761776,1
+image_00538,87,87,87,87,cyclamen,cyclamen,35.099346,0.751494,1
+image_00541,87,87,87,87,cyclamen,cyclamen,33.879971,0.981788,1
+image_00545,87,87,87,87,cyclamen,cyclamen,33.462799,0.948227,1
+image_00548,87,87,87,87,cyclamen,cyclamen,38.122814,0.999767,1
+image_00551,87,87,87,87,cyclamen,cyclamen,36.639366,0.907610,1
+image_00553,87,87,87,87,cyclamen,cyclamen,34.380714,0.864222,1
+image_00561,87,87,87,87,cyclamen,cyclamen,32.831062,0.403869,1
+image_00562,87,87,87,87,cyclamen,cyclamen,32.487705,0.644300,1
+image_00566,87,87,87,87,cyclamen,cyclamen,31.225599,0.257785,1
+image_00572,87,19,87,19,cyclamen,giant white arum lily,32.364578,0.130885,0
+image_00574,87,87,87,87,cyclamen,cyclamen,34.962906,0.449893,1
+image_00576,87,79,87,79,cyclamen,anthurium,33.653717,0.348449,0
+image_00580,87,87,87,87,cyclamen,cyclamen,32.800850,0.546364,1
+image_00581,87,87,87,87,cyclamen,cyclamen,31.130072,0.479585,1
+image_00587,87,87,87,87,cyclamen,cyclamen,37.108913,0.886442,1
+image_00596,87,87,87,87,cyclamen,cyclamen,34.357388,0.908743,1
+image_00599,88,25,88,25,watercress,corn poppy,33.010117,0.266083,0
+image_00603,88,82,88,82,watercress,hibiscus,33.696049,0.648057,0
+image_00605,88,64,88,64,watercress,californian poppy,34.883770,0.775265,0
+image_00608,88,64,88,64,watercress,californian poppy,31.338633,0.437387,0
+image_00618,88,47,88,47,watercress,buttercup,31.054138,0.320150,0
+image_00619,88,64,88,64,watercress,californian poppy,27.759865,0.185648,0
+image_00621,88,45,88,45,watercress,wallflower,32.855797,0.291914,0
+image_00623,88,46,88,46,watercress,marigold,31.269726,0.271166,0
+image_00628,88,45,88,45,watercress,wallflower,29.518913,0.241317,0
+image_00630,88,45,88,45,watercress,wallflower,30.471373,0.187209,0
+image_00633,88,82,88,82,watercress,hibiscus,29.001507,0.161352,0
+image_00635,88,64,88,64,watercress,californian poppy,30.978870,0.251817,0
+image_00640,88,64,88,64,watercress,californian poppy,33.068901,0.181885,0
+image_00641,88,82,88,82,watercress,hibiscus,32.405426,0.483909,0
+image_00642,88,58,88,58,watercress,orange dahlia,31.698732,0.421163,0
+image_00646,88,64,88,64,watercress,californian poppy,33.914997,0.385231,0
+image_00649,88,85,88,85,watercress,tree mallow,28.878101,0.211947,0
+image_00650,88,52,88,52,watercress,primula,30.848415,0.341226,0
+image_00652,88,4,88,4,watercress,english marigold,31.656647,0.323001,0
+image_00659,88,64,88,64,watercress,californian poppy,30.158720,0.234373,0
+image_00660,88,54,88,54,watercress,pelargonium,30.471107,0.289780,0
+image_00661,88,45,88,45,watercress,wallflower,29.535767,0.213957,0
+image_00662,88,64,88,64,watercress,californian poppy,30.428324,0.181646,0
+image_00663,88,45,88,45,watercress,wallflower,30.969481,0.316446,0
+image_00664,88,64,88,64,watercress,californian poppy,34.116333,0.829460,0
+image_00666,88,64,88,64,watercress,californian poppy,33.720978,0.441606,0
+image_00667,88,45,88,45,watercress,wallflower,32.364796,0.549904,0
+image_00669,88,64,88,64,watercress,californian poppy,30.704998,0.212706,0
+image_00670,88,85,88,85,watercress,tree mallow,33.360828,0.598517,0
+image_00673,88,64,88,64,watercress,californian poppy,30.956837,0.423074,0
+image_00677,88,64,88,64,watercress,californian poppy,31.440966,0.204641,0
+image_00681,88,64,88,64,watercress,californian poppy,33.431717,0.194854,0
+image_00689,88,36,88,36,watercress,cape flower,31.029589,0.137958,0
+image_00694,88,64,88,64,watercress,californian poppy,30.366163,0.220891,0
+image_00695,88,64,88,64,watercress,californian poppy,30.350061,0.744731,0
+image_00699,88,64,88,64,watercress,californian poppy,32.370647,0.566958,0
+image_00702,88,97,88,97,watercress,mexican petunia,29.415936,0.128133,0
+image_00708,88,45,88,45,watercress,wallflower,30.512526,0.164008,0
+image_00710,88,82,88,82,watercress,hibiscus,33.594948,0.536887,0
+image_00711,88,64,88,64,watercress,californian poppy,29.662813,0.260390,0
+image_00712,88,82,88,82,watercress,hibiscus,31.672873,0.310912,0
+image_00722,88,82,88,82,watercress,hibiscus,32.739071,0.527504,0
+image_00732,88,58,88,58,watercress,orange dahlia,31.334703,0.157543,0
+image_00733,88,97,88,97,watercress,mexican petunia,32.052414,0.178849,0
+image_00734,88,64,88,64,watercress,californian poppy,32.541050,0.417507,0
+image_00737,88,82,88,82,watercress,hibiscus,30.643314,0.203236,0
+image_00741,88,64,88,64,watercress,californian poppy,28.223719,0.206284,0
+image_00751,88,64,88,64,watercress,californian poppy,34.325977,0.625033,0
+image_00755,88,68,88,68,watercress,windflower,30.514112,0.124903,0
+image_00756,88,64,88,64,watercress,californian poppy,31.346455,0.301189,0
+image_00757,88,23,88,23,watercress,red ginger,33.269619,0.335149,0
+image_00758,88,82,88,82,watercress,hibiscus,30.605701,0.172801,0
+image_00761,88,64,88,64,watercress,californian poppy,32.978081,0.559077,0
+image_00765,88,64,88,64,watercress,californian poppy,35.014565,0.656330,0
+image_00766,88,82,88,82,watercress,hibiscus,32.723648,0.380368,0
+image_00788,80,80,80,80,frangipani,frangipani,36.203072,0.992098,1
+image_00793,80,80,80,80,frangipani,frangipani,36.856533,0.999582,1
+image_00798,80,80,80,80,frangipani,frangipani,35.347569,0.994976,1
+image_00799,80,80,80,80,frangipani,frangipani,36.898003,0.999114,1
+image_00800,80,80,80,80,frangipani,frangipani,37.641003,0.998741,1
+image_00814,80,80,80,80,frangipani,frangipani,38.531197,0.994850,1
+image_00823,80,80,80,80,frangipani,frangipani,38.502949,0.999787,1
+image_00824,80,80,80,80,frangipani,frangipani,33.780727,0.939322,1
+image_00825,80,73,80,73,frangipani,rose,33.076656,0.493119,0
+image_00829,80,80,80,80,frangipani,frangipani,36.179401,0.993292,1
+image_00834,80,80,80,80,frangipani,frangipani,34.497711,0.986298,1
+image_00837,80,80,80,80,frangipani,frangipani,35.279411,0.905727,1
+image_00840,80,80,80,80,frangipani,frangipani,33.808445,0.989959,1
+image_00841,80,80,80,80,frangipani,frangipani,37.890823,0.997630,1
+image_00843,80,80,80,80,frangipani,frangipani,35.176250,0.991425,1
+image_00844,80,80,80,80,frangipani,frangipani,36.188396,0.964254,1
+image_00847,80,80,80,80,frangipani,frangipani,34.048084,0.936412,1
+image_00849,80,80,80,80,frangipani,frangipani,37.038776,0.998490,1
+image_00850,80,80,80,80,frangipani,frangipani,36.769997,0.991653,1
+image_00855,80,80,80,80,frangipani,frangipani,37.261295,0.999655,1
+image_00857,80,80,80,80,frangipani,frangipani,36.852112,0.998609,1
+image_00858,80,80,80,80,frangipani,frangipani,37.800282,0.999277,1
+image_00862,80,80,80,80,frangipani,frangipani,36.609032,0.995489,1
+image_00865,80,80,80,80,frangipani,frangipani,37.832050,0.999600,1
+image_00866,80,80,80,80,frangipani,frangipani,38.366486,0.998450,1
+image_00872,80,80,80,80,frangipani,frangipani,32.882053,0.458892,1
+image_00874,80,80,80,80,frangipani,frangipani,36.338737,0.993761,1
+image_00875,80,80,80,80,frangipani,frangipani,38.011002,0.988112,1
+image_00881,80,80,80,80,frangipani,frangipani,35.911316,0.996550,1
+image_00883,80,80,80,80,frangipani,frangipani,35.437782,0.999619,1
+image_00884,80,80,80,80,frangipani,frangipani,37.479248,0.989584,1
+image_00891,80,80,80,80,frangipani,frangipani,33.946003,0.784968,1
+image_00892,80,80,80,80,frangipani,frangipani,35.411041,0.996294,1
+image_00897,80,80,80,80,frangipani,frangipani,32.568157,0.375991,1
+image_00900,80,80,80,80,frangipani,frangipani,36.934402,0.999189,1
+image_00904,80,80,80,80,frangipani,frangipani,36.224545,0.993193,1
+image_00905,80,80,80,80,frangipani,frangipani,35.459915,0.992648,1
+image_00906,80,80,80,80,frangipani,frangipani,36.164494,0.996144,1
+image_00909,80,80,80,80,frangipani,frangipani,35.459072,0.975773,1
+image_00911,80,80,80,80,frangipani,frangipani,36.821167,0.999053,1
+image_00914,80,80,80,80,frangipani,frangipani,36.486557,0.994545,1
+image_00916,80,80,80,80,frangipani,frangipani,37.501232,0.996432,1
+image_00919,80,80,80,80,frangipani,frangipani,37.367504,0.997740,1
+image_00921,80,80,80,80,frangipani,frangipani,35.683346,0.957315,1
+image_00923,80,80,80,80,frangipani,frangipani,33.904793,0.904956,1
+image_00924,80,80,80,80,frangipani,frangipani,38.338913,0.999025,1
+image_00934,80,80,80,80,frangipani,frangipani,37.614307,0.998081,1
+image_00936,80,80,80,80,frangipani,frangipani,36.387424,0.987404,1
+image_00941,80,80,80,80,frangipani,frangipani,36.184807,0.953994,1
+image_00946,80,80,80,80,frangipani,frangipani,36.838573,0.986172,1
+image_00953,45,45,45,45,wallflower,wallflower,32.661995,0.824386,1
+image_00955,45,17,45,17,wallflower,peruvian lily,28.776691,0.339894,0
+image_00957,45,17,45,17,wallflower,peruvian lily,31.590317,0.384379,0
+image_00958,45,45,45,45,wallflower,wallflower,31.705271,0.655851,1
+image_00960,45,45,45,45,wallflower,wallflower,35.392494,0.578561,1
+image_00962,45,45,45,45,wallflower,wallflower,32.363441,0.330731,1
+image_00964,45,45,45,45,wallflower,wallflower,34.175003,0.821744,1
+image_00965,45,45,45,45,wallflower,wallflower,32.540691,0.781069,1
+image_00970,45,45,45,45,wallflower,wallflower,32.078915,0.544624,1
+image_00971,45,45,45,45,wallflower,wallflower,34.710743,0.866222,1
+image_00972,45,45,45,45,wallflower,wallflower,32.313675,0.596164,1
+image_00979,45,45,45,45,wallflower,wallflower,32.792858,0.643243,1
+image_00985,45,45,45,45,wallflower,wallflower,33.780823,0.819716,1
+image_00991,45,45,45,45,wallflower,wallflower,35.082619,0.910232,1
+image_00992,45,45,45,45,wallflower,wallflower,35.825470,0.913840,1
+image_00998,45,45,45,45,wallflower,wallflower,34.383358,0.489931,1
+image_00999,45,45,45,45,wallflower,wallflower,32.861866,0.624339,1
+image_01009,45,45,45,45,wallflower,wallflower,34.942417,0.527852,1
+image_01011,45,45,45,45,wallflower,wallflower,32.239475,0.518821,1
+image_01013,45,45,45,45,wallflower,wallflower,33.724117,0.721118,1
+image_01015,45,45,45,45,wallflower,wallflower,33.903915,0.414046,1
+image_01016,45,45,45,45,wallflower,wallflower,33.972191,0.612978,1
+image_01027,45,45,45,45,wallflower,wallflower,31.058434,0.381239,1
+image_01030,45,45,45,45,wallflower,wallflower,36.421089,0.651564,1
+image_01036,45,45,45,45,wallflower,wallflower,32.544685,0.384534,1
+image_01037,45,45,45,45,wallflower,wallflower,33.608608,0.868435,1
+image_01041,45,64,45,64,wallflower,californian poppy,29.122368,0.337411,0
+image_01048,45,45,45,45,wallflower,wallflower,33.217533,0.693716,1
+image_01052,45,45,45,45,wallflower,wallflower,34.856308,0.984358,1
+image_01055,45,45,45,45,wallflower,wallflower,34.654781,0.762552,1
+image_01056,45,45,45,45,wallflower,wallflower,31.445026,0.280100,1
+image_01060,45,45,45,45,wallflower,wallflower,32.755497,0.546546,1
+image_01061,45,45,45,45,wallflower,wallflower,31.266518,0.640624,1
+image_01067,45,45,45,45,wallflower,wallflower,33.836960,0.765653,1
+image_01075,45,54,45,54,wallflower,pelargonium,31.754467,0.406227,0
+image_01078,45,45,45,45,wallflower,wallflower,34.649666,0.595873,1
+image_01080,45,45,45,45,wallflower,wallflower,35.041012,0.858724,1
+image_01081,45,45,45,45,wallflower,wallflower,32.063843,0.509443,1
+image_01083,45,45,45,45,wallflower,wallflower,32.933704,0.465148,1
+image_01084,45,45,45,45,wallflower,wallflower,33.290867,0.474808,1
+image_01087,45,45,45,45,wallflower,wallflower,32.172039,0.887820,1
+image_01090,45,45,45,45,wallflower,wallflower,30.774731,0.618349,1
+image_01096,45,45,45,45,wallflower,wallflower,36.915279,0.918492,1
+image_01097,45,45,45,45,wallflower,wallflower,33.764492,0.956891,1
+image_01098,45,45,45,45,wallflower,wallflower,32.467995,0.819141,1
+image_01101,45,45,45,45,wallflower,wallflower,32.610626,0.756024,1
+image_01103,45,45,45,45,wallflower,wallflower,32.685444,0.540992,1
+image_01104,45,45,45,45,wallflower,wallflower,32.775810,0.852585,1
+image_01109,45,89,45,89,wallflower,canna lily,33.397690,0.461789,0
+image_01110,45,45,45,45,wallflower,wallflower,35.115040,0.836094,1
+image_01111,45,45,45,45,wallflower,wallflower,34.146355,0.740640,1
+image_01113,45,45,45,45,wallflower,wallflower,34.786228,0.856853,1
+image_01116,45,45,45,45,wallflower,wallflower,32.690613,0.818088,1
+image_01122,45,101,45,101,wallflower,blackberry lily,31.112358,0.393517,0
+image_01125,45,45,45,45,wallflower,wallflower,31.748987,0.543458,1
+image_01126,45,45,45,45,wallflower,wallflower,32.207428,0.736474,1
+image_01132,45,45,45,45,wallflower,wallflower,33.838043,0.615992,1
+image_01137,45,45,45,45,wallflower,wallflower,33.041752,0.870430,1
+image_01139,45,45,45,45,wallflower,wallflower,34.820686,0.909632,1
+image_01144,73,73,73,73,rose,rose,32.630562,0.882309,1
+image_01145,73,73,73,73,rose,rose,31.827166,0.923335,1
+image_01153,73,73,73,73,rose,rose,32.095589,0.840339,1
+image_01160,73,73,73,73,rose,rose,33.142677,0.950076,1
+image_01161,73,73,73,73,rose,rose,33.367657,0.856804,1
+image_01162,73,73,73,73,rose,rose,32.475700,0.943978,1
+image_01163,73,73,73,73,rose,rose,32.167000,0.878222,1
+image_01173,73,73,73,73,rose,rose,29.465576,0.703570,1
+image_01176,73,73,73,73,rose,rose,31.439310,0.513686,1
+image_01191,73,73,73,73,rose,rose,32.210846,0.885978,1
+image_01194,73,73,73,73,rose,rose,32.280193,0.897381,1
+image_01199,73,73,73,73,rose,rose,33.423012,0.734611,1
+image_01203,73,73,73,73,rose,rose,33.081425,0.965475,1
+image_01207,73,73,73,73,rose,rose,33.502869,0.840347,1
+image_01208,73,73,73,73,rose,rose,32.339737,0.787479,1
+image_01213,73,73,73,73,rose,rose,31.672239,0.808506,1
+image_01215,73,73,73,73,rose,rose,34.458572,0.954181,1
+image_01218,73,73,73,73,rose,rose,32.756550,0.856095,1
+image_01219,73,73,73,73,rose,rose,33.365631,0.908861,1
+image_01220,73,73,73,73,rose,rose,31.998880,0.892257,1
+image_01221,73,73,73,73,rose,rose,33.310070,0.845360,1
+image_01223,73,73,73,73,rose,rose,32.124397,0.861719,1
+image_01233,73,73,73,73,rose,rose,34.434399,0.819906,1
+image_01236,73,73,73,73,rose,rose,33.800110,0.765192,1
+image_01240,73,73,73,73,rose,rose,33.645626,0.925570,1
+image_01241,73,73,73,73,rose,rose,32.757252,0.902689,1
+image_01246,73,73,73,73,rose,rose,32.272156,0.937982,1
+image_01247,73,73,73,73,rose,rose,31.539804,0.641418,1
+image_01248,73,73,73,73,rose,rose,28.910534,0.724354,1
+image_01251,73,73,73,73,rose,rose,34.272141,0.971138,1
+image_01258,73,73,73,73,rose,rose,32.386192,0.904421,1
+image_01260,73,73,73,73,rose,rose,32.553047,0.892535,1
+image_01266,73,73,73,73,rose,rose,31.238520,0.670117,1
+image_01267,73,73,73,73,rose,rose,32.383587,0.791793,1
+image_01269,73,73,73,73,rose,rose,32.299061,0.943376,1
+image_01273,73,73,73,73,rose,rose,33.006180,0.811551,1
+image_01274,73,10,73,10,rose,snapdragon,34.086811,0.472438,0
+image_01279,73,73,73,73,rose,rose,32.539112,0.927275,1
+image_01282,73,73,73,73,rose,rose,32.922661,0.839404,1
+image_01284,73,73,73,73,rose,rose,31.582891,0.860468,1
+image_01293,73,73,73,73,rose,rose,32.556221,0.919792,1
+image_01295,73,73,73,73,rose,rose,34.911377,0.968907,1
+image_01296,73,73,73,73,rose,rose,32.357101,0.797435,1
+image_01298,73,73,73,73,rose,rose,32.370312,0.961148,1
+image_01302,73,73,73,73,rose,rose,34.772770,0.763991,1
+image_01305,73,73,73,73,rose,rose,32.474926,0.859587,1
+image_01306,73,73,73,73,rose,rose,32.005478,0.928663,1
+image_01310,73,73,73,73,rose,rose,31.530405,0.381984,1
+image_01311,73,73,73,73,rose,rose,33.290695,0.943921,1
+image_01312,73,73,73,73,rose,rose,34.789124,0.956124,1
+image_01313,73,73,73,73,rose,rose,31.958738,0.727385,1
+image_01316,50,50,50,50,petunia,petunia,34.109074,0.377993,1
+image_01328,50,57,50,57,petunia,geranium,34.986118,0.641669,0
+image_01339,50,97,50,97,petunia,mexican petunia,32.847511,0.345683,0
+image_01340,50,57,50,57,petunia,geranium,33.484245,0.435258,0
+image_01347,50,57,50,57,petunia,geranium,32.139427,0.247584,0
+image_01351,50,50,50,50,petunia,petunia,32.111244,0.312797,1
+image_01352,50,50,50,50,petunia,petunia,35.314568,0.495337,1
+image_01359,50,0,50,0,petunia,pink primrose,33.410809,0.153033,0
+image_01360,50,97,50,97,petunia,mexican petunia,32.983017,0.526075,0
+image_01363,50,97,50,97,petunia,mexican petunia,34.387650,0.399134,0
+image_01368,50,50,50,50,petunia,petunia,31.621315,0.429289,1
+image_01372,50,57,50,57,petunia,geranium,32.875153,0.466880,0
+image_01375,50,50,50,50,petunia,petunia,32.270206,0.367856,1
+image_01377,50,97,50,97,petunia,mexican petunia,34.471031,0.466316,0
+image_01379,50,57,50,57,petunia,geranium,31.726753,0.248126,0
+image_01382,50,50,50,50,petunia,petunia,32.978268,0.183587,1
+image_01383,50,50,50,50,petunia,petunia,31.958586,0.267049,1
+image_01384,50,97,50,97,petunia,mexican petunia,34.387215,0.342534,0
+image_01385,50,50,50,50,petunia,petunia,32.798889,0.394762,1
+image_01390,50,97,50,97,petunia,mexican petunia,32.212116,0.213611,0
+image_01392,50,50,50,50,petunia,petunia,33.050449,0.328597,1
+image_01400,50,50,50,50,petunia,petunia,32.332474,0.425976,1
+image_01402,50,2,50,2,petunia,canterbury bells,32.724854,0.248638,0
+image_01408,50,50,50,50,petunia,petunia,32.167786,0.296463,1
+image_01418,50,36,50,36,petunia,cape flower,34.108093,0.379415,0
+image_01419,50,52,50,52,petunia,primula,32.466644,0.220547,0
+image_01426,50,50,50,50,petunia,petunia,34.788971,0.511846,1
+image_01429,50,50,50,50,petunia,petunia,33.565563,0.428974,1
+image_01434,50,36,50,36,petunia,cape flower,31.412376,0.168417,0
+image_01436,50,97,50,97,petunia,mexican petunia,28.131992,0.263473,0
+image_01438,50,50,50,50,petunia,petunia,30.152630,0.315657,1
+image_01439,50,50,50,50,petunia,petunia,34.869144,0.384188,1
+image_01441,50,97,50,97,petunia,mexican petunia,30.650940,0.224269,0
+image_01443,50,50,50,50,petunia,petunia,33.791077,0.358742,1
+image_01444,50,97,50,97,petunia,mexican petunia,32.282204,0.395382,0
+image_01450,50,50,50,50,petunia,petunia,29.981464,0.436282,1
+image_01452,50,74,50,74,petunia,thorn apple,27.486433,0.100042,0
+image_01453,50,11,50,11,petunia,colt's foot,30.333279,0.281680,0
+image_01457,50,50,50,50,petunia,petunia,34.480358,0.259126,1
+image_01461,50,50,50,50,petunia,petunia,34.597549,0.358305,1
+image_01462,50,50,50,50,petunia,petunia,32.370670,0.207335,1
+image_01467,50,36,50,36,petunia,cape flower,32.593010,0.220856,0
+image_01469,50,36,50,36,petunia,cape flower,33.243603,0.312700,0
+image_01473,50,63,50,63,petunia,silverbush,33.072990,0.235147,0
+image_01474,50,63,50,63,petunia,silverbush,30.485577,0.195803,0
+image_01475,50,63,50,63,petunia,silverbush,34.143375,0.223983,0
+image_01476,50,97,50,97,petunia,mexican petunia,31.231947,0.178028,0
+image_01482,50,97,50,97,petunia,mexican petunia,34.469254,0.451004,0
+image_01491,43,43,43,43,poinsettia,poinsettia,36.292740,0.990718,1
+image_01495,43,43,43,43,poinsettia,poinsettia,34.147808,0.996896,1
+image_01496,43,43,43,43,poinsettia,poinsettia,34.149597,0.969243,1
+image_01497,43,43,43,43,poinsettia,poinsettia,33.633839,0.996719,1
+image_01503,43,43,43,43,poinsettia,poinsettia,32.947224,0.837094,1
+image_01504,43,43,43,43,poinsettia,poinsettia,34.905323,0.991986,1
+image_01505,43,43,43,43,poinsettia,poinsettia,32.532314,0.998801,1
+image_01508,43,43,43,43,poinsettia,poinsettia,34.965813,0.986065,1
+image_01511,43,43,43,43,poinsettia,poinsettia,33.532475,0.997869,1
+image_01521,43,43,43,43,poinsettia,poinsettia,33.338684,0.995476,1
+image_01522,43,43,43,43,poinsettia,poinsettia,33.643246,0.798361,1
+image_01525,43,43,43,43,poinsettia,poinsettia,32.545444,0.987804,1
+image_01531,43,43,43,43,poinsettia,poinsettia,34.531414,0.995178,1
+image_01536,43,43,43,43,poinsettia,poinsettia,35.410866,0.999101,1
+image_01545,43,43,43,43,poinsettia,poinsettia,34.837769,0.994518,1
+image_01551,43,43,43,43,poinsettia,poinsettia,34.781654,0.998584,1
+image_01556,43,43,43,43,poinsettia,poinsettia,32.713684,0.775483,1
+image_01558,43,43,43,43,poinsettia,poinsettia,31.929998,0.985626,1
+image_01561,43,43,43,43,poinsettia,poinsettia,35.839722,0.978329,1
+image_01562,43,43,43,43,poinsettia,poinsettia,35.050327,0.991712,1
+image_01563,43,43,43,43,poinsettia,poinsettia,32.941368,0.996906,1
+image_01566,43,43,43,43,poinsettia,poinsettia,33.225048,0.994706,1
+image_01567,43,43,43,43,poinsettia,poinsettia,32.154308,0.994173,1
+image_01571,43,43,43,43,poinsettia,poinsettia,34.123627,0.972313,1
+image_01573,43,43,43,43,poinsettia,poinsettia,32.868832,0.993966,1
+image_01576,43,43,43,43,poinsettia,poinsettia,31.553541,0.995649,1
+image_01577,43,43,43,43,poinsettia,poinsettia,36.302956,0.995623,1
+image_01581,43,43,43,43,poinsettia,poinsettia,36.702305,0.962661,1
+image_01584,81,81,81,81,clematis,clematis,35.735752,0.939118,1
+image_01585,81,81,81,81,clematis,clematis,34.597031,0.992696,1
+image_01586,81,81,81,81,clematis,clematis,36.745567,0.982134,1
+image_01587,81,81,81,81,clematis,clematis,35.078613,0.930851,1
+image_01593,81,81,81,81,clematis,clematis,32.563885,0.534388,1
+image_01597,81,81,81,81,clematis,clematis,35.692280,0.765307,1
+image_01603,81,81,81,81,clematis,clematis,34.669300,0.476279,1
+image_01604,81,81,81,81,clematis,clematis,35.667812,0.974667,1
+image_01606,81,81,81,81,clematis,clematis,35.013634,0.992234,1
+image_01607,81,81,81,81,clematis,clematis,36.557728,0.758778,1
+image_01613,81,81,81,81,clematis,clematis,33.006012,0.696730,1
+image_01615,81,81,81,81,clematis,clematis,33.869392,0.985787,1
+image_01616,81,81,81,81,clematis,clematis,37.782711,0.960388,1
+image_01620,81,81,81,81,clematis,clematis,36.463470,0.934893,1
+image_01632,81,81,81,81,clematis,clematis,31.384161,0.680560,1
+image_01634,81,81,81,81,clematis,clematis,35.220390,0.853992,1
+image_01637,81,81,81,81,clematis,clematis,32.905735,0.440702,1
+image_01638,81,81,81,81,clematis,clematis,38.762539,0.935434,1
+image_01642,81,81,81,81,clematis,clematis,33.208984,0.908448,1
+image_01643,81,81,81,81,clematis,clematis,34.950798,0.899368,1
+image_01648,81,81,81,81,clematis,clematis,38.076439,0.966134,1
+image_01651,81,81,81,81,clematis,clematis,33.023460,0.871423,1
+image_01652,81,81,81,81,clematis,clematis,34.391201,0.964227,1
+image_01653,81,81,81,81,clematis,clematis,35.995419,0.972913,1
+image_01665,81,81,81,81,clematis,clematis,35.624329,0.932995,1
+image_01667,81,68,81,68,clematis,windflower,34.576599,0.195418,0
+image_01669,81,81,81,81,clematis,clematis,35.009335,0.532995,1
+image_01672,81,81,81,81,clematis,clematis,33.086983,0.896460,1
+image_01679,81,81,81,81,clematis,clematis,35.320877,0.941437,1
+image_01682,81,81,81,81,clematis,clematis,35.110386,0.984895,1
+image_01686,81,81,81,81,clematis,clematis,34.759464,0.900202,1
+image_01691,81,81,81,81,clematis,clematis,37.437973,0.833544,1
+image_01693,81,81,81,81,clematis,clematis,37.567757,0.993601,1
+image_01695,81,81,81,81,clematis,clematis,38.304317,0.962328,1
+image_01697,82,82,82,82,hibiscus,hibiscus,34.318974,0.975178,1
+image_01703,82,82,82,82,hibiscus,hibiscus,36.203960,0.942722,1
+image_01705,82,82,82,82,hibiscus,hibiscus,37.530857,0.984705,1
+image_01706,82,82,82,82,hibiscus,hibiscus,36.252426,0.872600,1
+image_01712,82,82,82,82,hibiscus,hibiscus,33.982956,0.655217,1
+image_01713,82,82,82,82,hibiscus,hibiscus,37.856373,0.990304,1
+image_01715,82,82,82,82,hibiscus,hibiscus,34.517895,0.909277,1
+image_01721,82,82,82,82,hibiscus,hibiscus,35.091492,0.811134,1
+image_01724,82,82,82,82,hibiscus,hibiscus,33.291645,0.860243,1
+image_01726,82,82,82,82,hibiscus,hibiscus,32.923336,0.829982,1
+image_01728,82,82,82,82,hibiscus,hibiscus,34.622421,0.924440,1
+image_01731,82,82,82,82,hibiscus,hibiscus,33.396942,0.831970,1
+image_01732,82,82,82,82,hibiscus,hibiscus,35.811768,0.966386,1
+image_01740,82,82,82,82,hibiscus,hibiscus,35.331654,0.904309,1
+image_01745,82,82,82,82,hibiscus,hibiscus,36.450279,0.935790,1
+image_01746,82,82,82,82,hibiscus,hibiscus,34.950169,0.925685,1
+image_01750,82,82,82,82,hibiscus,hibiscus,36.458649,0.922389,1
+image_01754,82,82,82,82,hibiscus,hibiscus,34.332630,0.963876,1
+image_01755,82,82,82,82,hibiscus,hibiscus,36.584740,0.975109,1
+image_01761,82,82,82,82,hibiscus,hibiscus,37.983894,0.982710,1
+image_01762,82,82,82,82,hibiscus,hibiscus,32.893383,0.623925,1
+image_01764,82,82,82,82,hibiscus,hibiscus,36.988823,0.991576,1
+image_01765,82,82,82,82,hibiscus,hibiscus,36.322681,0.923281,1
+image_01766,82,82,82,82,hibiscus,hibiscus,36.790531,0.985997,1
+image_01768,82,82,82,82,hibiscus,hibiscus,34.794720,0.971929,1
+image_01769,82,82,82,82,hibiscus,hibiscus,37.142628,0.973541,1
+image_01770,82,82,82,82,hibiscus,hibiscus,35.511780,0.950372,1
+image_01775,82,82,82,82,hibiscus,hibiscus,34.548134,0.814716,1
+image_01776,82,82,82,82,hibiscus,hibiscus,37.907925,0.991086,1
+image_01781,82,82,82,82,hibiscus,hibiscus,37.771435,0.994238,1
+image_01782,82,82,82,82,hibiscus,hibiscus,37.193356,0.983999,1
+image_01787,82,82,82,82,hibiscus,hibiscus,35.050922,0.820848,1
+image_01798,82,82,82,82,hibiscus,hibiscus,35.254608,0.615245,1
+image_01802,82,82,82,82,hibiscus,hibiscus,36.765476,0.858693,1
+image_01805,82,97,82,97,hibiscus,mexican petunia,34.488144,0.779401,0
+image_01810,82,82,82,82,hibiscus,hibiscus,32.369480,0.492069,1
+image_01811,82,82,82,82,hibiscus,hibiscus,33.210556,0.311766,1
+image_01815,82,82,82,82,hibiscus,hibiscus,31.995260,0.773642,1
+image_01822,82,82,82,82,hibiscus,hibiscus,35.187099,0.661766,1
+image_01831,77,77,77,77,lotus,lotus,35.725033,0.954624,1
+image_01832,77,77,77,77,lotus,lotus,35.071259,0.816249,1
+image_01835,77,77,77,77,lotus,lotus,33.991543,0.595357,1
+image_01836,77,77,77,77,lotus,lotus,34.268471,0.436369,1
+image_01838,77,86,77,86,lotus,magnolia,31.797127,0.332268,0
+image_01839,77,77,77,77,lotus,lotus,34.258476,0.828051,1
+image_01849,77,77,77,77,lotus,lotus,35.937798,0.864357,1
+image_01851,77,77,77,77,lotus,lotus,35.964851,0.822054,1
+image_01852,77,77,77,77,lotus,lotus,35.047558,0.673683,1
+image_01856,77,77,77,77,lotus,lotus,36.659660,0.964245,1
+image_01858,77,77,77,77,lotus,lotus,34.316101,0.656398,1
+image_01860,77,77,77,77,lotus,lotus,35.331123,0.921768,1
+image_01870,77,77,77,77,lotus,lotus,33.269306,0.706618,1
+image_01873,77,77,77,77,lotus,lotus,33.160503,0.432593,1
+image_01874,77,77,77,77,lotus,lotus,36.119202,0.757650,1
+image_01876,77,77,77,77,lotus,lotus,34.952740,0.803428,1
+image_01881,77,77,77,77,lotus,lotus,34.828354,0.708336,1
+image_01883,77,77,77,77,lotus,lotus,30.698454,0.734721,1
+image_01891,77,77,77,77,lotus,lotus,35.131859,0.851286,1
+image_01892,77,77,77,77,lotus,lotus,37.396835,0.875186,1
+image_01893,77,77,77,77,lotus,lotus,33.837814,0.594084,1
+image_01895,77,77,77,77,lotus,lotus,33.734753,0.824217,1
+image_01902,77,77,77,77,lotus,lotus,36.694275,0.885826,1
+image_01903,77,77,77,77,lotus,lotus,35.206589,0.711680,1
+image_01911,77,77,77,77,lotus,lotus,35.927032,0.655140,1
+image_01913,77,77,77,77,lotus,lotus,36.530655,0.707554,1
+image_01920,77,77,77,77,lotus,lotus,36.323303,0.718159,1
+image_01922,77,77,77,77,lotus,lotus,32.627251,0.622395,1
+image_01927,77,77,77,77,lotus,lotus,36.472069,0.948234,1
+image_01928,77,77,77,77,lotus,lotus,33.616673,0.647550,1
+image_01932,77,77,77,77,lotus,lotus,36.111618,0.772088,1
+image_01933,77,77,77,77,lotus,lotus,34.811531,0.685707,1
+image_01935,77,77,77,77,lotus,lotus,34.711468,0.897910,1
+image_01936,77,77,77,77,lotus,lotus,36.800964,0.834053,1
+image_01943,77,77,77,77,lotus,lotus,37.156433,0.775226,1
+image_01945,77,77,77,77,lotus,lotus,34.375389,0.640589,1
+image_01952,77,77,77,77,lotus,lotus,33.704472,0.517174,1
+image_01953,77,77,77,77,lotus,lotus,36.701015,0.844402,1
+image_01955,77,77,77,77,lotus,lotus,35.850948,0.724732,1
+image_01958,77,77,77,77,lotus,lotus,35.178867,0.895767,1
+image_01962,77,77,77,77,lotus,lotus,36.525375,0.704556,1
+image_01963,77,77,77,77,lotus,lotus,33.476845,0.502143,1
+image_01968,79,79,79,79,anthurium,anthurium,32.813293,0.431743,1
+image_01970,79,79,79,79,anthurium,anthurium,35.383549,0.745698,1
+image_01973,79,79,79,79,anthurium,anthurium,36.999706,0.824772,1
+image_01974,79,79,79,79,anthurium,anthurium,34.059361,0.975414,1
+image_01976,79,79,79,79,anthurium,anthurium,32.663589,0.700302,1
+image_01980,79,79,79,79,anthurium,anthurium,38.180283,0.986887,1
+image_01981,79,79,79,79,anthurium,anthurium,38.027401,0.950412,1
+image_01985,79,79,79,79,anthurium,anthurium,37.270065,0.949265,1
+image_01990,79,79,79,79,anthurium,anthurium,35.896557,0.975734,1
+image_01994,79,79,79,79,anthurium,anthurium,35.352798,0.810686,1
+image_01997,79,79,79,79,anthurium,anthurium,38.664410,0.963620,1
+image_01998,79,79,79,79,anthurium,anthurium,37.501808,0.930431,1
+image_01999,79,79,79,79,anthurium,anthurium,36.323223,0.966612,1
+image_02000,79,79,79,79,anthurium,anthurium,37.879002,0.941269,1
+image_02001,79,79,79,79,anthurium,anthurium,36.165733,0.971411,1
+image_02002,79,79,79,79,anthurium,anthurium,36.440552,0.915982,1
+image_02004,79,79,79,79,anthurium,anthurium,38.998837,0.976027,1
+image_02007,79,79,79,79,anthurium,anthurium,35.918144,0.963211,1
+image_02010,79,79,79,79,anthurium,anthurium,37.785549,0.993170,1
+image_02016,79,79,79,79,anthurium,anthurium,36.864506,0.994852,1
+image_02020,79,79,79,79,anthurium,anthurium,35.458843,0.891533,1
+image_02025,79,79,79,79,anthurium,anthurium,37.679253,0.990556,1
+image_02029,79,79,79,79,anthurium,anthurium,35.491577,0.984414,1
+image_02030,79,79,79,79,anthurium,anthurium,37.729450,0.931087,1
+image_02033,79,79,79,79,anthurium,anthurium,37.695393,0.954231,1
+image_02034,79,79,79,79,anthurium,anthurium,39.456047,0.997900,1
+image_02046,79,79,79,79,anthurium,anthurium,36.889565,0.969887,1
+image_02054,79,79,79,79,anthurium,anthurium,36.406181,0.978968,1
+image_02055,79,79,79,79,anthurium,anthurium,36.161362,0.965397,1
+image_02056,79,79,79,79,anthurium,anthurium,36.843163,0.904146,1
+image_02060,79,79,79,79,anthurium,anthurium,34.202110,0.863426,1
+image_02068,79,79,79,79,anthurium,anthurium,33.964680,0.919763,1
+image_02078,74,18,74,18,thorn apple,balloon flower,32.529316,0.213660,0
+image_02090,74,75,74,75,thorn apple,morning glory,34.378975,0.376774,0
+image_02093,74,75,74,75,thorn apple,morning glory,35.980461,0.622908,0
+image_02103,74,36,74,36,thorn apple,cape flower,34.845413,0.358626,0
+image_02107,74,19,74,19,thorn apple,giant white arum lily,33.765575,0.454884,0
+image_02112,74,75,74,75,thorn apple,morning glory,32.597256,0.584314,0
+image_02119,74,75,74,75,thorn apple,morning glory,36.079472,0.459872,0
+image_02122,74,75,74,75,thorn apple,morning glory,36.691692,0.576512,0
+image_02126,74,63,74,63,thorn apple,silverbush,33.781799,0.292828,0
+image_02129,74,19,74,19,thorn apple,giant white arum lily,34.253338,0.470820,0
+image_02130,74,96,74,96,thorn apple,mallow,35.695786,0.360577,0
+image_02132,74,19,74,19,thorn apple,giant white arum lily,34.621136,0.385189,0
+image_02133,74,19,74,19,thorn apple,giant white arum lily,34.728912,0.533083,0
+image_02134,74,19,74,19,thorn apple,giant white arum lily,37.432877,0.779221,0
+image_02136,74,86,74,86,thorn apple,magnolia,32.876907,0.315697,0
+image_02138,74,75,74,75,thorn apple,morning glory,34.948704,0.428999,0
+image_02139,74,75,74,75,thorn apple,morning glory,35.902843,0.424372,0
+image_02141,74,18,74,18,thorn apple,balloon flower,36.335876,0.381313,0
+image_02142,74,84,74,84,thorn apple,desert-rose,32.885288,0.243407,0
+image_02143,74,75,74,75,thorn apple,morning glory,33.957413,0.335839,0
+image_02145,74,96,74,96,thorn apple,mallow,37.121365,0.437113,0
+image_02146,74,75,74,75,thorn apple,morning glory,36.197598,0.427916,0
+image_02151,74,75,74,75,thorn apple,morning glory,33.815872,0.218769,0
+image_02153,74,75,74,75,thorn apple,morning glory,34.866058,0.312564,0
+image_02155,74,75,74,75,thorn apple,morning glory,37.598183,0.722776,0
+image_02156,74,75,74,75,thorn apple,morning glory,33.306538,0.222168,0
+image_02158,74,75,74,75,thorn apple,morning glory,33.602791,0.451169,0
+image_02159,74,19,74,19,thorn apple,giant white arum lily,35.917652,0.895694,0
+image_02163,74,36,74,36,thorn apple,cape flower,35.700649,0.273141,0
+image_02166,74,2,74,2,thorn apple,canterbury bells,34.479507,0.299923,0
+image_02171,74,19,74,19,thorn apple,giant white arum lily,34.862495,0.594292,0
+image_02173,74,75,74,75,thorn apple,morning glory,33.963337,0.347206,0
+image_02174,74,75,74,75,thorn apple,morning glory,36.319908,0.333863,0
+image_02175,74,75,74,75,thorn apple,morning glory,31.965376,0.204511,0
+image_02185,74,75,74,75,thorn apple,morning glory,34.991394,0.603857,0
+image_02188,74,75,74,75,thorn apple,morning glory,35.467491,0.495956,0
+image_02190,40,70,40,70,barbeton daisy,gazania,30.249931,0.412754,0
+image_02195,40,40,40,40,barbeton daisy,barbeton daisy,34.771370,0.422093,1
+image_02200,40,65,40,65,barbeton daisy,osteospermum,30.633968,0.401964,0
+image_02202,40,40,40,40,barbeton daisy,barbeton daisy,31.708988,0.306212,1
+image_02203,40,53,40,53,barbeton daisy,sunflower,33.481194,0.426465,0
+image_02217,40,65,40,65,barbeton daisy,osteospermum,29.123491,0.320938,0
+image_02218,40,40,40,40,barbeton daisy,barbeton daisy,33.341599,0.476584,1
+image_02222,40,59,40,59,barbeton daisy,pink-yellow dahlia,32.331886,0.579044,0
+image_02224,40,40,40,40,barbeton daisy,barbeton daisy,34.313347,0.406425,1
+image_02226,40,40,40,40,barbeton daisy,barbeton daisy,33.639549,0.377710,1
+image_02228,40,40,40,40,barbeton daisy,barbeton daisy,27.469473,0.224635,1
+image_02229,40,58,40,58,barbeton daisy,orange dahlia,34.303566,0.501097,0
+image_02232,40,65,40,65,barbeton daisy,osteospermum,32.907562,0.581342,0
+image_02236,40,40,40,40,barbeton daisy,barbeton daisy,33.004086,0.461476,1
+image_02243,40,40,40,40,barbeton daisy,barbeton daisy,31.165663,0.380643,1
+image_02244,40,99,40,99,barbeton daisy,blanket flower,29.675348,0.228373,0
+image_02251,40,40,40,40,barbeton daisy,barbeton daisy,33.453892,0.330545,1
+image_02253,40,65,40,65,barbeton daisy,osteospermum,28.198292,0.443252,0
+image_02254,40,59,40,59,barbeton daisy,pink-yellow dahlia,34.321003,0.372092,0
+image_02259,40,53,40,53,barbeton daisy,sunflower,33.850594,0.249837,0
+image_02263,40,59,40,59,barbeton daisy,pink-yellow dahlia,32.532604,0.378300,0
+image_02266,40,65,40,65,barbeton daisy,osteospermum,29.676367,0.251722,0
+image_02270,40,70,40,70,barbeton daisy,gazania,32.555122,0.234994,0
+image_02271,40,58,40,58,barbeton daisy,orange dahlia,33.044140,0.370184,0
+image_02273,40,70,40,70,barbeton daisy,gazania,31.279676,0.474792,0
+image_02284,40,99,40,99,barbeton daisy,blanket flower,32.878857,0.283410,0
+image_02285,40,53,40,53,barbeton daisy,sunflower,33.873310,0.588148,0
+image_02286,40,53,40,53,barbeton daisy,sunflower,34.218464,0.453179,0
+image_02291,40,40,40,40,barbeton daisy,barbeton daisy,35.105278,0.395872,1
+image_02292,40,70,40,70,barbeton daisy,gazania,33.595627,0.482277,0
+image_02296,40,40,40,40,barbeton daisy,barbeton daisy,34.191593,0.529132,1
+image_02300,40,59,40,59,barbeton daisy,pink-yellow dahlia,31.908688,0.350581,0
+image_02304,40,59,40,59,barbeton daisy,pink-yellow dahlia,31.800951,0.368186,0
+image_02306,40,59,40,59,barbeton daisy,pink-yellow dahlia,33.557896,0.454764,0
+image_02307,40,58,40,58,barbeton daisy,orange dahlia,34.602829,0.345539,0
+image_02309,40,99,40,99,barbeton daisy,blanket flower,32.038631,0.307541,0
+image_02314,40,40,40,40,barbeton daisy,barbeton daisy,32.390537,0.366778,1
+image_02315,40,65,40,65,barbeton daisy,osteospermum,31.907183,0.588249,0
+image_02320,42,89,42,89,sword lily,canna lily,30.877424,0.558427,0
+image_02325,42,10,42,10,sword lily,snapdragon,31.294178,0.302803,0
+image_02327,42,8,42,8,sword lily,monkshood,37.336731,0.837137,0
+image_02330,42,89,42,89,sword lily,canna lily,29.128551,0.197796,0
+image_02338,42,90,42,90,sword lily,hippeastrum,31.094912,0.322783,0
+image_02340,42,19,42,19,sword lily,giant white arum lily,32.242168,0.562877,0
+image_02346,42,67,42,67,sword lily,bearded iris,31.594883,0.286596,0
+image_02347,42,100,42,100,sword lily,trumpet creeper,33.544712,0.417613,0
+image_02348,42,90,42,90,sword lily,hippeastrum,31.659866,0.340752,0
+image_02351,42,14,42,14,sword lily,yellow iris,32.033657,0.566513,0
+image_02354,42,89,42,89,sword lily,canna lily,35.556213,0.921254,0
+image_02357,42,5,42,5,sword lily,tiger lily,30.676531,0.196911,0
+image_02358,42,10,42,10,sword lily,snapdragon,31.100615,0.351496,0
+image_02359,42,89,42,89,sword lily,canna lily,32.061996,0.375317,0
+image_02360,42,89,42,89,sword lily,canna lily,33.346844,0.284115,0
+image_02361,42,35,42,35,sword lily,ruby-lipped cattleya,33.842709,0.319922,0
+image_02364,42,89,42,89,sword lily,canna lily,35.701473,0.679717,0
+image_02365,42,10,42,10,sword lily,snapdragon,33.507011,0.466964,0
+image_02370,42,89,42,89,sword lily,canna lily,33.269615,0.639080,0
+image_02371,42,89,42,89,sword lily,canna lily,32.147476,0.227379,0
+image_02374,42,17,42,17,sword lily,peruvian lily,29.854832,0.563079,0
+image_02378,42,90,42,90,sword lily,hippeastrum,32.177406,0.231392,0
+image_02380,42,90,42,90,sword lily,hippeastrum,32.049477,0.495849,0
+image_02384,42,10,42,10,sword lily,snapdragon,32.268421,0.326962,0
+image_02389,42,90,42,90,sword lily,hippeastrum,31.504826,0.235612,0
+image_02393,42,90,42,90,sword lily,hippeastrum,29.491106,0.253955,0
+image_02394,42,67,42,67,sword lily,bearded iris,29.417383,0.225534,0
+image_02399,42,82,42,82,sword lily,hibiscus,31.730326,0.295233,0
+image_02400,42,10,42,10,sword lily,snapdragon,29.918320,0.345311,0
+image_02402,42,67,42,67,sword lily,bearded iris,31.655685,0.277146,0
+image_02408,42,90,42,90,sword lily,hippeastrum,31.446747,0.672723,0
+image_02413,42,82,42,82,sword lily,hibiscus,33.052036,0.160978,0
+image_02424,42,89,42,89,sword lily,canna lily,29.853018,0.331450,0
+image_02427,42,89,42,89,sword lily,canna lily,31.072615,0.272146,0
+image_02429,42,51,42,51,sword lily,wild pansy,31.473946,0.392124,0
+image_02436,42,14,42,14,sword lily,yellow iris,32.476467,0.475585,0
+image_02440,42,89,42,89,sword lily,canna lily,32.586849,0.612911,0
+image_02441,42,90,42,90,sword lily,hippeastrum,32.940861,0.345380,0
+image_02442,42,3,42,3,sword lily,sweet pea,31.083210,0.491787,0
+image_02448,75,75,75,75,morning glory,morning glory,33.295578,0.879409,1
+image_02452,75,85,75,85,morning glory,tree mallow,36.737595,0.478429,0
+image_02455,75,75,75,75,morning glory,morning glory,36.089985,0.896663,1
+image_02463,75,75,75,75,morning glory,morning glory,37.148235,0.956729,1
+image_02464,75,75,75,75,morning glory,morning glory,37.287075,0.952378,1
+image_02466,75,75,75,75,morning glory,morning glory,37.843697,0.912513,1
+image_02469,75,75,75,75,morning glory,morning glory,35.654850,0.594387,1
+image_02471,75,75,75,75,morning glory,morning glory,36.771633,0.849853,1
+image_02472,75,75,75,75,morning glory,morning glory,35.928471,0.841200,1
+image_02475,75,85,75,85,morning glory,tree mallow,35.217300,0.314757,0
+image_02481,75,75,75,75,morning glory,morning glory,36.860767,0.947860,1
+image_02485,75,75,75,75,morning glory,morning glory,37.604542,0.908991,1
+image_02491,75,75,75,75,morning glory,morning glory,31.915960,0.389457,1
+image_02492,75,75,75,75,morning glory,morning glory,37.286617,0.832692,1
+image_02501,75,75,75,75,morning glory,morning glory,36.216423,0.990663,1
+image_02502,75,97,75,97,morning glory,mexican petunia,33.296101,0.308507,0
+image_02506,75,75,75,75,morning glory,morning glory,35.067799,0.628605,1
+image_02508,75,75,75,75,morning glory,morning glory,36.531868,0.846827,1
+image_02511,75,75,75,75,morning glory,morning glory,31.737501,0.482971,1
+image_02515,75,97,75,97,morning glory,mexican petunia,36.323025,0.449260,0
+image_02519,75,75,75,75,morning glory,morning glory,37.168869,0.794908,1
+image_02520,75,75,75,75,morning glory,morning glory,36.880505,0.868935,1
+image_02522,75,75,75,75,morning glory,morning glory,35.975235,0.983067,1
+image_02531,75,75,75,75,morning glory,morning glory,34.999096,0.866529,1
+image_02538,75,96,75,96,morning glory,mallow,36.380810,0.317535,0
+image_02540,75,75,75,75,morning glory,morning glory,38.605362,0.781624,1
+image_02543,75,75,75,75,morning glory,morning glory,35.477684,0.951621,1
+image_02546,75,96,75,96,morning glory,mallow,37.889877,0.578624,0
+image_02547,75,75,75,75,morning glory,morning glory,37.546204,0.958326,1
+image_02548,75,75,75,75,morning glory,morning glory,36.116653,0.787788,1
+image_02551,75,75,75,75,morning glory,morning glory,37.460155,0.939133,1
+image_02552,75,75,75,75,morning glory,morning glory,35.240379,0.400139,1
+image_02553,83,83,83,83,columbine,columbine,36.360081,0.975182,1
+image_02557,83,83,83,83,columbine,columbine,36.439507,0.953579,1
+image_02562,83,83,83,83,columbine,columbine,37.351723,0.925548,1
+image_02563,83,83,83,83,columbine,columbine,36.061794,0.934768,1
+image_02565,83,83,83,83,columbine,columbine,35.734455,0.861726,1
+image_02572,83,56,83,56,columbine,gaura,34.028866,0.326401,0
+image_02574,83,83,83,83,columbine,columbine,31.321047,0.529639,1
+image_02577,83,83,83,83,columbine,columbine,36.738415,0.979908,1
+image_02578,83,83,83,83,columbine,columbine,37.456673,0.983416,1
+image_02584,83,83,83,83,columbine,columbine,34.687805,0.766136,1
+image_02594,83,83,83,83,columbine,columbine,35.807404,0.765627,1
+image_02598,83,83,83,83,columbine,columbine,36.666077,0.826146,1
+image_02603,83,83,83,83,columbine,columbine,37.563202,0.996148,1
+image_02610,83,83,83,83,columbine,columbine,34.651321,0.922481,1
+image_02613,83,83,83,83,columbine,columbine,30.283121,0.479275,1
+image_02614,83,83,83,83,columbine,columbine,37.378738,0.928529,1
+image_02616,83,83,83,83,columbine,columbine,34.220421,0.922868,1
+image_02617,83,83,83,83,columbine,columbine,36.292915,0.960300,1
+image_02619,83,83,83,83,columbine,columbine,36.828251,0.886949,1
+image_02625,83,83,83,83,columbine,columbine,35.168762,0.878237,1
+image_02627,83,83,83,83,columbine,columbine,34.641975,0.804861,1
+image_02628,83,83,83,83,columbine,columbine,36.692703,0.773555,1
+image_02629,83,83,83,83,columbine,columbine,32.062412,0.446750,1
+image_02633,83,83,83,83,columbine,columbine,36.351357,0.889650,1
+image_02635,83,83,83,83,columbine,columbine,39.056503,0.995985,1
+image_02637,83,83,83,83,columbine,columbine,35.862083,0.819473,1
+image_02639,57,54,57,54,geranium,pelargonium,31.362659,0.466382,0
+image_02645,57,54,57,54,geranium,pelargonium,33.321304,0.533748,0
+image_02654,57,57,57,57,geranium,geranium,32.302437,0.385962,1
+image_02658,57,54,57,54,geranium,pelargonium,35.357872,0.638965,0
+image_02660,57,57,57,57,geranium,geranium,34.163479,0.476155,1
+image_02661,57,54,57,54,geranium,pelargonium,35.104992,0.648813,0
+image_02665,57,57,57,57,geranium,geranium,34.372482,0.516934,1
+image_02675,57,54,57,54,geranium,pelargonium,33.897575,0.532815,0
+image_02678,57,54,57,54,geranium,pelargonium,32.233513,0.300611,0
+image_02682,57,57,57,57,geranium,geranium,34.048641,0.530607,1
+image_02685,57,54,57,54,geranium,pelargonium,31.100880,0.582286,0
+image_02687,57,57,57,57,geranium,geranium,34.468784,0.479615,1
+image_02693,57,54,57,54,geranium,pelargonium,30.997770,0.289288,0
+image_02695,57,54,57,54,geranium,pelargonium,32.990887,0.473477,0
+image_02696,57,57,57,57,geranium,geranium,34.551903,0.541331,1
+image_02697,57,57,57,57,geranium,geranium,35.030575,0.476532,1
+image_02698,57,54,57,54,geranium,pelargonium,33.720154,0.421329,0
+image_02703,57,57,57,57,geranium,geranium,34.979164,0.583658,1
+image_02704,57,54,57,54,geranium,pelargonium,36.078907,0.626455,0
+image_02705,57,57,57,57,geranium,geranium,32.396477,0.380195,1
+image_02707,57,57,57,57,geranium,geranium,33.643353,0.532074,1
+image_02709,57,54,57,54,geranium,pelargonium,32.678448,0.454647,0
+image_02714,57,54,57,54,geranium,pelargonium,31.918377,0.468537,0
+image_02717,57,54,57,54,geranium,pelargonium,34.204449,0.539569,0
+image_02718,57,54,57,54,geranium,pelargonium,33.447060,0.528952,0
+image_02722,57,54,57,54,geranium,pelargonium,33.454807,0.465024,0
+image_02725,57,54,57,54,geranium,pelargonium,35.607998,0.696325,0
+image_02726,57,54,57,54,geranium,pelargonium,31.972622,0.327405,0
+image_02730,57,54,57,54,geranium,pelargonium,34.320900,0.576730,0
+image_02738,57,57,57,57,geranium,geranium,34.056351,0.562101,1
+image_02739,57,57,57,57,geranium,geranium,31.959906,0.581176,1
+image_02740,57,57,57,57,geranium,geranium,33.405994,0.558670,1
+image_02748,57,57,57,57,geranium,geranium,34.697548,0.483341,1
+image_02750,57,57,57,57,geranium,geranium,32.562740,0.460384,1
+image_02754,55,20,55,20,bishop of llandaff,fire lily,30.778490,0.315508,0
+image_02765,55,58,55,58,bishop of llandaff,orange dahlia,33.270065,0.373312,0
+image_02766,55,58,55,58,bishop of llandaff,orange dahlia,29.807213,0.221862,0
+image_02768,55,58,55,58,bishop of llandaff,orange dahlia,31.945929,0.431181,0
+image_02772,55,20,55,20,bishop of llandaff,fire lily,29.514898,0.158055,0
+image_02775,55,58,55,58,bishop of llandaff,orange dahlia,29.526510,0.308462,0
+image_02776,55,58,55,58,bishop of llandaff,orange dahlia,31.288712,0.412247,0
+image_02788,55,84,55,84,bishop of llandaff,desert-rose,31.672857,0.240364,0
+image_02790,55,61,55,61,bishop of llandaff,japanese anemone,28.990574,0.226553,0
+image_02791,55,61,55,61,bishop of llandaff,japanese anemone,31.207613,0.335553,0
+image_02793,55,61,55,61,bishop of llandaff,japanese anemone,32.611351,0.400194,0
+image_02796,55,95,55,95,bishop of llandaff,camellia,30.102047,0.394436,0
+image_02802,55,43,55,43,bishop of llandaff,poinsettia,31.276684,0.235284,0
+image_02803,55,95,55,95,bishop of llandaff,camellia,32.516697,0.670257,0
+image_02810,55,17,55,17,bishop of llandaff,peruvian lily,30.718866,0.128183,0
+image_02811,55,68,55,68,bishop of llandaff,windflower,31.841736,0.103097,0
+image_02815,55,54,55,54,bishop of llandaff,pelargonium,28.533918,0.208879,0
+image_02816,55,30,55,30,bishop of llandaff,carnation,28.626947,0.102813,0
+image_02821,55,61,55,61,bishop of llandaff,japanese anemone,30.564981,0.191004,0
+image_02824,55,95,55,95,bishop of llandaff,camellia,32.632389,0.372683,0
+image_02827,55,54,55,54,bishop of llandaff,pelargonium,31.339676,0.188150,0
+image_02834,55,30,55,30,bishop of llandaff,carnation,28.215042,0.085441,0
+image_02835,55,71,55,71,bishop of llandaff,azalea,27.984100,0.122255,0
+image_02837,55,71,55,71,bishop of llandaff,azalea,31.240412,0.216059,0
+image_02844,55,61,55,61,bishop of llandaff,japanese anemone,32.002247,0.351796,0
+image_02847,55,20,55,20,bishop of llandaff,fire lily,31.343376,0.374144,0
+image_02849,55,95,55,95,bishop of llandaff,camellia,29.690176,0.256576,0
+image_02853,55,20,55,20,bishop of llandaff,fire lily,29.968420,0.125154,0
+image_02854,55,58,55,58,bishop of llandaff,orange dahlia,33.373402,0.395831,0
+image_02855,55,54,55,54,bishop of llandaff,pelargonium,30.010225,0.161258,0
+image_02856,55,61,55,61,bishop of llandaff,japanese anemone,29.424694,0.120310,0
+image_02857,55,61,55,61,bishop of llandaff,japanese anemone,31.486664,0.170912,0
+image_02858,55,4,55,4,bishop of llandaff,english marigold,30.459034,0.099353,0
+image_02863,85,85,85,85,tree mallow,tree mallow,33.845600,0.345955,1
+image_02870,85,85,85,85,tree mallow,tree mallow,35.714096,0.486783,1
+image_02873,85,97,85,97,tree mallow,mexican petunia,34.510448,0.641031,0
+image_02882,85,85,85,85,tree mallow,tree mallow,33.227329,0.371671,1
+image_02883,85,85,85,85,tree mallow,tree mallow,36.320934,0.370110,1
+image_02884,85,50,85,50,tree mallow,petunia,34.645588,0.283333,0
+image_02889,85,85,85,85,tree mallow,tree mallow,35.179737,0.288686,1
+image_02890,85,85,85,85,tree mallow,tree mallow,31.914062,0.293722,1
+image_02895,85,85,85,85,tree mallow,tree mallow,32.774948,0.445811,1
+image_02899,85,85,85,85,tree mallow,tree mallow,33.867237,0.300654,1
+image_02900,85,85,85,85,tree mallow,tree mallow,33.303757,0.277190,1
+image_02905,85,85,85,85,tree mallow,tree mallow,34.113075,0.467206,1
+image_02906,85,97,85,97,tree mallow,mexican petunia,33.666073,0.360694,0
+image_02908,85,97,85,97,tree mallow,mexican petunia,34.108829,0.285198,0
+image_02912,85,85,85,85,tree mallow,tree mallow,35.767120,0.562847,1
+image_02914,85,85,85,85,tree mallow,tree mallow,32.694096,0.432499,1
+image_02916,85,97,85,97,tree mallow,mexican petunia,36.895187,0.353444,0
+image_02922,59,59,59,59,pink-yellow dahlia,pink-yellow dahlia,39.564293,0.951015,1
+image_02928,59,59,59,59,pink-yellow dahlia,pink-yellow dahlia,36.038101,0.766775,1
+image_02932,59,59,59,59,pink-yellow dahlia,pink-yellow dahlia,37.783581,0.862581,1
+image_02938,59,59,59,59,pink-yellow dahlia,pink-yellow dahlia,37.073235,0.799008,1
+image_02945,59,59,59,59,pink-yellow dahlia,pink-yellow dahlia,37.740204,0.754119,1
+image_02946,59,59,59,59,pink-yellow dahlia,pink-yellow dahlia,34.857773,0.503343,1
+image_02950,59,59,59,59,pink-yellow dahlia,pink-yellow dahlia,35.239643,0.520051,1
+image_02955,59,59,59,59,pink-yellow dahlia,pink-yellow dahlia,36.418015,0.962692,1
+image_02964,59,59,59,59,pink-yellow dahlia,pink-yellow dahlia,37.063385,0.884489,1
+image_02967,59,59,59,59,pink-yellow dahlia,pink-yellow dahlia,36.576862,0.949973,1
+image_02969,59,59,59,59,pink-yellow dahlia,pink-yellow dahlia,33.150646,0.734745,1
+image_02970,59,59,59,59,pink-yellow dahlia,pink-yellow dahlia,31.087505,0.675626,1
+image_02972,59,59,59,59,pink-yellow dahlia,pink-yellow dahlia,34.276703,0.635434,1
+image_02975,59,59,59,59,pink-yellow dahlia,pink-yellow dahlia,34.303673,0.829956,1
+image_02976,59,59,59,59,pink-yellow dahlia,pink-yellow dahlia,34.262299,0.703246,1
+image_02977,59,59,59,59,pink-yellow dahlia,pink-yellow dahlia,34.210300,0.880051,1
+image_02978,59,59,59,59,pink-yellow dahlia,pink-yellow dahlia,36.335526,0.928404,1
+image_02981,59,59,59,59,pink-yellow dahlia,pink-yellow dahlia,39.555672,0.987436,1
+image_02986,59,59,59,59,pink-yellow dahlia,pink-yellow dahlia,37.638401,0.823709,1
+image_02990,59,59,59,59,pink-yellow dahlia,pink-yellow dahlia,31.978237,0.393145,1
+image_02992,59,59,59,59,pink-yellow dahlia,pink-yellow dahlia,37.823093,0.943037,1
+image_02993,59,59,59,59,pink-yellow dahlia,pink-yellow dahlia,39.566559,0.901773,1
+image_02998,59,59,59,59,pink-yellow dahlia,pink-yellow dahlia,37.840588,0.816157,1
+image_03002,59,59,59,59,pink-yellow dahlia,pink-yellow dahlia,34.965069,0.877858,1
+image_03003,59,59,59,59,pink-yellow dahlia,pink-yellow dahlia,34.091454,0.496646,1
+image_03004,59,58,59,58,pink-yellow dahlia,orange dahlia,34.099422,0.592183,0
+image_03005,59,59,59,59,pink-yellow dahlia,pink-yellow dahlia,36.863670,0.761527,1
+image_03010,59,59,59,59,pink-yellow dahlia,pink-yellow dahlia,36.688957,0.869310,1
+image_03011,59,59,59,59,pink-yellow dahlia,pink-yellow dahlia,36.729191,0.719167,1
+image_03017,59,59,59,59,pink-yellow dahlia,pink-yellow dahlia,35.164612,0.799298,1
+image_03018,59,58,59,58,pink-yellow dahlia,orange dahlia,34.472412,0.715434,0
+image_03019,59,59,59,59,pink-yellow dahlia,pink-yellow dahlia,35.844753,0.883804,1
+image_03021,59,59,59,59,pink-yellow dahlia,pink-yellow dahlia,34.395630,0.597038,1
+image_03029,91,91,91,91,bee balm,bee balm,35.601288,0.989221,1
+image_03032,91,91,91,91,bee balm,bee balm,37.129128,0.992209,1
+image_03034,91,91,91,91,bee balm,bee balm,38.174389,0.996638,1
+image_03042,91,91,91,91,bee balm,bee balm,33.329704,0.992786,1
+image_03043,91,91,91,91,bee balm,bee balm,40.536827,0.999741,1
+image_03044,91,91,91,91,bee balm,bee balm,32.157448,0.983180,1
+image_03048,91,91,91,91,bee balm,bee balm,37.664360,0.995899,1
+image_03054,91,91,91,91,bee balm,bee balm,34.932102,0.968588,1
+image_03056,91,91,91,91,bee balm,bee balm,37.094593,0.985416,1
+image_03060,91,91,91,91,bee balm,bee balm,38.896191,0.999263,1
+image_03061,91,91,91,91,bee balm,bee balm,35.357574,0.994089,1
+image_03064,91,91,91,91,bee balm,bee balm,32.756756,0.643983,1
+image_03065,91,91,91,91,bee balm,bee balm,34.938663,0.951084,1
+image_03066,91,91,91,91,bee balm,bee balm,35.678169,0.960402,1
+image_03068,91,91,91,91,bee balm,bee balm,34.799915,0.767516,1
+image_03070,91,91,91,91,bee balm,bee balm,35.567734,0.984430,1
+image_03073,91,91,91,91,bee balm,bee balm,37.214294,0.996284,1
+image_03082,91,91,91,91,bee balm,bee balm,34.219757,0.987362,1
+image_03085,91,91,91,91,bee balm,bee balm,34.965038,0.895344,1
+image_03088,91,91,91,91,bee balm,bee balm,37.338280,0.997589,1
+image_03096,10,35,10,35,snapdragon,ruby-lipped cattleya,33.060658,0.483299,0
+image_03097,10,10,10,10,snapdragon,snapdragon,34.858036,0.980270,1
+image_03099,10,10,10,10,snapdragon,snapdragon,28.733122,0.223341,1
+image_03103,10,10,10,10,snapdragon,snapdragon,34.613400,0.585542,1
+image_03108,10,1,10,1,snapdragon,hard-leaved pocket orchid,29.465069,0.260827,0
+image_03111,10,10,10,10,snapdragon,snapdragon,35.775551,0.845987,1
+image_03112,10,84,10,84,snapdragon,desert-rose,34.007023,0.560421,0
+image_03120,10,10,10,10,snapdragon,snapdragon,33.832928,0.755532,1
+image_03129,10,10,10,10,snapdragon,snapdragon,33.674660,0.592253,1
+image_03131,10,10,10,10,snapdragon,snapdragon,36.001141,0.759973,1
+image_03136,10,10,10,10,snapdragon,snapdragon,32.454258,0.759831,1
+image_03142,10,10,10,10,snapdragon,snapdragon,31.809902,0.410633,1
+image_03152,10,10,10,10,snapdragon,snapdragon,36.578651,0.708718,1
+image_03153,10,10,10,10,snapdragon,snapdragon,32.328171,0.870956,1
+image_03154,10,0,10,0,snapdragon,pink primrose,32.486263,0.179066,0
+image_03155,10,10,10,10,snapdragon,snapdragon,34.480816,0.796187,1
+image_03159,10,10,10,10,snapdragon,snapdragon,37.329941,0.970680,1
+image_03162,10,10,10,10,snapdragon,snapdragon,37.573376,0.981386,1
+image_03163,10,10,10,10,snapdragon,snapdragon,32.887024,0.795032,1
+image_03164,10,10,10,10,snapdragon,snapdragon,31.713089,0.834001,1
+image_03165,10,3,10,3,snapdragon,sweet pea,31.471359,0.379817,0
+image_03166,10,10,10,10,snapdragon,snapdragon,36.099480,0.894333,1
+image_03167,10,10,10,10,snapdragon,snapdragon,33.054161,0.584150,1
+image_03168,10,10,10,10,snapdragon,snapdragon,35.727638,0.840176,1
+image_03179,10,10,10,10,snapdragon,snapdragon,33.749935,0.456049,1
+image_03181,10,10,10,10,snapdragon,snapdragon,32.788681,0.431723,1
+image_03182,64,64,64,64,californian poppy,californian poppy,35.474644,0.645388,1
+image_03189,64,64,64,64,californian poppy,californian poppy,34.137161,0.946428,1
+image_03190,64,68,64,68,californian poppy,windflower,33.720753,0.239608,0
+image_03195,64,64,64,64,californian poppy,californian poppy,34.914082,0.663745,1
+image_03198,64,64,64,64,californian poppy,californian poppy,35.389122,0.947998,1
+image_03200,64,64,64,64,californian poppy,californian poppy,34.709484,0.871413,1
+image_03201,64,64,64,64,californian poppy,californian poppy,36.793190,0.835996,1
+image_03204,64,64,64,64,californian poppy,californian poppy,35.554207,0.571144,1
+image_03208,64,64,64,64,californian poppy,californian poppy,35.972992,0.945875,1
+image_03209,64,64,64,64,californian poppy,californian poppy,37.097786,0.955899,1
+image_03210,64,64,64,64,californian poppy,californian poppy,36.431393,0.951032,1
+image_03211,64,64,64,64,californian poppy,californian poppy,35.946465,0.769470,1
+image_03214,64,64,64,64,californian poppy,californian poppy,37.582146,0.958168,1
+image_03215,64,64,64,64,californian poppy,californian poppy,37.791382,0.948245,1
+image_03219,64,64,64,64,californian poppy,californian poppy,34.607018,0.873198,1
+image_03221,64,64,64,64,californian poppy,californian poppy,34.799416,0.656271,1
+image_03223,64,64,64,64,californian poppy,californian poppy,35.596020,0.834785,1
+image_03227,64,64,64,64,californian poppy,californian poppy,34.686871,0.876413,1
+image_03228,64,64,64,64,californian poppy,californian poppy,35.265747,0.515482,1
+image_03230,64,64,64,64,californian poppy,californian poppy,36.630466,0.912329,1
+image_03235,64,64,64,64,californian poppy,californian poppy,34.856850,0.861685,1
+image_03236,64,64,64,64,californian poppy,californian poppy,35.704586,0.770204,1
+image_03239,64,64,64,64,californian poppy,californian poppy,36.877563,0.950651,1
+image_03242,64,64,64,64,californian poppy,californian poppy,35.105267,0.470455,1
+image_03243,64,64,64,64,californian poppy,californian poppy,35.386246,0.620066,1
+image_03247,64,64,64,64,californian poppy,californian poppy,32.991131,0.905320,1
+image_03248,64,64,64,64,californian poppy,californian poppy,33.421284,0.853292,1
+image_03263,64,68,64,68,californian poppy,windflower,32.616463,0.163021,0
+image_03274,64,64,64,64,californian poppy,californian poppy,33.982651,0.860730,1
+image_03278,64,64,64,64,californian poppy,californian poppy,37.562302,0.861829,1
+image_03279,64,64,64,64,californian poppy,californian poppy,34.941227,0.892552,1
+image_03286,7,7,7,7,bird of paradise,bird of paradise,37.793800,0.986861,1
+image_03287,7,7,7,7,bird of paradise,bird of paradise,36.165684,0.995437,1
+image_03289,7,7,7,7,bird of paradise,bird of paradise,38.514614,0.991940,1
+image_03291,7,7,7,7,bird of paradise,bird of paradise,38.018452,0.998322,1
+image_03294,7,7,7,7,bird of paradise,bird of paradise,33.854843,0.975475,1
+image_03300,7,7,7,7,bird of paradise,bird of paradise,32.706635,0.841356,1
+image_03301,7,7,7,7,bird of paradise,bird of paradise,35.371445,0.991725,1
+image_03302,7,7,7,7,bird of paradise,bird of paradise,32.949268,0.722532,1
+image_03306,7,7,7,7,bird of paradise,bird of paradise,34.684151,0.967235,1
+image_03313,7,7,7,7,bird of paradise,bird of paradise,37.052254,0.962611,1
+image_03315,7,7,7,7,bird of paradise,bird of paradise,38.281563,0.997516,1
+image_03323,7,7,7,7,bird of paradise,bird of paradise,36.568062,0.980682,1
+image_03332,7,7,7,7,bird of paradise,bird of paradise,36.493000,0.971405,1
+image_03334,7,7,7,7,bird of paradise,bird of paradise,39.051285,0.997580,1
+image_03336,7,7,7,7,bird of paradise,bird of paradise,36.457039,0.990076,1
+image_03342,7,7,7,7,bird of paradise,bird of paradise,36.489033,0.997886,1
+image_03345,7,7,7,7,bird of paradise,bird of paradise,37.406021,0.977490,1
+image_03346,7,7,7,7,bird of paradise,bird of paradise,32.749706,0.978224,1
+image_03349,7,7,7,7,bird of paradise,bird of paradise,36.484432,0.983244,1
+image_03351,7,7,7,7,bird of paradise,bird of paradise,37.676781,0.984193,1
+image_03355,7,7,7,7,bird of paradise,bird of paradise,34.719707,0.989359,1
+image_03358,7,7,7,7,bird of paradise,bird of paradise,36.195431,0.940250,1
+image_03364,7,7,7,7,bird of paradise,bird of paradise,40.265564,0.996920,1
+image_03365,7,7,7,7,bird of paradise,bird of paradise,36.417324,0.995723,1
+image_03366,7,7,7,7,bird of paradise,bird of paradise,33.951878,0.758276,1
+image_03367,7,7,7,7,bird of paradise,bird of paradise,33.562485,0.587556,1
+image_03370,22,22,22,22,fritillary,fritillary,32.521164,0.607181,1
+image_03377,22,22,22,22,fritillary,fritillary,37.358212,0.984615,1
+image_03378,22,22,22,22,fritillary,fritillary,32.149303,0.208780,1
+image_03379,22,22,22,22,fritillary,fritillary,37.206993,0.984517,1
+image_03383,22,22,22,22,fritillary,fritillary,28.989176,0.259916,1
+image_03384,22,22,22,22,fritillary,fritillary,35.277473,0.976271,1
+image_03390,22,22,22,22,fritillary,fritillary,36.625641,0.992962,1
+image_03393,22,22,22,22,fritillary,fritillary,32.656963,0.859344,1
+image_03397,22,22,22,22,fritillary,fritillary,37.676720,0.994869,1
+image_03398,22,22,22,22,fritillary,fritillary,37.264011,0.990385,1
+image_03400,22,22,22,22,fritillary,fritillary,32.936684,0.952619,1
+image_03406,22,22,22,22,fritillary,fritillary,38.428459,0.997559,1
+image_03408,22,22,22,22,fritillary,fritillary,29.363388,0.422770,1
+image_03412,22,22,22,22,fritillary,fritillary,37.340046,0.995384,1
+image_03424,22,22,22,22,fritillary,fritillary,31.866341,0.704047,1
+image_03426,22,22,22,22,fritillary,fritillary,31.808685,0.898502,1
+image_03427,22,22,22,22,fritillary,fritillary,34.652470,0.988473,1
+image_03428,22,22,22,22,fritillary,fritillary,38.336323,0.989118,1
+image_03434,22,22,22,22,fritillary,fritillary,35.387711,0.965197,1
+image_03436,22,22,22,22,fritillary,fritillary,37.495956,0.988247,1
+image_03440,22,22,22,22,fritillary,fritillary,38.496880,0.978343,1
+image_03441,22,22,22,22,fritillary,fritillary,31.748213,0.840431,1
+image_03442,22,22,22,22,fritillary,fritillary,37.216618,0.913605,1
+image_03450,22,22,22,22,fritillary,fritillary,34.745407,0.947101,1
+image_03452,22,22,22,22,fritillary,fritillary,38.574551,0.999251,1
+image_03458,22,41,22,41,fritillary,daffodil,33.975769,0.549490,0
+image_03459,22,22,22,22,fritillary,fritillary,38.684986,0.995088,1
+image_03463,29,29,29,29,sweet william,sweet william,34.567902,0.924056,1
+image_03464,29,29,29,29,sweet william,sweet william,34.908653,0.829656,1
+image_03465,29,29,29,29,sweet william,sweet william,34.403481,0.428485,1
+image_03466,29,29,29,29,sweet william,sweet william,36.576458,0.924004,1
+image_03468,29,17,29,17,sweet william,peruvian lily,29.680519,0.242977,0
+image_03477,29,29,29,29,sweet william,sweet william,36.617676,0.905017,1
+image_03478,29,29,29,29,sweet william,sweet william,36.264133,0.530345,1
+image_03483,29,29,29,29,sweet william,sweet william,32.243225,0.927946,1
+image_03486,29,29,29,29,sweet william,sweet william,32.830120,0.707038,1
+image_03488,29,29,29,29,sweet william,sweet william,30.846355,0.702703,1
+image_03494,29,29,29,29,sweet william,sweet william,34.017570,0.483798,1
+image_03495,29,29,29,29,sweet william,sweet william,36.037025,0.494264,1
+image_03500,29,29,29,29,sweet william,sweet william,34.198189,0.480484,1
+image_03510,29,29,29,29,sweet william,sweet william,32.885242,0.731184,1
+image_03512,29,29,29,29,sweet william,sweet william,33.379654,0.376653,1
+image_03520,29,94,29,94,sweet william,bougainvillea,31.776417,0.294884,0
+image_03521,29,29,29,29,sweet william,sweet william,33.685726,0.920116,1
+image_03524,29,29,29,29,sweet william,sweet william,31.561209,0.741488,1
+image_03525,29,29,29,29,sweet william,sweet william,32.373882,0.873667,1
+image_03526,29,29,29,29,sweet william,sweet william,33.291374,0.896687,1
+image_03527,29,29,29,29,sweet william,sweet william,31.498203,0.806846,1
+image_03532,29,29,29,29,sweet william,sweet william,31.576744,0.698569,1
+image_03533,29,0,29,0,sweet william,pink primrose,33.363937,0.400236,0
+image_03538,29,29,29,29,sweet william,sweet william,32.990269,0.941625,1
+image_03539,29,29,29,29,sweet william,sweet william,32.845070,0.463823,1
+image_03541,29,31,29,31,sweet william,garden phlox,32.891434,0.302968,0
+image_03548,71,71,71,71,azalea,azalea,34.646992,0.932496,1
+image_03549,71,71,71,71,azalea,azalea,34.167782,0.862210,1
+image_03552,71,71,71,71,azalea,azalea,34.742954,0.965030,1
+image_03554,71,71,71,71,azalea,azalea,33.718231,0.769738,1
+image_03556,71,71,71,71,azalea,azalea,34.177578,0.806061,1
+image_03558,71,71,71,71,azalea,azalea,36.867329,0.524603,1
+image_03559,71,71,71,71,azalea,azalea,36.756886,0.974640,1
+image_03568,71,71,71,71,azalea,azalea,35.104198,0.965183,1
+image_03574,71,71,71,71,azalea,azalea,31.825706,0.521284,1
+image_03578,71,71,71,71,azalea,azalea,33.961468,0.845189,1
+image_03587,71,71,71,71,azalea,azalea,32.771206,0.487368,1
+image_03589,71,71,71,71,azalea,azalea,32.441784,0.613760,1
+image_03590,71,71,71,71,azalea,azalea,34.414677,0.736848,1
+image_03593,71,71,71,71,azalea,azalea,35.843220,0.840711,1
+image_03594,71,71,71,71,azalea,azalea,35.826786,0.300861,1
+image_03596,71,71,71,71,azalea,azalea,34.656246,0.863497,1
+image_03598,71,71,71,71,azalea,azalea,31.622780,0.387814,1
+image_03601,71,100,71,100,azalea,trumpet creeper,30.443459,0.385166,0
+image_03603,71,71,71,71,azalea,azalea,33.972260,0.790614,1
+image_03608,71,71,71,71,azalea,azalea,37.464630,0.938982,1
+image_03610,71,54,71,54,azalea,pelargonium,34.284203,0.304615,0
+image_03617,71,71,71,71,azalea,azalea,32.602066,0.516319,1
+image_03620,71,71,71,71,azalea,azalea,32.200577,0.541719,1
+image_03621,71,71,71,71,azalea,azalea,35.668274,0.868679,1
+image_03623,71,71,71,71,azalea,azalea,37.404423,0.895263,1
+image_03624,71,71,71,71,azalea,azalea,33.510101,0.468586,1
+image_03625,71,71,71,71,azalea,azalea,37.036285,0.899257,1
+image_03627,71,71,71,71,azalea,azalea,35.854282,0.826369,1
+image_03634,71,71,71,71,azalea,azalea,34.096378,0.854456,1
+image_03641,52,52,52,52,primula,primula,31.349844,0.674640,1
+image_03643,52,45,52,45,primula,wallflower,32.387676,0.412576,0
+image_03645,52,52,52,52,primula,primula,34.205841,0.790863,1
+image_03646,52,52,52,52,primula,primula,32.221298,0.815429,1
+image_03651,52,52,52,52,primula,primula,34.469864,0.717213,1
+image_03660,52,52,52,52,primula,primula,31.327091,0.729234,1
+image_03661,52,45,52,45,primula,wallflower,31.395315,0.399714,0
+image_03663,52,52,52,52,primula,primula,32.489265,0.574602,1
+image_03665,52,52,52,52,primula,primula,30.732325,0.196413,1
+image_03666,52,68,52,68,primula,windflower,32.082458,0.402740,0
+image_03669,52,52,52,52,primula,primula,31.060066,0.246011,1
+image_03670,52,68,52,68,primula,windflower,33.894764,0.394804,0
+image_03673,52,52,52,52,primula,primula,31.973183,0.732390,1
+image_03681,52,52,52,52,primula,primula,33.592686,0.774586,1
+image_03689,52,52,52,52,primula,primula,34.056000,0.961350,1
+image_03691,52,51,52,51,primula,wild pansy,32.598644,0.610283,0
+image_03693,52,52,52,52,primula,primula,33.416210,0.611107,1
+image_03695,52,52,52,52,primula,primula,33.960720,0.978968,1
+image_03697,52,68,52,68,primula,windflower,30.019793,0.217298,0
+image_03699,52,0,52,0,primula,pink primrose,34.375797,0.887107,0
+image_03706,52,52,52,52,primula,primula,29.230888,0.478102,1
+image_03707,52,97,52,97,primula,mexican petunia,30.697283,0.536748,0
+image_03708,52,52,52,52,primula,primula,33.651745,0.905585,1
+image_03709,52,52,52,52,primula,primula,30.880827,0.673823,1
+image_03723,52,52,52,52,primula,primula,31.728664,0.723610,1
+image_03727,52,52,52,52,primula,primula,32.477077,0.604695,1
+image_03729,52,52,52,52,primula,primula,35.030029,0.975665,1
+image_03732,52,97,52,97,primula,mexican petunia,30.776751,0.400514,0
+image_03737,36,42,36,42,cape flower,sword lily,33.459663,0.392348,0
+image_03740,36,83,36,83,cape flower,columbine,32.887825,0.231384,0
+image_03741,36,56,36,56,cape flower,gaura,32.049702,0.514197,0
+image_03744,36,56,36,56,cape flower,gaura,32.783321,0.633146,0
+image_03748,36,56,36,56,cape flower,gaura,32.357067,0.399444,0
+image_03760,36,56,36,56,cape flower,gaura,34.426659,0.934296,0
+image_03763,36,56,36,56,cape flower,gaura,31.579597,0.503287,0
+image_03768,36,56,36,56,cape flower,gaura,33.860195,0.573135,0
+image_03771,36,56,36,56,cape flower,gaura,33.645958,0.692876,0
+image_03774,36,56,36,56,cape flower,gaura,30.688885,0.209285,0
+image_03777,36,56,36,56,cape flower,gaura,32.840145,0.417241,0
+image_03778,36,56,36,56,cape flower,gaura,33.762466,0.627484,0
+image_03779,36,56,36,56,cape flower,gaura,32.376865,0.355723,0
+image_03782,36,56,36,56,cape flower,gaura,35.663696,0.901628,0
+image_03783,36,56,36,56,cape flower,gaura,32.951820,0.528426,0
+image_03788,36,56,36,56,cape flower,gaura,34.279102,0.776136,0
+image_03789,36,54,36,54,cape flower,pelargonium,34.599102,0.510369,0
+image_03790,36,56,36,56,cape flower,gaura,33.856182,0.879430,0
+image_03793,36,56,36,56,cape flower,gaura,33.709450,0.461081,0
+image_03794,36,56,36,56,cape flower,gaura,33.180775,0.875177,0
+image_03801,36,54,36,54,cape flower,pelargonium,33.006920,0.380347,0
+image_03804,36,56,36,56,cape flower,gaura,32.912628,0.685558,0
+image_03805,36,56,36,56,cape flower,gaura,33.312637,0.500506,0
+image_03810,36,56,36,56,cape flower,gaura,35.033424,0.775134,0
+image_03811,36,56,36,56,cape flower,gaura,31.147814,0.249419,0
+image_03816,36,56,36,56,cape flower,gaura,31.456316,0.417542,0
+image_03817,36,56,36,56,cape flower,gaura,34.445374,0.781648,0
+image_03825,36,56,36,56,cape flower,gaura,34.167728,0.893939,0
+image_03827,36,56,36,56,cape flower,gaura,29.547493,0.205450,0
+image_03829,16,16,16,16,purple coneflower,purple coneflower,33.766376,0.976524,1
+image_03830,16,16,16,16,purple coneflower,purple coneflower,37.316715,0.996941,1
+image_03831,16,16,16,16,purple coneflower,purple coneflower,36.374249,0.965341,1
+image_03834,16,16,16,16,purple coneflower,purple coneflower,38.399780,0.998535,1
+image_03835,16,16,16,16,purple coneflower,purple coneflower,39.462437,0.997740,1
+image_03837,16,16,16,16,purple coneflower,purple coneflower,35.548519,0.978270,1
+image_03841,16,16,16,16,purple coneflower,purple coneflower,35.302185,0.989671,1
+image_03845,16,16,16,16,purple coneflower,purple coneflower,36.953556,0.801720,1
+image_03858,16,16,16,16,purple coneflower,purple coneflower,36.952621,0.992830,1
+image_03865,16,16,16,16,purple coneflower,purple coneflower,33.808144,0.989720,1
+image_03868,16,16,16,16,purple coneflower,purple coneflower,37.790905,0.998606,1
+image_03869,16,16,16,16,purple coneflower,purple coneflower,39.903824,0.998880,1
+image_03871,16,16,16,16,purple coneflower,purple coneflower,37.402985,0.996078,1
+image_03872,16,16,16,16,purple coneflower,purple coneflower,38.348263,0.998588,1
+image_03876,16,16,16,16,purple coneflower,purple coneflower,37.377895,0.996568,1
+image_03877,16,16,16,16,purple coneflower,purple coneflower,35.510120,0.977657,1
+image_03878,16,16,16,16,purple coneflower,purple coneflower,35.360710,0.983371,1
+image_03882,16,16,16,16,purple coneflower,purple coneflower,36.282810,0.975856,1
+image_03884,16,16,16,16,purple coneflower,purple coneflower,36.704678,0.989337,1
+image_03885,16,16,16,16,purple coneflower,purple coneflower,40.666691,0.999002,1
+image_03887,16,16,16,16,purple coneflower,purple coneflower,35.739285,0.975158,1
+image_03896,16,16,16,16,purple coneflower,purple coneflower,40.355194,0.999676,1
+image_03899,16,16,16,16,purple coneflower,purple coneflower,39.492500,0.995656,1
+image_03905,16,16,16,16,purple coneflower,purple coneflower,34.729061,0.991468,1
+image_03909,16,16,16,16,purple coneflower,purple coneflower,36.151398,0.967665,1
+image_03912,16,16,16,16,purple coneflower,purple coneflower,34.736271,0.965519,1
+image_03913,50,97,50,97,petunia,mexican petunia,34.020130,0.570540,0
+image_03914,50,97,50,97,petunia,mexican petunia,32.575966,0.510810,0
+image_03916,50,0,50,0,petunia,pink primrose,32.576561,0.323705,0
+image_03917,50,97,50,97,petunia,mexican petunia,34.145061,0.548807,0
+image_03922,50,50,50,50,petunia,petunia,33.668087,0.537119,1
+image_03929,50,97,50,97,petunia,mexican petunia,33.017010,0.385058,0
+image_03930,50,31,50,31,petunia,garden phlox,31.747372,0.687599,0
+image_03937,50,97,50,97,petunia,mexican petunia,34.335171,0.590533,0
+image_03942,50,97,50,97,petunia,mexican petunia,34.621727,0.608763,0
+image_03943,50,97,50,97,petunia,mexican petunia,32.708359,0.341315,0
+image_03944,50,97,50,97,petunia,mexican petunia,31.486540,0.367951,0
+image_03945,50,97,50,97,petunia,mexican petunia,36.171787,0.602641,0
+image_03946,50,97,50,97,petunia,mexican petunia,33.306450,0.363010,0
+image_03947,50,97,50,97,petunia,mexican petunia,34.657997,0.615909,0
+image_03949,50,97,50,97,petunia,mexican petunia,32.443741,0.590988,0
+image_03951,50,97,50,97,petunia,mexican petunia,33.202454,0.537378,0
+image_03955,50,97,50,97,petunia,mexican petunia,32.596268,0.374077,0
+image_03956,50,97,50,97,petunia,mexican petunia,32.883518,0.286035,0
+image_03958,50,31,50,31,petunia,garden phlox,36.255695,0.839527,0
+image_03960,50,97,50,97,petunia,mexican petunia,34.333851,0.447442,0
+image_03962,50,97,50,97,petunia,mexican petunia,33.528206,0.636003,0
+image_03965,50,97,50,97,petunia,mexican petunia,35.401802,0.332530,0
+image_03969,50,97,50,97,petunia,mexican petunia,36.254890,0.714932,0
+image_03970,50,97,50,97,petunia,mexican petunia,33.202305,0.559689,0
+image_03981,50,97,50,97,petunia,mexican petunia,34.797802,0.409262,0
+image_03983,50,31,50,31,petunia,garden phlox,34.408863,0.477925,0
+image_03985,50,97,50,97,petunia,mexican petunia,32.993797,0.305739,0
+image_03986,50,97,50,97,petunia,mexican petunia,33.541973,0.447929,0
+image_03988,50,2,50,2,petunia,canterbury bells,35.528278,0.369153,0
+image_03998,11,11,11,11,colt's foot,colt's foot,33.730350,0.392422,1
+image_03999,11,11,11,11,colt's foot,colt's foot,33.529221,0.935921,1
+image_04000,11,11,11,11,colt's foot,colt's foot,30.619410,0.851397,1
+image_04004,11,11,11,11,colt's foot,colt's foot,35.155384,0.750905,1
+image_04006,11,11,11,11,colt's foot,colt's foot,35.153652,0.949834,1
+image_04007,11,11,11,11,colt's foot,colt's foot,32.245560,0.654433,1
+image_04008,11,11,11,11,colt's foot,colt's foot,27.857893,0.311535,1
+image_04012,11,20,11,20,colt's foot,fire lily,30.282347,0.256407,0
+image_04013,11,11,11,11,colt's foot,colt's foot,36.536755,0.535662,1
+image_04014,11,11,11,11,colt's foot,colt's foot,35.996468,0.936021,1
+image_04022,11,11,11,11,colt's foot,colt's foot,34.476593,0.678092,1
+image_04024,11,11,11,11,colt's foot,colt's foot,34.468147,0.959924,1
+image_04026,11,11,11,11,colt's foot,colt's foot,35.883842,0.712563,1
+image_04038,11,49,11,49,colt's foot,common dandelion,33.923904,0.907354,0
+image_04043,11,11,11,11,colt's foot,colt's foot,33.715183,0.982144,1
+image_04047,11,11,11,11,colt's foot,colt's foot,34.437321,0.930769,1
+image_04049,11,11,11,11,colt's foot,colt's foot,34.736897,0.878293,1
+image_04050,11,11,11,11,colt's foot,colt's foot,32.783607,0.902368,1
+image_04053,11,11,11,11,colt's foot,colt's foot,34.852097,0.654188,1
+image_04056,11,11,11,11,colt's foot,colt's foot,36.528305,0.704031,1
+image_04068,11,11,11,11,colt's foot,colt's foot,35.660156,0.837541,1
+image_04069,11,11,11,11,colt's foot,colt's foot,33.991093,0.914491,1
+image_04074,11,11,11,11,colt's foot,colt's foot,31.376673,0.808131,1
+image_04075,11,49,11,49,colt's foot,common dandelion,29.152168,0.814011,0
+image_04077,11,11,11,11,colt's foot,colt's foot,33.839317,0.982732,1
+image_04080,11,11,11,11,colt's foot,colt's foot,35.435947,0.850896,1
+image_04087,28,28,28,28,artichoke,artichoke,37.621178,0.964392,1
+image_04094,28,28,28,28,artichoke,artichoke,35.656048,0.531997,1
+image_04095,28,13,28,13,artichoke,spear thistle,37.407566,0.826974,0
+image_04096,28,28,28,28,artichoke,artichoke,38.305882,0.949076,1
+image_04097,28,28,28,28,artichoke,artichoke,32.652267,0.726199,1
+image_04103,28,28,28,28,artichoke,artichoke,35.928738,0.814531,1
+image_04105,28,28,28,28,artichoke,artichoke,36.153851,0.734292,1
+image_04106,28,28,28,28,artichoke,artichoke,36.684780,0.982096,1
+image_04110,28,28,28,28,artichoke,artichoke,36.559776,0.877314,1
+image_04113,28,28,28,28,artichoke,artichoke,36.825035,0.988813,1
+image_04118,28,28,28,28,artichoke,artichoke,34.032803,0.334487,1
+image_04121,28,28,28,28,artichoke,artichoke,37.496563,0.992634,1
+image_04124,28,28,28,28,artichoke,artichoke,36.375565,0.939039,1
+image_04126,28,28,28,28,artichoke,artichoke,35.115891,0.993694,1
+image_04128,28,28,28,28,artichoke,artichoke,36.695042,0.993502,1
+image_04133,28,28,28,28,artichoke,artichoke,36.132843,0.945435,1
+image_04134,28,28,28,28,artichoke,artichoke,34.323093,0.461531,1
+image_04135,28,28,28,28,artichoke,artichoke,35.507156,0.876639,1
+image_04137,28,28,28,28,artichoke,artichoke,36.326870,0.947046,1
+image_04142,28,28,28,28,artichoke,artichoke,35.952133,0.960291,1
+image_04143,28,28,28,28,artichoke,artichoke,35.933487,0.964202,1
+image_04146,28,28,28,28,artichoke,artichoke,38.443352,0.983312,1
+image_04150,28,13,28,13,artichoke,spear thistle,35.534760,0.526857,0
+image_04159,51,51,51,51,wild pansy,wild pansy,36.228672,0.955245,1
+image_04162,51,51,51,51,wild pansy,wild pansy,37.460960,0.947109,1
+image_04165,51,51,51,51,wild pansy,wild pansy,34.186478,0.780771,1
+image_04168,51,51,51,51,wild pansy,wild pansy,34.489475,0.984571,1
+image_04172,51,51,51,51,wild pansy,wild pansy,35.164040,0.809586,1
+image_04173,51,51,51,51,wild pansy,wild pansy,35.152348,0.916244,1
+image_04180,51,51,51,51,wild pansy,wild pansy,34.490406,0.664135,1
+image_04187,51,51,51,51,wild pansy,wild pansy,33.492912,0.817500,1
+image_04191,51,51,51,51,wild pansy,wild pansy,32.222576,0.432639,1
+image_04194,51,51,51,51,wild pansy,wild pansy,32.795860,0.623321,1
+image_04195,51,51,51,51,wild pansy,wild pansy,33.764519,0.424603,1
+image_04198,51,51,51,51,wild pansy,wild pansy,35.678905,0.904452,1
+image_04201,51,51,51,51,wild pansy,wild pansy,35.629810,0.662487,1
+image_04202,51,51,51,51,wild pansy,wild pansy,35.695316,0.954755,1
+image_04203,51,51,51,51,wild pansy,wild pansy,36.008835,0.787256,1
+image_04204,51,51,51,51,wild pansy,wild pansy,33.722706,0.895669,1
+image_04207,51,51,51,51,wild pansy,wild pansy,33.786434,0.594377,1
+image_04208,51,51,51,51,wild pansy,wild pansy,31.379623,0.559563,1
+image_04209,51,51,51,51,wild pansy,wild pansy,35.250557,0.942162,1
+image_04210,51,51,51,51,wild pansy,wild pansy,34.493832,0.315560,1
+image_04211,51,51,51,51,wild pansy,wild pansy,33.913887,0.789526,1
+image_04214,51,51,51,51,wild pansy,wild pansy,32.341839,0.488807,1
+image_04219,51,51,51,51,wild pansy,wild pansy,34.259399,0.870383,1
+image_04232,51,51,51,51,wild pansy,wild pansy,32.454746,0.724664,1
+image_04234,51,51,51,51,wild pansy,wild pansy,32.518188,0.638794,1
+image_04241,51,51,51,51,wild pansy,wild pansy,36.558838,0.849025,1
+image_04245,17,17,17,17,peruvian lily,peruvian lily,36.843140,0.991591,1
+image_04249,17,45,17,45,peruvian lily,wallflower,33.036835,0.452089,0
+image_04250,17,17,17,17,peruvian lily,peruvian lily,34.478916,0.619039,1
+image_04255,17,17,17,17,peruvian lily,peruvian lily,35.468040,0.896795,1
+image_04257,17,17,17,17,peruvian lily,peruvian lily,37.050034,0.878701,1
+image_04259,17,17,17,17,peruvian lily,peruvian lily,32.313843,0.903478,1
+image_04260,17,17,17,17,peruvian lily,peruvian lily,35.120090,0.870607,1
+image_04265,17,17,17,17,peruvian lily,peruvian lily,35.462418,0.855538,1
+image_04266,17,17,17,17,peruvian lily,peruvian lily,34.412437,0.561373,1
+image_04270,17,17,17,17,peruvian lily,peruvian lily,34.095257,0.672143,1
+image_04271,17,17,17,17,peruvian lily,peruvian lily,34.014977,0.853208,1
+image_04277,17,17,17,17,peruvian lily,peruvian lily,35.820984,0.904298,1
+image_04283,17,39,17,39,peruvian lily,lenten rose,34.518291,0.587761,0
+image_04284,17,17,17,17,peruvian lily,peruvian lily,34.969688,0.933732,1
+image_04285,17,17,17,17,peruvian lily,peruvian lily,33.254257,0.934563,1
+image_04288,17,17,17,17,peruvian lily,peruvian lily,34.210590,0.757348,1
+image_04289,17,17,17,17,peruvian lily,peruvian lily,33.809738,0.880715,1
+image_04293,17,17,17,17,peruvian lily,peruvian lily,34.154449,0.698419,1
+image_04297,17,17,17,17,peruvian lily,peruvian lily,34.044868,0.724847,1
+image_04300,17,17,17,17,peruvian lily,peruvian lily,35.565613,0.799054,1
+image_04307,17,90,17,90,peruvian lily,hippeastrum,36.950645,0.828133,0
+image_04310,17,17,17,17,peruvian lily,peruvian lily,33.329136,0.784960,1
+image_04314,17,17,17,17,peruvian lily,peruvian lily,34.714283,0.929535,1
+image_04318,17,17,17,17,peruvian lily,peruvian lily,35.825031,0.907418,1
+image_04321,17,17,17,17,peruvian lily,peruvian lily,32.874958,0.787948,1
+image_04328,35,35,35,35,ruby-lipped cattleya,ruby-lipped cattleya,34.320724,0.941965,1
+image_04330,35,35,35,35,ruby-lipped cattleya,ruby-lipped cattleya,31.350882,0.785923,1
+image_04332,35,35,35,35,ruby-lipped cattleya,ruby-lipped cattleya,33.968086,0.966205,1
+image_04334,35,35,35,35,ruby-lipped cattleya,ruby-lipped cattleya,34.455536,0.997224,1
+image_04336,35,35,35,35,ruby-lipped cattleya,ruby-lipped cattleya,33.656700,0.995254,1
+image_04337,35,6,35,6,ruby-lipped cattleya,moon orchid,32.161198,0.570181,0
+image_04338,35,35,35,35,ruby-lipped cattleya,ruby-lipped cattleya,36.490658,0.995902,1
+image_04339,35,35,35,35,ruby-lipped cattleya,ruby-lipped cattleya,34.580311,0.948638,1
+image_04342,35,35,35,35,ruby-lipped cattleya,ruby-lipped cattleya,32.645794,0.824418,1
+image_04349,35,35,35,35,ruby-lipped cattleya,ruby-lipped cattleya,32.320118,0.965279,1
+image_04351,35,35,35,35,ruby-lipped cattleya,ruby-lipped cattleya,33.554840,0.916346,1
+image_04358,35,1,35,1,ruby-lipped cattleya,hard-leaved pocket orchid,33.671375,0.380760,0
+image_04359,35,35,35,35,ruby-lipped cattleya,ruby-lipped cattleya,33.728367,0.769445,1
+image_04361,35,35,35,35,ruby-lipped cattleya,ruby-lipped cattleya,31.497023,0.439379,1
+image_04364,35,35,35,35,ruby-lipped cattleya,ruby-lipped cattleya,32.755669,0.889190,1
+image_04365,35,35,35,35,ruby-lipped cattleya,ruby-lipped cattleya,32.681656,0.886521,1
+image_04369,35,35,35,35,ruby-lipped cattleya,ruby-lipped cattleya,32.064091,0.991533,1
+image_04378,35,35,35,35,ruby-lipped cattleya,ruby-lipped cattleya,31.904810,0.593274,1
+image_04381,35,35,35,35,ruby-lipped cattleya,ruby-lipped cattleya,29.449064,0.417686,1
+image_04383,35,35,35,35,ruby-lipped cattleya,ruby-lipped cattleya,29.838747,0.410960,1
+image_04385,35,35,35,35,ruby-lipped cattleya,ruby-lipped cattleya,34.574268,0.996244,1
+image_04387,35,35,35,35,ruby-lipped cattleya,ruby-lipped cattleya,31.540619,0.639244,1
+image_04403,89,10,89,10,canna lily,snapdragon,32.010033,0.308215,0
+image_04405,89,89,89,89,canna lily,canna lily,33.976833,0.594842,1
+image_04414,89,89,89,89,canna lily,canna lily,34.523720,0.538505,1
+image_04415,89,89,89,89,canna lily,canna lily,33.885193,0.719604,1
+image_04417,89,89,89,89,canna lily,canna lily,33.799137,0.758499,1
+image_04419,89,89,89,89,canna lily,canna lily,34.567585,0.414996,1
+image_04421,89,89,89,89,canna lily,canna lily,32.092854,0.615470,1
+image_04422,89,14,89,14,canna lily,yellow iris,35.319813,0.293677,0
+image_04425,89,14,89,14,canna lily,yellow iris,33.143219,0.283684,0
+image_04428,89,89,89,89,canna lily,canna lily,34.996498,0.762106,1
+image_04429,89,14,89,14,canna lily,yellow iris,34.621899,0.433401,0
+image_04435,89,89,89,89,canna lily,canna lily,36.356571,0.975939,1
+image_04436,89,89,89,89,canna lily,canna lily,32.066978,0.468278,1
+image_04439,89,89,89,89,canna lily,canna lily,32.332355,0.425948,1
+image_04442,89,89,89,89,canna lily,canna lily,34.640961,0.923044,1
+image_04447,89,89,89,89,canna lily,canna lily,35.194286,0.916370,1
+image_04460,89,14,89,14,canna lily,yellow iris,33.635330,0.549317,0
+image_04465,89,89,89,89,canna lily,canna lily,35.352692,0.764749,1
+image_04469,89,38,89,38,canna lily,siam tulip,29.510063,0.425187,0
+image_04471,89,14,89,14,canna lily,yellow iris,31.887211,0.595119,0
+image_04474,89,89,89,89,canna lily,canna lily,36.866661,0.941015,1
+image_04475,89,89,89,89,canna lily,canna lily,33.662373,0.798363,1
+image_04477,89,89,89,89,canna lily,canna lily,35.361244,0.806714,1
+image_04478,89,89,89,89,canna lily,canna lily,32.420704,0.831487,1
+image_04487,70,70,70,70,gazania,gazania,36.522606,0.894471,1
+image_04495,70,70,70,70,gazania,gazania,35.784462,0.834314,1
+image_04496,70,70,70,70,gazania,gazania,37.580341,0.902668,1
+image_04498,70,70,70,70,gazania,gazania,35.038380,0.738111,1
+image_04501,70,70,70,70,gazania,gazania,34.101646,0.905171,1
+image_04503,70,70,70,70,gazania,gazania,33.872837,0.859438,1
+image_04506,70,70,70,70,gazania,gazania,34.338905,0.533773,1
+image_04509,70,70,70,70,gazania,gazania,33.460148,0.893870,1
+image_04510,70,70,70,70,gazania,gazania,36.720013,0.610613,1
+image_04513,70,70,70,70,gazania,gazania,37.449421,0.854607,1
+image_04520,70,70,70,70,gazania,gazania,35.084965,0.742859,1
+image_04525,70,70,70,70,gazania,gazania,35.776340,0.715757,1
+image_04527,70,70,70,70,gazania,gazania,34.458752,0.839004,1
+image_04529,70,70,70,70,gazania,gazania,35.831104,0.725550,1
+image_04530,70,99,70,99,gazania,blanket flower,32.455265,0.523796,0
+image_04535,70,70,70,70,gazania,gazania,34.459461,0.686002,1
+image_04536,70,70,70,70,gazania,gazania,35.152702,0.814551,1
+image_04542,70,99,70,99,gazania,blanket flower,32.803413,0.353671,0
+image_04545,70,99,70,99,gazania,blanket flower,32.566059,0.600405,0
+image_04549,70,70,70,70,gazania,gazania,33.816917,0.794939,1
+image_04552,70,70,70,70,gazania,gazania,31.321579,0.458753,1
+image_04553,70,70,70,70,gazania,gazania,34.616104,0.657738,1
+image_04555,70,70,70,70,gazania,gazania,37.360470,0.914251,1
+image_04563,39,39,39,39,lenten rose,lenten rose,37.679695,0.998902,1
+image_04566,39,39,39,39,lenten rose,lenten rose,35.476994,0.992395,1
+image_04569,39,39,39,39,lenten rose,lenten rose,34.930740,0.883290,1
+image_04572,39,39,39,39,lenten rose,lenten rose,34.976818,0.858915,1
+image_04575,39,39,39,39,lenten rose,lenten rose,35.968533,0.768309,1
+image_04576,39,39,39,39,lenten rose,lenten rose,35.538639,0.954283,1
+image_04580,39,39,39,39,lenten rose,lenten rose,36.634068,0.923815,1
+image_04585,39,39,39,39,lenten rose,lenten rose,37.815704,0.967136,1
+image_04588,39,39,39,39,lenten rose,lenten rose,35.955784,0.987560,1
+image_04591,39,39,39,39,lenten rose,lenten rose,31.402382,0.543912,1
+image_04593,39,39,39,39,lenten rose,lenten rose,36.371689,0.960423,1
+image_04594,39,39,39,39,lenten rose,lenten rose,34.361450,0.930349,1
+image_04600,39,39,39,39,lenten rose,lenten rose,35.289532,0.880793,1
+image_04603,39,39,39,39,lenten rose,lenten rose,34.723724,0.894650,1
+image_04605,39,39,39,39,lenten rose,lenten rose,36.439781,0.988480,1
+image_04608,39,39,39,39,lenten rose,lenten rose,35.838375,0.962580,1
+image_04610,39,39,39,39,lenten rose,lenten rose,35.323170,0.997131,1
+image_04614,39,39,39,39,lenten rose,lenten rose,34.670803,0.961403,1
+image_04622,39,39,39,39,lenten rose,lenten rose,35.247578,0.868406,1
+image_04623,39,39,39,39,lenten rose,lenten rose,36.309635,0.993570,1
+image_04626,47,47,47,47,buttercup,buttercup,35.864910,0.974852,1
+image_04628,47,47,47,47,buttercup,buttercup,36.346470,0.986820,1
+image_04631,47,47,47,47,buttercup,buttercup,38.519379,0.979440,1
+image_04635,47,47,47,47,buttercup,buttercup,36.224937,0.954793,1
+image_04640,47,47,47,47,buttercup,buttercup,36.324753,0.984863,1
+image_04645,47,47,47,47,buttercup,buttercup,35.601383,0.953603,1
+image_04649,47,47,47,47,buttercup,buttercup,37.644688,0.985183,1
+image_04651,47,47,47,47,buttercup,buttercup,34.620438,0.929807,1
+image_04654,47,47,47,47,buttercup,buttercup,32.570534,0.894109,1
+image_04657,47,47,47,47,buttercup,buttercup,35.045795,0.693051,1
+image_04663,47,47,47,47,buttercup,buttercup,36.977451,0.769956,1
+image_04664,47,47,47,47,buttercup,buttercup,36.157284,0.915960,1
+image_04666,47,47,47,47,buttercup,buttercup,35.723904,0.981932,1
+image_04672,47,47,47,47,buttercup,buttercup,34.437885,0.890309,1
+image_04673,47,47,47,47,buttercup,buttercup,33.994896,0.561012,1
+image_04679,47,47,47,47,buttercup,buttercup,34.832798,0.895252,1
+image_04680,47,47,47,47,buttercup,buttercup,32.205906,0.792977,1
+image_04690,47,47,47,47,buttercup,buttercup,33.808956,0.792208,1
+image_04693,47,47,47,47,buttercup,buttercup,35.461498,0.832212,1
+image_04694,47,47,47,47,buttercup,buttercup,32.095276,0.572785,1
+image_04695,47,47,47,47,buttercup,buttercup,33.796886,0.785764,1
+image_04696,54,97,54,97,pelargonium,mexican petunia,33.593708,0.297467,0
+image_04698,54,2,54,2,pelargonium,canterbury bells,33.263123,0.535063,0
+image_04701,54,2,54,2,pelargonium,canterbury bells,33.745907,0.313387,0
+image_04703,54,2,54,2,pelargonium,canterbury bells,35.096951,0.281896,0
+image_04707,54,97,54,97,pelargonium,mexican petunia,35.819912,0.567972,0
+image_04716,54,63,54,63,pelargonium,silverbush,33.324192,0.205458,0
+image_04723,54,85,54,85,pelargonium,tree mallow,33.475388,0.359699,0
+image_04726,54,2,54,2,pelargonium,canterbury bells,35.068008,0.623029,0
+image_04729,54,85,54,85,pelargonium,tree mallow,30.840706,0.177250,0
+image_04732,54,8,54,8,pelargonium,monkshood,35.901428,0.715411,0
+image_04734,54,85,54,85,pelargonium,tree mallow,33.671608,0.255951,0
+image_04735,54,85,54,85,pelargonium,tree mallow,33.591824,0.379354,0
+image_04737,54,96,54,96,pelargonium,mallow,32.396313,0.149285,0
+image_04739,54,85,54,85,pelargonium,tree mallow,31.580727,0.285658,0
+image_04744,54,97,54,97,pelargonium,mexican petunia,34.778526,0.484961,0
+image_04745,54,85,54,85,pelargonium,tree mallow,35.298309,0.539074,0
+image_04746,54,2,54,2,pelargonium,canterbury bells,32.420532,0.221796,0
+image_04757,54,97,54,97,pelargonium,mexican petunia,32.936481,0.233941,0
+image_04759,54,57,54,57,pelargonium,geranium,32.883686,0.394431,0
+image_04760,54,2,54,2,pelargonium,canterbury bells,34.893948,0.157587,0
+image_04763,54,96,54,96,pelargonium,mallow,35.282902,0.208720,0
+image_04767,84,84,84,84,desert-rose,desert-rose,34.932922,0.925922,1
+image_04769,84,84,84,84,desert-rose,desert-rose,31.668736,0.302574,1
+image_04774,84,80,84,80,desert-rose,frangipani,32.662727,0.676590,0
+image_04775,84,94,84,94,desert-rose,bougainvillea,32.850616,0.557643,0
+image_04782,84,80,84,80,desert-rose,frangipani,32.251358,0.311322,0
+image_04784,84,84,84,84,desert-rose,desert-rose,36.256763,0.744374,1
+image_04786,84,84,84,84,desert-rose,desert-rose,33.756779,0.255603,1
+image_04789,84,84,84,84,desert-rose,desert-rose,34.163921,0.636310,1
+image_04791,84,84,84,84,desert-rose,desert-rose,32.373257,0.463173,1
+image_04793,84,84,84,84,desert-rose,desert-rose,33.752998,0.852505,1
+image_04798,84,97,84,97,desert-rose,mexican petunia,32.522125,0.381020,0
+image_04811,84,84,84,84,desert-rose,desert-rose,35.484509,0.727628,1
+image_04815,84,84,84,84,desert-rose,desert-rose,33.824062,0.897136,1
+image_04818,84,84,84,84,desert-rose,desert-rose,36.028545,0.950707,1
+image_04822,84,84,84,84,desert-rose,desert-rose,33.504532,0.238774,1
+image_04823,84,17,84,17,desert-rose,peruvian lily,30.363791,0.402865,0
+image_04825,84,38,84,38,desert-rose,siam tulip,31.381809,0.181242,0
+image_04829,90,90,90,90,hippeastrum,hippeastrum,35.949478,0.780279,1
+image_04830,90,90,90,90,hippeastrum,hippeastrum,36.466984,0.988977,1
+image_04832,90,90,90,90,hippeastrum,hippeastrum,33.150639,0.845162,1
+image_04834,90,90,90,90,hippeastrum,hippeastrum,37.138119,0.989261,1
+image_04835,90,90,90,90,hippeastrum,hippeastrum,33.094383,0.726519,1
+image_04852,90,90,90,90,hippeastrum,hippeastrum,37.227978,0.991622,1
+image_04858,90,90,90,90,hippeastrum,hippeastrum,34.726509,0.975601,1
+image_04860,90,90,90,90,hippeastrum,hippeastrum,36.260174,0.937075,1
+image_04863,90,90,90,90,hippeastrum,hippeastrum,37.852577,0.986681,1
+image_04866,90,90,90,90,hippeastrum,hippeastrum,37.815754,0.974773,1
+image_04867,90,90,90,90,hippeastrum,hippeastrum,36.910267,0.967730,1
+image_04868,90,90,90,90,hippeastrum,hippeastrum,37.228695,0.993504,1
+image_04869,90,90,90,90,hippeastrum,hippeastrum,37.128128,0.964537,1
+image_04873,90,90,90,90,hippeastrum,hippeastrum,38.423492,0.994714,1
+image_04875,90,90,90,90,hippeastrum,hippeastrum,34.922001,0.722354,1
+image_04879,90,90,90,90,hippeastrum,hippeastrum,33.666245,0.360475,1
+image_04883,90,90,90,90,hippeastrum,hippeastrum,38.067707,0.973248,1
+image_04886,90,90,90,90,hippeastrum,hippeastrum,32.433571,0.675477,1
+image_04888,90,90,90,90,hippeastrum,hippeastrum,38.230415,0.991434,1
+image_04889,90,90,90,90,hippeastrum,hippeastrum,35.849514,0.977788,1
+image_04893,90,90,90,90,hippeastrum,hippeastrum,38.046982,0.972401,1
+image_04901,19,19,19,19,giant white arum lily,giant white arum lily,32.099957,0.530514,1
+image_04904,19,75,19,75,giant white arum lily,morning glory,33.577587,0.472645,0
+image_04909,19,19,19,19,giant white arum lily,giant white arum lily,34.220772,0.691195,1
+image_04917,19,19,19,19,giant white arum lily,giant white arum lily,36.370560,0.840010,1
+image_04918,19,19,19,19,giant white arum lily,giant white arum lily,35.497566,0.880400,1
+image_04919,19,19,19,19,giant white arum lily,giant white arum lily,30.869053,0.556561,1
+image_04923,19,19,19,19,giant white arum lily,giant white arum lily,32.854630,0.903936,1
+image_04924,19,19,19,19,giant white arum lily,giant white arum lily,37.638298,0.959980,1
+image_04925,19,19,19,19,giant white arum lily,giant white arum lily,34.118286,0.231069,1
+image_04928,19,19,19,19,giant white arum lily,giant white arum lily,37.599880,0.888739,1
+image_04930,19,19,19,19,giant white arum lily,giant white arum lily,35.566780,0.843953,1
+image_04934,19,19,19,19,giant white arum lily,giant white arum lily,33.630032,0.803860,1
+image_04935,19,19,19,19,giant white arum lily,giant white arum lily,33.817162,0.625681,1
+image_04936,19,19,19,19,giant white arum lily,giant white arum lily,35.574825,0.915074,1
+image_04938,19,19,19,19,giant white arum lily,giant white arum lily,33.791885,0.486029,1
+image_04942,19,19,19,19,giant white arum lily,giant white arum lily,37.008194,0.822138,1
+image_04949,19,19,19,19,giant white arum lily,giant white arum lily,32.534309,0.464056,1
+image_04954,46,46,46,46,marigold,marigold,34.401089,0.535313,1
+image_04956,46,46,46,46,marigold,marigold,34.437119,0.491740,1
+image_04961,46,46,46,46,marigold,marigold,35.389435,0.609939,1
+image_04964,46,46,46,46,marigold,marigold,36.674740,0.554389,1
+image_04965,46,46,46,46,marigold,marigold,33.212116,0.634472,1
+image_04966,46,46,46,46,marigold,marigold,35.388306,0.704350,1
+image_04968,46,46,46,46,marigold,marigold,35.730198,0.610549,1
+image_04975,46,46,46,46,marigold,marigold,32.527683,0.696048,1
+image_04979,46,46,46,46,marigold,marigold,35.812016,0.517746,1
+image_04986,46,46,46,46,marigold,marigold,38.673580,0.635073,1
+image_04987,46,46,46,46,marigold,marigold,35.231613,0.628119,1
+image_04994,46,46,46,46,marigold,marigold,35.294998,0.694203,1
+image_04998,46,46,46,46,marigold,marigold,33.964333,0.791229,1
+image_04999,46,46,46,46,marigold,marigold,37.586609,0.641015,1
+image_05003,46,46,46,46,marigold,marigold,37.311890,0.535229,1
+image_05006,46,46,46,46,marigold,marigold,30.158823,0.354531,1
+image_05007,46,46,46,46,marigold,marigold,36.305923,0.519914,1
+image_05011,46,46,46,46,marigold,marigold,34.999653,0.457029,1
+image_05014,46,46,46,46,marigold,marigold,34.620491,0.500738,1
+image_05015,46,46,46,46,marigold,marigold,34.482327,0.580855,1
+image_05020,58,58,58,58,orange dahlia,orange dahlia,36.885265,0.878331,1
+image_05024,58,58,58,58,orange dahlia,orange dahlia,36.109997,0.821466,1
+image_05029,58,58,58,58,orange dahlia,orange dahlia,34.897808,0.803942,1
+image_05033,58,58,58,58,orange dahlia,orange dahlia,35.751488,0.852088,1
+image_05035,58,58,58,58,orange dahlia,orange dahlia,35.326488,0.967289,1
+image_05038,58,58,58,58,orange dahlia,orange dahlia,36.627506,0.981840,1
+image_05041,58,58,58,58,orange dahlia,orange dahlia,34.012226,0.418428,1
+image_05046,58,33,58,33,orange dahlia,mexican aster,31.904726,0.208368,0
+image_05049,58,58,58,58,orange dahlia,orange dahlia,33.921486,0.693296,1
+image_05050,58,58,58,58,orange dahlia,orange dahlia,35.337189,0.987995,1
+image_05055,58,58,58,58,orange dahlia,orange dahlia,31.439920,0.389699,1
+image_05056,58,58,58,58,orange dahlia,orange dahlia,33.206017,0.747820,1
+image_05060,58,58,58,58,orange dahlia,orange dahlia,34.434784,0.862273,1
+image_05064,58,58,58,58,orange dahlia,orange dahlia,37.452545,0.981293,1
+image_05071,58,58,58,58,orange dahlia,orange dahlia,36.733788,0.956052,1
+image_05073,58,58,58,58,orange dahlia,orange dahlia,36.929783,0.959207,1
+image_05074,58,58,58,58,orange dahlia,orange dahlia,35.991531,0.900401,1
+image_05076,58,58,58,58,orange dahlia,orange dahlia,36.845566,0.988112,1
+image_05078,58,58,58,58,orange dahlia,orange dahlia,35.767178,0.837101,1
+image_05083,58,58,58,58,orange dahlia,orange dahlia,34.901909,0.784483,1
+image_05088,1,6,1,6,hard-leaved pocket orchid,moon orchid,31.572186,0.241404,0
+image_05089,1,6,1,6,hard-leaved pocket orchid,moon orchid,31.515972,0.427913,0
+image_05095,1,1,1,1,hard-leaved pocket orchid,hard-leaved pocket orchid,33.518684,0.687636,1
+image_05100,1,1,1,1,hard-leaved pocket orchid,hard-leaved pocket orchid,32.527836,0.364804,1
+image_05106,1,6,1,6,hard-leaved pocket orchid,moon orchid,29.692162,0.246515,0
+image_05114,1,1,1,1,hard-leaved pocket orchid,hard-leaved pocket orchid,34.322227,0.644890,1
+image_05115,1,1,1,1,hard-leaved pocket orchid,hard-leaved pocket orchid,33.388939,0.522110,1
+image_05116,1,6,1,6,hard-leaved pocket orchid,moon orchid,28.284697,0.448081,0
+image_05117,1,1,1,1,hard-leaved pocket orchid,hard-leaved pocket orchid,32.784374,0.246670,1
+image_05119,1,6,1,6,hard-leaved pocket orchid,moon orchid,32.479916,0.515798,0
+image_05121,1,1,1,1,hard-leaved pocket orchid,hard-leaved pocket orchid,32.581329,0.894200,1
+image_05124,1,6,1,6,hard-leaved pocket orchid,moon orchid,33.859749,0.550203,0
+image_05128,1,6,1,6,hard-leaved pocket orchid,moon orchid,32.230324,0.699636,0
+image_05129,1,1,1,1,hard-leaved pocket orchid,hard-leaved pocket orchid,33.712204,0.430420,1
+image_05133,1,1,1,1,hard-leaved pocket orchid,hard-leaved pocket orchid,32.244972,0.359527,1
+image_05135,1,1,1,1,hard-leaved pocket orchid,hard-leaved pocket orchid,31.757799,0.469727,1
+image_05136,1,1,1,1,hard-leaved pocket orchid,hard-leaved pocket orchid,31.872725,0.359337,1
+image_05144,1,1,1,1,hard-leaved pocket orchid,hard-leaved pocket orchid,33.574982,0.473264,1
+image_05147,4,62,4,62,english marigold,black-eyed susan,31.307518,0.299753,0
+image_05154,4,4,4,4,english marigold,english marigold,33.787422,0.694630,1
+image_05156,4,99,4,99,english marigold,blanket flower,31.226187,0.417940,0
+image_05161,4,70,4,70,english marigold,gazania,31.462572,0.310707,0
+image_05164,4,99,4,99,english marigold,blanket flower,34.900688,0.441188,0
+image_05165,4,58,4,58,english marigold,orange dahlia,35.554752,0.284207,0
+image_05166,4,58,4,58,english marigold,orange dahlia,33.067993,0.376301,0
+image_05172,4,40,4,40,english marigold,barbeton daisy,36.637226,0.377258,0
+image_05174,4,58,4,58,english marigold,orange dahlia,33.969765,0.187448,0
+image_05185,4,53,4,53,english marigold,sunflower,31.832859,0.262200,0
+image_05189,4,58,4,58,english marigold,orange dahlia,31.378798,0.337740,0
+image_05194,4,70,4,70,english marigold,gazania,33.719505,0.342260,0
+image_05195,4,40,4,40,english marigold,barbeton daisy,34.000290,0.373124,0
+image_05197,4,46,4,46,english marigold,marigold,34.730320,0.318917,0
+image_05200,4,40,4,40,english marigold,barbeton daisy,33.961170,0.284419,0
+image_05205,4,58,4,58,english marigold,orange dahlia,36.567120,0.669595,0
+image_05206,4,46,4,46,english marigold,marigold,34.355045,0.431798,0
+image_05208,4,70,4,70,english marigold,gazania,35.301258,0.413081,0
+image_05209,4,4,4,4,english marigold,english marigold,35.187317,0.316308,1
+image_05211,4,58,4,58,english marigold,orange dahlia,36.702068,0.328704,0
+image_05213,27,27,27,27,stemless gentian,stemless gentian,32.074150,0.342158,1
+image_05214,27,27,27,27,stemless gentian,stemless gentian,31.440989,0.728853,1
+image_05218,27,27,27,27,stemless gentian,stemless gentian,37.753487,0.881574,1
+image_05219,27,27,27,27,stemless gentian,stemless gentian,36.077972,0.859104,1
+image_05236,27,27,27,27,stemless gentian,stemless gentian,35.403053,0.926206,1
+image_05238,27,27,27,27,stemless gentian,stemless gentian,33.490910,0.911404,1
+image_05241,27,27,27,27,stemless gentian,stemless gentian,32.583210,0.630533,1
+image_05244,27,27,27,27,stemless gentian,stemless gentian,34.874191,0.940521,1
+image_05245,27,44,27,44,stemless gentian,bolero deep blue,33.240234,0.495676,0
+image_05246,27,27,27,27,stemless gentian,stemless gentian,32.801228,0.845176,1
+image_05248,27,27,27,27,stemless gentian,stemless gentian,34.562817,0.912709,1
+image_05251,27,27,27,27,stemless gentian,stemless gentian,35.989319,0.682039,1
+image_05261,27,44,27,44,stemless gentian,bolero deep blue,32.802956,0.465188,0
+image_05263,27,27,27,27,stemless gentian,stemless gentian,35.994846,0.992905,1
+image_05264,27,27,27,27,stemless gentian,stemless gentian,37.168312,0.693398,1
+image_05268,27,27,27,27,stemless gentian,stemless gentian,34.853443,0.817656,1
+image_05269,27,27,27,27,stemless gentian,stemless gentian,33.844849,0.679929,1
+image_05270,27,27,27,27,stemless gentian,stemless gentian,32.982468,0.526554,1
+image_05272,27,27,27,27,stemless gentian,stemless gentian,35.760109,0.936330,1
+image_05276,27,27,27,27,stemless gentian,stemless gentian,36.669872,0.979222,1
+image_05282,69,68,69,68,tree poppy,windflower,31.497131,0.200282,0
+image_05283,69,4,69,4,tree poppy,english marigold,33.549366,0.133198,0
+image_05291,69,95,69,95,tree poppy,camellia,32.686577,0.207773,0
+image_05296,69,69,69,69,tree poppy,tree poppy,34.113041,0.268141,1
+image_05299,69,69,69,69,tree poppy,tree poppy,34.406319,0.236827,1
+image_05301,69,69,69,69,tree poppy,tree poppy,34.135551,0.365985,1
+image_05302,69,69,69,69,tree poppy,tree poppy,32.260872,0.305631,1
+image_05306,69,69,69,69,tree poppy,tree poppy,35.739727,0.437028,1
+image_05307,69,69,69,69,tree poppy,tree poppy,35.565323,0.354309,1
+image_05309,69,69,69,69,tree poppy,tree poppy,34.777416,0.386324,1
+image_05310,69,61,69,61,tree poppy,japanese anemone,33.388142,0.460675,0
+image_05311,69,25,69,25,tree poppy,corn poppy,35.435158,0.395849,0
+image_05313,69,69,69,69,tree poppy,tree poppy,35.896988,0.584399,1
+image_05314,69,61,69,61,tree poppy,japanese anemone,34.093388,0.668287,0
+image_05315,69,61,69,61,tree poppy,japanese anemone,34.446793,0.310454,0
+image_05318,69,69,69,69,tree poppy,tree poppy,33.548389,0.315984,1
+image_05325,69,69,69,69,tree poppy,tree poppy,36.888603,0.674136,1
+image_05327,69,48,69,48,tree poppy,oxeye daisy,33.181824,0.390405,0
+image_05328,69,69,69,69,tree poppy,tree poppy,35.706829,0.348826,1
+image_05343,21,21,21,21,pincushion flower,pincushion flower,34.910133,0.902870,1
+image_05349,21,21,21,21,pincushion flower,pincushion flower,36.197235,0.838405,1
+image_05354,21,21,21,21,pincushion flower,pincushion flower,35.209473,0.507881,1
+image_05358,21,21,21,21,pincushion flower,pincushion flower,36.206516,0.784640,1
+image_05361,21,21,21,21,pincushion flower,pincushion flower,36.908791,0.929393,1
+image_05362,21,21,21,21,pincushion flower,pincushion flower,32.045357,0.714968,1
+image_05364,21,21,21,21,pincushion flower,pincushion flower,35.113152,0.657655,1
+image_05368,21,21,21,21,pincushion flower,pincushion flower,35.926048,0.892152,1
+image_05371,21,21,21,21,pincushion flower,pincushion flower,31.055185,0.805806,1
+image_05376,21,21,21,21,pincushion flower,pincushion flower,35.367256,0.709533,1
+image_05377,21,21,21,21,pincushion flower,pincushion flower,32.882233,0.568780,1
+image_05380,21,21,21,21,pincushion flower,pincushion flower,33.695724,0.397145,1
+image_05382,21,31,21,31,pincushion flower,garden phlox,31.733170,0.276967,0
+image_05383,21,21,21,21,pincushion flower,pincushion flower,35.726234,0.904051,1
+image_05385,21,21,21,21,pincushion flower,pincushion flower,34.597317,0.825000,1
+image_05394,21,21,21,21,pincushion flower,pincushion flower,35.998302,0.561873,1
+image_05397,21,21,21,21,pincushion flower,pincushion flower,32.105915,0.624364,1
+image_05400,53,53,53,53,sunflower,sunflower,33.275158,0.965271,1
+image_05401,53,53,53,53,sunflower,sunflower,34.066418,0.979563,1
+image_05402,53,53,53,53,sunflower,sunflower,33.822376,0.948037,1
+image_05408,53,53,53,53,sunflower,sunflower,34.475868,0.967895,1
+image_05409,53,53,53,53,sunflower,sunflower,36.903343,0.995844,1
+image_05417,53,53,53,53,sunflower,sunflower,36.406956,0.984489,1
+image_05418,53,53,53,53,sunflower,sunflower,33.238701,0.936114,1
+image_05419,53,53,53,53,sunflower,sunflower,35.913158,0.991859,1
+image_05427,53,53,53,53,sunflower,sunflower,35.697033,0.948502,1
+image_05428,53,53,53,53,sunflower,sunflower,33.565910,0.936516,1
+image_05431,53,53,53,53,sunflower,sunflower,36.497032,0.974632,1
+image_05438,53,53,53,53,sunflower,sunflower,33.217575,0.976531,1
+image_05441,53,53,53,53,sunflower,sunflower,36.099304,0.747530,1
+image_05443,53,62,53,62,sunflower,black-eyed susan,30.774361,0.637902,0
+image_05450,53,53,53,53,sunflower,sunflower,35.080158,0.904579,1
+image_05451,53,53,53,53,sunflower,sunflower,36.378277,0.955810,1
+image_05452,53,53,53,53,sunflower,sunflower,34.424114,0.970271,1
+image_05455,53,53,53,53,sunflower,sunflower,35.186283,0.983727,1
+image_05456,53,53,53,53,sunflower,sunflower,35.331905,0.991506,1
+image_05461,86,86,86,86,magnolia,magnolia,33.616222,0.727605,1
+image_05466,86,86,86,86,magnolia,magnolia,35.547527,0.637449,1
+image_05467,86,86,86,86,magnolia,magnolia,35.569092,0.864673,1
+image_05468,86,86,86,86,magnolia,magnolia,35.106976,0.949399,1
+image_05473,86,42,86,42,magnolia,sword lily,33.610840,0.634400,0
+image_05479,86,86,86,86,magnolia,magnolia,36.682472,0.931525,1
+image_05485,86,86,86,86,magnolia,magnolia,36.207066,0.908712,1
+image_05488,86,38,86,38,magnolia,siam tulip,32.575089,0.287522,0
+image_05493,86,86,86,86,magnolia,magnolia,36.459888,0.937479,1
+image_05494,86,42,86,42,magnolia,sword lily,34.421707,0.334065,0
+image_05500,86,86,86,86,magnolia,magnolia,36.277416,0.992488,1
+image_05508,86,86,86,86,magnolia,magnolia,36.457520,0.953518,1
+image_05509,86,86,86,86,magnolia,magnolia,32.591644,0.572470,1
+image_05512,86,86,86,86,magnolia,magnolia,32.708851,0.696745,1
+image_05513,86,86,86,86,magnolia,magnolia,36.438267,0.868700,1
+image_05519,86,42,86,42,magnolia,sword lily,34.202305,0.247012,0
+image_05521,86,86,86,86,magnolia,magnolia,34.100533,0.925069,1
+image_05522,86,86,86,86,magnolia,magnolia,35.592819,0.980855,1
+image_05523,65,65,65,65,osteospermum,osteospermum,35.113007,0.930607,1
+image_05529,65,65,65,65,osteospermum,osteospermum,36.835762,0.878659,1
+image_05535,65,65,65,65,osteospermum,osteospermum,34.986565,0.501392,1
+image_05537,65,16,65,16,osteospermum,purple coneflower,37.450867,0.458049,0
+image_05542,65,65,65,65,osteospermum,osteospermum,34.214886,0.938465,1
+image_05543,65,65,65,65,osteospermum,osteospermum,37.456013,0.939474,1
+image_05547,65,65,65,65,osteospermum,osteospermum,37.355961,0.937673,1
+image_05549,65,65,65,65,osteospermum,osteospermum,35.762932,0.953622,1
+image_05564,65,65,65,65,osteospermum,osteospermum,37.874367,0.890284,1
+image_05565,65,65,65,65,osteospermum,osteospermum,35.224411,0.908544,1
+image_05567,65,65,65,65,osteospermum,osteospermum,36.885826,0.888405,1
+image_05568,65,65,65,65,osteospermum,osteospermum,36.366234,0.664708,1
+image_05570,65,33,65,33,osteospermum,mexican aster,37.863747,0.481038,0
+image_05571,65,65,65,65,osteospermum,osteospermum,37.896008,0.910975,1
+image_05573,65,65,65,65,osteospermum,osteospermum,36.760983,0.855694,1
+image_05576,65,65,65,65,osteospermum,osteospermum,37.388729,0.911165,1
+image_05578,65,65,65,65,osteospermum,osteospermum,35.047070,0.970546,1
+image_05579,65,65,65,65,osteospermum,osteospermum,35.966389,0.988058,1
+image_05582,65,65,65,65,osteospermum,osteospermum,37.462357,0.832777,1
+image_05584,31,31,31,31,garden phlox,garden phlox,40.774090,0.991821,1
+image_05587,31,31,31,31,garden phlox,garden phlox,35.968506,0.815130,1
+image_05591,31,31,31,31,garden phlox,garden phlox,33.222736,0.673425,1
+image_05601,31,31,31,31,garden phlox,garden phlox,35.228683,0.818203,1
+image_05603,31,56,31,56,garden phlox,gaura,28.909624,0.319924,0
+image_05604,31,31,31,31,garden phlox,garden phlox,35.775852,0.942909,1
+image_05605,31,31,31,31,garden phlox,garden phlox,35.737469,0.649723,1
+image_05607,31,31,31,31,garden phlox,garden phlox,37.653046,0.930610,1
+image_05608,31,31,31,31,garden phlox,garden phlox,36.852581,0.918343,1
+image_05614,31,31,31,31,garden phlox,garden phlox,35.550644,0.756533,1
+image_05615,31,31,31,31,garden phlox,garden phlox,37.901173,0.930616,1
+image_05616,31,31,31,31,garden phlox,garden phlox,38.897366,0.929305,1
+image_05621,31,31,31,31,garden phlox,garden phlox,33.492825,0.862062,1
+image_05622,31,31,31,31,garden phlox,garden phlox,33.803070,0.722990,1
+image_05630,3,84,3,84,sweet pea,desert-rose,33.105907,0.317099,0
+image_05631,3,2,3,2,sweet pea,canterbury bells,37.034470,0.677528,0
+image_05637,3,10,3,10,sweet pea,snapdragon,36.332733,0.560545,0
+image_05638,3,3,3,3,sweet pea,sweet pea,35.651031,0.771291,1
+image_05640,3,3,3,3,sweet pea,sweet pea,33.022469,0.596228,1
+image_05646,3,84,3,84,sweet pea,desert-rose,33.748592,0.320945,0
+image_05648,3,3,3,3,sweet pea,sweet pea,34.242687,0.801689,1
+image_05655,3,73,3,73,sweet pea,rose,32.960682,0.272867,0
+image_05656,3,27,3,27,sweet pea,stemless gentian,33.689560,0.506715,0
+image_05658,3,3,3,3,sweet pea,sweet pea,34.736504,0.895693,1
+image_05660,3,27,3,27,sweet pea,stemless gentian,33.555256,0.252864,0
+image_05661,3,10,3,10,sweet pea,snapdragon,34.781590,0.482816,0
+image_05665,3,3,3,3,sweet pea,sweet pea,38.933758,0.990909,1
+image_05673,3,3,3,3,sweet pea,sweet pea,38.082893,0.945315,1
+image_05675,3,3,3,3,sweet pea,sweet pea,36.639954,0.986378,1
+image_05677,3,3,3,3,sweet pea,sweet pea,39.836887,0.972248,1
+image_05680,3,3,3,3,sweet pea,sweet pea,35.282681,0.474262,1
+image_05686,41,41,41,41,daffodil,daffodil,33.233112,0.990331,1
+image_05689,41,41,41,41,daffodil,daffodil,35.505028,0.881455,1
+image_05693,41,41,41,41,daffodil,daffodil,32.624912,0.970633,1
+image_05694,41,41,41,41,daffodil,daffodil,32.631199,0.968156,1
+image_05703,41,41,41,41,daffodil,daffodil,34.543926,0.985569,1
+image_05705,41,41,41,41,daffodil,daffodil,35.081356,0.990067,1
+image_05710,41,41,41,41,daffodil,daffodil,32.219494,0.972513,1
+image_05714,41,41,41,41,daffodil,daffodil,35.193008,0.992022,1
+image_05716,41,41,41,41,daffodil,daffodil,35.352257,0.911273,1
+image_05718,41,41,41,41,daffodil,daffodil,35.418850,0.960356,1
+image_05720,41,41,41,41,daffodil,daffodil,37.544994,0.989780,1
+image_05724,41,41,41,41,daffodil,daffodil,35.973907,0.965804,1
+image_05725,41,41,41,41,daffodil,daffodil,33.742554,0.995142,1
+image_05728,41,41,41,41,daffodil,daffodil,37.135502,0.985407,1
+image_05735,41,41,41,41,daffodil,daffodil,36.344727,0.981787,1
+image_05738,41,14,41,14,daffodil,yellow iris,35.368206,0.740597,0
+image_05743,41,41,41,41,daffodil,daffodil,36.542927,0.984401,1
+image_05747,12,12,12,12,king protea,king protea,38.389870,0.982731,1
+image_05748,12,12,12,12,king protea,king protea,33.176060,0.597401,1
+image_05752,12,12,12,12,king protea,king protea,36.706074,0.989368,1
+image_05753,12,59,12,59,king protea,pink-yellow dahlia,34.181782,0.658147,0
+image_05758,12,12,12,12,king protea,king protea,39.898491,0.992662,1
+image_05762,12,98,12,98,king protea,bromelia,31.412222,0.333753,0
+image_05765,12,12,12,12,king protea,king protea,37.440033,0.965606,1
+image_05766,12,12,12,12,king protea,king protea,39.541317,0.995465,1
+image_05772,12,12,12,12,king protea,king protea,36.656548,0.970262,1
+image_05774,12,12,12,12,king protea,king protea,35.755127,0.960305,1
+image_05775,12,12,12,12,king protea,king protea,37.944294,0.987292,1
+image_05777,12,12,12,12,king protea,king protea,37.325092,0.964682,1
+image_05782,12,12,12,12,king protea,king protea,37.064613,0.956549,1
+image_05783,12,12,12,12,king protea,king protea,35.707512,0.943364,1
+image_05788,12,12,12,12,king protea,king protea,37.554813,0.956431,1
+image_05796,37,37,37,37,great masterwort,great masterwort,33.439587,0.401955,1
+image_05802,37,91,37,91,great masterwort,bee balm,30.757359,0.179456,0
+image_05805,37,21,37,21,great masterwort,pincushion flower,28.631771,0.457661,0
+image_05809,37,37,37,37,great masterwort,great masterwort,31.342518,0.407407,1
+image_05811,37,37,37,37,great masterwort,great masterwort,31.102106,0.227435,1
+image_05814,37,37,37,37,great masterwort,great masterwort,33.420494,0.804423,1
+image_05818,37,37,37,37,great masterwort,great masterwort,29.513905,0.305130,1
+image_05821,37,29,37,29,great masterwort,sweet william,32.301411,0.440341,0
+image_05823,37,91,37,91,great masterwort,bee balm,31.133448,0.351543,0
+image_05824,37,37,37,37,great masterwort,great masterwort,29.742092,0.430005,1
+image_05826,37,37,37,37,great masterwort,great masterwort,32.241852,0.610915,1
+image_05833,37,37,37,37,great masterwort,great masterwort,31.179264,0.239067,1
+image_05834,37,91,37,91,great masterwort,bee balm,31.303017,0.613890,0
+image_05841,37,37,37,37,great masterwort,great masterwort,29.325470,0.302382,1
+image_05842,37,37,37,37,great masterwort,great masterwort,32.470863,0.585233,1
+image_05844,37,34,37,34,great masterwort,alpine sea holly,35.015282,0.870585,0
+image_05846,37,37,37,37,great masterwort,great masterwort,30.988041,0.465400,1
+image_05849,62,62,62,62,black-eyed susan,black-eyed susan,37.567242,0.989518,1
+image_05857,62,62,62,62,black-eyed susan,black-eyed susan,36.574909,0.991753,1
+image_05858,62,62,62,62,black-eyed susan,black-eyed susan,35.445087,0.963618,1
+image_05859,62,62,62,62,black-eyed susan,black-eyed susan,36.885391,0.992956,1
+image_05862,62,62,62,62,black-eyed susan,black-eyed susan,35.500134,0.985678,1
+image_05863,62,62,62,62,black-eyed susan,black-eyed susan,37.554173,0.996827,1
+image_05864,62,62,62,62,black-eyed susan,black-eyed susan,38.086197,0.995922,1
+image_05867,62,62,62,62,black-eyed susan,black-eyed susan,36.377632,0.991200,1
+image_05869,62,62,62,62,black-eyed susan,black-eyed susan,39.539276,0.988592,1
+image_05871,62,62,62,62,black-eyed susan,black-eyed susan,37.049839,0.995429,1
+image_05877,62,62,62,62,black-eyed susan,black-eyed susan,38.040596,0.978386,1
+image_05878,62,62,62,62,black-eyed susan,black-eyed susan,35.696144,0.977587,1
+image_05880,62,62,62,62,black-eyed susan,black-eyed susan,34.302971,0.973584,1
+image_05889,62,62,62,62,black-eyed susan,black-eyed susan,38.486744,0.967926,1
+image_05893,62,62,62,62,black-eyed susan,black-eyed susan,36.752079,0.993581,1
+image_05901,62,62,62,62,black-eyed susan,black-eyed susan,34.916035,0.982560,1
+image_05903,67,8,67,8,bearded iris,monkshood,31.037390,0.374691,0
+image_05908,67,67,67,67,bearded iris,bearded iris,35.020103,0.851704,1
+image_05909,67,44,67,44,bearded iris,bolero deep blue,32.559971,0.406057,0
+image_05910,67,67,67,67,bearded iris,bearded iris,35.039066,0.552107,1
+image_05912,67,67,67,67,bearded iris,bearded iris,35.265759,0.939088,1
+image_05916,67,67,67,67,bearded iris,bearded iris,33.418713,0.551579,1
+image_05927,67,67,67,67,bearded iris,bearded iris,37.656528,0.962229,1
+image_05929,67,67,67,67,bearded iris,bearded iris,35.189583,0.666204,1
+image_05930,67,14,67,14,bearded iris,yellow iris,37.257648,0.547250,0
+image_05938,67,67,67,67,bearded iris,bearded iris,35.482124,0.956787,1
+image_05942,67,67,67,67,bearded iris,bearded iris,35.511131,0.545915,1
+image_05948,67,67,67,67,bearded iris,bearded iris,36.046669,0.899132,1
+image_05949,67,67,67,67,bearded iris,bearded iris,35.691727,0.619920,1
+image_05950,67,14,67,14,bearded iris,yellow iris,36.261261,0.705191,0
+image_05951,67,67,67,67,bearded iris,bearded iris,34.174866,0.593622,1
+image_05953,67,82,67,82,bearded iris,hibiscus,33.205196,0.441882,0
+image_05958,68,61,68,61,windflower,japanese anemone,34.994301,0.550790,0
+image_05959,68,21,68,21,windflower,pincushion flower,32.432499,0.306762,0
+image_05960,68,68,68,68,windflower,windflower,35.634670,0.654867,1
+image_05964,68,61,68,61,windflower,japanese anemone,34.026066,0.747946,0
+image_05965,68,68,68,68,windflower,windflower,34.702965,0.494262,1
+image_05967,68,68,68,68,windflower,windflower,33.604683,0.402235,1
+image_05972,68,68,68,68,windflower,windflower,35.104767,0.499956,1
+image_05982,68,77,68,77,windflower,lotus,33.631702,0.278225,0
+image_05983,68,61,68,61,windflower,japanese anemone,34.540466,0.554569,0
+image_05984,68,68,68,68,windflower,windflower,32.755310,0.554846,1
+image_05985,68,61,68,61,windflower,japanese anemone,35.617542,0.603410,0
+image_05992,68,68,68,68,windflower,windflower,36.165848,0.505059,1
+image_05993,68,61,68,61,windflower,japanese anemone,34.219231,0.412296,0
+image_05996,68,68,68,68,windflower,windflower,34.551079,0.494961,1
+image_06001,68,61,68,61,windflower,japanese anemone,32.924503,0.318549,0
+image_06005,68,61,68,61,windflower,japanese anemone,33.044376,0.942164,0
+image_06016,92,27,92,27,ball moss,stemless gentian,33.856216,0.404485,0
+image_06017,92,27,92,27,ball moss,stemless gentian,33.570724,0.370150,0
+image_06018,92,42,92,42,ball moss,sword lily,30.720129,0.181807,0
+image_06019,92,98,92,98,ball moss,bromelia,32.611950,0.778255,0
+image_06026,92,100,92,100,ball moss,trumpet creeper,32.972263,0.254512,0
+image_06027,92,98,92,98,ball moss,bromelia,33.610035,0.668308,0
+image_06034,92,26,92,26,ball moss,prince of wales feathers,33.330971,0.577331,0
+image_06038,92,38,92,38,ball moss,siam tulip,31.405554,0.343863,0
+image_06040,92,98,92,98,ball moss,bromelia,32.724018,0.302839,0
+image_06043,92,26,92,26,ball moss,prince of wales feathers,31.987749,0.186504,0
+image_06044,92,24,92,24,ball moss,grape hyacinth,30.924271,0.204674,0
+image_06046,92,98,92,98,ball moss,bromelia,33.163719,0.724772,0
+image_06047,92,98,92,98,ball moss,bromelia,30.695166,0.269144,0
+image_06049,13,13,13,13,spear thistle,spear thistle,37.621490,0.965520,1
+image_06051,13,13,13,13,spear thistle,spear thistle,35.103962,0.988517,1
+image_06060,13,13,13,13,spear thistle,spear thistle,39.161228,0.996315,1
+image_06063,13,13,13,13,spear thistle,spear thistle,37.479912,0.956456,1
+image_06064,13,13,13,13,spear thistle,spear thistle,36.269398,0.989493,1
+image_06067,13,13,13,13,spear thistle,spear thistle,37.836372,0.986310,1
+image_06072,13,13,13,13,spear thistle,spear thistle,37.725864,0.993617,1
+image_06077,13,13,13,13,spear thistle,spear thistle,35.186329,0.892130,1
+image_06078,13,13,13,13,spear thistle,spear thistle,39.628288,0.991290,1
+image_06079,13,13,13,13,spear thistle,spear thistle,36.694675,0.994263,1
+image_06083,13,13,13,13,spear thistle,spear thistle,30.991013,0.927252,1
+image_06084,13,13,13,13,spear thistle,spear thistle,35.483028,0.972936,1
+image_06090,13,13,13,13,spear thistle,spear thistle,38.225880,0.991877,1
+image_06093,13,13,13,13,spear thistle,spear thistle,35.054115,0.719530,1
+image_06097,63,68,63,68,silverbush,windflower,33.574833,0.409659,0
+image_06099,63,63,63,63,silverbush,silverbush,35.613422,0.503088,1
+image_06100,63,68,63,68,silverbush,windflower,33.719612,0.478144,0
+image_06106,63,63,63,63,silverbush,silverbush,34.927216,0.638989,1
+image_06109,63,63,63,63,silverbush,silverbush,32.901424,0.321216,1
+image_06110,63,63,63,63,silverbush,silverbush,35.458714,0.713528,1
+image_06111,63,63,63,63,silverbush,silverbush,35.744656,0.357449,1
+image_06113,63,68,63,68,silverbush,windflower,33.103729,0.277012,0
+image_06115,63,68,63,68,silverbush,windflower,32.415546,0.224538,0
+image_06118,63,68,63,68,silverbush,windflower,34.959270,0.530927,0
+image_06126,63,68,63,68,silverbush,windflower,33.713226,0.382392,0
+image_06130,63,68,63,68,silverbush,windflower,34.077988,0.452893,0
+image_06137,63,68,63,68,silverbush,windflower,34.006226,0.412591,0
+image_06138,63,68,63,68,silverbush,windflower,33.860474,0.279636,0
+image_06146,63,63,63,63,silverbush,silverbush,35.467838,0.431286,1
+image_06147,63,63,63,63,silverbush,silverbush,31.950579,0.376689,1
+image_06149,18,18,18,18,balloon flower,balloon flower,34.395912,0.641718,1
+image_06150,18,18,18,18,balloon flower,balloon flower,30.112974,0.283566,1
+image_06151,18,18,18,18,balloon flower,balloon flower,35.444096,0.815262,1
+image_06152,18,18,18,18,balloon flower,balloon flower,33.894985,0.549025,1
+image_06156,18,18,18,18,balloon flower,balloon flower,36.050152,0.605709,1
+image_06159,18,18,18,18,balloon flower,balloon flower,34.727257,0.800397,1
+image_06160,18,18,18,18,balloon flower,balloon flower,32.051594,0.434276,1
+image_06164,18,18,18,18,balloon flower,balloon flower,33.267155,0.464880,1
+image_06165,18,18,18,18,balloon flower,balloon flower,36.049969,0.371323,1
+image_06169,18,18,18,18,balloon flower,balloon flower,33.243835,0.746277,1
+image_06172,18,18,18,18,balloon flower,balloon flower,36.786163,0.758071,1
+image_06181,18,18,18,18,balloon flower,balloon flower,34.446613,0.775347,1
+image_06187,18,18,18,18,balloon flower,balloon flower,35.694523,0.790545,1
+image_06195,18,18,18,18,balloon flower,balloon flower,34.476421,0.599894,1
+image_06197,18,18,18,18,balloon flower,balloon flower,36.901630,0.864722,1
+image_06203,48,48,48,48,oxeye daisy,oxeye daisy,38.430965,0.903833,1
+image_06205,48,48,48,48,oxeye daisy,oxeye daisy,36.771233,0.923476,1
+image_06208,48,40,48,40,oxeye daisy,barbeton daisy,36.451332,0.335528,0
+image_06211,48,48,48,48,oxeye daisy,oxeye daisy,37.237431,0.758014,1
+image_06213,48,48,48,48,oxeye daisy,oxeye daisy,36.490982,0.891817,1
+image_06216,48,40,48,40,oxeye daisy,barbeton daisy,36.254662,0.611439,0
+image_06217,48,48,48,48,oxeye daisy,oxeye daisy,34.809479,0.771744,1
+image_06221,48,48,48,48,oxeye daisy,oxeye daisy,35.298359,0.667063,1
+image_06224,48,48,48,48,oxeye daisy,oxeye daisy,37.851650,0.882501,1
+image_06231,48,48,48,48,oxeye daisy,oxeye daisy,35.227955,0.856252,1
+image_06233,48,48,48,48,oxeye daisy,oxeye daisy,36.386753,0.851635,1
+image_06235,48,48,48,48,oxeye daisy,oxeye daisy,35.685883,0.775912,1
+image_06236,48,48,48,48,oxeye daisy,oxeye daisy,33.747795,0.598271,1
+image_06243,48,48,48,48,oxeye daisy,oxeye daisy,35.712868,0.618799,1
+image_06245,48,48,48,48,oxeye daisy,oxeye daisy,37.478523,0.626067,1
+image_06249,60,60,60,60,cautleya spicata,cautleya spicata,35.745052,0.927138,1
+image_06253,60,60,60,60,cautleya spicata,cautleya spicata,37.138069,0.984685,1
+image_06255,60,60,60,60,cautleya spicata,cautleya spicata,38.152306,0.992487,1
+image_06260,60,60,60,60,cautleya spicata,cautleya spicata,37.444012,0.969601,1
+image_06264,60,60,60,60,cautleya spicata,cautleya spicata,36.007957,0.929080,1
+image_06267,60,60,60,60,cautleya spicata,cautleya spicata,34.844936,0.965948,1
+image_06270,60,60,60,60,cautleya spicata,cautleya spicata,34.891399,0.885175,1
+image_06272,60,60,60,60,cautleya spicata,cautleya spicata,33.890789,0.474980,1
+image_06277,60,60,60,60,cautleya spicata,cautleya spicata,35.500526,0.927028,1
+image_06283,60,60,60,60,cautleya spicata,cautleya spicata,35.575794,0.731897,1
+image_06285,60,60,60,60,cautleya spicata,cautleya spicata,35.806423,0.600187,1
+image_06287,60,60,60,60,cautleya spicata,cautleya spicata,37.552299,0.985079,1
+image_06289,60,60,60,60,cautleya spicata,cautleya spicata,38.008980,0.979370,1
+image_06291,60,60,60,60,cautleya spicata,cautleya spicata,36.283428,0.985953,1
+image_06295,60,60,60,60,cautleya spicata,cautleya spicata,34.727787,0.932874,1
+image_06298,49,49,49,49,common dandelion,common dandelion,35.748962,0.915745,1
+image_06300,49,49,49,49,common dandelion,common dandelion,34.738449,0.716352,1
+image_06308,49,49,49,49,common dandelion,common dandelion,32.058155,0.932854,1
+image_06309,49,49,49,49,common dandelion,common dandelion,33.828407,0.870894,1
+image_06315,49,49,49,49,common dandelion,common dandelion,35.736080,0.848974,1
+image_06318,49,49,49,49,common dandelion,common dandelion,35.317089,0.860944,1
+image_06322,49,49,49,49,common dandelion,common dandelion,32.768623,0.700446,1
+image_06326,49,49,49,49,common dandelion,common dandelion,33.046833,0.748907,1
+image_06329,49,49,49,49,common dandelion,common dandelion,30.845495,0.730568,1
+image_06330,49,49,49,49,common dandelion,common dandelion,30.075882,0.804095,1
+image_06337,49,49,49,49,common dandelion,common dandelion,29.887980,0.915812,1
+image_06345,49,11,49,11,common dandelion,colt's foot,32.359032,0.512749,0
+image_06346,14,14,14,14,yellow iris,yellow iris,35.230087,0.963434,1
+image_06355,14,14,14,14,yellow iris,yellow iris,35.991596,0.965655,1
+image_06361,14,14,14,14,yellow iris,yellow iris,36.043060,0.943927,1
+image_06362,14,14,14,14,yellow iris,yellow iris,37.661240,0.979719,1
+image_06367,14,14,14,14,yellow iris,yellow iris,37.907227,0.984809,1
+image_06368,14,14,14,14,yellow iris,yellow iris,32.255833,0.793725,1
+image_06369,14,14,14,14,yellow iris,yellow iris,35.741497,0.986279,1
+image_06373,14,14,14,14,yellow iris,yellow iris,33.802700,0.886111,1
+image_06374,14,14,14,14,yellow iris,yellow iris,32.164082,0.742170,1
+image_06375,14,14,14,14,yellow iris,yellow iris,35.193535,0.916653,1
+image_06379,14,14,14,14,yellow iris,yellow iris,34.651932,0.852987,1
+image_06388,14,14,14,14,yellow iris,yellow iris,35.416546,0.948534,1
+image_06390,14,14,14,14,yellow iris,yellow iris,32.445984,0.781693,1
+image_06393,14,14,14,14,yellow iris,yellow iris,36.927235,0.991803,1
+image_06394,14,14,14,14,yellow iris,yellow iris,37.720997,0.987346,1
+image_06400,8,8,8,8,monkshood,monkshood,35.024693,0.993727,1
+image_06407,8,8,8,8,monkshood,monkshood,37.903774,0.881123,1
+image_06408,8,8,8,8,monkshood,monkshood,38.109020,0.945342,1
+image_06410,8,8,8,8,monkshood,monkshood,36.843826,0.904599,1
+image_06412,8,8,8,8,monkshood,monkshood,36.368416,0.991782,1
+image_06413,8,8,8,8,monkshood,monkshood,35.945488,0.981164,1
+image_06414,8,8,8,8,monkshood,monkshood,38.261932,0.979471,1
+image_06420,8,8,8,8,monkshood,monkshood,36.813042,0.981456,1
+image_06421,8,8,8,8,monkshood,monkshood,36.418053,0.817356,1
+image_06422,8,8,8,8,monkshood,monkshood,34.131863,0.848142,1
+image_06427,8,8,8,8,monkshood,monkshood,41.623539,0.996948,1
+image_06428,8,8,8,8,monkshood,monkshood,37.473526,0.994521,1
+image_06430,8,2,8,2,monkshood,canterbury bells,33.007019,0.352974,0
+image_06432,8,8,8,8,monkshood,monkshood,36.247017,0.895897,1
+image_06441,32,68,32,68,love in the mist,windflower,32.363014,0.250951,0
+image_06443,32,21,32,21,love in the mist,pincushion flower,32.629696,0.279894,0
+image_06446,32,34,32,34,love in the mist,alpine sea holly,33.003609,0.416847,0
+image_06448,32,44,32,44,love in the mist,bolero deep blue,32.759960,0.282123,0
+image_06449,32,18,32,18,love in the mist,balloon flower,34.594616,0.343650,0
+image_06457,32,21,32,21,love in the mist,pincushion flower,34.233410,0.454470,0
+image_06459,32,21,32,21,love in the mist,pincushion flower,31.390930,0.281074,0
+image_06464,32,44,32,44,love in the mist,bolero deep blue,31.942059,0.304287,0
+image_06468,32,44,32,44,love in the mist,bolero deep blue,34.738827,0.536634,0
+image_06471,32,44,32,44,love in the mist,bolero deep blue,32.404922,0.447075,0
+image_06472,32,9,32,9,love in the mist,globe thistle,33.194717,0.245383,0
+image_06475,32,21,32,21,love in the mist,pincushion flower,32.835571,0.364857,0
+image_06479,32,44,32,44,love in the mist,bolero deep blue,31.908457,0.438138,0
+image_06486,32,21,32,21,love in the mist,pincushion flower,32.516396,0.342568,0
+image_06487,25,25,25,25,corn poppy,corn poppy,35.548615,0.737520,1
+image_06491,25,25,25,25,corn poppy,corn poppy,33.643410,0.774538,1
+image_06492,25,25,25,25,corn poppy,corn poppy,32.877316,0.881419,1
+image_06502,25,25,25,25,corn poppy,corn poppy,34.292938,0.771306,1
+image_06503,25,25,25,25,corn poppy,corn poppy,33.239605,0.883527,1
+image_06511,25,25,25,25,corn poppy,corn poppy,32.308220,0.562227,1
+image_06512,25,25,25,25,corn poppy,corn poppy,33.650360,0.763369,1
+image_06513,25,25,25,25,corn poppy,corn poppy,35.015560,0.850411,1
+image_06514,25,25,25,25,corn poppy,corn poppy,33.550346,0.699718,1
+image_06517,25,25,25,25,corn poppy,corn poppy,32.937756,0.662129,1
+image_06522,25,25,25,25,corn poppy,corn poppy,34.080196,0.850353,1
+image_06523,25,25,25,25,corn poppy,corn poppy,33.814610,0.814568,1
+image_06527,25,25,25,25,corn poppy,corn poppy,36.359699,0.935775,1
+image_06529,49,49,49,49,common dandelion,common dandelion,32.231487,0.850802,1
+image_06539,49,49,49,49,common dandelion,common dandelion,34.163963,0.891402,1
+image_06541,49,49,49,49,common dandelion,common dandelion,37.310890,0.862316,1
+image_06545,49,49,49,49,common dandelion,common dandelion,33.998016,0.891525,1
+image_06546,49,49,49,49,common dandelion,common dandelion,34.447739,0.712227,1
+image_06550,49,49,49,49,common dandelion,common dandelion,35.711334,0.873263,1
+image_06551,49,49,49,49,common dandelion,common dandelion,35.917156,0.844377,1
+image_06553,49,49,49,49,common dandelion,common dandelion,34.959892,0.865776,1
+image_06556,49,49,49,49,common dandelion,common dandelion,35.310219,0.828155,1
+image_06558,49,49,49,49,common dandelion,common dandelion,37.078369,0.909932,1
+image_06563,49,49,49,49,common dandelion,common dandelion,31.569006,0.579145,1
+image_06565,49,49,49,49,common dandelion,common dandelion,36.300510,0.848240,1
+image_06566,49,49,49,49,common dandelion,common dandelion,37.073242,0.946621,1
+image_06568,49,49,49,49,common dandelion,common dandelion,29.215067,0.519149,1
+image_06569,49,49,49,49,common dandelion,common dandelion,34.668392,0.543018,1
+image_06570,49,49,49,49,common dandelion,common dandelion,36.573898,0.881113,1
+image_06572,24,24,24,24,grape hyacinth,grape hyacinth,40.072598,0.999123,1
+image_06576,24,24,24,24,grape hyacinth,grape hyacinth,37.806911,0.977917,1
+image_06584,24,24,24,24,grape hyacinth,grape hyacinth,42.817757,0.999906,1
+image_06585,24,24,24,24,grape hyacinth,grape hyacinth,38.944851,0.999367,1
+image_06586,24,24,24,24,grape hyacinth,grape hyacinth,39.737579,0.999893,1
+image_06588,24,24,24,24,grape hyacinth,grape hyacinth,40.557846,0.999770,1
+image_06593,24,24,24,24,grape hyacinth,grape hyacinth,38.120285,0.998381,1
+image_06594,24,24,24,24,grape hyacinth,grape hyacinth,41.397018,0.999381,1
+image_06596,24,24,24,24,grape hyacinth,grape hyacinth,30.306931,0.981838,1
+image_06601,24,24,24,24,grape hyacinth,grape hyacinth,35.124969,0.908914,1
+image_06605,24,24,24,24,grape hyacinth,grape hyacinth,36.283295,0.999507,1
+image_06607,24,24,24,24,grape hyacinth,grape hyacinth,33.891808,0.919880,1
+image_06608,24,24,24,24,grape hyacinth,grape hyacinth,39.537785,0.998673,1
+image_06612,2,2,2,2,canterbury bells,canterbury bells,32.514465,0.419051,1
+image_06613,2,18,2,18,canterbury bells,balloon flower,34.367035,0.395038,0
+image_06619,2,8,2,8,canterbury bells,monkshood,30.856359,0.390276,0
+image_06623,2,45,2,45,canterbury bells,wallflower,28.506735,0.284333,0
+image_06624,2,68,2,68,canterbury bells,windflower,31.803442,0.113554,0
+image_06625,2,8,2,8,canterbury bells,monkshood,35.475822,0.783103,0
+image_06628,2,18,2,18,canterbury bells,balloon flower,32.149792,0.257386,0
+image_06635,2,8,2,8,canterbury bells,monkshood,35.258011,0.496208,0
+image_06636,2,8,2,8,canterbury bells,monkshood,34.790470,0.616650,0
+image_06637,2,8,2,8,canterbury bells,monkshood,32.231319,0.489549,0
+image_06638,2,97,2,97,canterbury bells,mexican petunia,34.486065,0.236625,0
+image_06645,2,3,2,3,canterbury bells,sweet pea,34.402317,0.298508,0
+image_06654,15,47,15,47,globe-flower,buttercup,32.683270,0.403153,0
+image_06663,15,38,15,38,globe-flower,siam tulip,31.639977,0.287393,0
+image_06665,15,47,15,47,globe-flower,buttercup,32.792889,0.312124,0
+image_06666,15,14,15,14,globe-flower,yellow iris,32.655418,0.278423,0
+image_06667,15,47,15,47,globe-flower,buttercup,35.845646,0.935431,0
+image_06669,15,25,15,25,globe-flower,corn poppy,34.372414,0.322634,0
+image_06670,15,73,15,73,globe-flower,rose,32.468533,0.209991,0
+image_06674,15,47,15,47,globe-flower,buttercup,31.847227,0.419169,0
+image_06677,15,47,15,47,globe-flower,buttercup,34.672882,0.514116,0
+image_06679,15,64,15,64,globe-flower,californian poppy,32.744289,0.328707,0
+image_06680,15,47,15,47,globe-flower,buttercup,35.944283,0.829996,0
+image_06682,15,15,15,15,globe-flower,globe-flower,32.529099,0.376673,1
+image_06692,15,46,15,46,globe-flower,marigold,30.833008,0.287858,0
+image_06696,78,78,78,78,toad lily,toad lily,36.173916,0.929835,1
+image_06699,78,78,78,78,toad lily,toad lily,36.650604,0.968907,1
+image_06705,78,78,78,78,toad lily,toad lily,35.882828,0.974518,1
+image_06706,78,78,78,78,toad lily,toad lily,39.964680,0.990686,1
+image_06709,78,78,78,78,toad lily,toad lily,37.835167,0.930267,1
+image_06717,78,78,78,78,toad lily,toad lily,37.077938,0.976791,1
+image_06718,78,78,78,78,toad lily,toad lily,37.253517,0.982060,1
+image_06719,78,78,78,78,toad lily,toad lily,37.179642,0.991367,1
+image_06722,78,78,78,78,toad lily,toad lily,36.889938,0.994600,1
+image_06724,78,78,78,78,toad lily,toad lily,39.494160,0.998709,1
+image_06725,78,78,78,78,toad lily,toad lily,35.088978,0.975117,1
+image_06731,78,78,78,78,toad lily,toad lily,33.142986,0.438607,1
+image_06733,78,78,78,78,toad lily,toad lily,37.123726,0.981484,1
+image_06735,0,50,0,50,pink primrose,petunia,32.458252,0.127730,0
+image_06736,0,68,0,68,pink primrose,windflower,35.128128,0.284696,0
+image_06740,0,0,0,0,pink primrose,pink primrose,34.445797,0.341769,1
+image_06743,0,50,0,50,pink primrose,petunia,34.361931,0.158472,0
+image_06748,0,0,0,0,pink primrose,pink primrose,35.931435,0.369898,1
+image_06750,0,0,0,0,pink primrose,pink primrose,33.501602,0.437635,1
+image_06756,0,0,0,0,pink primrose,pink primrose,36.520370,0.264077,1
+image_06759,0,85,0,85,pink primrose,tree mallow,31.881395,0.305757,0
+image_06760,0,0,0,0,pink primrose,pink primrose,35.412109,0.753661,1
+image_06763,0,57,0,57,pink primrose,geranium,35.218590,0.484384,0
+image_06765,0,0,0,0,pink primrose,pink primrose,30.054453,0.374272,1
+image_06769,0,0,0,0,pink primrose,pink primrose,33.451328,0.477314,1
+image_06774,20,5,20,5,fire lily,tiger lily,34.688652,0.348427,0
+image_06778,20,20,20,20,fire lily,fire lily,34.158401,0.644368,1
+image_06783,20,20,20,20,fire lily,fire lily,33.421165,0.604166,1
+image_06784,20,20,20,20,fire lily,fire lily,36.705692,0.939192,1
+image_06789,20,20,20,20,fire lily,fire lily,34.582123,0.839978,1
+image_06790,20,17,20,17,fire lily,peruvian lily,30.617945,0.277384,0
+image_06796,20,20,20,20,fire lily,fire lily,34.019676,0.407538,1
+image_06799,20,20,20,20,fire lily,fire lily,32.841461,0.545188,1
+image_06800,20,20,20,20,fire lily,fire lily,34.607273,0.370311,1
+image_06801,20,89,20,89,fire lily,canna lily,34.200439,0.701838,0
+image_06802,20,20,20,20,fire lily,fire lily,32.701603,0.351996,1
+image_06806,20,100,20,100,fire lily,trumpet creeper,31.770340,0.560635,0
+image_06817,23,23,23,23,red ginger,red ginger,37.233971,0.967075,1
+image_06820,23,23,23,23,red ginger,red ginger,37.521740,0.825231,1
+image_06822,23,23,23,23,red ginger,red ginger,38.283627,0.833295,1
+image_06826,23,23,23,23,red ginger,red ginger,35.160927,0.730355,1
+image_06829,23,23,23,23,red ginger,red ginger,34.586292,0.714976,1
+image_06835,23,23,23,23,red ginger,red ginger,32.558701,0.512808,1
+image_06836,23,23,23,23,red ginger,red ginger,38.101383,0.897132,1
+image_06838,23,89,23,89,red ginger,canna lily,36.307407,0.464926,0
+image_06843,23,98,23,98,red ginger,bromelia,31.779295,0.450123,0
+image_06845,23,98,23,98,red ginger,bromelia,36.784901,0.515517,0
+image_06848,23,23,23,23,red ginger,red ginger,36.439304,0.862317,1
+image_06853,26,23,26,23,prince of wales feathers,red ginger,32.439991,0.787561,0
+image_06861,26,23,26,23,prince of wales feathers,red ginger,32.179943,0.704998,0
+image_06862,26,23,26,23,prince of wales feathers,red ginger,29.303253,0.627347,0
+image_06863,26,23,26,23,prince of wales feathers,red ginger,32.865856,0.729066,0
+image_06869,26,4,26,4,prince of wales feathers,english marigold,29.744699,0.355795,0
+image_06870,26,23,26,23,prince of wales feathers,red ginger,33.712032,0.856337,0
+image_06871,26,23,26,23,prince of wales feathers,red ginger,29.518751,0.451484,0
+image_06874,26,23,26,23,prince of wales feathers,red ginger,30.468975,0.425717,0
+image_06878,26,37,26,37,prince of wales feathers,great masterwort,29.756765,0.305342,0
+image_06882,26,23,26,23,prince of wales feathers,red ginger,35.006050,0.975753,0
+image_06885,26,46,26,46,prince of wales feathers,marigold,29.688766,0.196569,0
+image_06887,26,23,26,23,prince of wales feathers,red ginger,31.221418,0.735741,0
+image_06891,30,30,30,30,carnation,carnation,31.089991,0.622920,1
+image_06898,30,30,30,30,carnation,carnation,33.063137,0.496369,1
+image_06901,30,30,30,30,carnation,carnation,35.356403,0.888358,1
+image_06905,30,30,30,30,carnation,carnation,30.872089,0.509245,1
+image_06906,30,30,30,30,carnation,carnation,34.079121,0.528301,1
+image_06909,30,30,30,30,carnation,carnation,33.756649,0.982974,1
+image_06911,30,30,30,30,carnation,carnation,30.867418,0.234998,1
+image_06914,30,30,30,30,carnation,carnation,33.472328,0.591730,1
+image_06917,30,30,30,30,carnation,carnation,33.193539,0.762489,1
+image_06918,30,30,30,30,carnation,carnation,33.699905,0.845671,1
+image_06919,30,30,30,30,carnation,carnation,34.651138,0.718524,1
+image_06921,30,30,30,30,carnation,carnation,35.967518,0.923074,1
+image_06924,30,30,30,30,carnation,carnation,35.912502,0.975804,1
+image_06930,33,61,33,61,mexican aster,japanese anemone,33.943989,0.475591,0
+image_06935,33,33,33,33,mexican aster,mexican aster,31.562107,0.372905,1
+image_06938,33,68,33,68,mexican aster,windflower,34.301933,0.342645,0
+image_06942,33,33,33,33,mexican aster,mexican aster,33.225395,0.429868,1
+image_06943,33,33,33,33,mexican aster,mexican aster,33.838108,0.202805,1
+image_06944,33,61,33,61,mexican aster,japanese anemone,31.466202,0.416947,0
+image_06947,33,61,33,61,mexican aster,japanese anemone,31.432682,0.167512,0
+image_06948,33,65,33,65,mexican aster,osteospermum,33.515785,0.312232,0
+image_06950,33,33,33,33,mexican aster,mexican aster,31.816908,0.263770,1
+image_06956,33,33,33,33,mexican aster,mexican aster,31.783516,0.317030,1
+image_06958,33,65,33,65,mexican aster,osteospermum,33.954750,0.425403,0
+image_06968,33,33,33,33,mexican aster,mexican aster,32.686852,0.427846,1
+image_06971,34,9,34,9,alpine sea holly,globe thistle,35.634789,0.604605,0
+image_06972,34,34,34,34,alpine sea holly,alpine sea holly,35.529133,0.880838,1
+image_06977,34,34,34,34,alpine sea holly,alpine sea holly,36.475548,0.593640,1
+image_06980,34,9,34,9,alpine sea holly,globe thistle,34.500473,0.689976,0
+image_06985,34,34,34,34,alpine sea holly,alpine sea holly,36.284779,0.602303,1
+image_06988,34,9,34,9,alpine sea holly,globe thistle,38.919594,0.705898,0
+image_06989,34,9,34,9,alpine sea holly,globe thistle,31.948410,0.527332,0
+image_06990,34,34,34,34,alpine sea holly,alpine sea holly,36.605488,0.969450,1
+image_06992,34,34,34,34,alpine sea holly,alpine sea holly,35.718426,0.470798,1
+image_06994,34,9,34,9,alpine sea holly,globe thistle,33.226055,0.592721,0
+image_06998,34,9,34,9,alpine sea holly,globe thistle,37.012653,0.514216,0
+image_07001,34,9,34,9,alpine sea holly,globe thistle,34.228806,0.735093,0
+image_07009,38,38,38,38,siam tulip,siam tulip,35.827198,0.881822,1
+image_07012,38,38,38,38,siam tulip,siam tulip,34.383141,0.782993,1
+image_07014,38,38,38,38,siam tulip,siam tulip,35.195065,0.653825,1
+image_07020,38,38,38,38,siam tulip,siam tulip,35.390175,0.963098,1
+image_07023,38,77,38,77,siam tulip,lotus,32.736534,0.346034,0
+image_07026,38,0,38,0,siam tulip,pink primrose,33.811501,0.428287,0
+image_07028,38,38,38,38,siam tulip,siam tulip,34.647400,0.853243,1
+image_07029,38,38,38,38,siam tulip,siam tulip,33.392418,0.907049,1
+image_07030,38,87,38,87,siam tulip,cyclamen,32.458584,0.252052,0
+image_07033,38,38,38,38,siam tulip,siam tulip,34.751919,0.514125,1
+image_07036,38,38,38,38,siam tulip,siam tulip,34.101086,0.552099,1
+image_07041,38,98,38,98,siam tulip,bromelia,33.625149,0.722921,0
+image_07043,38,86,38,86,siam tulip,magnolia,32.917252,0.517359,0
+image_07046,66,66,66,66,spring crocus,spring crocus,31.753166,0.974282,1
+image_07055,66,66,66,66,spring crocus,spring crocus,34.547165,0.991568,1
+image_07056,66,66,66,66,spring crocus,spring crocus,35.843399,0.974525,1
+image_07057,66,66,66,66,spring crocus,spring crocus,34.769894,0.844514,1
+image_07058,66,66,66,66,spring crocus,spring crocus,36.084774,0.991621,1
+image_07060,66,66,66,66,spring crocus,spring crocus,35.186867,0.941247,1
+image_07066,66,66,66,66,spring crocus,spring crocus,34.515255,0.942181,1
+image_07073,66,66,66,66,spring crocus,spring crocus,32.841087,0.925002,1
+image_07074,66,66,66,66,spring crocus,spring crocus,34.214691,0.986508,1
+image_07075,66,66,66,66,spring crocus,spring crocus,34.469860,0.985005,1
+image_07081,66,66,66,66,spring crocus,spring crocus,33.528030,0.989961,1
+image_07083,66,66,66,66,spring crocus,spring crocus,36.667030,0.988658,1
+image_07084,66,66,66,66,spring crocus,spring crocus,33.365616,0.973405,1
+image_07087,9,9,9,9,globe thistle,globe thistle,37.083027,0.749915,1
+image_07091,9,9,9,9,globe thistle,globe thistle,33.512714,0.989042,1
+image_07100,9,9,9,9,globe thistle,globe thistle,35.570694,0.688616,1
+image_07101,9,9,9,9,globe thistle,globe thistle,37.645199,0.860791,1
+image_07104,9,9,9,9,globe thistle,globe thistle,38.746986,0.907439,1
+image_07108,9,9,9,9,globe thistle,globe thistle,38.270340,0.960678,1
+image_07110,9,9,9,9,globe thistle,globe thistle,35.692875,0.906324,1
+image_07111,9,9,9,9,globe thistle,globe thistle,35.987698,0.813135,1
+image_07113,9,9,9,9,globe thistle,globe thistle,36.099339,0.477254,1
+image_07115,9,9,9,9,globe thistle,globe thistle,36.079384,0.939726,1
+image_07118,9,9,9,9,globe thistle,globe thistle,38.295433,0.974880,1
+image_07121,9,9,9,9,globe thistle,globe thistle,32.026531,0.914164,1
+image_07125,44,44,44,44,bolero deep blue,bolero deep blue,33.688164,0.689423,1
+image_07128,44,51,44,51,bolero deep blue,wild pansy,33.298199,0.519625,0
+image_07129,44,51,44,51,bolero deep blue,wild pansy,32.344471,0.436519,0
+image_07131,44,8,44,8,bolero deep blue,monkshood,25.767405,0.591615,0
+image_07138,44,61,44,61,bolero deep blue,japanese anemone,32.899654,0.407543,0
+image_07139,44,51,44,51,bolero deep blue,wild pansy,33.388226,0.573080,0
+image_07142,44,51,44,51,bolero deep blue,wild pansy,32.942917,0.666739,0
+image_07143,44,51,44,51,bolero deep blue,wild pansy,31.813643,0.554489,0
+image_07144,44,3,44,3,bolero deep blue,sweet pea,31.915037,0.213712,0
+image_07147,44,51,44,51,bolero deep blue,wild pansy,31.238482,0.887271,0
+image_07153,44,97,44,97,bolero deep blue,mexican petunia,31.617485,0.194029,0
+image_07157,44,39,44,39,bolero deep blue,lenten rose,34.565289,0.773210,0
+image_07164,5,5,5,5,tiger lily,tiger lily,39.303391,0.992291,1
+image_07167,5,5,5,5,tiger lily,tiger lily,35.498940,0.993890,1
+image_07168,5,5,5,5,tiger lily,tiger lily,39.908745,0.988761,1
+image_07176,5,5,5,5,tiger lily,tiger lily,38.143353,0.986691,1
+image_07177,5,5,5,5,tiger lily,tiger lily,37.809505,0.978483,1
+image_07181,5,5,5,5,tiger lily,tiger lily,37.449642,0.971647,1
+image_07183,5,5,5,5,tiger lily,tiger lily,33.219715,0.605945,1
+image_07190,5,5,5,5,tiger lily,tiger lily,37.383236,0.986653,1
+image_07191,5,5,5,5,tiger lily,tiger lily,36.331062,0.858651,1
+image_07192,5,5,5,5,tiger lily,tiger lily,35.347496,0.935049,1
+image_07197,5,5,5,5,tiger lily,tiger lily,36.121254,0.851016,1
+image_07198,5,5,5,5,tiger lily,tiger lily,33.876537,0.704707,1
+image_07199,5,5,5,5,tiger lily,tiger lily,35.045757,0.738815,1
+image_07204,6,6,6,6,moon orchid,moon orchid,32.617706,0.523444,1
+image_07205,6,6,6,6,moon orchid,moon orchid,33.012100,0.412681,1
+image_07208,6,6,6,6,moon orchid,moon orchid,32.221584,0.360326,1
+image_07211,6,6,6,6,moon orchid,moon orchid,32.448357,0.673507,1
+image_07216,6,19,6,19,moon orchid,giant white arum lily,29.276470,0.437991,0
+image_07217,6,6,6,6,moon orchid,moon orchid,32.625332,0.781912,1
+image_07219,6,6,6,6,moon orchid,moon orchid,31.795952,0.328280,1
+image_07220,6,6,6,6,moon orchid,moon orchid,30.896843,0.681307,1
+image_07229,6,6,6,6,moon orchid,moon orchid,32.519138,0.653740,1
+image_07230,6,6,6,6,moon orchid,moon orchid,31.374662,0.560611,1
+image_07232,6,6,6,6,moon orchid,moon orchid,33.518436,0.881510,1
+image_07234,56,56,56,56,gaura,gaura,35.879566,0.993789,1
+image_07241,56,56,56,56,gaura,gaura,37.414562,0.820773,1
+image_07242,56,56,56,56,gaura,gaura,35.267315,0.839692,1
+image_07243,56,56,56,56,gaura,gaura,39.277451,0.996142,1
+image_07244,56,56,56,56,gaura,gaura,37.572784,0.987633,1
+image_07245,56,56,56,56,gaura,gaura,38.307930,0.984979,1
+image_07246,56,56,56,56,gaura,gaura,35.728336,0.986073,1
+image_07248,56,56,56,56,gaura,gaura,37.869125,0.986665,1
+image_07256,56,56,56,56,gaura,gaura,33.787651,0.988557,1
+image_07259,56,56,56,56,gaura,gaura,38.327354,0.987874,1
+image_07265,56,56,56,56,gaura,gaura,36.601494,0.953855,1
+image_07267,56,56,56,56,gaura,gaura,35.611286,0.964798,1
+image_07270,61,61,61,61,japanese anemone,japanese anemone,33.679855,0.511388,1
+image_07272,61,61,61,61,japanese anemone,japanese anemone,34.236622,0.778660,1
+image_07273,61,61,61,61,japanese anemone,japanese anemone,36.009567,0.953429,1
+image_07276,61,61,61,61,japanese anemone,japanese anemone,33.752213,0.533671,1
+image_07283,61,68,61,68,japanese anemone,windflower,32.815590,0.380829,0
+image_07285,36,56,36,56,cape flower,gaura,36.693352,0.942807,0
+image_07291,36,56,36,56,cape flower,gaura,32.626534,0.319502,0
+image_07296,36,56,36,56,cape flower,gaura,32.634773,0.688433,0
+image_07299,89,89,89,89,canna lily,canna lily,33.068604,0.664615,1
+image_07301,84,84,84,84,desert-rose,desert-rose,33.528992,0.249801,1
+image_07306,93,93,93,93,foxglove,foxglove,39.945717,0.979667,1
+image_07322,93,93,93,93,foxglove,foxglove,33.620712,0.927555,1
+image_07326,93,93,93,93,foxglove,foxglove,35.503727,0.883584,1
+image_07328,93,93,93,93,foxglove,foxglove,38.283722,0.997590,1
+image_07332,93,93,93,93,foxglove,foxglove,39.227837,0.901481,1
+image_07334,93,93,93,93,foxglove,foxglove,33.012775,0.889559,1
+image_07335,93,93,93,93,foxglove,foxglove,34.469437,0.755535,1
+image_07336,93,93,93,93,foxglove,foxglove,40.147358,0.992242,1
+image_07342,93,93,93,93,foxglove,foxglove,37.416363,0.769416,1
+image_07345,93,93,93,93,foxglove,foxglove,38.458580,0.988168,1
+image_07346,93,93,93,93,foxglove,foxglove,38.942406,0.812309,1
+image_07353,93,39,93,39,foxglove,lenten rose,31.676306,0.443420,0
+image_07355,93,93,93,93,foxglove,foxglove,38.341461,0.992234,1
+image_07361,93,93,93,93,foxglove,foxglove,34.774021,0.930854,1
+image_07362,93,93,93,93,foxglove,foxglove,37.368481,0.874291,1
+image_07366,93,93,93,93,foxglove,foxglove,33.098740,0.854115,1
+image_07369,93,3,93,3,foxglove,sweet pea,36.074024,0.533628,0
+image_07374,93,93,93,93,foxglove,foxglove,37.727806,0.962985,1
+image_07375,93,93,93,93,foxglove,foxglove,37.210346,0.981217,1
+image_07377,93,93,93,93,foxglove,foxglove,36.478626,0.913588,1
+image_07380,93,93,93,93,foxglove,foxglove,38.169960,0.990252,1
+image_07381,93,93,93,93,foxglove,foxglove,36.774055,0.983606,1
+image_07387,93,93,93,93,foxglove,foxglove,36.547848,0.979800,1
+image_07388,93,93,93,93,foxglove,foxglove,36.451756,0.789094,1
+image_07391,93,93,93,93,foxglove,foxglove,34.142338,0.945124,1
+image_07400,93,93,93,93,foxglove,foxglove,34.725899,0.751643,1
+image_07403,93,93,93,93,foxglove,foxglove,35.136215,0.674447,1
+image_07405,93,93,93,93,foxglove,foxglove,37.961586,0.998013,1
+image_07407,93,93,93,93,foxglove,foxglove,36.625191,0.913649,1
+image_07409,93,93,93,93,foxglove,foxglove,37.528816,0.981777,1
+image_07417,93,93,93,93,foxglove,foxglove,35.601795,0.894015,1
+image_07419,93,2,93,2,foxglove,canterbury bells,33.896912,0.327403,0
+image_07424,93,93,93,93,foxglove,foxglove,33.633652,0.744423,1
+image_07425,93,93,93,93,foxglove,foxglove,35.850750,0.780874,1
+image_07426,93,93,93,93,foxglove,foxglove,36.290894,0.939832,1
+image_07431,93,93,93,93,foxglove,foxglove,36.360840,0.983330,1
+image_07433,93,93,93,93,foxglove,foxglove,38.985111,0.963016,1
+image_07437,93,93,93,93,foxglove,foxglove,37.514702,0.973697,1
+image_07439,93,93,93,93,foxglove,foxglove,37.084263,0.954789,1
+image_07440,93,93,93,93,foxglove,foxglove,35.000252,0.660021,1
+image_07442,93,93,93,93,foxglove,foxglove,38.678791,0.981969,1
+image_07443,93,93,93,93,foxglove,foxglove,36.266514,0.990815,1
+image_07444,93,93,93,93,foxglove,foxglove,33.984150,0.893608,1
+image_07446,93,93,93,93,foxglove,foxglove,38.719410,0.958506,1
+image_07449,93,93,93,93,foxglove,foxglove,32.665916,0.764571,1
+image_07450,93,93,93,93,foxglove,foxglove,32.390114,0.658642,1
+image_07451,93,93,93,93,foxglove,foxglove,36.892925,0.883654,1
+image_07456,93,93,93,93,foxglove,foxglove,38.506313,0.974914,1
+image_07457,93,93,93,93,foxglove,foxglove,32.938301,0.589433,1
+image_07467,94,94,94,94,bougainvillea,bougainvillea,34.191700,0.892526,1
+image_07468,94,94,94,94,bougainvillea,bougainvillea,36.182251,0.918210,1
+image_07479,94,94,94,94,bougainvillea,bougainvillea,32.032997,0.493195,1
+image_07482,94,94,94,94,bougainvillea,bougainvillea,31.870745,0.523060,1
+image_07484,94,94,94,94,bougainvillea,bougainvillea,37.452324,0.913626,1
+image_07488,94,94,94,94,bougainvillea,bougainvillea,36.981186,0.988911,1
+image_07493,94,94,94,94,bougainvillea,bougainvillea,35.319443,0.851934,1
+image_07494,94,94,94,94,bougainvillea,bougainvillea,33.971245,0.779260,1
+image_07496,94,94,94,94,bougainvillea,bougainvillea,33.614460,0.915533,1
+image_07506,94,94,94,94,bougainvillea,bougainvillea,35.452785,0.939285,1
+image_07514,94,94,94,94,bougainvillea,bougainvillea,35.614037,0.728549,1
+image_07515,94,94,94,94,bougainvillea,bougainvillea,33.996361,0.978201,1
+image_07518,94,64,94,64,bougainvillea,californian poppy,33.405529,0.237059,0
+image_07519,94,94,94,94,bougainvillea,bougainvillea,33.962582,0.710034,1
+image_07521,94,94,94,94,bougainvillea,bougainvillea,30.998678,0.526008,1
+image_07526,94,94,94,94,bougainvillea,bougainvillea,28.970171,0.157018,1
+image_07529,94,94,94,94,bougainvillea,bougainvillea,36.198689,0.984783,1
+image_07533,94,97,94,97,bougainvillea,mexican petunia,32.900097,0.152053,0
+image_07535,94,94,94,94,bougainvillea,bougainvillea,34.606323,0.635578,1
+image_07536,94,94,94,94,bougainvillea,bougainvillea,32.540962,0.307954,1
+image_07537,94,94,94,94,bougainvillea,bougainvillea,33.522903,0.401989,1
+image_07539,94,94,94,94,bougainvillea,bougainvillea,34.095943,0.775243,1
+image_07541,94,94,94,94,bougainvillea,bougainvillea,33.542919,0.945163,1
+image_07542,94,94,94,94,bougainvillea,bougainvillea,32.288551,0.303820,1
+image_07544,94,94,94,94,bougainvillea,bougainvillea,34.682537,0.909950,1
+image_07546,94,94,94,94,bougainvillea,bougainvillea,35.810692,0.981927,1
+image_07551,94,94,94,94,bougainvillea,bougainvillea,32.748119,0.539741,1
+image_07560,94,94,94,94,bougainvillea,bougainvillea,35.937824,0.969283,1
+image_07564,94,94,94,94,bougainvillea,bougainvillea,33.169304,0.592177,1
+image_07566,94,94,94,94,bougainvillea,bougainvillea,33.719822,0.775679,1
+image_07570,94,60,94,60,bougainvillea,cautleya spicata,33.376995,0.487070,0
+image_07572,94,94,94,94,bougainvillea,bougainvillea,33.543655,0.736645,1
+image_07577,94,94,94,94,bougainvillea,bougainvillea,35.994492,0.982933,1
+image_07584,94,94,94,94,bougainvillea,bougainvillea,32.002815,0.341176,1
+image_07585,94,94,94,94,bougainvillea,bougainvillea,34.350529,0.945460,1
+image_07588,94,94,94,94,bougainvillea,bougainvillea,38.831398,0.982354,1
+image_07589,94,94,94,94,bougainvillea,bougainvillea,37.841949,0.930628,1
+image_07592,94,94,94,94,bougainvillea,bougainvillea,33.389736,0.572974,1
+image_07594,95,95,95,95,camellia,camellia,35.382164,0.795246,1
+image_07595,95,95,95,95,camellia,camellia,35.001137,0.952695,1
+image_07600,95,95,95,95,camellia,camellia,35.205837,0.820983,1
+image_07603,95,95,95,95,camellia,camellia,38.045856,0.962270,1
+image_07606,95,95,95,95,camellia,camellia,35.456711,0.303771,1
+image_07607,95,68,95,68,camellia,windflower,33.762417,0.288873,0
+image_07609,95,95,95,95,camellia,camellia,35.135536,0.933758,1
+image_07611,95,95,95,95,camellia,camellia,35.580967,0.929987,1
+image_07613,95,95,95,95,camellia,camellia,33.328033,0.483465,1
+image_07614,95,95,95,95,camellia,camellia,35.878971,0.890196,1
+image_07617,95,95,95,95,camellia,camellia,33.392269,0.968482,1
+image_07618,95,95,95,95,camellia,camellia,36.662632,0.986217,1
+image_07621,95,95,95,95,camellia,camellia,36.170681,0.834807,1
+image_07622,95,95,95,95,camellia,camellia,37.670525,0.960842,1
+image_07628,95,95,95,95,camellia,camellia,36.942783,0.995191,1
+image_07630,95,95,95,95,camellia,camellia,35.481133,0.954345,1
+image_07632,95,95,95,95,camellia,camellia,37.713703,0.991951,1
+image_07641,95,95,95,95,camellia,camellia,34.375427,0.982919,1
+image_07642,95,95,95,95,camellia,camellia,33.477657,0.930582,1
+image_07644,95,95,95,95,camellia,camellia,33.956772,0.854722,1
+image_07650,95,95,95,95,camellia,camellia,35.484283,0.986188,1
+image_07655,95,95,95,95,camellia,camellia,36.833954,0.986883,1
+image_07659,95,95,95,95,camellia,camellia,34.567234,0.755086,1
+image_07665,95,95,95,95,camellia,camellia,38.393211,0.968901,1
+image_07671,95,95,95,95,camellia,camellia,32.657803,0.774018,1
+image_07678,95,61,95,61,camellia,japanese anemone,30.452421,0.213759,0
+image_07684,95,90,95,90,camellia,hippeastrum,30.264957,0.346373,0
+image_07686,96,69,96,69,mallow,tree poppy,33.505188,0.426961,0
+image_07688,96,82,96,82,mallow,hibiscus,33.179119,0.252401,0
+image_07693,96,82,96,82,mallow,hibiscus,33.332489,0.623547,0
+image_07700,96,15,96,15,mallow,globe-flower,31.869133,0.380023,0
+image_07703,96,25,96,25,mallow,corn poppy,34.174091,0.603846,0
+image_07705,96,82,96,82,mallow,hibiscus,32.173321,0.594750,0
+image_07707,96,79,96,79,mallow,anthurium,34.007294,0.456075,0
+image_07711,96,25,96,25,mallow,corn poppy,30.257139,0.230091,0
+image_07715,96,36,96,36,mallow,cape flower,31.170834,0.251506,0
+image_07719,96,82,96,82,mallow,hibiscus,33.564732,0.374087,0
+image_07723,96,58,96,58,mallow,orange dahlia,33.292843,0.594913,0
+image_07724,96,68,96,68,mallow,windflower,31.319475,0.309987,0
+image_07726,96,69,96,69,mallow,tree poppy,34.009792,0.400529,0
+image_07727,96,68,96,68,mallow,windflower,31.744167,0.293336,0
+image_07732,96,82,96,82,mallow,hibiscus,32.083843,0.618813,0
+image_07734,96,36,96,36,mallow,cape flower,30.136213,0.354783,0
+image_07737,96,39,96,39,mallow,lenten rose,32.682156,0.436271,0
+image_07739,96,85,96,85,mallow,tree mallow,31.029099,0.315004,0
+image_07743,96,82,96,82,mallow,hibiscus,33.226967,0.349585,0
+image_07744,96,15,96,15,mallow,globe-flower,33.856564,0.302526,0
+image_07755,97,27,97,27,mexican petunia,stemless gentian,32.564384,0.350777,0
+image_07764,97,97,97,97,mexican petunia,mexican petunia,34.934402,0.704027,1
+image_07766,97,8,97,8,mexican petunia,monkshood,32.357239,0.352225,0
+image_07771,97,97,97,97,mexican petunia,mexican petunia,35.948437,0.651202,1
+image_07775,97,97,97,97,mexican petunia,mexican petunia,36.071121,0.707693,1
+image_07776,97,97,97,97,mexican petunia,mexican petunia,32.867992,0.541698,1
+image_07778,97,97,97,97,mexican petunia,mexican petunia,36.373768,0.628462,1
+image_07779,97,97,97,97,mexican petunia,mexican petunia,32.122772,0.381174,1
+image_07781,97,97,97,97,mexican petunia,mexican petunia,35.682648,0.478453,1
+image_07782,97,97,97,97,mexican petunia,mexican petunia,36.446144,0.633181,1
+image_07783,97,97,97,97,mexican petunia,mexican petunia,34.013321,0.714498,1
+image_07785,97,97,97,97,mexican petunia,mexican petunia,30.075108,0.184732,1
+image_07786,97,97,97,97,mexican petunia,mexican petunia,31.602322,0.497283,1
+image_07789,97,97,97,97,mexican petunia,mexican petunia,33.860760,0.407247,1
+image_07792,97,27,97,27,mexican petunia,stemless gentian,37.425438,0.590888,0
+image_07797,97,97,97,97,mexican petunia,mexican petunia,38.206261,0.774652,1
+image_07798,97,97,97,97,mexican petunia,mexican petunia,33.745480,0.329291,1
+image_07803,97,68,97,68,mexican petunia,windflower,33.242874,0.259329,0
+image_07805,97,97,97,97,mexican petunia,mexican petunia,37.112698,0.822975,1
+image_07809,97,97,97,97,mexican petunia,mexican petunia,33.996704,0.398443,1
+image_07811,97,97,97,97,mexican petunia,mexican petunia,32.398972,0.600429,1
+image_07813,97,94,97,94,mexican petunia,bougainvillea,31.532879,0.208923,0
+image_07821,97,0,97,0,mexican petunia,pink primrose,34.271915,0.375199,0
+image_07822,97,75,97,75,mexican petunia,morning glory,33.616638,0.294888,0
+image_07829,97,97,97,97,mexican petunia,mexican petunia,35.275269,0.504068,1
+image_07835,98,98,98,98,bromelia,bromelia,35.808491,0.936825,1
+image_07840,98,98,98,98,bromelia,bromelia,35.419075,0.804931,1
+image_07844,98,98,98,98,bromelia,bromelia,36.869194,0.960184,1
+image_07845,98,98,98,98,bromelia,bromelia,36.049938,0.980550,1
+image_07852,98,98,98,98,bromelia,bromelia,33.392441,0.809518,1
+image_07854,98,98,98,98,bromelia,bromelia,35.995518,0.978943,1
+image_07864,98,98,98,98,bromelia,bromelia,36.534401,0.979596,1
+image_07865,98,98,98,98,bromelia,bromelia,36.219109,0.994269,1
+image_07871,98,98,98,98,bromelia,bromelia,34.185959,0.781612,1
+image_07872,98,98,98,98,bromelia,bromelia,37.565903,0.991850,1
+image_07875,98,98,98,98,bromelia,bromelia,35.197922,0.912274,1
+image_07877,98,98,98,98,bromelia,bromelia,36.321754,0.996732,1
+image_07878,98,98,98,98,bromelia,bromelia,34.241920,0.850953,1
+image_07883,98,98,98,98,bromelia,bromelia,35.776173,0.996673,1
+image_07887,98,98,98,98,bromelia,bromelia,34.108685,0.775354,1
+image_07891,98,98,98,98,bromelia,bromelia,35.897430,0.992374,1
+image_07897,99,99,99,99,blanket flower,blanket flower,34.731243,0.874287,1
+image_07899,99,99,99,99,blanket flower,blanket flower,35.515774,0.725520,1
+image_07901,99,99,99,99,blanket flower,blanket flower,35.488277,0.951552,1
+image_07906,99,99,99,99,blanket flower,blanket flower,34.322029,0.925195,1
+image_07908,99,99,99,99,blanket flower,blanket flower,34.281654,0.979073,1
+image_07909,99,99,99,99,blanket flower,blanket flower,36.993744,0.963770,1
+image_07914,99,99,99,99,blanket flower,blanket flower,30.151121,0.501504,1
+image_07920,99,99,99,99,blanket flower,blanket flower,35.768108,0.874872,1
+image_07927,99,99,99,99,blanket flower,blanket flower,32.713814,0.915110,1
+image_07931,99,99,99,99,blanket flower,blanket flower,36.254292,0.964638,1
+image_07932,99,99,99,99,blanket flower,blanket flower,35.534603,0.961095,1
+image_07934,99,99,99,99,blanket flower,blanket flower,35.325272,0.512741,1
+image_07935,99,99,99,99,blanket flower,blanket flower,35.877094,0.917450,1
+image_07938,99,99,99,99,blanket flower,blanket flower,35.802326,0.685221,1
+image_07939,99,99,99,99,blanket flower,blanket flower,34.856777,0.899619,1
+image_07943,100,82,100,82,trumpet creeper,hibiscus,31.589230,0.438278,0
+image_07944,100,100,100,100,trumpet creeper,trumpet creeper,36.027130,0.505635,1
+image_07948,100,82,100,82,trumpet creeper,hibiscus,34.212826,0.748341,0
+image_07953,100,84,100,84,trumpet creeper,desert-rose,30.974291,0.238456,0
+image_07961,100,17,100,17,trumpet creeper,peruvian lily,30.446003,0.128634,0
+image_07962,100,100,100,100,trumpet creeper,trumpet creeper,33.709190,0.621420,1
+image_07963,100,100,100,100,trumpet creeper,trumpet creeper,30.337690,0.538613,1
+image_07964,100,97,100,97,trumpet creeper,mexican petunia,31.583977,0.350589,0
+image_07966,100,82,100,82,trumpet creeper,hibiscus,33.692684,0.483675,0
+image_07969,100,100,100,100,trumpet creeper,trumpet creeper,36.997105,0.891205,1
+image_07970,100,100,100,100,trumpet creeper,trumpet creeper,32.541069,0.584315,1
+image_07971,100,100,100,100,trumpet creeper,trumpet creeper,34.467232,0.833680,1
+image_07974,100,20,100,20,trumpet creeper,fire lily,35.523724,0.296198,0
+image_07981,100,100,100,100,trumpet creeper,trumpet creeper,33.209435,0.461484,1
+image_07984,100,100,100,100,trumpet creeper,trumpet creeper,32.181232,0.331832,1
+image_07990,100,82,100,82,trumpet creeper,hibiscus,36.228840,0.849695,0
+image_07994,100,35,100,35,trumpet creeper,ruby-lipped cattleya,31.784790,0.258492,0
+image_08002,101,101,101,101,blackberry lily,blackberry lily,35.618046,0.862408,1
+image_08004,101,5,101,5,blackberry lily,tiger lily,36.035183,0.765272,0
+image_08006,101,101,101,101,blackberry lily,blackberry lily,35.814594,0.877335,1
+image_08012,101,101,101,101,blackberry lily,blackberry lily,35.199425,0.857593,1
+image_08013,101,5,101,5,blackberry lily,tiger lily,35.873138,0.711377,0
+image_08014,101,101,101,101,blackberry lily,blackberry lily,34.378815,0.450467,1
+image_08020,101,101,101,101,blackberry lily,blackberry lily,34.190323,0.942232,1
+image_08021,101,101,101,101,blackberry lily,blackberry lily,35.342991,0.740477,1
+image_08022,101,101,101,101,blackberry lily,blackberry lily,36.132866,0.889508,1
+image_08024,101,5,101,5,blackberry lily,tiger lily,35.627277,0.486822,0
+image_08025,101,101,101,101,blackberry lily,blackberry lily,34.878201,0.764517,1
+image_08035,101,101,101,101,blackberry lily,blackberry lily,34.331425,0.832367,1
+image_08041,101,101,101,101,blackberry lily,blackberry lily,34.589725,0.763284,1
+image_08044,101,101,101,101,blackberry lily,blackberry lily,36.223892,0.621691,1
+image_08048,23,98,23,98,red ginger,bromelia,35.578056,0.886695,0
+image_08052,23,98,23,98,red ginger,bromelia,34.479797,0.831369,0
+image_08055,90,90,90,90,hippeastrum,hippeastrum,35.733818,0.842564,1
+image_08061,90,90,90,90,hippeastrum,hippeastrum,36.887436,0.853514,1
+image_08062,98,98,98,98,bromelia,bromelia,32.878963,0.710933,1
+image_08063,98,98,98,98,bromelia,bromelia,34.109264,0.712466,1
+image_08066,30,30,30,30,carnation,carnation,32.997372,0.538559,1
+image_08068,30,30,30,30,carnation,carnation,34.129539,0.776416,1
+image_08069,30,97,30,97,carnation,mexican petunia,34.691776,0.361977,0
+image_08090,9,9,9,9,globe thistle,globe thistle,37.452156,0.973205,1
+image_08091,9,9,9,9,globe thistle,globe thistle,32.840965,0.872845,1
+image_08100,6,6,6,6,moon orchid,moon orchid,32.501305,0.760975,1
+image_08111,5,5,5,5,tiger lily,tiger lily,36.863636,0.955536,1
+image_08113,92,98,92,98,ball moss,bromelia,31.787430,0.195415,0
+image_08120,56,56,56,56,gaura,gaura,35.281364,0.855155,1
+image_08126,56,56,56,56,gaura,gaura,35.507267,0.915985,1
+image_08128,56,54,56,54,gaura,pelargonium,33.411293,0.457752,0
+image_08132,56,56,56,56,gaura,gaura,31.889605,0.334795,1
+image_08141,56,56,56,56,gaura,gaura,36.982201,0.970668,1
+image_08143,56,56,56,56,gaura,gaura,37.095135,0.935972,1
+image_08146,56,56,56,56,gaura,gaura,37.671249,0.936240,1
+image_08150,56,56,56,56,gaura,gaura,36.680470,0.988056,1
+image_08151,61,61,61,61,japanese anemone,japanese anemone,34.922176,0.512810,1
+image_08156,61,68,61,68,japanese anemone,windflower,35.881008,0.263561,0
+image_08159,61,61,61,61,japanese anemone,japanese anemone,35.312881,0.842892,1
+image_08160,61,61,61,61,japanese anemone,japanese anemone,35.616673,0.982241,1
+image_08169,61,61,61,61,japanese anemone,japanese anemone,33.652210,0.881380,1
+image_08172,61,61,61,61,japanese anemone,japanese anemone,31.990080,0.551997,1
+image_08178,61,61,61,61,japanese anemone,japanese anemone,36.285995,0.922969,1
+image_08179,61,61,61,61,japanese anemone,japanese anemone,37.149254,0.752469,1
+image_08182,61,61,61,61,japanese anemone,japanese anemone,35.973587,0.860632,1
+image_08184,61,61,61,61,japanese anemone,japanese anemone,36.776661,0.884213,1
+image_08189,61,61,61,61,japanese anemone,japanese anemone,35.344387,0.467511,1
