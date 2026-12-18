@@ -66,7 +66,10 @@ class TestCheckManifest(unittest.TestCase):
         self.assertEqual(report["summary"]["challenge_total"], 57)
         self.assertEqual(report["summary"]["challenge_t2"], 19)
         self.assertEqual(report["summary"]["challenge_t3"], 38)
-        self.assertEqual(report["summary"]["todo"], 181)
+        summary = report["summary"]
+        # P6 chuyển dần todo -> done nên không cố định 181 todo; chỉ cấm run lỗi hoặc đang chạy dở
+        self.assertEqual(summary["todo"] + summary["done"], 181)
+        self.assertEqual(summary["failed"] + summary["running"], 0)
 
         with tempfile.TemporaryDirectory() as td:
             json_out = Path(td) / "report.json"
@@ -76,8 +79,11 @@ class TestCheckManifest(unittest.TestCase):
             parsed = json.loads(json_out.read_text(encoding="utf-8"))
             self.assertTrue(parsed["passed"])
 
-            rc_fail = cm.main(["--root", str(ROOT), "--require-all-done"])
-            self.assertNotEqual(rc_fail, 0)
+            rc_all_done = cm.main(["--root", str(ROOT), "--require-all-done"])
+            if summary["done"] == 181:  # P6 hoàn tất: cổng --require-all-done phải đạt
+                self.assertEqual(rc_all_done, 0)
+            else:
+                self.assertNotEqual(rc_all_done, 0)
 
     def _copy_manifests_to_temp(self, td: Path) -> Path:
         res_dir = td / "results"
