@@ -1,0 +1,54 @@
+{
+  "run_id": "t3__fgvc_aircraft__family__linear_probe__k4__s1",
+  "method": "linear_probe",
+  "reused_without_refit": false,
+  "best_C": 100.0,
+  "val_top1_acc": 34.75,
+  "val_mean_per_class_acc": 32.20238095238095,
+  "weights_file": "D:\\KHTN\\Year_3\\Period 1\\XLA\\Project-CLIP\\clip-image-classification\\results\\tuning\\t3__fgvc_aircraft__family__linear_probe__k4__s1.npz",
+  "log_csv_file": "D:\\KHTN\\Year_3\\Period 1\\XLA\\Project-CLIP\\clip-image-classification\\results\\tuning\\t3__fgvc_aircraft__family__linear_probe__k4__s1_log.csv",
+  "grid_results": [
+    {
+      "C": 0.001,
+      "val_top1": 8.0,
+      "val_mpca": 1.4285714285714286,
+      "n_iter": 30,
+      "converged": true
+    },
+    {
+      "C": 0.01,
+      "val_top1": 8.0,
+      "val_mpca": 1.4285714285714286,
+      "n_iter": 3,
+      "converged": true
+    },
+    {
+      "C": 0.1,
+      "val_top1": 8.0,
+      "val_mpca": 1.4285714285714286,
+      "n_iter": 9,
+      "converged": true
+    },
+    {
+      "C": 1.0,
+      "val_top1": 17.75,
+      "val_mpca": 8.839285714285714,
+      "n_iter": 15,
+      "converged": true
+    },
+    {
+      "C": 10.0,
+      "val_top1": 34.5,
+      "val_mpca": 29.077380952380953,
+      "n_iter": 48,
+      "converged": true
+    },
+    {
+      "C": 100.0,
+      "val_top1": 34.75,
+      "val_mpca": 32.20238095238095,
+      "n_iter": 67,
+      "converged": true
+    }
+  ]
+}
