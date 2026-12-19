@@ -1,0 +1,906 @@
+run_id,prefix,dataset,label_level,method,k_shot,seed,rank,true_label,pred_label,count,total_errors,num_samples
+base__caltech101__default__linear_probe__k16__s1,base,caltech101,default,linear_probe,16,1,1,ketch,schooner,8,134,2465
+base__caltech101__default__linear_probe__k16__s1,base,caltech101,default,linear_probe,16,1,2,lotus,water_lilly,7,134,2465
+base__caltech101__default__linear_probe__k16__s1,base,caltech101,default,linear_probe,16,1,3,crocodile_head,crocodile,5,134,2465
+base__caltech101__default__linear_probe__k16__s1,base,caltech101,default,linear_probe,16,1,4,chair,windsor_chair,4,134,2465
+base__caltech101__default__linear_probe__k16__s1,base,caltech101,default,linear_probe,16,1,5,lobster,crayfish,4,134,2465
+base__caltech101__default__linear_probe__k16__s2,base,caltech101,default,linear_probe,16,2,1,airplane,helicopter,24,146,2465
+base__caltech101__default__linear_probe__k16__s2,base,caltech101,default,linear_probe,16,2,2,ketch,schooner,8,146,2465
+base__caltech101__default__linear_probe__k16__s2,base,caltech101,default,linear_probe,16,2,3,chair,windsor_chair,5,146,2465
+base__caltech101__default__linear_probe__k16__s2,base,caltech101,default,linear_probe,16,2,4,cougar_face,cougar_body,4,146,2465
+base__caltech101__default__linear_probe__k16__s2,base,caltech101,default,linear_probe,16,2,5,crocodile_head,crocodile,4,146,2465
+base__caltech101__default__linear_probe__k16__s3,base,caltech101,default,linear_probe,16,3,1,ketch,schooner,12,145,2465
+base__caltech101__default__linear_probe__k16__s3,base,caltech101,default,linear_probe,16,3,2,crocodile_head,crocodile,6,145,2465
+base__caltech101__default__linear_probe__k16__s3,base,caltech101,default,linear_probe,16,3,3,lotus,water_lilly,6,145,2465
+base__caltech101__default__linear_probe__k16__s3,base,caltech101,default,linear_probe,16,3,4,chair,windsor_chair,5,145,2465
+base__caltech101__default__linear_probe__k16__s3,base,caltech101,default,linear_probe,16,3,5,crayfish,lobster,4,145,2465
+base__caltech101__default__linear_probe__k1__s1,base,caltech101,default,linear_probe,1,1,1,ketch,schooner,23,492,2465
+base__caltech101__default__linear_probe__k1__s1,base,caltech101,default,linear_probe,1,1,2,chair,windsor_chair,15,492,2465
+base__caltech101__default__linear_probe__k1__s1,base,caltech101,default,linear_probe,1,1,3,lotus,water_lilly,15,492,2465
+base__caltech101__default__linear_probe__k1__s1,base,caltech101,default,linear_probe,1,1,4,hedgehog,beaver,13,492,2465
+base__caltech101__default__linear_probe__k1__s1,base,caltech101,default,linear_probe,1,1,5,lamp,chandelier,13,492,2465
+base__caltech101__default__linear_probe__k1__s2,base,caltech101,default,linear_probe,1,2,1,airplane,helicopter,18,518,2465
+base__caltech101__default__linear_probe__k1__s2,base,caltech101,default,linear_probe,1,2,2,ketch,schooner,17,518,2465
+base__caltech101__default__linear_probe__k1__s2,base,caltech101,default,linear_probe,1,2,3,chair,windsor_chair,16,518,2465
+base__caltech101__default__linear_probe__k1__s2,base,caltech101,default,linear_probe,1,2,4,crocodile_head,crocodile,13,518,2465
+base__caltech101__default__linear_probe__k1__s2,base,caltech101,default,linear_probe,1,2,5,crayfish,lobster,11,518,2465
+base__caltech101__default__linear_probe__k1__s3,base,caltech101,default,linear_probe,1,3,1,chair,windsor_chair,13,505,2465
+base__caltech101__default__linear_probe__k1__s3,base,caltech101,default,linear_probe,1,3,2,cougar_body,cougar_face,12,505,2465
+base__caltech101__default__linear_probe__k1__s3,base,caltech101,default,linear_probe,1,3,3,ibis,flamingo,11,505,2465
+base__caltech101__default__linear_probe__k1__s3,base,caltech101,default,linear_probe,1,3,4,lamp,chandelier,11,505,2465
+base__caltech101__default__linear_probe__k1__s3,base,caltech101,default,linear_probe,1,3,5,saxophone,euphonium,11,505,2465
+base__caltech101__default__linear_probe__k2__s1,base,caltech101,default,linear_probe,2,1,1,ketch,schooner,20,339,2465
+base__caltech101__default__linear_probe__k2__s1,base,caltech101,default,linear_probe,2,1,2,chair,windsor_chair,17,339,2465
+base__caltech101__default__linear_probe__k2__s1,base,caltech101,default,linear_probe,2,1,3,flamingo_head,flamingo,12,339,2465
+base__caltech101__default__linear_probe__k2__s1,base,caltech101,default,linear_probe,2,1,4,crocodile_head,crocodile,11,339,2465
+base__caltech101__default__linear_probe__k2__s1,base,caltech101,default,linear_probe,2,1,5,lotus,water_lilly,10,339,2465
+base__caltech101__default__linear_probe__k2__s2,base,caltech101,default,linear_probe,2,2,1,ketch,schooner,16,357,2465
+base__caltech101__default__linear_probe__k2__s2,base,caltech101,default,linear_probe,2,2,2,chair,windsor_chair,14,357,2465
+base__caltech101__default__linear_probe__k2__s2,base,caltech101,default,linear_probe,2,2,3,airplane,helicopter,13,357,2465
+base__caltech101__default__linear_probe__k2__s2,base,caltech101,default,linear_probe,2,2,4,flamingo,flamingo_head,10,357,2465
+base__caltech101__default__linear_probe__k2__s2,base,caltech101,default,linear_probe,2,2,5,crocodile_head,crocodile,9,357,2465
+base__caltech101__default__linear_probe__k2__s3,base,caltech101,default,linear_probe,2,3,1,lotus,water_lilly,20,313,2465
+base__caltech101__default__linear_probe__k2__s3,base,caltech101,default,linear_probe,2,3,2,chair,windsor_chair,15,313,2465
+base__caltech101__default__linear_probe__k2__s3,base,caltech101,default,linear_probe,2,3,3,ketch,schooner,10,313,2465
+base__caltech101__default__linear_probe__k2__s3,base,caltech101,default,linear_probe,2,3,4,flamingo_head,flamingo,9,313,2465
+base__caltech101__default__linear_probe__k2__s3,base,caltech101,default,linear_probe,2,3,5,ibis,flamingo,8,313,2465
+base__caltech101__default__linear_probe__k4__s1,base,caltech101,default,linear_probe,4,1,1,ketch,schooner,15,245,2465
+base__caltech101__default__linear_probe__k4__s1,base,caltech101,default,linear_probe,4,1,2,chair,windsor_chair,12,245,2465
+base__caltech101__default__linear_probe__k4__s1,base,caltech101,default,linear_probe,4,1,3,crocodile_head,crocodile,11,245,2465
+base__caltech101__default__linear_probe__k4__s1,base,caltech101,default,linear_probe,4,1,4,lotus,water_lilly,8,245,2465
+base__caltech101__default__linear_probe__k4__s1,base,caltech101,default,linear_probe,4,1,5,saxophone,euphonium,7,245,2465
+base__caltech101__default__linear_probe__k4__s2,base,caltech101,default,linear_probe,4,2,1,airplane,helicopter,33,273,2465
+base__caltech101__default__linear_probe__k4__s2,base,caltech101,default,linear_probe,4,2,2,ketch,schooner,24,273,2465
+base__caltech101__default__linear_probe__k4__s2,base,caltech101,default,linear_probe,4,2,3,chair,windsor_chair,9,273,2465
+base__caltech101__default__linear_probe__k4__s2,base,caltech101,default,linear_probe,4,2,4,crocodile_head,crocodile,9,273,2465
+base__caltech101__default__linear_probe__k4__s2,base,caltech101,default,linear_probe,4,2,5,lotus,water_lilly,9,273,2465
+base__caltech101__default__linear_probe__k4__s3,base,caltech101,default,linear_probe,4,3,1,lotus,water_lilly,16,238,2465
+base__caltech101__default__linear_probe__k4__s3,base,caltech101,default,linear_probe,4,3,2,chair,windsor_chair,10,238,2465
+base__caltech101__default__linear_probe__k4__s3,base,caltech101,default,linear_probe,4,3,3,crocodile_head,crocodile,10,238,2465
+base__caltech101__default__linear_probe__k4__s3,base,caltech101,default,linear_probe,4,3,4,ketch,schooner,10,238,2465
+base__caltech101__default__linear_probe__k4__s3,base,caltech101,default,linear_probe,4,3,5,scorpion,crayfish,8,238,2465
+base__caltech101__default__linear_probe__k8__s1,base,caltech101,default,linear_probe,8,1,1,ketch,schooner,9,169,2465
+base__caltech101__default__linear_probe__k8__s1,base,caltech101,default,linear_probe,8,1,2,lotus,water_lilly,9,169,2465
+base__caltech101__default__linear_probe__k8__s1,base,caltech101,default,linear_probe,8,1,3,crocodile_head,crocodile,7,169,2465
+base__caltech101__default__linear_probe__k8__s1,base,caltech101,default,linear_probe,8,1,4,chair,windsor_chair,6,169,2465
+base__caltech101__default__linear_probe__k8__s1,base,caltech101,default,linear_probe,8,1,5,crocodile,crocodile_head,4,169,2465
+base__caltech101__default__linear_probe__k8__s2,base,caltech101,default,linear_probe,8,2,1,airplane,helicopter,22,190,2465
+base__caltech101__default__linear_probe__k8__s2,base,caltech101,default,linear_probe,8,2,2,ketch,schooner,16,190,2465
+base__caltech101__default__linear_probe__k8__s2,base,caltech101,default,linear_probe,8,2,3,chair,windsor_chair,9,190,2465
+base__caltech101__default__linear_probe__k8__s2,base,caltech101,default,linear_probe,8,2,4,lobster,crayfish,6,190,2465
+base__caltech101__default__linear_probe__k8__s2,base,caltech101,default,linear_probe,8,2,5,lotus,water_lilly,6,190,2465
+base__caltech101__default__linear_probe__k8__s3,base,caltech101,default,linear_probe,8,3,1,ketch,schooner,20,186,2465
+base__caltech101__default__linear_probe__k8__s3,base,caltech101,default,linear_probe,8,3,2,crocodile_head,crocodile,9,186,2465
+base__caltech101__default__linear_probe__k8__s3,base,caltech101,default,linear_probe,8,3,3,chair,windsor_chair,7,186,2465
+base__caltech101__default__linear_probe__k8__s3,base,caltech101,default,linear_probe,8,3,4,scorpion,crayfish,7,186,2465
+base__caltech101__default__linear_probe__k8__s3,base,caltech101,default,linear_probe,8,3,5,crayfish,lobster,6,186,2465
+base__caltech101__default__tip_adapter__k16__s1,base,caltech101,default,tip_adapter,16,1,1,ketch,schooner,23,159,2465
+base__caltech101__default__tip_adapter__k16__s1,base,caltech101,default,tip_adapter,16,1,2,chair,windsor_chair,15,159,2465
+base__caltech101__default__tip_adapter__k16__s1,base,caltech101,default,tip_adapter,16,1,3,flamingo_head,flamingo,7,159,2465
+base__caltech101__default__tip_adapter__k16__s1,base,caltech101,default,tip_adapter,16,1,4,lotus,water_lilly,7,159,2465
+base__caltech101__default__tip_adapter__k16__s1,base,caltech101,default,tip_adapter,16,1,5,crocodile_head,crocodile,6,159,2465
+base__caltech101__default__tip_adapter__k16__s2,base,caltech101,default,tip_adapter,16,2,1,ketch,schooner,25,162,2465
+base__caltech101__default__tip_adapter__k16__s2,base,caltech101,default,tip_adapter,16,2,2,chair,windsor_chair,14,162,2465
+base__caltech101__default__tip_adapter__k16__s2,base,caltech101,default,tip_adapter,16,2,3,lotus,water_lilly,10,162,2465
+base__caltech101__default__tip_adapter__k16__s2,base,caltech101,default,tip_adapter,16,2,4,crocodile_head,crocodile,9,162,2465
+base__caltech101__default__tip_adapter__k16__s2,base,caltech101,default,tip_adapter,16,2,5,lobster,crayfish,6,162,2465
+base__caltech101__default__tip_adapter__k16__s3,base,caltech101,default,tip_adapter,16,3,1,ketch,schooner,28,172,2465
+base__caltech101__default__tip_adapter__k16__s3,base,caltech101,default,tip_adapter,16,3,2,chair,windsor_chair,14,172,2465
+base__caltech101__default__tip_adapter__k16__s3,base,caltech101,default,tip_adapter,16,3,3,lotus,water_lilly,11,172,2465
+base__caltech101__default__tip_adapter__k16__s3,base,caltech101,default,tip_adapter,16,3,4,crocodile_head,crocodile,10,172,2465
+base__caltech101__default__tip_adapter__k16__s3,base,caltech101,default,tip_adapter,16,3,5,airplane,helicopter,6,172,2465
+base__caltech101__default__tip_adapter__k1__s1,base,caltech101,default,tip_adapter,1,1,1,ketch,schooner,28,218,2465
+base__caltech101__default__tip_adapter__k1__s1,base,caltech101,default,tip_adapter,1,1,2,face,cougar_face,20,218,2465
+base__caltech101__default__tip_adapter__k1__s1,base,caltech101,default,tip_adapter,1,1,3,chair,windsor_chair,14,218,2465
+base__caltech101__default__tip_adapter__k1__s1,base,caltech101,default,tip_adapter,1,1,4,airplane,cougar_body,13,218,2465
+base__caltech101__default__tip_adapter__k1__s1,base,caltech101,default,tip_adapter,1,1,5,crocodile_head,crocodile,13,218,2465
+base__caltech101__default__tip_adapter__k1__s2,base,caltech101,default,tip_adapter,1,2,1,ketch,schooner,28,225,2465
+base__caltech101__default__tip_adapter__k1__s2,base,caltech101,default,tip_adapter,1,2,2,face,cougar_face,24,225,2465
+base__caltech101__default__tip_adapter__k1__s2,base,caltech101,default,tip_adapter,1,2,3,airplane,cougar_body,13,225,2465
+base__caltech101__default__tip_adapter__k1__s2,base,caltech101,default,tip_adapter,1,2,4,chair,windsor_chair,12,225,2465
+base__caltech101__default__tip_adapter__k1__s2,base,caltech101,default,tip_adapter,1,2,5,crocodile_head,crocodile,12,225,2465
+base__caltech101__default__tip_adapter__k1__s3,base,caltech101,default,tip_adapter,1,3,1,ketch,schooner,27,210,2465
+base__caltech101__default__tip_adapter__k1__s3,base,caltech101,default,tip_adapter,1,3,2,face,cougar_face,17,210,2465
+base__caltech101__default__tip_adapter__k1__s3,base,caltech101,default,tip_adapter,1,3,3,airplane,cougar_body,13,210,2465
+base__caltech101__default__tip_adapter__k1__s3,base,caltech101,default,tip_adapter,1,3,4,chair,windsor_chair,11,210,2465
+base__caltech101__default__tip_adapter__k1__s3,base,caltech101,default,tip_adapter,1,3,5,crocodile_head,crocodile,10,210,2465
+base__caltech101__default__tip_adapter__k2__s1,base,caltech101,default,tip_adapter,2,1,1,ketch,schooner,31,203,2465
+base__caltech101__default__tip_adapter__k2__s1,base,caltech101,default,tip_adapter,2,1,2,chair,windsor_chair,14,203,2465
+base__caltech101__default__tip_adapter__k2__s1,base,caltech101,default,tip_adapter,2,1,3,face,cougar_face,13,203,2465
+base__caltech101__default__tip_adapter__k2__s1,base,caltech101,default,tip_adapter,2,1,4,crocodile_head,crocodile,9,203,2465
+base__caltech101__default__tip_adapter__k2__s1,base,caltech101,default,tip_adapter,2,1,5,lotus,water_lilly,8,203,2465
+base__caltech101__default__tip_adapter__k2__s2,base,caltech101,default,tip_adapter,2,2,1,ketch,schooner,25,205,2465
+base__caltech101__default__tip_adapter__k2__s2,base,caltech101,default,tip_adapter,2,2,2,chair,windsor_chair,14,205,2465
+base__caltech101__default__tip_adapter__k2__s2,base,caltech101,default,tip_adapter,2,2,3,crocodile_head,crocodile,13,205,2465
+base__caltech101__default__tip_adapter__k2__s2,base,caltech101,default,tip_adapter,2,2,4,flamingo,flamingo_head,13,205,2465
+base__caltech101__default__tip_adapter__k2__s2,base,caltech101,default,tip_adapter,2,2,5,face,cougar_face,10,205,2465
+base__caltech101__default__tip_adapter__k2__s3,base,caltech101,default,tip_adapter,2,3,1,ketch,schooner,23,196,2465
+base__caltech101__default__tip_adapter__k2__s3,base,caltech101,default,tip_adapter,2,3,2,lotus,water_lilly,15,196,2465
+base__caltech101__default__tip_adapter__k2__s3,base,caltech101,default,tip_adapter,2,3,3,chair,windsor_chair,14,196,2465
+base__caltech101__default__tip_adapter__k2__s3,base,caltech101,default,tip_adapter,2,3,4,crocodile_head,crocodile,10,196,2465
+base__caltech101__default__tip_adapter__k2__s3,base,caltech101,default,tip_adapter,2,3,5,airplane,cougar_body,9,196,2465
+base__caltech101__default__tip_adapter__k4__s1,base,caltech101,default,tip_adapter,4,1,1,ketch,schooner,28,182,2465
+base__caltech101__default__tip_adapter__k4__s1,base,caltech101,default,tip_adapter,4,1,2,chair,windsor_chair,15,182,2465
+base__caltech101__default__tip_adapter__k4__s1,base,caltech101,default,tip_adapter,4,1,3,crocodile_head,crocodile,13,182,2465
+base__caltech101__default__tip_adapter__k4__s1,base,caltech101,default,tip_adapter,4,1,4,lotus,water_lilly,9,182,2465
+base__caltech101__default__tip_adapter__k4__s1,base,caltech101,default,tip_adapter,4,1,5,lobster,crayfish,6,182,2465
+base__caltech101__default__tip_adapter__k4__s2,base,caltech101,default,tip_adapter,4,2,1,ketch,schooner,29,211,2465
+base__caltech101__default__tip_adapter__k4__s2,base,caltech101,default,tip_adapter,4,2,2,chair,windsor_chair,14,211,2465
+base__caltech101__default__tip_adapter__k4__s2,base,caltech101,default,tip_adapter,4,2,3,airplane,cougar_body,12,211,2465
+base__caltech101__default__tip_adapter__k4__s2,base,caltech101,default,tip_adapter,4,2,4,face,cougar_face,11,211,2465
+base__caltech101__default__tip_adapter__k4__s2,base,caltech101,default,tip_adapter,4,2,5,crocodile_head,crocodile,11,211,2465
+base__caltech101__default__tip_adapter__k4__s3,base,caltech101,default,tip_adapter,4,3,1,ketch,schooner,26,176,2465
+base__caltech101__default__tip_adapter__k4__s3,base,caltech101,default,tip_adapter,4,3,2,chair,windsor_chair,13,176,2465
+base__caltech101__default__tip_adapter__k4__s3,base,caltech101,default,tip_adapter,4,3,3,lotus,water_lilly,12,176,2465
+base__caltech101__default__tip_adapter__k4__s3,base,caltech101,default,tip_adapter,4,3,4,crocodile_head,crocodile,11,176,2465
+base__caltech101__default__tip_adapter__k4__s3,base,caltech101,default,tip_adapter,4,3,5,flamingo,flamingo_head,6,176,2465
+base__caltech101__default__tip_adapter__k8__s1,base,caltech101,default,tip_adapter,8,1,1,ketch,schooner,26,180,2465
+base__caltech101__default__tip_adapter__k8__s1,base,caltech101,default,tip_adapter,8,1,2,chair,windsor_chair,13,180,2465
+base__caltech101__default__tip_adapter__k8__s1,base,caltech101,default,tip_adapter,8,1,3,lotus,water_lilly,10,180,2465
+base__caltech101__default__tip_adapter__k8__s1,base,caltech101,default,tip_adapter,8,1,4,face,cougar_face,8,180,2465
+base__caltech101__default__tip_adapter__k8__s1,base,caltech101,default,tip_adapter,8,1,5,crocodile_head,crocodile,8,180,2465
+base__caltech101__default__tip_adapter__k8__s2,base,caltech101,default,tip_adapter,8,2,1,ketch,schooner,29,188,2465
+base__caltech101__default__tip_adapter__k8__s2,base,caltech101,default,tip_adapter,8,2,2,chair,windsor_chair,18,188,2465
+base__caltech101__default__tip_adapter__k8__s2,base,caltech101,default,tip_adapter,8,2,3,lotus,water_lilly,13,188,2465
+base__caltech101__default__tip_adapter__k8__s2,base,caltech101,default,tip_adapter,8,2,4,crocodile_head,crocodile,12,188,2465
+base__caltech101__default__tip_adapter__k8__s2,base,caltech101,default,tip_adapter,8,2,5,lobster,crayfish,8,188,2465
+base__caltech101__default__tip_adapter__k8__s3,base,caltech101,default,tip_adapter,8,3,1,ketch,schooner,25,178,2465
+base__caltech101__default__tip_adapter__k8__s3,base,caltech101,default,tip_adapter,8,3,2,chair,windsor_chair,13,178,2465
+base__caltech101__default__tip_adapter__k8__s3,base,caltech101,default,tip_adapter,8,3,3,crocodile_head,crocodile,11,178,2465
+base__caltech101__default__tip_adapter__k8__s3,base,caltech101,default,tip_adapter,8,3,4,lotus,water_lilly,9,178,2465
+base__caltech101__default__tip_adapter__k8__s3,base,caltech101,default,tip_adapter,8,3,5,airplane,cougar_body,6,178,2465
+base__caltech101__default__zero_shot__k0__s0,base,caltech101,default,zero_shot,0,0,1,ketch,schooner,29,229,2465
+base__caltech101__default__zero_shot__k0__s0,base,caltech101,default,zero_shot,0,0,2,face,cougar_face,24,229,2465
+base__caltech101__default__zero_shot__k0__s0,base,caltech101,default,zero_shot,0,0,3,airplane,cougar_body,14,229,2465
+base__caltech101__default__zero_shot__k0__s0,base,caltech101,default,zero_shot,0,0,4,chair,windsor_chair,12,229,2465
+base__caltech101__default__zero_shot__k0__s0,base,caltech101,default,zero_shot,0,0,5,flamingo,flamingo_head,11,229,2465
+base__cifar10__default__linear_probe__k16__s1,base,cifar10,default,linear_probe,16,1,1,dog,cat,340,1752,10000
+base__cifar10__default__linear_probe__k16__s1,base,cifar10,default,linear_probe,16,1,2,bird,frog,270,1752,10000
+base__cifar10__default__linear_probe__k16__s1,base,cifar10,default,linear_probe,16,1,3,deer,frog,191,1752,10000
+base__cifar10__default__linear_probe__k16__s1,base,cifar10,default,linear_probe,16,1,4,airplane,frog,182,1752,10000
+base__cifar10__default__linear_probe__k16__s1,base,cifar10,default,linear_probe,16,1,5,cat,frog,150,1752,10000
+base__cifar10__default__linear_probe__k16__s2,base,cifar10,default,linear_probe,16,2,1,bird,frog,168,1217,10000
+base__cifar10__default__linear_probe__k16__s2,base,cifar10,default,linear_probe,16,2,2,dog,cat,155,1217,10000
+base__cifar10__default__linear_probe__k16__s2,base,cifar10,default,linear_probe,16,2,3,bird,deer,93,1217,10000
+base__cifar10__default__linear_probe__k16__s2,base,cifar10,default,linear_probe,16,2,4,cat,frog,85,1217,10000
+base__cifar10__default__linear_probe__k16__s2,base,cifar10,default,linear_probe,16,2,5,cat,dog,80,1217,10000
+base__cifar10__default__linear_probe__k16__s3,base,cifar10,default,linear_probe,16,3,1,dog,cat,114,1039,10000
+base__cifar10__default__linear_probe__k16__s3,base,cifar10,default,linear_probe,16,3,2,cat,dog,84,1039,10000
+base__cifar10__default__linear_probe__k16__s3,base,cifar10,default,linear_probe,16,3,3,bird,deer,69,1039,10000
+base__cifar10__default__linear_probe__k16__s3,base,cifar10,default,linear_probe,16,3,4,bird,frog,66,1039,10000
+base__cifar10__default__linear_probe__k16__s3,base,cifar10,default,linear_probe,16,3,5,bird,cat,64,1039,10000
+base__cifar10__default__linear_probe__k1__s1,base,cifar10,default,linear_probe,1,1,1,deer,frog,385,3230,10000
+base__cifar10__default__linear_probe__k1__s1,base,cifar10,default,linear_probe,1,1,2,bird,frog,375,3230,10000
+base__cifar10__default__linear_probe__k1__s1,base,cifar10,default,linear_probe,1,1,3,truck,automobile,265,3230,10000
+base__cifar10__default__linear_probe__k1__s1,base,cifar10,default,linear_probe,1,1,4,dog,cat,220,3230,10000
+base__cifar10__default__linear_probe__k1__s1,base,cifar10,default,linear_probe,1,1,5,cat,dog,154,3230,10000
+base__cifar10__default__linear_probe__k1__s2,base,cifar10,default,linear_probe,1,2,1,truck,automobile,388,4160,10000
+base__cifar10__default__linear_probe__k1__s2,base,cifar10,default,linear_probe,1,2,2,frog,deer,354,4160,10000
+base__cifar10__default__linear_probe__k1__s2,base,cifar10,default,linear_probe,1,2,3,frog,bird,352,4160,10000
+base__cifar10__default__linear_probe__k1__s2,base,cifar10,default,linear_probe,1,2,4,bird,deer,311,4160,10000
+base__cifar10__default__linear_probe__k1__s2,base,cifar10,default,linear_probe,1,2,5,bird,frog,310,4160,10000
+base__cifar10__default__linear_probe__k1__s3,base,cifar10,default,linear_probe,1,3,1,cat,dog,734,3477,10000
+base__cifar10__default__linear_probe__k1__s3,base,cifar10,default,linear_probe,1,3,2,airplane,ship,235,3477,10000
+base__cifar10__default__linear_probe__k1__s3,base,cifar10,default,linear_probe,1,3,3,deer,frog,197,3477,10000
+base__cifar10__default__linear_probe__k1__s3,base,cifar10,default,linear_probe,1,3,4,truck,automobile,166,3477,10000
+base__cifar10__default__linear_probe__k1__s3,base,cifar10,default,linear_probe,1,3,5,deer,horse,153,3477,10000
+base__cifar10__default__linear_probe__k2__s1,base,cifar10,default,linear_probe,2,1,1,dog,cat,501,2182,10000
+base__cifar10__default__linear_probe__k2__s1,base,cifar10,default,linear_probe,2,1,2,truck,automobile,104,2182,10000
+base__cifar10__default__linear_probe__k2__s1,base,cifar10,default,linear_probe,2,1,3,dog,horse,98,2182,10000
+base__cifar10__default__linear_probe__k2__s1,base,cifar10,default,linear_probe,2,1,4,deer,bird,96,2182,10000
+base__cifar10__default__linear_probe__k2__s1,base,cifar10,default,linear_probe,2,1,5,bird,frog,94,2182,10000
+base__cifar10__default__linear_probe__k2__s2,base,cifar10,default,linear_probe,2,2,1,bird,frog,412,2739,10000
+base__cifar10__default__linear_probe__k2__s2,base,cifar10,default,linear_probe,2,2,2,truck,automobile,327,2739,10000
+base__cifar10__default__linear_probe__k2__s2,base,cifar10,default,linear_probe,2,2,3,dog,cat,218,2739,10000
+base__cifar10__default__linear_probe__k2__s2,base,cifar10,default,linear_probe,2,2,4,frog,cat,183,2739,10000
+base__cifar10__default__linear_probe__k2__s2,base,cifar10,default,linear_probe,2,2,5,bird,deer,165,2739,10000
+base__cifar10__default__linear_probe__k2__s3,base,cifar10,default,linear_probe,2,3,1,cat,dog,709,2926,10000
+base__cifar10__default__linear_probe__k2__s3,base,cifar10,default,linear_probe,2,3,2,deer,horse,250,2926,10000
+base__cifar10__default__linear_probe__k2__s3,base,cifar10,default,linear_probe,2,3,3,frog,deer,210,2926,10000
+base__cifar10__default__linear_probe__k2__s3,base,cifar10,default,linear_probe,2,3,4,cat,frog,172,2926,10000
+base__cifar10__default__linear_probe__k2__s3,base,cifar10,default,linear_probe,2,3,5,bird,frog,140,2926,10000
+base__cifar10__default__linear_probe__k4__s1,base,cifar10,default,linear_probe,4,1,1,dog,cat,557,2317,10000
+base__cifar10__default__linear_probe__k4__s1,base,cifar10,default,linear_probe,4,1,2,deer,horse,306,2317,10000
+base__cifar10__default__linear_probe__k4__s1,base,cifar10,default,linear_probe,4,1,3,bird,frog,193,2317,10000
+base__cifar10__default__linear_probe__k4__s1,base,cifar10,default,linear_probe,4,1,4,deer,frog,133,2317,10000
+base__cifar10__default__linear_probe__k4__s1,base,cifar10,default,linear_probe,4,1,5,dog,horse,90,2317,10000
+base__cifar10__default__linear_probe__k4__s2,base,cifar10,default,linear_probe,4,2,1,dog,cat,359,1820,10000
+base__cifar10__default__linear_probe__k4__s2,base,cifar10,default,linear_probe,4,2,2,bird,frog,176,1820,10000
+base__cifar10__default__linear_probe__k4__s2,base,cifar10,default,linear_probe,4,2,3,truck,automobile,169,1820,10000
+base__cifar10__default__linear_probe__k4__s2,base,cifar10,default,linear_probe,4,2,4,deer,frog,88,1820,10000
+base__cifar10__default__linear_probe__k4__s2,base,cifar10,default,linear_probe,4,2,5,deer,horse,74,1820,10000
+base__cifar10__default__linear_probe__k4__s3,base,cifar10,default,linear_probe,4,3,1,cat,dog,688,2315,10000
+base__cifar10__default__linear_probe__k4__s3,base,cifar10,default,linear_probe,4,3,2,deer,horse,140,2315,10000
+base__cifar10__default__linear_probe__k4__s3,base,cifar10,default,linear_probe,4,3,3,frog,deer,123,2315,10000
+base__cifar10__default__linear_probe__k4__s3,base,cifar10,default,linear_probe,4,3,4,bird,deer,104,2315,10000
+base__cifar10__default__linear_probe__k4__s3,base,cifar10,default,linear_probe,4,3,5,bird,frog,102,2315,10000
+base__cifar10__default__linear_probe__k8__s1,base,cifar10,default,linear_probe,8,1,1,bird,frog,143,1278,10000
+base__cifar10__default__linear_probe__k8__s1,base,cifar10,default,linear_probe,8,1,2,dog,cat,110,1278,10000
+base__cifar10__default__linear_probe__k8__s1,base,cifar10,default,linear_probe,8,1,3,cat,frog,97,1278,10000
+base__cifar10__default__linear_probe__k8__s1,base,cifar10,default,linear_probe,8,1,4,deer,frog,97,1278,10000
+base__cifar10__default__linear_probe__k8__s1,base,cifar10,default,linear_probe,8,1,5,truck,automobile,89,1278,10000
+base__cifar10__default__linear_probe__k8__s2,base,cifar10,default,linear_probe,8,2,1,bird,frog,171,1279,10000
+base__cifar10__default__linear_probe__k8__s2,base,cifar10,default,linear_probe,8,2,2,dog,cat,153,1279,10000
+base__cifar10__default__linear_probe__k8__s2,base,cifar10,default,linear_probe,8,2,3,deer,frog,102,1279,10000
+base__cifar10__default__linear_probe__k8__s2,base,cifar10,default,linear_probe,8,2,4,cat,frog,77,1279,10000
+base__cifar10__default__linear_probe__k8__s2,base,cifar10,default,linear_probe,8,2,5,cat,dog,60,1279,10000
+base__cifar10__default__linear_probe__k8__s3,base,cifar10,default,linear_probe,8,3,1,cat,dog,276,1420,10000
+base__cifar10__default__linear_probe__k8__s3,base,cifar10,default,linear_probe,8,3,2,bird,deer,114,1420,10000
+base__cifar10__default__linear_probe__k8__s3,base,cifar10,default,linear_probe,8,3,3,dog,cat,109,1420,10000
+base__cifar10__default__linear_probe__k8__s3,base,cifar10,default,linear_probe,8,3,4,bird,cat,87,1420,10000
+base__cifar10__default__linear_probe__k8__s3,base,cifar10,default,linear_probe,8,3,5,frog,cat,77,1420,10000
+base__cifar10__default__tip_adapter__k16__s1,base,cifar10,default,tip_adapter,16,1,1,deer,horse,137,1170,10000
+base__cifar10__default__tip_adapter__k16__s1,base,cifar10,default,tip_adapter,16,1,2,frog,bird,105,1170,10000
+base__cifar10__default__tip_adapter__k16__s1,base,cifar10,default,tip_adapter,16,1,3,frog,cat,84,1170,10000
+base__cifar10__default__tip_adapter__k16__s1,base,cifar10,default,tip_adapter,16,1,4,cat,dog,83,1170,10000
+base__cifar10__default__tip_adapter__k16__s1,base,cifar10,default,tip_adapter,16,1,5,dog,cat,63,1170,10000
+base__cifar10__default__tip_adapter__k16__s2,base,cifar10,default,tip_adapter,16,2,1,deer,horse,101,983,10000
+base__cifar10__default__tip_adapter__k16__s2,base,cifar10,default,tip_adapter,16,2,2,dog,cat,85,983,10000
+base__cifar10__default__tip_adapter__k16__s2,base,cifar10,default,tip_adapter,16,2,3,frog,cat,81,983,10000
+base__cifar10__default__tip_adapter__k16__s2,base,cifar10,default,tip_adapter,16,2,4,airplane,bird,80,983,10000
+base__cifar10__default__tip_adapter__k16__s2,base,cifar10,default,tip_adapter,16,2,5,cat,dog,75,983,10000
+base__cifar10__default__tip_adapter__k16__s3,base,cifar10,default,tip_adapter,16,3,1,deer,horse,116,1008,10000
+base__cifar10__default__tip_adapter__k16__s3,base,cifar10,default,tip_adapter,16,3,2,cat,dog,90,1008,10000
+base__cifar10__default__tip_adapter__k16__s3,base,cifar10,default,tip_adapter,16,3,3,frog,cat,76,1008,10000
+base__cifar10__default__tip_adapter__k16__s3,base,cifar10,default,tip_adapter,16,3,4,airplane,bird,65,1008,10000
+base__cifar10__default__tip_adapter__k16__s3,base,cifar10,default,tip_adapter,16,3,5,dog,cat,60,1008,10000
+base__cifar10__default__tip_adapter__k1__s1,base,cifar10,default,tip_adapter,1,1,1,deer,horse,137,1170,10000
+base__cifar10__default__tip_adapter__k1__s1,base,cifar10,default,tip_adapter,1,1,2,frog,bird,105,1170,10000
+base__cifar10__default__tip_adapter__k1__s1,base,cifar10,default,tip_adapter,1,1,3,frog,cat,84,1170,10000
+base__cifar10__default__tip_adapter__k1__s1,base,cifar10,default,tip_adapter,1,1,4,cat,dog,83,1170,10000
+base__cifar10__default__tip_adapter__k1__s1,base,cifar10,default,tip_adapter,1,1,5,dog,cat,63,1170,10000
+base__cifar10__default__tip_adapter__k1__s2,base,cifar10,default,tip_adapter,1,2,1,frog,bird,146,1177,10000
+base__cifar10__default__tip_adapter__k1__s2,base,cifar10,default,tip_adapter,1,2,2,deer,horse,133,1177,10000
+base__cifar10__default__tip_adapter__k1__s2,base,cifar10,default,tip_adapter,1,2,3,frog,cat,90,1177,10000
+base__cifar10__default__tip_adapter__k1__s2,base,cifar10,default,tip_adapter,1,2,4,cat,dog,76,1177,10000
+base__cifar10__default__tip_adapter__k1__s2,base,cifar10,default,tip_adapter,1,2,5,dog,cat,70,1177,10000
+base__cifar10__default__tip_adapter__k1__s3,base,cifar10,default,tip_adapter,1,3,1,deer,horse,137,1170,10000
+base__cifar10__default__tip_adapter__k1__s3,base,cifar10,default,tip_adapter,1,3,2,frog,bird,105,1170,10000
+base__cifar10__default__tip_adapter__k1__s3,base,cifar10,default,tip_adapter,1,3,3,frog,cat,84,1170,10000
+base__cifar10__default__tip_adapter__k1__s3,base,cifar10,default,tip_adapter,1,3,4,cat,dog,83,1170,10000
+base__cifar10__default__tip_adapter__k1__s3,base,cifar10,default,tip_adapter,1,3,5,dog,cat,63,1170,10000
+base__cifar10__default__tip_adapter__k2__s1,base,cifar10,default,tip_adapter,2,1,1,deer,horse,137,1170,10000
+base__cifar10__default__tip_adapter__k2__s1,base,cifar10,default,tip_adapter,2,1,2,frog,bird,105,1170,10000
+base__cifar10__default__tip_adapter__k2__s1,base,cifar10,default,tip_adapter,2,1,3,frog,cat,84,1170,10000
+base__cifar10__default__tip_adapter__k2__s1,base,cifar10,default,tip_adapter,2,1,4,cat,dog,83,1170,10000
+base__cifar10__default__tip_adapter__k2__s1,base,cifar10,default,tip_adapter,2,1,5,dog,cat,63,1170,10000
+base__cifar10__default__tip_adapter__k2__s2,base,cifar10,default,tip_adapter,2,2,1,deer,horse,137,1170,10000
+base__cifar10__default__tip_adapter__k2__s2,base,cifar10,default,tip_adapter,2,2,2,frog,bird,105,1170,10000
+base__cifar10__default__tip_adapter__k2__s2,base,cifar10,default,tip_adapter,2,2,3,frog,cat,84,1170,10000
+base__cifar10__default__tip_adapter__k2__s2,base,cifar10,default,tip_adapter,2,2,4,cat,dog,83,1170,10000
+base__cifar10__default__tip_adapter__k2__s2,base,cifar10,default,tip_adapter,2,2,5,dog,cat,63,1170,10000
+base__cifar10__default__tip_adapter__k2__s3,base,cifar10,default,tip_adapter,2,3,1,deer,horse,137,1170,10000
+base__cifar10__default__tip_adapter__k2__s3,base,cifar10,default,tip_adapter,2,3,2,frog,bird,105,1170,10000
+base__cifar10__default__tip_adapter__k2__s3,base,cifar10,default,tip_adapter,2,3,3,frog,cat,84,1170,10000
+base__cifar10__default__tip_adapter__k2__s3,base,cifar10,default,tip_adapter,2,3,4,cat,dog,83,1170,10000
+base__cifar10__default__tip_adapter__k2__s3,base,cifar10,default,tip_adapter,2,3,5,dog,cat,63,1170,10000
+base__cifar10__default__tip_adapter__k4__s1,base,cifar10,default,tip_adapter,4,1,1,deer,horse,137,1170,10000
+base__cifar10__default__tip_adapter__k4__s1,base,cifar10,default,tip_adapter,4,1,2,frog,bird,105,1170,10000
+base__cifar10__default__tip_adapter__k4__s1,base,cifar10,default,tip_adapter,4,1,3,frog,cat,84,1170,10000
+base__cifar10__default__tip_adapter__k4__s1,base,cifar10,default,tip_adapter,4,1,4,cat,dog,83,1170,10000
+base__cifar10__default__tip_adapter__k4__s1,base,cifar10,default,tip_adapter,4,1,5,dog,cat,63,1170,10000
+base__cifar10__default__tip_adapter__k4__s2,base,cifar10,default,tip_adapter,4,2,1,deer,horse,137,1170,10000
+base__cifar10__default__tip_adapter__k4__s2,base,cifar10,default,tip_adapter,4,2,2,frog,bird,105,1170,10000
+base__cifar10__default__tip_adapter__k4__s2,base,cifar10,default,tip_adapter,4,2,3,frog,cat,84,1170,10000
+base__cifar10__default__tip_adapter__k4__s2,base,cifar10,default,tip_adapter,4,2,4,cat,dog,83,1170,10000
+base__cifar10__default__tip_adapter__k4__s2,base,cifar10,default,tip_adapter,4,2,5,dog,cat,63,1170,10000
+base__cifar10__default__tip_adapter__k4__s3,base,cifar10,default,tip_adapter,4,3,1,deer,horse,137,1170,10000
+base__cifar10__default__tip_adapter__k4__s3,base,cifar10,default,tip_adapter,4,3,2,frog,bird,105,1170,10000
+base__cifar10__default__tip_adapter__k4__s3,base,cifar10,default,tip_adapter,4,3,3,frog,cat,84,1170,10000
+base__cifar10__default__tip_adapter__k4__s3,base,cifar10,default,tip_adapter,4,3,4,cat,dog,83,1170,10000
+base__cifar10__default__tip_adapter__k4__s3,base,cifar10,default,tip_adapter,4,3,5,dog,cat,63,1170,10000
+base__cifar10__default__tip_adapter__k8__s1,base,cifar10,default,tip_adapter,8,1,1,deer,horse,137,1170,10000
+base__cifar10__default__tip_adapter__k8__s1,base,cifar10,default,tip_adapter,8,1,2,frog,bird,105,1170,10000
+base__cifar10__default__tip_adapter__k8__s1,base,cifar10,default,tip_adapter,8,1,3,frog,cat,84,1170,10000
+base__cifar10__default__tip_adapter__k8__s1,base,cifar10,default,tip_adapter,8,1,4,cat,dog,83,1170,10000
+base__cifar10__default__tip_adapter__k8__s1,base,cifar10,default,tip_adapter,8,1,5,dog,cat,63,1170,10000
+base__cifar10__default__tip_adapter__k8__s2,base,cifar10,default,tip_adapter,8,2,1,deer,horse,124,1049,10000
+base__cifar10__default__tip_adapter__k8__s2,base,cifar10,default,tip_adapter,8,2,2,frog,cat,96,1049,10000
+base__cifar10__default__tip_adapter__k8__s2,base,cifar10,default,tip_adapter,8,2,3,dog,cat,82,1049,10000
+base__cifar10__default__tip_adapter__k8__s2,base,cifar10,default,tip_adapter,8,2,4,airplane,bird,77,1049,10000
+base__cifar10__default__tip_adapter__k8__s2,base,cifar10,default,tip_adapter,8,2,5,cat,dog,71,1049,10000
+base__cifar10__default__tip_adapter__k8__s3,base,cifar10,default,tip_adapter,8,3,1,deer,horse,137,1170,10000
+base__cifar10__default__tip_adapter__k8__s3,base,cifar10,default,tip_adapter,8,3,2,frog,bird,105,1170,10000
+base__cifar10__default__tip_adapter__k8__s3,base,cifar10,default,tip_adapter,8,3,3,frog,cat,84,1170,10000
+base__cifar10__default__tip_adapter__k8__s3,base,cifar10,default,tip_adapter,8,3,4,cat,dog,83,1170,10000
+base__cifar10__default__tip_adapter__k8__s3,base,cifar10,default,tip_adapter,8,3,5,dog,cat,63,1170,10000
+base__cifar10__default__zero_shot__k0__s0,base,cifar10,default,zero_shot,0,0,1,deer,horse,137,1170,10000
+base__cifar10__default__zero_shot__k0__s0,base,cifar10,default,zero_shot,0,0,2,frog,bird,105,1170,10000
+base__cifar10__default__zero_shot__k0__s0,base,cifar10,default,zero_shot,0,0,3,frog,cat,84,1170,10000
+base__cifar10__default__zero_shot__k0__s0,base,cifar10,default,zero_shot,0,0,4,cat,dog,83,1170,10000
+base__cifar10__default__zero_shot__k0__s0,base,cifar10,default,zero_shot,0,0,5,dog,cat,63,1170,10000
+base__fgvc_aircraft__variant__linear_probe__k16__s1,base,fgvc_aircraft,variant,linear_probe,16,1,1,BAE 146-200,BAE 146-300,19,1996,3333
+base__fgvc_aircraft__variant__linear_probe__k16__s1,base,fgvc_aircraft,variant,linear_probe,16,1,2,Gulfstream V,Gulfstream IV,14,1996,3333
+base__fgvc_aircraft__variant__linear_probe__k16__s1,base,fgvc_aircraft,variant,linear_probe,16,1,3,C-47,DC-3,13,1996,3333
+base__fgvc_aircraft__variant__linear_probe__k16__s1,base,fgvc_aircraft,variant,linear_probe,16,1,4,E-190,E-195,13,1996,3333
+base__fgvc_aircraft__variant__linear_probe__k16__s1,base,fgvc_aircraft,variant,linear_probe,16,1,5,DC-3,C-47,12,1996,3333
+base__fgvc_aircraft__variant__linear_probe__k16__s2,base,fgvc_aircraft,variant,linear_probe,16,2,1,C-47,DC-3,15,2054,3333
+base__fgvc_aircraft__variant__linear_probe__k16__s2,base,fgvc_aircraft,variant,linear_probe,16,2,2,Gulfstream V,Gulfstream IV,14,2054,3333
+base__fgvc_aircraft__variant__linear_probe__k16__s2,base,fgvc_aircraft,variant,linear_probe,16,2,3,DC-3,C-47,14,2054,3333
+base__fgvc_aircraft__variant__linear_probe__k16__s2,base,fgvc_aircraft,variant,linear_probe,16,2,4,MD-90,MD-80,10,2054,3333
+base__fgvc_aircraft__variant__linear_probe__k16__s2,base,fgvc_aircraft,variant,linear_probe,16,2,5,ATR-72,ATR-42,10,2054,3333
+base__fgvc_aircraft__variant__linear_probe__k16__s3,base,fgvc_aircraft,variant,linear_probe,16,3,1,Gulfstream V,Gulfstream IV,15,2080,3333
+base__fgvc_aircraft__variant__linear_probe__k16__s3,base,fgvc_aircraft,variant,linear_probe,16,3,2,DC-3,C-47,11,2080,3333
+base__fgvc_aircraft__variant__linear_probe__k16__s3,base,fgvc_aircraft,variant,linear_probe,16,3,3,C-47,DC-3,11,2080,3333
+base__fgvc_aircraft__variant__linear_probe__k16__s3,base,fgvc_aircraft,variant,linear_probe,16,3,4,Gulfstream IV,Gulfstream V,11,2080,3333
+base__fgvc_aircraft__variant__linear_probe__k16__s3,base,fgvc_aircraft,variant,linear_probe,16,3,5,Cessna 525,Cessna 560,10,2080,3333
+base__fgvc_aircraft__variant__linear_probe__k1__s1,base,fgvc_aircraft,variant,linear_probe,1,1,1,PA-28,DR-400,24,2804,3333
+base__fgvc_aircraft__variant__linear_probe__k1__s1,base,fgvc_aircraft,variant,linear_probe,1,1,2,Dornier 328,Fokker 50,19,2804,3333
+base__fgvc_aircraft__variant__linear_probe__k1__s1,base,fgvc_aircraft,variant,linear_probe,1,1,3,SR-20,DR-400,19,2804,3333
+base__fgvc_aircraft__variant__linear_probe__k1__s1,base,fgvc_aircraft,variant,linear_probe,1,1,4,F/A-18,F-16A/B,18,2804,3333
+base__fgvc_aircraft__variant__linear_probe__k1__s1,base,fgvc_aircraft,variant,linear_probe,1,1,5,Cessna 172,DR-400,17,2804,3333
+base__fgvc_aircraft__variant__linear_probe__k1__s2,base,fgvc_aircraft,variant,linear_probe,1,2,1,Spitfire,DHC-1,32,2880,3333
+base__fgvc_aircraft__variant__linear_probe__k1__s2,base,fgvc_aircraft,variant,linear_probe,1,2,2,Eurofighter Typhoon,Tornado,23,2880,3333
+base__fgvc_aircraft__variant__linear_probe__k1__s2,base,fgvc_aircraft,variant,linear_probe,1,2,3,Cessna 525,Cessna 560,22,2880,3333
+base__fgvc_aircraft__variant__linear_probe__k1__s2,base,fgvc_aircraft,variant,linear_probe,1,2,4,A340-500,A380,19,2880,3333
+base__fgvc_aircraft__variant__linear_probe__k1__s2,base,fgvc_aircraft,variant,linear_probe,1,2,5,F/A-18,F-16A/B,15,2880,3333
+base__fgvc_aircraft__variant__linear_probe__k1__s3,base,fgvc_aircraft,variant,linear_probe,1,3,1,Gulfstream IV,Falcon 2000,22,2799,3333
+base__fgvc_aircraft__variant__linear_probe__k1__s3,base,fgvc_aircraft,variant,linear_probe,1,3,2,DR-400,Cessna 172,22,2799,3333
+base__fgvc_aircraft__variant__linear_probe__k1__s3,base,fgvc_aircraft,variant,linear_probe,1,3,3,Gulfstream V,Falcon 2000,19,2799,3333
+base__fgvc_aircraft__variant__linear_probe__k1__s3,base,fgvc_aircraft,variant,linear_probe,1,3,4,PA-28,Cessna 172,19,2799,3333
+base__fgvc_aircraft__variant__linear_probe__k1__s3,base,fgvc_aircraft,variant,linear_probe,1,3,5,BAE-125,Falcon 2000,19,2799,3333
+base__fgvc_aircraft__variant__linear_probe__k2__s1,base,fgvc_aircraft,variant,linear_probe,2,1,1,A340-500,747-400,23,2698,3333
+base__fgvc_aircraft__variant__linear_probe__k2__s1,base,fgvc_aircraft,variant,linear_probe,2,1,2,A380,747-400,20,2698,3333
+base__fgvc_aircraft__variant__linear_probe__k2__s1,base,fgvc_aircraft,variant,linear_probe,2,1,3,BAE-125,Model B200,18,2698,3333
+base__fgvc_aircraft__variant__linear_probe__k2__s1,base,fgvc_aircraft,variant,linear_probe,2,1,4,707-320,L-1011,17,2698,3333
+base__fgvc_aircraft__variant__linear_probe__k2__s1,base,fgvc_aircraft,variant,linear_probe,2,1,5,DC-10,L-1011,17,2698,3333
+base__fgvc_aircraft__variant__linear_probe__k2__s2,base,fgvc_aircraft,variant,linear_probe,2,2,1,Spitfire,DHC-1,23,2667,3333
+base__fgvc_aircraft__variant__linear_probe__k2__s2,base,fgvc_aircraft,variant,linear_probe,2,2,2,ATR-42,Fokker 50,17,2667,3333
+base__fgvc_aircraft__variant__linear_probe__k2__s2,base,fgvc_aircraft,variant,linear_probe,2,2,3,Dornier 328,Fokker 50,16,2667,3333
+base__fgvc_aircraft__variant__linear_probe__k2__s2,base,fgvc_aircraft,variant,linear_probe,2,2,4,A340-500,A380,16,2667,3333
+base__fgvc_aircraft__variant__linear_probe__k2__s2,base,fgvc_aircraft,variant,linear_probe,2,2,5,Fokker 70,737-900,15,2667,3333
+base__fgvc_aircraft__variant__linear_probe__k2__s3,base,fgvc_aircraft,variant,linear_probe,2,3,1,Tornado,Eurofighter Typhoon,16,2623,3333
+base__fgvc_aircraft__variant__linear_probe__k2__s3,base,fgvc_aircraft,variant,linear_probe,2,3,2,Gulfstream V,Gulfstream IV,15,2623,3333
+base__fgvc_aircraft__variant__linear_probe__k2__s3,base,fgvc_aircraft,variant,linear_probe,2,3,3,Fokker 70,737-900,15,2623,3333
+base__fgvc_aircraft__variant__linear_probe__k2__s3,base,fgvc_aircraft,variant,linear_probe,2,3,4,PA-28,SR-20,14,2623,3333
+base__fgvc_aircraft__variant__linear_probe__k2__s3,base,fgvc_aircraft,variant,linear_probe,2,3,5,Global Express,Falcon 2000,14,2623,3333
+base__fgvc_aircraft__variant__linear_probe__k4__s1,base,fgvc_aircraft,variant,linear_probe,4,1,1,DC-3,DC-6,13,2462,3333
+base__fgvc_aircraft__variant__linear_probe__k4__s1,base,fgvc_aircraft,variant,linear_probe,4,1,2,767-400,757-300,12,2462,3333
+base__fgvc_aircraft__variant__linear_probe__k4__s1,base,fgvc_aircraft,variant,linear_probe,4,1,3,Falcon 900,Falcon 2000,12,2462,3333
+base__fgvc_aircraft__variant__linear_probe__k4__s1,base,fgvc_aircraft,variant,linear_probe,4,1,4,Global Express,Falcon 2000,11,2462,3333
+base__fgvc_aircraft__variant__linear_probe__k4__s1,base,fgvc_aircraft,variant,linear_probe,4,1,5,ATR-42,ATR-72,9,2462,3333
+base__fgvc_aircraft__variant__linear_probe__k4__s2,base,fgvc_aircraft,variant,linear_probe,4,2,1,Fokker 70,737-900,14,2517,3333
+base__fgvc_aircraft__variant__linear_probe__k4__s2,base,fgvc_aircraft,variant,linear_probe,4,2,2,Cessna 208,Cessna 172,13,2517,3333
+base__fgvc_aircraft__variant__linear_probe__k4__s2,base,fgvc_aircraft,variant,linear_probe,4,2,3,707-320,DC-8,11,2517,3333
+base__fgvc_aircraft__variant__linear_probe__k4__s2,base,fgvc_aircraft,variant,linear_probe,4,2,4,Dornier 328,Fokker 50,11,2517,3333
+base__fgvc_aircraft__variant__linear_probe__k4__s2,base,fgvc_aircraft,variant,linear_probe,4,2,5,737-900,767-400,11,2517,3333
+base__fgvc_aircraft__variant__linear_probe__k4__s3,base,fgvc_aircraft,variant,linear_probe,4,3,1,Fokker 70,737-900,15,2507,3333
+base__fgvc_aircraft__variant__linear_probe__k4__s3,base,fgvc_aircraft,variant,linear_probe,4,3,2,DR-400,PA-28,15,2507,3333
+base__fgvc_aircraft__variant__linear_probe__k4__s3,base,fgvc_aircraft,variant,linear_probe,4,3,3,Tornado,Eurofighter Typhoon,13,2507,3333
+base__fgvc_aircraft__variant__linear_probe__k4__s3,base,fgvc_aircraft,variant,linear_probe,4,3,4,Cessna 525,Cessna 560,13,2507,3333
+base__fgvc_aircraft__variant__linear_probe__k4__s3,base,fgvc_aircraft,variant,linear_probe,4,3,5,DC-3,C-47,12,2507,3333
+base__fgvc_aircraft__variant__linear_probe__k8__s1,base,fgvc_aircraft,variant,linear_probe,8,1,1,C-47,DC-3,12,2236,3333
+base__fgvc_aircraft__variant__linear_probe__k8__s1,base,fgvc_aircraft,variant,linear_probe,8,1,2,Gulfstream V,Gulfstream IV,12,2236,3333
+base__fgvc_aircraft__variant__linear_probe__k8__s1,base,fgvc_aircraft,variant,linear_probe,8,1,3,Cessna 560,Cessna 525,11,2236,3333
+base__fgvc_aircraft__variant__linear_probe__k8__s1,base,fgvc_aircraft,variant,linear_probe,8,1,4,Gulfstream IV,Gulfstream V,10,2236,3333
+base__fgvc_aircraft__variant__linear_probe__k8__s1,base,fgvc_aircraft,variant,linear_probe,8,1,5,707-320,DC-8,9,2236,3333
+base__fgvc_aircraft__variant__linear_probe__k8__s2,base,fgvc_aircraft,variant,linear_probe,8,2,1,Gulfstream V,Gulfstream IV,14,2294,3333
+base__fgvc_aircraft__variant__linear_probe__k8__s2,base,fgvc_aircraft,variant,linear_probe,8,2,2,ERJ 135,ERJ 145,12,2294,3333
+base__fgvc_aircraft__variant__linear_probe__k8__s2,base,fgvc_aircraft,variant,linear_probe,8,2,3,DC-3,C-47,12,2294,3333
+base__fgvc_aircraft__variant__linear_probe__k8__s2,base,fgvc_aircraft,variant,linear_probe,8,2,4,DHC-6,Cessna 208,11,2294,3333
+base__fgvc_aircraft__variant__linear_probe__k8__s2,base,fgvc_aircraft,variant,linear_probe,8,2,5,Cessna 208,Cessna 172,11,2294,3333
+base__fgvc_aircraft__variant__linear_probe__k8__s3,base,fgvc_aircraft,variant,linear_probe,8,3,1,Gulfstream IV,Gulfstream V,16,2257,3333
+base__fgvc_aircraft__variant__linear_probe__k8__s3,base,fgvc_aircraft,variant,linear_probe,8,3,2,Cessna 525,Cessna 560,11,2257,3333
+base__fgvc_aircraft__variant__linear_probe__k8__s3,base,fgvc_aircraft,variant,linear_probe,8,3,3,DR-400,PA-28,11,2257,3333
+base__fgvc_aircraft__variant__linear_probe__k8__s3,base,fgvc_aircraft,variant,linear_probe,8,3,4,DC-3,DC-6,10,2257,3333
+base__fgvc_aircraft__variant__linear_probe__k8__s3,base,fgvc_aircraft,variant,linear_probe,8,3,5,Fokker 50,ATR-42,9,2257,3333
+base__fgvc_aircraft__variant__tip_adapter__k16__s1,base,fgvc_aircraft,variant,tip_adapter,16,1,1,Gulfstream IV,Gulfstream V,27,2406,3333
+base__fgvc_aircraft__variant__tip_adapter__k16__s1,base,fgvc_aircraft,variant,tip_adapter,16,1,2,ATR-42,ATR-72,24,2406,3333
+base__fgvc_aircraft__variant__tip_adapter__k16__s1,base,fgvc_aircraft,variant,tip_adapter,16,1,3,DR-400,SR-20,23,2406,3333
+base__fgvc_aircraft__variant__tip_adapter__k16__s1,base,fgvc_aircraft,variant,tip_adapter,16,1,4,PA-28,SR-20,17,2406,3333
+base__fgvc_aircraft__variant__tip_adapter__k16__s1,base,fgvc_aircraft,variant,tip_adapter,16,1,5,BAE-125,Cessna 525,17,2406,3333
+base__fgvc_aircraft__variant__tip_adapter__k16__s2,base,fgvc_aircraft,variant,tip_adapter,16,2,1,DR-400,SR-20,25,2443,3333
+base__fgvc_aircraft__variant__tip_adapter__k16__s2,base,fgvc_aircraft,variant,tip_adapter,16,2,2,PA-28,SR-20,21,2443,3333
+base__fgvc_aircraft__variant__tip_adapter__k16__s2,base,fgvc_aircraft,variant,tip_adapter,16,2,3,707-320,DC-8,18,2443,3333
+base__fgvc_aircraft__variant__tip_adapter__k16__s2,base,fgvc_aircraft,variant,tip_adapter,16,2,4,Gulfstream IV,Gulfstream V,17,2443,3333
+base__fgvc_aircraft__variant__tip_adapter__k16__s2,base,fgvc_aircraft,variant,tip_adapter,16,2,5,Tornado,Eurofighter Typhoon,17,2443,3333
+base__fgvc_aircraft__variant__tip_adapter__k16__s3,base,fgvc_aircraft,variant,tip_adapter,16,3,1,Gulfstream IV,Gulfstream V,27,2447,3333
+base__fgvc_aircraft__variant__tip_adapter__k16__s3,base,fgvc_aircraft,variant,tip_adapter,16,3,2,DR-400,SR-20,23,2447,3333
+base__fgvc_aircraft__variant__tip_adapter__k16__s3,base,fgvc_aircraft,variant,tip_adapter,16,3,3,ATR-42,ATR-72,19,2447,3333
+base__fgvc_aircraft__variant__tip_adapter__k16__s3,base,fgvc_aircraft,variant,tip_adapter,16,3,4,737-500,737-600,19,2447,3333
+base__fgvc_aircraft__variant__tip_adapter__k16__s3,base,fgvc_aircraft,variant,tip_adapter,16,3,5,A319,737-600,19,2447,3333
+base__fgvc_aircraft__variant__tip_adapter__k1__s1,base,fgvc_aircraft,variant,tip_adapter,1,1,1,SR-20,Cessna 525,26,2649,3333
+base__fgvc_aircraft__variant__tip_adapter__k1__s1,base,fgvc_aircraft,variant,tip_adapter,1,1,2,DR-400,Model B200,24,2649,3333
+base__fgvc_aircraft__variant__tip_adapter__k1__s1,base,fgvc_aircraft,variant,tip_adapter,1,1,3,Falcon 900,Falcon 2000,18,2649,3333
+base__fgvc_aircraft__variant__tip_adapter__k1__s1,base,fgvc_aircraft,variant,tip_adapter,1,1,4,BAE-125,Cessna 560,18,2649,3333
+base__fgvc_aircraft__variant__tip_adapter__k1__s1,base,fgvc_aircraft,variant,tip_adapter,1,1,5,A330-300,A330-200,17,2649,3333
+base__fgvc_aircraft__variant__tip_adapter__k1__s2,base,fgvc_aircraft,variant,tip_adapter,1,2,1,Cessna 525,Cessna 560,27,2644,3333
+base__fgvc_aircraft__variant__tip_adapter__k1__s2,base,fgvc_aircraft,variant,tip_adapter,1,2,2,BAE-125,Cessna 560,22,2644,3333
+base__fgvc_aircraft__variant__tip_adapter__k1__s2,base,fgvc_aircraft,variant,tip_adapter,1,2,3,ERJ 145,CRJ-900,21,2644,3333
+base__fgvc_aircraft__variant__tip_adapter__k1__s2,base,fgvc_aircraft,variant,tip_adapter,1,2,4,Gulfstream V,Gulfstream IV,21,2644,3333
+base__fgvc_aircraft__variant__tip_adapter__k1__s2,base,fgvc_aircraft,variant,tip_adapter,1,2,5,A340-500,A380,21,2644,3333
+base__fgvc_aircraft__variant__tip_adapter__k1__s3,base,fgvc_aircraft,variant,tip_adapter,1,3,1,Cessna 525,Cessna 560,30,2626,3333
+base__fgvc_aircraft__variant__tip_adapter__k1__s3,base,fgvc_aircraft,variant,tip_adapter,1,3,2,Falcon 900,Falcon 2000,21,2626,3333
+base__fgvc_aircraft__variant__tip_adapter__k1__s3,base,fgvc_aircraft,variant,tip_adapter,1,3,3,DR-400,Model B200,21,2626,3333
+base__fgvc_aircraft__variant__tip_adapter__k1__s3,base,fgvc_aircraft,variant,tip_adapter,1,3,4,DC-3,DC-6,17,2626,3333
+base__fgvc_aircraft__variant__tip_adapter__k1__s3,base,fgvc_aircraft,variant,tip_adapter,1,3,5,ATR-42,ATR-72,17,2626,3333
+base__fgvc_aircraft__variant__tip_adapter__k2__s1,base,fgvc_aircraft,variant,tip_adapter,2,1,1,Gulfstream V,Gulfstream IV,21,2578,3333
+base__fgvc_aircraft__variant__tip_adapter__k2__s1,base,fgvc_aircraft,variant,tip_adapter,2,1,2,Falcon 900,Falcon 2000,21,2578,3333
+base__fgvc_aircraft__variant__tip_adapter__k2__s1,base,fgvc_aircraft,variant,tip_adapter,2,1,3,Dornier 328,ATR-72,19,2578,3333
+base__fgvc_aircraft__variant__tip_adapter__k2__s1,base,fgvc_aircraft,variant,tip_adapter,2,1,4,ERJ 135,CRJ-700,18,2578,3333
+base__fgvc_aircraft__variant__tip_adapter__k2__s1,base,fgvc_aircraft,variant,tip_adapter,2,1,5,ATR-42,ATR-72,17,2578,3333
+base__fgvc_aircraft__variant__tip_adapter__k2__s2,base,fgvc_aircraft,variant,tip_adapter,2,2,1,Cessna 525,Cessna 560,28,2595,3333
+base__fgvc_aircraft__variant__tip_adapter__k2__s2,base,fgvc_aircraft,variant,tip_adapter,2,2,2,BAE-125,Cessna 560,27,2595,3333
+base__fgvc_aircraft__variant__tip_adapter__k2__s2,base,fgvc_aircraft,variant,tip_adapter,2,2,3,A340-500,A380,19,2595,3333
+base__fgvc_aircraft__variant__tip_adapter__k2__s2,base,fgvc_aircraft,variant,tip_adapter,2,2,4,Gulfstream IV,Gulfstream V,18,2595,3333
+base__fgvc_aircraft__variant__tip_adapter__k2__s2,base,fgvc_aircraft,variant,tip_adapter,2,2,5,DC-3,DC-6,17,2595,3333
+base__fgvc_aircraft__variant__tip_adapter__k2__s3,base,fgvc_aircraft,variant,tip_adapter,2,3,1,Cessna 525,Cessna 560,30,2594,3333
+base__fgvc_aircraft__variant__tip_adapter__k2__s3,base,fgvc_aircraft,variant,tip_adapter,2,3,2,Falcon 900,Falcon 2000,20,2594,3333
+base__fgvc_aircraft__variant__tip_adapter__k2__s3,base,fgvc_aircraft,variant,tip_adapter,2,3,3,DC-3,DC-6,19,2594,3333
+base__fgvc_aircraft__variant__tip_adapter__k2__s3,base,fgvc_aircraft,variant,tip_adapter,2,3,4,ATR-42,ATR-72,19,2594,3333
+base__fgvc_aircraft__variant__tip_adapter__k2__s3,base,fgvc_aircraft,variant,tip_adapter,2,3,5,Gulfstream V,Gulfstream IV,19,2594,3333
+base__fgvc_aircraft__variant__tip_adapter__k4__s1,base,fgvc_aircraft,variant,tip_adapter,4,1,1,Falcon 900,Falcon 2000,23,2514,3333
+base__fgvc_aircraft__variant__tip_adapter__k4__s1,base,fgvc_aircraft,variant,tip_adapter,4,1,2,Global Express,Falcon 2000,21,2514,3333
+base__fgvc_aircraft__variant__tip_adapter__k4__s1,base,fgvc_aircraft,variant,tip_adapter,4,1,3,Cessna 560,Cessna 525,19,2514,3333
+base__fgvc_aircraft__variant__tip_adapter__k4__s1,base,fgvc_aircraft,variant,tip_adapter,4,1,4,Gulfstream V,Gulfstream IV,18,2514,3333
+base__fgvc_aircraft__variant__tip_adapter__k4__s1,base,fgvc_aircraft,variant,tip_adapter,4,1,5,Challenger 600,Falcon 2000,18,2514,3333
+base__fgvc_aircraft__variant__tip_adapter__k4__s2,base,fgvc_aircraft,variant,tip_adapter,4,2,1,Cessna 525,Cessna 560,25,2536,3333
+base__fgvc_aircraft__variant__tip_adapter__k4__s2,base,fgvc_aircraft,variant,tip_adapter,4,2,2,BAE-125,Cessna 560,24,2536,3333
+base__fgvc_aircraft__variant__tip_adapter__k4__s2,base,fgvc_aircraft,variant,tip_adapter,4,2,3,DR-400,Cessna 172,21,2536,3333
+base__fgvc_aircraft__variant__tip_adapter__k4__s2,base,fgvc_aircraft,variant,tip_adapter,4,2,4,Falcon 900,Falcon 2000,20,2536,3333
+base__fgvc_aircraft__variant__tip_adapter__k4__s2,base,fgvc_aircraft,variant,tip_adapter,4,2,5,PA-28,Cessna 172,19,2536,3333
+base__fgvc_aircraft__variant__tip_adapter__k4__s3,base,fgvc_aircraft,variant,tip_adapter,4,3,1,Falcon 900,Falcon 2000,23,2527,3333
+base__fgvc_aircraft__variant__tip_adapter__k4__s3,base,fgvc_aircraft,variant,tip_adapter,4,3,2,Cessna 525,Cessna 560,20,2527,3333
+base__fgvc_aircraft__variant__tip_adapter__k4__s3,base,fgvc_aircraft,variant,tip_adapter,4,3,3,PA-28,Cessna 172,19,2527,3333
+base__fgvc_aircraft__variant__tip_adapter__k4__s3,base,fgvc_aircraft,variant,tip_adapter,4,3,4,DR-400,Cessna 172,18,2527,3333
+base__fgvc_aircraft__variant__tip_adapter__k4__s3,base,fgvc_aircraft,variant,tip_adapter,4,3,5,A340-600,A330-200,17,2527,3333
+base__fgvc_aircraft__variant__tip_adapter__k8__s1,base,fgvc_aircraft,variant,tip_adapter,8,1,1,Gulfstream IV,Gulfstream V,29,2443,3333
+base__fgvc_aircraft__variant__tip_adapter__k8__s1,base,fgvc_aircraft,variant,tip_adapter,8,1,2,CRJ-900,CRJ-700,21,2443,3333
+base__fgvc_aircraft__variant__tip_adapter__k8__s1,base,fgvc_aircraft,variant,tip_adapter,8,1,3,ERJ 135,CRJ-700,19,2443,3333
+base__fgvc_aircraft__variant__tip_adapter__k8__s1,base,fgvc_aircraft,variant,tip_adapter,8,1,4,Falcon 900,Falcon 2000,18,2443,3333
+base__fgvc_aircraft__variant__tip_adapter__k8__s1,base,fgvc_aircraft,variant,tip_adapter,8,1,5,Model B200,Cessna 525,17,2443,3333
+base__fgvc_aircraft__variant__tip_adapter__k8__s2,base,fgvc_aircraft,variant,tip_adapter,8,2,1,Gulfstream IV,Gulfstream V,18,2449,3333
+base__fgvc_aircraft__variant__tip_adapter__k8__s2,base,fgvc_aircraft,variant,tip_adapter,8,2,2,ERJ 145,CRJ-900,17,2449,3333
+base__fgvc_aircraft__variant__tip_adapter__k8__s2,base,fgvc_aircraft,variant,tip_adapter,8,2,3,Tornado,Eurofighter Typhoon,17,2449,3333
+base__fgvc_aircraft__variant__tip_adapter__k8__s2,base,fgvc_aircraft,variant,tip_adapter,8,2,4,Dornier 328,ATR-42,16,2449,3333
+base__fgvc_aircraft__variant__tip_adapter__k8__s2,base,fgvc_aircraft,variant,tip_adapter,8,2,5,Embraer Legacy 600,Global Express,16,2449,3333
+base__fgvc_aircraft__variant__tip_adapter__k8__s3,base,fgvc_aircraft,variant,tip_adapter,8,3,1,Gulfstream IV,Gulfstream V,24,2458,3333
+base__fgvc_aircraft__variant__tip_adapter__k8__s3,base,fgvc_aircraft,variant,tip_adapter,8,3,2,Falcon 900,Falcon 2000,21,2458,3333
+base__fgvc_aircraft__variant__tip_adapter__k8__s3,base,fgvc_aircraft,variant,tip_adapter,8,3,3,Model B200,Cessna 525,21,2458,3333
+base__fgvc_aircraft__variant__tip_adapter__k8__s3,base,fgvc_aircraft,variant,tip_adapter,8,3,4,ATR-42,ATR-72,19,2458,3333
+base__fgvc_aircraft__variant__tip_adapter__k8__s3,base,fgvc_aircraft,variant,tip_adapter,8,3,5,DR-400,Cessna 172,18,2458,3333
+base__fgvc_aircraft__variant__zero_shot__k0__s0,base,fgvc_aircraft,variant,zero_shot,0,0,1,DR-400,Model B200,28,2675,3333
+base__fgvc_aircraft__variant__zero_shot__k0__s0,base,fgvc_aircraft,variant,zero_shot,0,0,2,SR-20,Cessna 525,22,2675,3333
+base__fgvc_aircraft__variant__zero_shot__k0__s0,base,fgvc_aircraft,variant,zero_shot,0,0,3,DHC-1,Model B200,21,2675,3333
+base__fgvc_aircraft__variant__zero_shot__k0__s0,base,fgvc_aircraft,variant,zero_shot,0,0,4,Cessna 172,Cessna 208,20,2675,3333
+base__fgvc_aircraft__variant__zero_shot__k0__s0,base,fgvc_aircraft,variant,zero_shot,0,0,5,ERJ 135,CRJ-900,17,2675,3333
+base__flowers102__default__linear_probe__k16__s1,base,flowers102,default,linear_probe,16,1,1,canterbury bells,monkshood,7,125,2463
+base__flowers102__default__linear_probe__k16__s1,base,flowers102,default,linear_probe,16,1,2,petunia,garden phlox,5,125,2463
+base__flowers102__default__linear_probe__k16__s1,base,flowers102,default,linear_probe,16,1,3,cyclamen,siam tulip,4,125,2463
+base__flowers102__default__linear_probe__k16__s1,base,flowers102,default,linear_probe,16,1,4,barbeton daisy,english marigold,4,125,2463
+base__flowers102__default__linear_probe__k16__s1,base,flowers102,default,linear_probe,16,1,5,sword lily,bearded iris,3,125,2463
+base__flowers102__default__linear_probe__k16__s2,base,flowers102,default,linear_probe,16,2,1,canterbury bells,monkshood,6,104,2463
+base__flowers102__default__linear_probe__k16__s2,base,flowers102,default,linear_probe,16,2,2,petunia,garden phlox,4,104,2463
+base__flowers102__default__linear_probe__k16__s2,base,flowers102,default,linear_probe,16,2,3,sword lily,canna lily,3,104,2463
+base__flowers102__default__linear_probe__k16__s2,base,flowers102,default,linear_probe,16,2,4,sweet william,carnation,3,104,2463
+base__flowers102__default__linear_probe__k16__s2,base,flowers102,default,linear_probe,16,2,5,petunia,tree mallow,3,104,2463
+base__flowers102__default__linear_probe__k16__s3,base,flowers102,default,linear_probe,16,3,1,petunia,garden phlox,7,129,2463
+base__flowers102__default__linear_probe__k16__s3,base,flowers102,default,linear_probe,16,3,2,petunia,tree mallow,7,129,2463
+base__flowers102__default__linear_probe__k16__s3,base,flowers102,default,linear_probe,16,3,3,canterbury bells,monkshood,5,129,2463
+base__flowers102__default__linear_probe__k16__s3,base,flowers102,default,linear_probe,16,3,4,sword lily,canna lily,4,129,2463
+base__flowers102__default__linear_probe__k16__s3,base,flowers102,default,linear_probe,16,3,5,passion flower,clematis,2,129,2463
+base__flowers102__default__linear_probe__k1__s1,base,flowers102,default,linear_probe,1,1,1,lotus,water lily,27,855,2463
+base__flowers102__default__linear_probe__k1__s1,base,flowers102,default,linear_probe,1,1,2,petunia,thorn apple,18,855,2463
+base__flowers102__default__linear_probe__k1__s1,base,flowers102,default,linear_probe,1,1,3,common dandelion,colt's foot,16,855,2463
+base__flowers102__default__linear_probe__k1__s1,base,flowers102,default,linear_probe,1,1,4,pelargonium,monkshood,13,855,2463
+base__flowers102__default__linear_probe__k1__s1,base,flowers102,default,linear_probe,1,1,5,passion flower,artichoke,12,855,2463
+base__flowers102__default__linear_probe__k1__s2,base,flowers102,default,linear_probe,1,2,1,watercress,hibiscus,20,945,2463
+base__flowers102__default__linear_probe__k1__s2,base,flowers102,default,linear_probe,1,2,2,wallflower,californian poppy,18,945,2463
+base__flowers102__default__linear_probe__k1__s2,base,flowers102,default,linear_probe,1,2,3,petunia,silverbush,16,945,2463
+base__flowers102__default__linear_probe__k1__s2,base,flowers102,default,linear_probe,1,2,4,water lily,lotus,15,945,2463
+base__flowers102__default__linear_probe__k1__s2,base,flowers102,default,linear_probe,1,2,5,passion flower,king protea,14,945,2463
+base__flowers102__default__linear_probe__k1__s3,base,flowers102,default,linear_probe,1,3,1,lotus,water lily,37,885,2463
+base__flowers102__default__linear_probe__k1__s3,base,flowers102,default,linear_probe,1,3,2,petunia,tree mallow,26,885,2463
+base__flowers102__default__linear_probe__k1__s3,base,flowers102,default,linear_probe,1,3,3,passion flower,artichoke,14,885,2463
+base__flowers102__default__linear_probe__k1__s3,base,flowers102,default,linear_probe,1,3,4,columbine,windflower,14,885,2463
+base__flowers102__default__linear_probe__k1__s3,base,flowers102,default,linear_probe,1,3,5,colt's foot,common dandelion,12,885,2463
+base__flowers102__default__linear_probe__k2__s1,base,flowers102,default,linear_probe,2,1,1,water lily,lotus,16,503,2463
+base__flowers102__default__linear_probe__k2__s1,base,flowers102,default,linear_probe,2,1,2,lotus,water lily,10,503,2463
+base__flowers102__default__linear_probe__k2__s1,base,flowers102,default,linear_probe,2,1,3,hippeastrum,sword lily,8,503,2463
+base__flowers102__default__linear_probe__k2__s1,base,flowers102,default,linear_probe,2,1,4,watercress,primula,7,503,2463
+base__flowers102__default__linear_probe__k2__s1,base,flowers102,default,linear_probe,2,1,5,pelargonium,monkshood,7,503,2463
+base__flowers102__default__linear_probe__k2__s2,base,flowers102,default,linear_probe,2,2,1,cyclamen,siam tulip,14,511,2463
+base__flowers102__default__linear_probe__k2__s2,base,flowers102,default,linear_probe,2,2,2,watercress,hibiscus,14,511,2463
+base__flowers102__default__linear_probe__k2__s2,base,flowers102,default,linear_probe,2,2,3,petunia,silverbush,12,511,2463
+base__flowers102__default__linear_probe__k2__s2,base,flowers102,default,linear_probe,2,2,4,english marigold,gazania,10,511,2463
+base__flowers102__default__linear_probe__k2__s2,base,flowers102,default,linear_probe,2,2,5,water lily,lotus,9,511,2463
+base__flowers102__default__linear_probe__k2__s3,base,flowers102,default,linear_probe,2,3,1,petunia,tree mallow,23,563,2463
+base__flowers102__default__linear_probe__k2__s3,base,flowers102,default,linear_probe,2,3,2,lotus,water lily,13,563,2463
+base__flowers102__default__linear_probe__k2__s3,base,flowers102,default,linear_probe,2,3,3,water lily,lotus,10,563,2463
+base__flowers102__default__linear_probe__k2__s3,base,flowers102,default,linear_probe,2,3,4,sword lily,canna lily,7,563,2463
+base__flowers102__default__linear_probe__k2__s3,base,flowers102,default,linear_probe,2,3,5,sweet william,carnation,7,563,2463
+base__flowers102__default__linear_probe__k4__s1,base,flowers102,default,linear_probe,4,1,1,lotus,water lily,13,310,2463
+base__flowers102__default__linear_probe__k4__s1,base,flowers102,default,linear_probe,4,1,2,petunia,tree mallow,7,310,2463
+base__flowers102__default__linear_probe__k4__s1,base,flowers102,default,linear_probe,4,1,3,canterbury bells,monkshood,7,310,2463
+base__flowers102__default__linear_probe__k4__s1,base,flowers102,default,linear_probe,4,1,4,petunia,garden phlox,6,310,2463
+base__flowers102__default__linear_probe__k4__s1,base,flowers102,default,linear_probe,4,1,5,canna lily,trumpet creeper,6,310,2463
+base__flowers102__default__linear_probe__k4__s2,base,flowers102,default,linear_probe,4,2,1,lotus,water lily,9,276,2463
+base__flowers102__default__linear_probe__k4__s2,base,flowers102,default,linear_probe,4,2,2,cyclamen,siam tulip,8,276,2463
+base__flowers102__default__linear_probe__k4__s2,base,flowers102,default,linear_probe,4,2,3,cyclamen,spring crocus,6,276,2463
+base__flowers102__default__linear_probe__k4__s2,base,flowers102,default,linear_probe,4,2,4,canterbury bells,monkshood,6,276,2463
+base__flowers102__default__linear_probe__k4__s2,base,flowers102,default,linear_probe,4,2,5,petunia,tree mallow,5,276,2463
+base__flowers102__default__linear_probe__k4__s3,base,flowers102,default,linear_probe,4,3,1,petunia,tree mallow,23,328,2463
+base__flowers102__default__linear_probe__k4__s3,base,flowers102,default,linear_probe,4,3,2,lotus,water lily,10,328,2463
+base__flowers102__default__linear_probe__k4__s3,base,flowers102,default,linear_probe,4,3,3,sword lily,canna lily,8,328,2463
+base__flowers102__default__linear_probe__k4__s3,base,flowers102,default,linear_probe,4,3,4,petunia,garden phlox,7,328,2463
+base__flowers102__default__linear_probe__k4__s3,base,flowers102,default,linear_probe,4,3,5,canterbury bells,monkshood,6,328,2463
+base__flowers102__default__linear_probe__k8__s1,base,flowers102,default,linear_probe,8,1,1,sword lily,canna lily,6,193,2463
+base__flowers102__default__linear_probe__k8__s1,base,flowers102,default,linear_probe,8,1,2,canterbury bells,monkshood,6,193,2463
+base__flowers102__default__linear_probe__k8__s1,base,flowers102,default,linear_probe,8,1,3,mallow,camellia,6,193,2463
+base__flowers102__default__linear_probe__k8__s1,base,flowers102,default,linear_probe,8,1,4,cyclamen,siam tulip,5,193,2463
+base__flowers102__default__linear_probe__k8__s1,base,flowers102,default,linear_probe,8,1,5,sword lily,bearded iris,4,193,2463
+base__flowers102__default__linear_probe__k8__s2,base,flowers102,default,linear_probe,8,2,1,lotus,water lily,9,163,2463
+base__flowers102__default__linear_probe__k8__s2,base,flowers102,default,linear_probe,8,2,2,canterbury bells,monkshood,7,163,2463
+base__flowers102__default__linear_probe__k8__s2,base,flowers102,default,linear_probe,8,2,3,petunia,silverbush,5,163,2463
+base__flowers102__default__linear_probe__k8__s2,base,flowers102,default,linear_probe,8,2,4,sword lily,canna lily,3,163,2463
+base__flowers102__default__linear_probe__k8__s2,base,flowers102,default,linear_probe,8,2,5,bee balm,great masterwort,3,163,2463
+base__flowers102__default__linear_probe__k8__s3,base,flowers102,default,linear_probe,8,3,1,petunia,tree mallow,15,213,2463
+base__flowers102__default__linear_probe__k8__s3,base,flowers102,default,linear_probe,8,3,2,petunia,garden phlox,13,213,2463
+base__flowers102__default__linear_probe__k8__s3,base,flowers102,default,linear_probe,8,3,3,colt's foot,common dandelion,8,213,2463
+base__flowers102__default__linear_probe__k8__s3,base,flowers102,default,linear_probe,8,3,4,sword lily,canna lily,7,213,2463
+base__flowers102__default__linear_probe__k8__s3,base,flowers102,default,linear_probe,8,3,5,canterbury bells,monkshood,5,213,2463
+base__flowers102__default__tip_adapter__k16__s1,base,flowers102,default,tip_adapter,16,1,1,sword lily,canna lily,16,282,2463
+base__flowers102__default__tip_adapter__k16__s1,base,flowers102,default,tip_adapter,16,1,2,cape flower,gaura,15,282,2463
+base__flowers102__default__tip_adapter__k16__s1,base,flowers102,default,tip_adapter,16,1,3,petunia,tree mallow,11,282,2463
+base__flowers102__default__tip_adapter__k16__s1,base,flowers102,default,tip_adapter,16,1,4,petunia,silverbush,9,282,2463
+base__flowers102__default__tip_adapter__k16__s1,base,flowers102,default,tip_adapter,16,1,5,watercress,wallflower,8,282,2463
+base__flowers102__default__tip_adapter__k16__s2,base,flowers102,default,tip_adapter,16,2,1,sword lily,canna lily,14,258,2463
+base__flowers102__default__tip_adapter__k16__s2,base,flowers102,default,tip_adapter,16,2,2,petunia,silverbush,13,258,2463
+base__flowers102__default__tip_adapter__k16__s2,base,flowers102,default,tip_adapter,16,2,3,petunia,tree mallow,9,258,2463
+base__flowers102__default__tip_adapter__k16__s2,base,flowers102,default,tip_adapter,16,2,4,watercress,hibiscus,8,258,2463
+base__flowers102__default__tip_adapter__k16__s2,base,flowers102,default,tip_adapter,16,2,5,ball moss,siam tulip,8,258,2463
+base__flowers102__default__tip_adapter__k16__s3,base,flowers102,default,tip_adapter,16,3,1,petunia,tree mallow,21,311,2463
+base__flowers102__default__tip_adapter__k16__s3,base,flowers102,default,tip_adapter,16,3,2,cape flower,gaura,15,311,2463
+base__flowers102__default__tip_adapter__k16__s3,base,flowers102,default,tip_adapter,16,3,3,sword lily,canna lily,14,311,2463
+base__flowers102__default__tip_adapter__k16__s3,base,flowers102,default,tip_adapter,16,3,4,watercress,wallflower,12,311,2463
+base__flowers102__default__tip_adapter__k16__s3,base,flowers102,default,tip_adapter,16,3,5,watercress,californian poppy,8,311,2463
+base__flowers102__default__tip_adapter__k1__s1,base,flowers102,default,tip_adapter,1,1,1,petunia,mexican petunia,27,661,2463
+base__flowers102__default__tip_adapter__k1__s1,base,flowers102,default,tip_adapter,1,1,2,cape flower,gaura,26,661,2463
+base__flowers102__default__tip_adapter__k1__s1,base,flowers102,default,tip_adapter,1,1,3,watercress,californian poppy,20,661,2463
+base__flowers102__default__tip_adapter__k1__s1,base,flowers102,default,tip_adapter,1,1,4,sword lily,canna lily,17,661,2463
+base__flowers102__default__tip_adapter__k1__s1,base,flowers102,default,tip_adapter,1,1,5,thorn apple,morning glory,16,661,2463
+base__flowers102__default__tip_adapter__k1__s2,base,flowers102,default,tip_adapter,1,2,1,petunia,mexican petunia,27,689,2463
+base__flowers102__default__tip_adapter__k1__s2,base,flowers102,default,tip_adapter,1,2,2,cape flower,gaura,25,689,2463
+base__flowers102__default__tip_adapter__k1__s2,base,flowers102,default,tip_adapter,1,2,3,geranium,pelargonium,24,689,2463
+base__flowers102__default__tip_adapter__k1__s2,base,flowers102,default,tip_adapter,1,2,4,water lily,lotus,21,689,2463
+base__flowers102__default__tip_adapter__k1__s2,base,flowers102,default,tip_adapter,1,2,5,watercress,californian poppy,17,689,2463
+base__flowers102__default__tip_adapter__k1__s3,base,flowers102,default,tip_adapter,1,3,1,petunia,mexican petunia,34,655,2463
+base__flowers102__default__tip_adapter__k1__s3,base,flowers102,default,tip_adapter,1,3,2,cape flower,gaura,28,655,2463
+base__flowers102__default__tip_adapter__k1__s3,base,flowers102,default,tip_adapter,1,3,3,watercress,californian poppy,24,655,2463
+base__flowers102__default__tip_adapter__k1__s3,base,flowers102,default,tip_adapter,1,3,4,thorn apple,morning glory,19,655,2463
+base__flowers102__default__tip_adapter__k1__s3,base,flowers102,default,tip_adapter,1,3,5,geranium,pelargonium,19,655,2463
+base__flowers102__default__tip_adapter__k2__s1,base,flowers102,default,tip_adapter,2,1,1,petunia,mexican petunia,30,556,2463
+base__flowers102__default__tip_adapter__k2__s1,base,flowers102,default,tip_adapter,2,1,2,cape flower,gaura,29,556,2463
+base__flowers102__default__tip_adapter__k2__s1,base,flowers102,default,tip_adapter,2,1,3,thorn apple,morning glory,18,556,2463
+base__flowers102__default__tip_adapter__k2__s1,base,flowers102,default,tip_adapter,2,1,4,sword lily,canna lily,17,556,2463
+base__flowers102__default__tip_adapter__k2__s1,base,flowers102,default,tip_adapter,2,1,5,watercress,hibiscus,13,556,2463
+base__flowers102__default__tip_adapter__k2__s2,base,flowers102,default,tip_adapter,2,2,1,cape flower,gaura,26,584,2463
+base__flowers102__default__tip_adapter__k2__s2,base,flowers102,default,tip_adapter,2,2,2,petunia,mexican petunia,22,584,2463
+base__flowers102__default__tip_adapter__k2__s2,base,flowers102,default,tip_adapter,2,2,3,watercress,californian poppy,19,584,2463
+base__flowers102__default__tip_adapter__k2__s2,base,flowers102,default,tip_adapter,2,2,4,water lily,lotus,16,584,2463
+base__flowers102__default__tip_adapter__k2__s2,base,flowers102,default,tip_adapter,2,2,5,thorn apple,morning glory,15,584,2463
+base__flowers102__default__tip_adapter__k2__s3,base,flowers102,default,tip_adapter,2,3,1,petunia,mexican petunia,29,604,2463
+base__flowers102__default__tip_adapter__k2__s3,base,flowers102,default,tip_adapter,2,3,2,cape flower,gaura,29,604,2463
+base__flowers102__default__tip_adapter__k2__s3,base,flowers102,default,tip_adapter,2,3,3,watercress,californian poppy,23,604,2463
+base__flowers102__default__tip_adapter__k2__s3,base,flowers102,default,tip_adapter,2,3,4,sword lily,canna lily,16,604,2463
+base__flowers102__default__tip_adapter__k2__s3,base,flowers102,default,tip_adapter,2,3,5,thorn apple,morning glory,15,604,2463
+base__flowers102__default__tip_adapter__k4__s1,base,flowers102,default,tip_adapter,4,1,1,cape flower,gaura,31,441,2463
+base__flowers102__default__tip_adapter__k4__s1,base,flowers102,default,tip_adapter,4,1,2,sword lily,canna lily,16,441,2463
+base__flowers102__default__tip_adapter__k4__s1,base,flowers102,default,tip_adapter,4,1,3,watercress,wallflower,13,441,2463
+base__flowers102__default__tip_adapter__k4__s1,base,flowers102,default,tip_adapter,4,1,4,watercress,californian poppy,12,441,2463
+base__flowers102__default__tip_adapter__k4__s1,base,flowers102,default,tip_adapter,4,1,5,thorn apple,morning glory,12,441,2463
+base__flowers102__default__tip_adapter__k4__s2,base,flowers102,default,tip_adapter,4,2,1,cape flower,gaura,30,438,2463
+base__flowers102__default__tip_adapter__k4__s2,base,flowers102,default,tip_adapter,4,2,2,watercress,californian poppy,19,438,2463
+base__flowers102__default__tip_adapter__k4__s2,base,flowers102,default,tip_adapter,4,2,3,sword lily,canna lily,19,438,2463
+base__flowers102__default__tip_adapter__k4__s2,base,flowers102,default,tip_adapter,4,2,4,watercress,hibiscus,13,438,2463
+base__flowers102__default__tip_adapter__k4__s2,base,flowers102,default,tip_adapter,4,2,5,thorn apple,morning glory,13,438,2463
+base__flowers102__default__tip_adapter__k4__s3,base,flowers102,default,tip_adapter,4,3,1,cape flower,gaura,30,455,2463
+base__flowers102__default__tip_adapter__k4__s3,base,flowers102,default,tip_adapter,4,3,2,watercress,californian poppy,26,455,2463
+base__flowers102__default__tip_adapter__k4__s3,base,flowers102,default,tip_adapter,4,3,3,sword lily,canna lily,20,455,2463
+base__flowers102__default__tip_adapter__k4__s3,base,flowers102,default,tip_adapter,4,3,4,petunia,mexican petunia,15,455,2463
+base__flowers102__default__tip_adapter__k4__s3,base,flowers102,default,tip_adapter,4,3,5,thorn apple,giant white arum lily,12,455,2463
+base__flowers102__default__tip_adapter__k8__s1,base,flowers102,default,tip_adapter,8,1,1,cape flower,gaura,30,353,2463
+base__flowers102__default__tip_adapter__k8__s1,base,flowers102,default,tip_adapter,8,1,2,watercress,wallflower,16,353,2463
+base__flowers102__default__tip_adapter__k8__s1,base,flowers102,default,tip_adapter,8,1,3,sword lily,canna lily,14,353,2463
+base__flowers102__default__tip_adapter__k8__s1,base,flowers102,default,tip_adapter,8,1,4,watercress,hibiscus,10,353,2463
+base__flowers102__default__tip_adapter__k8__s1,base,flowers102,default,tip_adapter,8,1,5,watercress,californian poppy,9,353,2463
+base__flowers102__default__tip_adapter__k8__s2,base,flowers102,default,tip_adapter,8,2,1,cape flower,gaura,29,343,2463
+base__flowers102__default__tip_adapter__k8__s2,base,flowers102,default,tip_adapter,8,2,2,watercress,californian poppy,20,343,2463
+base__flowers102__default__tip_adapter__k8__s2,base,flowers102,default,tip_adapter,8,2,3,watercress,hibiscus,13,343,2463
+base__flowers102__default__tip_adapter__k8__s2,base,flowers102,default,tip_adapter,8,2,4,sword lily,canna lily,13,343,2463
+base__flowers102__default__tip_adapter__k8__s2,base,flowers102,default,tip_adapter,8,2,5,petunia,silverbush,8,343,2463
+base__flowers102__default__tip_adapter__k8__s3,base,flowers102,default,tip_adapter,8,3,1,cape flower,gaura,31,373,2463
+base__flowers102__default__tip_adapter__k8__s3,base,flowers102,default,tip_adapter,8,3,2,watercress,californian poppy,22,373,2463
+base__flowers102__default__tip_adapter__k8__s3,base,flowers102,default,tip_adapter,8,3,3,sword lily,canna lily,16,373,2463
+base__flowers102__default__tip_adapter__k8__s3,base,flowers102,default,tip_adapter,8,3,4,watercress,wallflower,10,373,2463
+base__flowers102__default__tip_adapter__k8__s3,base,flowers102,default,tip_adapter,8,3,5,petunia,garden phlox,9,373,2463
+base__flowers102__default__zero_shot__k0__s0,base,flowers102,default,zero_shot,0,0,1,petunia,mexican petunia,48,824,2463
+base__flowers102__default__zero_shot__k0__s0,base,flowers102,default,zero_shot,0,0,2,geranium,pelargonium,33,824,2463
+base__flowers102__default__zero_shot__k0__s0,base,flowers102,default,zero_shot,0,0,3,water lily,lotus,24,824,2463
+base__flowers102__default__zero_shot__k0__s0,base,flowers102,default,zero_shot,0,0,4,cape flower,gaura,23,824,2463
+base__flowers102__default__zero_shot__k0__s0,base,flowers102,default,zero_shot,0,0,5,marigold,english marigold,20,824,2463
+t2__cifar10_1_v6__default__linear_probe__k16__s1,t2,cifar10_1_v6,default,linear_probe,16,1,1,dog,cat,80,561,2000
+t2__cifar10_1_v6__default__linear_probe__k16__s1,t2,cifar10_1_v6,default,linear_probe,16,1,2,bird,frog,78,561,2000
+t2__cifar10_1_v6__default__linear_probe__k16__s1,t2,cifar10_1_v6,default,linear_probe,16,1,3,airplane,frog,76,561,2000
+t2__cifar10_1_v6__default__linear_probe__k16__s1,t2,cifar10_1_v6,default,linear_probe,16,1,4,deer,frog,62,561,2000
+t2__cifar10_1_v6__default__linear_probe__k16__s1,t2,cifar10_1_v6,default,linear_probe,16,1,5,cat,frog,40,561,2000
+t2__cifar10_1_v6__default__linear_probe__k16__s2,t2,cifar10_1_v6,default,linear_probe,16,2,1,bird,frog,49,399,2000
+t2__cifar10_1_v6__default__linear_probe__k16__s2,t2,cifar10_1_v6,default,linear_probe,16,2,2,automobile,truck,38,399,2000
+t2__cifar10_1_v6__default__linear_probe__k16__s2,t2,cifar10_1_v6,default,linear_probe,16,2,3,dog,cat,30,399,2000
+t2__cifar10_1_v6__default__linear_probe__k16__s2,t2,cifar10_1_v6,default,linear_probe,16,2,4,cat,frog,24,399,2000
+t2__cifar10_1_v6__default__linear_probe__k16__s2,t2,cifar10_1_v6,default,linear_probe,16,2,5,airplane,truck,23,399,2000
+t2__cifar10_1_v6__default__linear_probe__k16__s3,t2,cifar10_1_v6,default,linear_probe,16,3,1,dog,cat,30,332,2000
+t2__cifar10_1_v6__default__linear_probe__k16__s3,t2,cifar10_1_v6,default,linear_probe,16,3,2,bird,frog,27,332,2000
+t2__cifar10_1_v6__default__linear_probe__k16__s3,t2,cifar10_1_v6,default,linear_probe,16,3,3,automobile,truck,26,332,2000
+t2__cifar10_1_v6__default__linear_probe__k16__s3,t2,cifar10_1_v6,default,linear_probe,16,3,4,bird,deer,25,332,2000
+t2__cifar10_1_v6__default__linear_probe__k16__s3,t2,cifar10_1_v6,default,linear_probe,16,3,5,horse,cat,16,332,2000
+t2__cifar10_1_v6__default__linear_probe__k1__s1,t2,cifar10_1_v6,default,linear_probe,1,1,1,bird,frog,76,766,2000
+t2__cifar10_1_v6__default__linear_probe__k1__s1,t2,cifar10_1_v6,default,linear_probe,1,1,2,truck,automobile,64,766,2000
+t2__cifar10_1_v6__default__linear_probe__k1__s1,t2,cifar10_1_v6,default,linear_probe,1,1,3,deer,frog,60,766,2000
+t2__cifar10_1_v6__default__linear_probe__k1__s1,t2,cifar10_1_v6,default,linear_probe,1,1,4,dog,cat,53,766,2000
+t2__cifar10_1_v6__default__linear_probe__k1__s1,t2,cifar10_1_v6,default,linear_probe,1,1,5,dog,frog,39,766,2000
+t2__cifar10_1_v6__default__linear_probe__k1__s2,t2,cifar10_1_v6,default,linear_probe,1,2,1,frog,bird,86,972,2000
+t2__cifar10_1_v6__default__linear_probe__k1__s2,t2,cifar10_1_v6,default,linear_probe,1,2,2,bird,deer,68,972,2000
+t2__cifar10_1_v6__default__linear_probe__k1__s2,t2,cifar10_1_v6,default,linear_probe,1,2,3,truck,automobile,66,972,2000
+t2__cifar10_1_v6__default__linear_probe__k1__s2,t2,cifar10_1_v6,default,linear_probe,1,2,4,frog,deer,59,972,2000
+t2__cifar10_1_v6__default__linear_probe__k1__s2,t2,cifar10_1_v6,default,linear_probe,1,2,5,bird,frog,50,972,2000
+t2__cifar10_1_v6__default__linear_probe__k1__s3,t2,cifar10_1_v6,default,linear_probe,1,3,1,cat,dog,119,887,2000
+t2__cifar10_1_v6__default__linear_probe__k1__s3,t2,cifar10_1_v6,default,linear_probe,1,3,2,deer,frog,61,887,2000
+t2__cifar10_1_v6__default__linear_probe__k1__s3,t2,cifar10_1_v6,default,linear_probe,1,3,3,airplane,ship,51,887,2000
+t2__cifar10_1_v6__default__linear_probe__k1__s3,t2,cifar10_1_v6,default,linear_probe,1,3,4,truck,automobile,46,887,2000
+t2__cifar10_1_v6__default__linear_probe__k1__s3,t2,cifar10_1_v6,default,linear_probe,1,3,5,airplane,cat,45,887,2000
+t2__cifar10_1_v6__default__linear_probe__k4__s1,t2,cifar10_1_v6,default,linear_probe,4,1,1,dog,cat,99,607,2000
+t2__cifar10_1_v6__default__linear_probe__k4__s1,t2,cifar10_1_v6,default,linear_probe,4,1,2,bird,frog,61,607,2000
+t2__cifar10_1_v6__default__linear_probe__k4__s1,t2,cifar10_1_v6,default,linear_probe,4,1,3,deer,frog,48,607,2000
+t2__cifar10_1_v6__default__linear_probe__k4__s1,t2,cifar10_1_v6,default,linear_probe,4,1,4,deer,horse,46,607,2000
+t2__cifar10_1_v6__default__linear_probe__k4__s1,t2,cifar10_1_v6,default,linear_probe,4,1,5,automobile,truck,32,607,2000
+t2__cifar10_1_v6__default__linear_probe__k4__s2,t2,cifar10_1_v6,default,linear_probe,4,2,1,dog,cat,59,495,2000
+t2__cifar10_1_v6__default__linear_probe__k4__s2,t2,cifar10_1_v6,default,linear_probe,4,2,2,bird,frog,55,495,2000
+t2__cifar10_1_v6__default__linear_probe__k4__s2,t2,cifar10_1_v6,default,linear_probe,4,2,3,airplane,ship,30,495,2000
+t2__cifar10_1_v6__default__linear_probe__k4__s2,t2,cifar10_1_v6,default,linear_probe,4,2,4,deer,frog,27,495,2000
+t2__cifar10_1_v6__default__linear_probe__k4__s2,t2,cifar10_1_v6,default,linear_probe,4,2,5,truck,automobile,24,495,2000
+t2__cifar10_1_v6__default__linear_probe__k4__s3,t2,cifar10_1_v6,default,linear_probe,4,3,1,cat,dog,117,589,2000
+t2__cifar10_1_v6__default__linear_probe__k4__s3,t2,cifar10_1_v6,default,linear_probe,4,3,2,bird,frog,39,589,2000
+t2__cifar10_1_v6__default__linear_probe__k4__s3,t2,cifar10_1_v6,default,linear_probe,4,3,3,frog,deer,38,589,2000
+t2__cifar10_1_v6__default__linear_probe__k4__s3,t2,cifar10_1_v6,default,linear_probe,4,3,4,deer,frog,31,589,2000
+t2__cifar10_1_v6__default__linear_probe__k4__s3,t2,cifar10_1_v6,default,linear_probe,4,3,5,bird,deer,26,589,2000
+t2__cifar10_1_v6__default__tip_adapter__k16__s1,t2,cifar10_1_v6,default,tip_adapter,16,1,1,deer,horse,31,343,2000
+t2__cifar10_1_v6__default__tip_adapter__k16__s1,t2,cifar10_1_v6,default,tip_adapter,16,1,2,frog,bird,26,343,2000
+t2__cifar10_1_v6__default__tip_adapter__k16__s1,t2,cifar10_1_v6,default,tip_adapter,16,1,3,cat,dog,24,343,2000
+t2__cifar10_1_v6__default__tip_adapter__k16__s1,t2,cifar10_1_v6,default,tip_adapter,16,1,4,automobile,truck,23,343,2000
+t2__cifar10_1_v6__default__tip_adapter__k16__s1,t2,cifar10_1_v6,default,tip_adapter,16,1,5,airplane,ship,19,343,2000
+t2__cifar10_1_v6__default__tip_adapter__k16__s2,t2,cifar10_1_v6,default,tip_adapter,16,2,1,automobile,truck,25,285,2000
+t2__cifar10_1_v6__default__tip_adapter__k16__s2,t2,cifar10_1_v6,default,tip_adapter,16,2,2,airplane,ship,19,285,2000
+t2__cifar10_1_v6__default__tip_adapter__k16__s2,t2,cifar10_1_v6,default,tip_adapter,16,2,3,cat,dog,16,285,2000
+t2__cifar10_1_v6__default__tip_adapter__k16__s2,t2,cifar10_1_v6,default,tip_adapter,16,2,4,dog,cat,16,285,2000
+t2__cifar10_1_v6__default__tip_adapter__k16__s2,t2,cifar10_1_v6,default,tip_adapter,16,2,5,frog,cat,16,285,2000
+t2__cifar10_1_v6__default__tip_adapter__k16__s3,t2,cifar10_1_v6,default,tip_adapter,16,3,1,automobile,truck,25,315,2000
+t2__cifar10_1_v6__default__tip_adapter__k16__s3,t2,cifar10_1_v6,default,tip_adapter,16,3,2,cat,dog,25,315,2000
+t2__cifar10_1_v6__default__tip_adapter__k16__s3,t2,cifar10_1_v6,default,tip_adapter,16,3,3,deer,horse,20,315,2000
+t2__cifar10_1_v6__default__tip_adapter__k16__s3,t2,cifar10_1_v6,default,tip_adapter,16,3,4,frog,bird,17,315,2000
+t2__cifar10_1_v6__default__tip_adapter__k16__s3,t2,cifar10_1_v6,default,tip_adapter,16,3,5,airplane,ship,16,315,2000
+t2__cifar10_1_v6__default__tip_adapter__k1__s1,t2,cifar10_1_v6,default,tip_adapter,1,1,1,deer,horse,31,343,2000
+t2__cifar10_1_v6__default__tip_adapter__k1__s1,t2,cifar10_1_v6,default,tip_adapter,1,1,2,frog,bird,26,343,2000
+t2__cifar10_1_v6__default__tip_adapter__k1__s1,t2,cifar10_1_v6,default,tip_adapter,1,1,3,cat,dog,24,343,2000
+t2__cifar10_1_v6__default__tip_adapter__k1__s1,t2,cifar10_1_v6,default,tip_adapter,1,1,4,automobile,truck,23,343,2000
+t2__cifar10_1_v6__default__tip_adapter__k1__s1,t2,cifar10_1_v6,default,tip_adapter,1,1,5,airplane,ship,19,343,2000
+t2__cifar10_1_v6__default__tip_adapter__k1__s2,t2,cifar10_1_v6,default,tip_adapter,1,2,1,frog,bird,38,349,2000
+t2__cifar10_1_v6__default__tip_adapter__k1__s2,t2,cifar10_1_v6,default,tip_adapter,1,2,2,deer,horse,28,349,2000
+t2__cifar10_1_v6__default__tip_adapter__k1__s2,t2,cifar10_1_v6,default,tip_adapter,1,2,3,automobile,truck,26,349,2000
+t2__cifar10_1_v6__default__tip_adapter__k1__s2,t2,cifar10_1_v6,default,tip_adapter,1,2,4,cat,dog,17,349,2000
+t2__cifar10_1_v6__default__tip_adapter__k1__s2,t2,cifar10_1_v6,default,tip_adapter,1,2,5,frog,cat,17,349,2000
+t2__cifar10_1_v6__default__tip_adapter__k1__s3,t2,cifar10_1_v6,default,tip_adapter,1,3,1,deer,horse,31,343,2000
+t2__cifar10_1_v6__default__tip_adapter__k1__s3,t2,cifar10_1_v6,default,tip_adapter,1,3,2,frog,bird,26,343,2000
+t2__cifar10_1_v6__default__tip_adapter__k1__s3,t2,cifar10_1_v6,default,tip_adapter,1,3,3,cat,dog,24,343,2000
+t2__cifar10_1_v6__default__tip_adapter__k1__s3,t2,cifar10_1_v6,default,tip_adapter,1,3,4,automobile,truck,23,343,2000
+t2__cifar10_1_v6__default__tip_adapter__k1__s3,t2,cifar10_1_v6,default,tip_adapter,1,3,5,airplane,ship,19,343,2000
+t2__cifar10_1_v6__default__tip_adapter__k4__s1,t2,cifar10_1_v6,default,tip_adapter,4,1,1,deer,horse,31,343,2000
+t2__cifar10_1_v6__default__tip_adapter__k4__s1,t2,cifar10_1_v6,default,tip_adapter,4,1,2,frog,bird,26,343,2000
+t2__cifar10_1_v6__default__tip_adapter__k4__s1,t2,cifar10_1_v6,default,tip_adapter,4,1,3,cat,dog,24,343,2000
+t2__cifar10_1_v6__default__tip_adapter__k4__s1,t2,cifar10_1_v6,default,tip_adapter,4,1,4,automobile,truck,23,343,2000
+t2__cifar10_1_v6__default__tip_adapter__k4__s1,t2,cifar10_1_v6,default,tip_adapter,4,1,5,airplane,ship,19,343,2000
+t2__cifar10_1_v6__default__tip_adapter__k4__s2,t2,cifar10_1_v6,default,tip_adapter,4,2,1,deer,horse,31,343,2000
+t2__cifar10_1_v6__default__tip_adapter__k4__s2,t2,cifar10_1_v6,default,tip_adapter,4,2,2,frog,bird,26,343,2000
+t2__cifar10_1_v6__default__tip_adapter__k4__s2,t2,cifar10_1_v6,default,tip_adapter,4,2,3,cat,dog,24,343,2000
+t2__cifar10_1_v6__default__tip_adapter__k4__s2,t2,cifar10_1_v6,default,tip_adapter,4,2,4,automobile,truck,23,343,2000
+t2__cifar10_1_v6__default__tip_adapter__k4__s2,t2,cifar10_1_v6,default,tip_adapter,4,2,5,airplane,ship,19,343,2000
+t2__cifar10_1_v6__default__tip_adapter__k4__s3,t2,cifar10_1_v6,default,tip_adapter,4,3,1,deer,horse,31,343,2000
+t2__cifar10_1_v6__default__tip_adapter__k4__s3,t2,cifar10_1_v6,default,tip_adapter,4,3,2,frog,bird,26,343,2000
+t2__cifar10_1_v6__default__tip_adapter__k4__s3,t2,cifar10_1_v6,default,tip_adapter,4,3,3,cat,dog,24,343,2000
+t2__cifar10_1_v6__default__tip_adapter__k4__s3,t2,cifar10_1_v6,default,tip_adapter,4,3,4,automobile,truck,23,343,2000
+t2__cifar10_1_v6__default__tip_adapter__k4__s3,t2,cifar10_1_v6,default,tip_adapter,4,3,5,airplane,ship,19,343,2000
+t2__cifar10_1_v6__default__zero_shot__k0__s0,t2,cifar10_1_v6,default,zero_shot,0,0,1,deer,horse,31,343,2000
+t2__cifar10_1_v6__default__zero_shot__k0__s0,t2,cifar10_1_v6,default,zero_shot,0,0,2,frog,bird,26,343,2000
+t2__cifar10_1_v6__default__zero_shot__k0__s0,t2,cifar10_1_v6,default,zero_shot,0,0,3,cat,dog,24,343,2000
+t2__cifar10_1_v6__default__zero_shot__k0__s0,t2,cifar10_1_v6,default,zero_shot,0,0,4,automobile,truck,23,343,2000
+t2__cifar10_1_v6__default__zero_shot__k0__s0,t2,cifar10_1_v6,default,zero_shot,0,0,5,airplane,ship,19,343,2000
+t3__fgvc_aircraft__family__linear_probe__k16__s1,t3,fgvc_aircraft,family,linear_probe,16,1,1,A320,Boeing 737,42,1663,3333
+t3__fgvc_aircraft__family__linear_probe__k16__s1,t3,fgvc_aircraft,family,linear_probe,16,1,2,Boeing 737,A320,28,1663,3333
+t3__fgvc_aircraft__family__linear_probe__k16__s1,t3,fgvc_aircraft,family,linear_probe,16,1,3,A330,A340,18,1663,3333
+t3__fgvc_aircraft__family__linear_probe__k16__s1,t3,fgvc_aircraft,family,linear_probe,16,1,4,Boeing 767,Boeing 737,16,1663,3333
+t3__fgvc_aircraft__family__linear_probe__k16__s1,t3,fgvc_aircraft,family,linear_probe,16,1,5,Boeing 777,A340,16,1663,3333
+t3__fgvc_aircraft__family__linear_probe__k16__s2,t3,fgvc_aircraft,family,linear_probe,16,2,1,A320,Boeing 737,40,1663,3333
+t3__fgvc_aircraft__family__linear_probe__k16__s2,t3,fgvc_aircraft,family,linear_probe,16,2,2,Boeing 737,A320,28,1663,3333
+t3__fgvc_aircraft__family__linear_probe__k16__s2,t3,fgvc_aircraft,family,linear_probe,16,2,3,Boeing 777,A340,26,1663,3333
+t3__fgvc_aircraft__family__linear_probe__k16__s2,t3,fgvc_aircraft,family,linear_probe,16,2,4,A330,A340,18,1663,3333
+t3__fgvc_aircraft__family__linear_probe__k16__s2,t3,fgvc_aircraft,family,linear_probe,16,2,5,Boeing 757,Boeing 767,17,1663,3333
+t3__fgvc_aircraft__family__linear_probe__k16__s3,t3,fgvc_aircraft,family,linear_probe,16,3,1,A320,Boeing 737,51,1699,3333
+t3__fgvc_aircraft__family__linear_probe__k16__s3,t3,fgvc_aircraft,family,linear_probe,16,3,2,Boeing 737,A320,32,1699,3333
+t3__fgvc_aircraft__family__linear_probe__k16__s3,t3,fgvc_aircraft,family,linear_probe,16,3,3,Boeing 777,A340,23,1699,3333
+t3__fgvc_aircraft__family__linear_probe__k16__s3,t3,fgvc_aircraft,family,linear_probe,16,3,4,A330,A340,18,1699,3333
+t3__fgvc_aircraft__family__linear_probe__k16__s3,t3,fgvc_aircraft,family,linear_probe,16,3,5,A340,A330,18,1699,3333
+t3__fgvc_aircraft__family__linear_probe__k1__s1,t3,fgvc_aircraft,family,linear_probe,1,1,1,A320,Boeing 737,73,2493,3333
+t3__fgvc_aircraft__family__linear_probe__k1__s1,t3,fgvc_aircraft,family,linear_probe,1,1,2,Boeing 757,Boeing 737,43,2493,3333
+t3__fgvc_aircraft__family__linear_probe__k1__s1,t3,fgvc_aircraft,family,linear_probe,1,1,3,MD-80,Boeing 737,42,2493,3333
+t3__fgvc_aircraft__family__linear_probe__k1__s1,t3,fgvc_aircraft,family,linear_probe,1,1,4,Boeing 777,A340,42,2493,3333
+t3__fgvc_aircraft__family__linear_probe__k1__s1,t3,fgvc_aircraft,family,linear_probe,1,1,5,Boeing 737,A320,38,2493,3333
+t3__fgvc_aircraft__family__linear_probe__k1__s2,t3,fgvc_aircraft,family,linear_probe,1,2,1,A320,Boeing 737,65,2570,3333
+t3__fgvc_aircraft__family__linear_probe__k1__s2,t3,fgvc_aircraft,family,linear_probe,1,2,2,Boeing 737,A320,45,2570,3333
+t3__fgvc_aircraft__family__linear_probe__k1__s2,t3,fgvc_aircraft,family,linear_probe,1,2,3,Boeing 747,A340,40,2570,3333
+t3__fgvc_aircraft__family__linear_probe__k1__s2,t3,fgvc_aircraft,family,linear_probe,1,2,4,Boeing 767,Boeing 737,33,2570,3333
+t3__fgvc_aircraft__family__linear_probe__k1__s2,t3,fgvc_aircraft,family,linear_probe,1,2,5,Boeing 757,Boeing 737,33,2570,3333
+t3__fgvc_aircraft__family__linear_probe__k1__s3,t3,fgvc_aircraft,family,linear_probe,1,3,1,A320,Boeing 737,89,2558,3333
+t3__fgvc_aircraft__family__linear_probe__k1__s3,t3,fgvc_aircraft,family,linear_probe,1,3,2,Boeing 737,A320,56,2558,3333
+t3__fgvc_aircraft__family__linear_probe__k1__s3,t3,fgvc_aircraft,family,linear_probe,1,3,3,Embraer E-Jet,Boeing 737,48,2558,3333
+t3__fgvc_aircraft__family__linear_probe__k1__s3,t3,fgvc_aircraft,family,linear_probe,1,3,4,Boeing 767,Boeing 737,41,2558,3333
+t3__fgvc_aircraft__family__linear_probe__k1__s3,t3,fgvc_aircraft,family,linear_probe,1,3,5,Boeing 747,A340,40,2558,3333
+t3__fgvc_aircraft__family__linear_probe__k4__s1,t3,fgvc_aircraft,family,linear_probe,4,1,1,A320,Boeing 737,77,2156,3333
+t3__fgvc_aircraft__family__linear_probe__k4__s1,t3,fgvc_aircraft,family,linear_probe,4,1,2,Boeing 737,A320,34,2156,3333
+t3__fgvc_aircraft__family__linear_probe__k4__s1,t3,fgvc_aircraft,family,linear_probe,4,1,3,A330,A340,26,2156,3333
+t3__fgvc_aircraft__family__linear_probe__k4__s1,t3,fgvc_aircraft,family,linear_probe,4,1,4,BAE 146,Boeing 737,26,2156,3333
+t3__fgvc_aircraft__family__linear_probe__k4__s1,t3,fgvc_aircraft,family,linear_probe,4,1,5,Boeing 777,A340,26,2156,3333
+t3__fgvc_aircraft__family__linear_probe__k4__s2,t3,fgvc_aircraft,family,linear_probe,4,2,1,A320,Boeing 737,56,2097,3333
+t3__fgvc_aircraft__family__linear_probe__k4__s2,t3,fgvc_aircraft,family,linear_probe,4,2,2,Boeing 737,A320,43,2097,3333
+t3__fgvc_aircraft__family__linear_probe__k4__s2,t3,fgvc_aircraft,family,linear_probe,4,2,3,Boeing 777,A340,26,2097,3333
+t3__fgvc_aircraft__family__linear_probe__k4__s2,t3,fgvc_aircraft,family,linear_probe,4,2,4,Embraer E-Jet,A320,22,2097,3333
+t3__fgvc_aircraft__family__linear_probe__k4__s2,t3,fgvc_aircraft,family,linear_probe,4,2,5,A340,Boeing 777,19,2097,3333
+t3__fgvc_aircraft__family__linear_probe__k4__s3,t3,fgvc_aircraft,family,linear_probe,4,3,1,A320,Boeing 737,61,2174,3333
+t3__fgvc_aircraft__family__linear_probe__k4__s3,t3,fgvc_aircraft,family,linear_probe,4,3,2,Boeing 737,A320,60,2174,3333
+t3__fgvc_aircraft__family__linear_probe__k4__s3,t3,fgvc_aircraft,family,linear_probe,4,3,3,Boeing 767,Boeing 737,27,2174,3333
+t3__fgvc_aircraft__family__linear_probe__k4__s3,t3,fgvc_aircraft,family,linear_probe,4,3,4,Embraer E-Jet,A320,26,2174,3333
+t3__fgvc_aircraft__family__linear_probe__k4__s3,t3,fgvc_aircraft,family,linear_probe,4,3,5,Boeing 757,Boeing 737,22,2174,3333
+t3__fgvc_aircraft__family__tip_adapter__k16__s1,t3,fgvc_aircraft,family,tip_adapter,16,1,1,A320,Boeing 737,119,2177,3333
+t3__fgvc_aircraft__family__tip_adapter__k16__s1,t3,fgvc_aircraft,family,tip_adapter,16,1,2,Embraer E-Jet,Boeing 737,82,2177,3333
+t3__fgvc_aircraft__family__tip_adapter__k16__s1,t3,fgvc_aircraft,family,tip_adapter,16,1,3,Boeing 747,A340,50,2177,3333
+t3__fgvc_aircraft__family__tip_adapter__k16__s1,t3,fgvc_aircraft,family,tip_adapter,16,1,4,BAE 146,Boeing 737,50,2177,3333
+t3__fgvc_aircraft__family__tip_adapter__k16__s1,t3,fgvc_aircraft,family,tip_adapter,16,1,5,Boeing 767,Boeing 737,50,2177,3333
+t3__fgvc_aircraft__family__tip_adapter__k16__s2,t3,fgvc_aircraft,family,tip_adapter,16,2,1,A320,Boeing 737,99,2148,3333
+t3__fgvc_aircraft__family__tip_adapter__k16__s2,t3,fgvc_aircraft,family,tip_adapter,16,2,2,Boeing 747,A340,50,2148,3333
+t3__fgvc_aircraft__family__tip_adapter__k16__s2,t3,fgvc_aircraft,family,tip_adapter,16,2,3,Boeing 777,A340,41,2148,3333
+t3__fgvc_aircraft__family__tip_adapter__k16__s2,t3,fgvc_aircraft,family,tip_adapter,16,2,4,Embraer E-Jet,Boeing 737,38,2148,3333
+t3__fgvc_aircraft__family__tip_adapter__k16__s2,t3,fgvc_aircraft,family,tip_adapter,16,2,5,Boeing 757,Boeing 737,35,2148,3333
+t3__fgvc_aircraft__family__tip_adapter__k16__s3,t3,fgvc_aircraft,family,tip_adapter,16,3,1,A320,Boeing 737,103,2152,3333
+t3__fgvc_aircraft__family__tip_adapter__k16__s3,t3,fgvc_aircraft,family,tip_adapter,16,3,2,Embraer E-Jet,Boeing 737,47,2152,3333
+t3__fgvc_aircraft__family__tip_adapter__k16__s3,t3,fgvc_aircraft,family,tip_adapter,16,3,3,Boeing 747,A340,45,2152,3333
+t3__fgvc_aircraft__family__tip_adapter__k16__s3,t3,fgvc_aircraft,family,tip_adapter,16,3,4,Boeing 777,A340,40,2152,3333
+t3__fgvc_aircraft__family__tip_adapter__k16__s3,t3,fgvc_aircraft,family,tip_adapter,16,3,5,Boeing 757,Boeing 737,34,2152,3333
+t3__fgvc_aircraft__family__tip_adapter__k1__s1,t3,fgvc_aircraft,family,tip_adapter,1,1,1,A320,Boeing 737,91,2224,3333
+t3__fgvc_aircraft__family__tip_adapter__k1__s1,t3,fgvc_aircraft,family,tip_adapter,1,1,2,Boeing 747,A340,47,2224,3333
+t3__fgvc_aircraft__family__tip_adapter__k1__s1,t3,fgvc_aircraft,family,tip_adapter,1,1,3,Boeing 777,A340,40,2224,3333
+t3__fgvc_aircraft__family__tip_adapter__k1__s1,t3,fgvc_aircraft,family,tip_adapter,1,1,4,Embraer ERJ 145,CRJ-700,39,2224,3333
+t3__fgvc_aircraft__family__tip_adapter__k1__s1,t3,fgvc_aircraft,family,tip_adapter,1,1,5,Boeing 767,Boeing 737,38,2224,3333
+t3__fgvc_aircraft__family__tip_adapter__k1__s2,t3,fgvc_aircraft,family,tip_adapter,1,2,1,A320,Boeing 737,110,2293,3333
+t3__fgvc_aircraft__family__tip_adapter__k1__s2,t3,fgvc_aircraft,family,tip_adapter,1,2,2,Embraer E-Jet,Boeing 737,62,2293,3333
+t3__fgvc_aircraft__family__tip_adapter__k1__s2,t3,fgvc_aircraft,family,tip_adapter,1,2,3,Boeing 767,Boeing 737,60,2293,3333
+t3__fgvc_aircraft__family__tip_adapter__k1__s2,t3,fgvc_aircraft,family,tip_adapter,1,2,4,Boeing 757,Boeing 737,53,2293,3333
+t3__fgvc_aircraft__family__tip_adapter__k1__s2,t3,fgvc_aircraft,family,tip_adapter,1,2,5,MD-80,Boeing 737,45,2293,3333
+t3__fgvc_aircraft__family__tip_adapter__k1__s3,t3,fgvc_aircraft,family,tip_adapter,1,3,1,A320,Boeing 737,86,2210,3333
+t3__fgvc_aircraft__family__tip_adapter__k1__s3,t3,fgvc_aircraft,family,tip_adapter,1,3,2,Boeing 747,A340,46,2210,3333
+t3__fgvc_aircraft__family__tip_adapter__k1__s3,t3,fgvc_aircraft,family,tip_adapter,1,3,3,Embraer E-Jet,Boeing 737,33,2210,3333
+t3__fgvc_aircraft__family__tip_adapter__k1__s3,t3,fgvc_aircraft,family,tip_adapter,1,3,4,Boeing 757,Boeing 737,30,2210,3333
+t3__fgvc_aircraft__family__tip_adapter__k1__s3,t3,fgvc_aircraft,family,tip_adapter,1,3,5,Boeing 777,A340,30,2210,3333
+t3__fgvc_aircraft__family__tip_adapter__k4__s1,t3,fgvc_aircraft,family,tip_adapter,4,1,1,A320,Boeing 737,110,2192,3333
+t3__fgvc_aircraft__family__tip_adapter__k4__s1,t3,fgvc_aircraft,family,tip_adapter,4,1,2,Embraer E-Jet,Boeing 737,59,2192,3333
+t3__fgvc_aircraft__family__tip_adapter__k4__s1,t3,fgvc_aircraft,family,tip_adapter,4,1,3,Boeing 747,A340,49,2192,3333
+t3__fgvc_aircraft__family__tip_adapter__k4__s1,t3,fgvc_aircraft,family,tip_adapter,4,1,4,Boeing 767,Boeing 737,40,2192,3333
+t3__fgvc_aircraft__family__tip_adapter__k4__s1,t3,fgvc_aircraft,family,tip_adapter,4,1,5,Boeing 757,Boeing 737,39,2192,3333
+t3__fgvc_aircraft__family__tip_adapter__k4__s2,t3,fgvc_aircraft,family,tip_adapter,4,2,1,A320,Boeing 737,77,2181,3333
+t3__fgvc_aircraft__family__tip_adapter__k4__s2,t3,fgvc_aircraft,family,tip_adapter,4,2,2,Boeing 747,A340,57,2181,3333
+t3__fgvc_aircraft__family__tip_adapter__k4__s2,t3,fgvc_aircraft,family,tip_adapter,4,2,3,Boeing 777,A340,43,2181,3333
+t3__fgvc_aircraft__family__tip_adapter__k4__s2,t3,fgvc_aircraft,family,tip_adapter,4,2,4,A330,A340,36,2181,3333
+t3__fgvc_aircraft__family__tip_adapter__k4__s2,t3,fgvc_aircraft,family,tip_adapter,4,2,5,Boeing 767,A340,34,2181,3333
+t3__fgvc_aircraft__family__tip_adapter__k4__s3,t3,fgvc_aircraft,family,tip_adapter,4,3,1,A320,Boeing 737,103,2186,3333
+t3__fgvc_aircraft__family__tip_adapter__k4__s3,t3,fgvc_aircraft,family,tip_adapter,4,3,2,Embraer E-Jet,Boeing 737,57,2186,3333
+t3__fgvc_aircraft__family__tip_adapter__k4__s3,t3,fgvc_aircraft,family,tip_adapter,4,3,3,Boeing 747,A340,40,2186,3333
+t3__fgvc_aircraft__family__tip_adapter__k4__s3,t3,fgvc_aircraft,family,tip_adapter,4,3,4,Boeing 757,Boeing 737,37,2186,3333
+t3__fgvc_aircraft__family__tip_adapter__k4__s3,t3,fgvc_aircraft,family,tip_adapter,4,3,5,Boeing 767,Boeing 737,35,2186,3333
+t3__fgvc_aircraft__family__zero_shot__k0__s0,t3,fgvc_aircraft,family,zero_shot,0,0,1,Boeing 737,A320,50,2348,3333
+t3__fgvc_aircraft__family__zero_shot__k0__s0,t3,fgvc_aircraft,family,zero_shot,0,0,2,Embraer E-Jet,Embraer ERJ 145,28,2348,3333
+t3__fgvc_aircraft__family__zero_shot__k0__s0,t3,fgvc_aircraft,family,zero_shot,0,0,3,A340,Boeing 777,26,2348,3333
+t3__fgvc_aircraft__family__zero_shot__k0__s0,t3,fgvc_aircraft,family,zero_shot,0,0,4,Boeing 747,A340,24,2348,3333
+t3__fgvc_aircraft__family__zero_shot__k0__s0,t3,fgvc_aircraft,family,zero_shot,0,0,5,PA-28,Cessna 208,24,2348,3333
+t3__fgvc_aircraft__manufacturer__linear_probe__k16__s1,t3,fgvc_aircraft,manufacturer,linear_probe,16,1,1,Boeing,Airbus,159,1416,3333
+t3__fgvc_aircraft__manufacturer__linear_probe__k16__s1,t3,fgvc_aircraft,manufacturer,linear_probe,16,1,2,Airbus,Boeing,152,1416,3333
+t3__fgvc_aircraft__manufacturer__linear_probe__k16__s1,t3,fgvc_aircraft,manufacturer,linear_probe,16,1,3,McDonnell Douglas,Boeing,84,1416,3333
+t3__fgvc_aircraft__manufacturer__linear_probe__k16__s1,t3,fgvc_aircraft,manufacturer,linear_probe,16,1,4,Boeing,McDonnell Douglas,49,1416,3333
+t3__fgvc_aircraft__manufacturer__linear_probe__k16__s1,t3,fgvc_aircraft,manufacturer,linear_probe,16,1,5,Embraer,Canadair,32,1416,3333
+t3__fgvc_aircraft__manufacturer__linear_probe__k16__s2,t3,fgvc_aircraft,manufacturer,linear_probe,16,2,1,Airbus,Boeing,173,1408,3333
+t3__fgvc_aircraft__manufacturer__linear_probe__k16__s2,t3,fgvc_aircraft,manufacturer,linear_probe,16,2,2,Boeing,Airbus,153,1408,3333
+t3__fgvc_aircraft__manufacturer__linear_probe__k16__s2,t3,fgvc_aircraft,manufacturer,linear_probe,16,2,3,McDonnell Douglas,Boeing,76,1408,3333
+t3__fgvc_aircraft__manufacturer__linear_probe__k16__s2,t3,fgvc_aircraft,manufacturer,linear_probe,16,2,4,Boeing,McDonnell Douglas,51,1408,3333
+t3__fgvc_aircraft__manufacturer__linear_probe__k16__s2,t3,fgvc_aircraft,manufacturer,linear_probe,16,2,5,Canadair,Embraer,33,1408,3333
+t3__fgvc_aircraft__manufacturer__linear_probe__k16__s3,t3,fgvc_aircraft,manufacturer,linear_probe,16,3,1,Airbus,Boeing,162,1380,3333
+t3__fgvc_aircraft__manufacturer__linear_probe__k16__s3,t3,fgvc_aircraft,manufacturer,linear_probe,16,3,2,Boeing,Airbus,154,1380,3333
+t3__fgvc_aircraft__manufacturer__linear_probe__k16__s3,t3,fgvc_aircraft,manufacturer,linear_probe,16,3,3,McDonnell Douglas,Boeing,69,1380,3333
+t3__fgvc_aircraft__manufacturer__linear_probe__k16__s3,t3,fgvc_aircraft,manufacturer,linear_probe,16,3,4,Boeing,McDonnell Douglas,45,1380,3333
+t3__fgvc_aircraft__manufacturer__linear_probe__k16__s3,t3,fgvc_aircraft,manufacturer,linear_probe,16,3,5,McDonnell Douglas,Airbus,33,1380,3333
+t3__fgvc_aircraft__manufacturer__linear_probe__k1__s1,t3,fgvc_aircraft,manufacturer,linear_probe,1,1,1,Boeing,Airbus,207,2062,3333
+t3__fgvc_aircraft__manufacturer__linear_probe__k1__s1,t3,fgvc_aircraft,manufacturer,linear_probe,1,1,2,Airbus,Boeing,197,2062,3333
+t3__fgvc_aircraft__manufacturer__linear_probe__k1__s1,t3,fgvc_aircraft,manufacturer,linear_probe,1,1,3,McDonnell Douglas,Boeing,136,2062,3333
+t3__fgvc_aircraft__manufacturer__linear_probe__k1__s1,t3,fgvc_aircraft,manufacturer,linear_probe,1,1,4,Douglas Aircraft Company,Boeing,41,2062,3333
+t3__fgvc_aircraft__manufacturer__linear_probe__k1__s1,t3,fgvc_aircraft,manufacturer,linear_probe,1,1,5,Embraer,Airbus,40,2062,3333
+t3__fgvc_aircraft__manufacturer__linear_probe__k1__s2,t3,fgvc_aircraft,manufacturer,linear_probe,1,2,1,Airbus,Boeing,184,2120,3333
+t3__fgvc_aircraft__manufacturer__linear_probe__k1__s2,t3,fgvc_aircraft,manufacturer,linear_probe,1,2,2,Boeing,Airbus,181,2120,3333
+t3__fgvc_aircraft__manufacturer__linear_probe__k1__s2,t3,fgvc_aircraft,manufacturer,linear_probe,1,2,3,McDonnell Douglas,Boeing,123,2120,3333
+t3__fgvc_aircraft__manufacturer__linear_probe__k1__s2,t3,fgvc_aircraft,manufacturer,linear_probe,1,2,4,Embraer,Canadair,70,2120,3333
+t3__fgvc_aircraft__manufacturer__linear_probe__k1__s2,t3,fgvc_aircraft,manufacturer,linear_probe,1,2,5,Embraer,Boeing,55,2120,3333
+t3__fgvc_aircraft__manufacturer__linear_probe__k1__s3,t3,fgvc_aircraft,manufacturer,linear_probe,1,3,1,Airbus,Boeing,254,2040,3333
+t3__fgvc_aircraft__manufacturer__linear_probe__k1__s3,t3,fgvc_aircraft,manufacturer,linear_probe,1,3,2,Boeing,Airbus,154,2040,3333
+t3__fgvc_aircraft__manufacturer__linear_probe__k1__s3,t3,fgvc_aircraft,manufacturer,linear_probe,1,3,3,McDonnell Douglas,Boeing,126,2040,3333
+t3__fgvc_aircraft__manufacturer__linear_probe__k1__s3,t3,fgvc_aircraft,manufacturer,linear_probe,1,3,4,Embraer,Boeing,59,2040,3333
+t3__fgvc_aircraft__manufacturer__linear_probe__k1__s3,t3,fgvc_aircraft,manufacturer,linear_probe,1,3,5,Canadair,Embraer,46,2040,3333
+t3__fgvc_aircraft__manufacturer__linear_probe__k4__s1,t3,fgvc_aircraft,manufacturer,linear_probe,4,1,1,Airbus,Boeing,205,1786,3333
+t3__fgvc_aircraft__manufacturer__linear_probe__k4__s1,t3,fgvc_aircraft,manufacturer,linear_probe,4,1,2,Boeing,Airbus,156,1786,3333
+t3__fgvc_aircraft__manufacturer__linear_probe__k4__s1,t3,fgvc_aircraft,manufacturer,linear_probe,4,1,3,McDonnell Douglas,Boeing,96,1786,3333
+t3__fgvc_aircraft__manufacturer__linear_probe__k4__s1,t3,fgvc_aircraft,manufacturer,linear_probe,4,1,4,Embraer,Canadair,39,1786,3333
+t3__fgvc_aircraft__manufacturer__linear_probe__k4__s1,t3,fgvc_aircraft,manufacturer,linear_probe,4,1,5,Boeing,McDonnell Douglas,36,1786,3333
+t3__fgvc_aircraft__manufacturer__linear_probe__k4__s2,t3,fgvc_aircraft,manufacturer,linear_probe,4,2,1,Airbus,Boeing,205,1766,3333
+t3__fgvc_aircraft__manufacturer__linear_probe__k4__s2,t3,fgvc_aircraft,manufacturer,linear_probe,4,2,2,Boeing,Airbus,151,1766,3333
+t3__fgvc_aircraft__manufacturer__linear_probe__k4__s2,t3,fgvc_aircraft,manufacturer,linear_probe,4,2,3,McDonnell Douglas,Boeing,106,1766,3333
+t3__fgvc_aircraft__manufacturer__linear_probe__k4__s2,t3,fgvc_aircraft,manufacturer,linear_probe,4,2,4,Embraer,Canadair,49,1766,3333
+t3__fgvc_aircraft__manufacturer__linear_probe__k4__s2,t3,fgvc_aircraft,manufacturer,linear_probe,4,2,5,Boeing,McDonnell Douglas,45,1766,3333
+t3__fgvc_aircraft__manufacturer__linear_probe__k4__s3,t3,fgvc_aircraft,manufacturer,linear_probe,4,3,1,Airbus,Boeing,197,1779,3333
+t3__fgvc_aircraft__manufacturer__linear_probe__k4__s3,t3,fgvc_aircraft,manufacturer,linear_probe,4,3,2,Boeing,Airbus,170,1779,3333
+t3__fgvc_aircraft__manufacturer__linear_probe__k4__s3,t3,fgvc_aircraft,manufacturer,linear_probe,4,3,3,McDonnell Douglas,Boeing,98,1779,3333
+t3__fgvc_aircraft__manufacturer__linear_probe__k4__s3,t3,fgvc_aircraft,manufacturer,linear_probe,4,3,4,Canadair,Embraer,40,1779,3333
+t3__fgvc_aircraft__manufacturer__linear_probe__k4__s3,t3,fgvc_aircraft,manufacturer,linear_probe,4,3,5,McDonnell Douglas,Airbus,37,1779,3333
+t3__fgvc_aircraft__manufacturer__tip_adapter__k16__s1,t3,fgvc_aircraft,manufacturer,tip_adapter,16,1,1,Airbus,Boeing,367,2010,3333
+t3__fgvc_aircraft__manufacturer__tip_adapter__k16__s1,t3,fgvc_aircraft,manufacturer,tip_adapter,16,1,2,McDonnell Douglas,Boeing,191,2010,3333
+t3__fgvc_aircraft__manufacturer__tip_adapter__k16__s1,t3,fgvc_aircraft,manufacturer,tip_adapter,16,1,3,Embraer,Boeing,130,2010,3333
+t3__fgvc_aircraft__manufacturer__tip_adapter__k16__s1,t3,fgvc_aircraft,manufacturer,tip_adapter,16,1,4,Fokker,Boeing,73,2010,3333
+t3__fgvc_aircraft__manufacturer__tip_adapter__k16__s1,t3,fgvc_aircraft,manufacturer,tip_adapter,16,1,5,Canadair,Boeing,59,2010,3333
+t3__fgvc_aircraft__manufacturer__tip_adapter__k16__s2,t3,fgvc_aircraft,manufacturer,tip_adapter,16,2,1,Airbus,Boeing,352,1982,3333
+t3__fgvc_aircraft__manufacturer__tip_adapter__k16__s2,t3,fgvc_aircraft,manufacturer,tip_adapter,16,2,2,McDonnell Douglas,Boeing,190,1982,3333
+t3__fgvc_aircraft__manufacturer__tip_adapter__k16__s2,t3,fgvc_aircraft,manufacturer,tip_adapter,16,2,3,Embraer,Boeing,126,1982,3333
+t3__fgvc_aircraft__manufacturer__tip_adapter__k16__s2,t3,fgvc_aircraft,manufacturer,tip_adapter,16,2,4,Fokker,Boeing,72,1982,3333
+t3__fgvc_aircraft__manufacturer__tip_adapter__k16__s2,t3,fgvc_aircraft,manufacturer,tip_adapter,16,2,5,Canadair,Embraer,58,1982,3333
+t3__fgvc_aircraft__manufacturer__tip_adapter__k16__s3,t3,fgvc_aircraft,manufacturer,tip_adapter,16,3,1,Airbus,Boeing,295,1986,3333
+t3__fgvc_aircraft__manufacturer__tip_adapter__k16__s3,t3,fgvc_aircraft,manufacturer,tip_adapter,16,3,2,McDonnell Douglas,Boeing,163,1986,3333
+t3__fgvc_aircraft__manufacturer__tip_adapter__k16__s3,t3,fgvc_aircraft,manufacturer,tip_adapter,16,3,3,Embraer,Boeing,75,1986,3333
+t3__fgvc_aircraft__manufacturer__tip_adapter__k16__s3,t3,fgvc_aircraft,manufacturer,tip_adapter,16,3,4,Boeing,Airbus,73,1986,3333
+t3__fgvc_aircraft__manufacturer__tip_adapter__k16__s3,t3,fgvc_aircraft,manufacturer,tip_adapter,16,3,5,Canadair,Embraer,70,1986,3333
+t3__fgvc_aircraft__manufacturer__tip_adapter__k1__s1,t3,fgvc_aircraft,manufacturer,tip_adapter,1,1,1,Airbus,Boeing,266,2149,3333
+t3__fgvc_aircraft__manufacturer__tip_adapter__k1__s1,t3,fgvc_aircraft,manufacturer,tip_adapter,1,1,2,McDonnell Douglas,Boeing,160,2149,3333
+t3__fgvc_aircraft__manufacturer__tip_adapter__k1__s1,t3,fgvc_aircraft,manufacturer,tip_adapter,1,1,3,Boeing,Airbus,133,2149,3333
+t3__fgvc_aircraft__manufacturer__tip_adapter__k1__s1,t3,fgvc_aircraft,manufacturer,tip_adapter,1,1,4,Embraer,Boeing,75,2149,3333
+t3__fgvc_aircraft__manufacturer__tip_adapter__k1__s1,t3,fgvc_aircraft,manufacturer,tip_adapter,1,1,5,Douglas Aircraft Company,Boeing,66,2149,3333
+t3__fgvc_aircraft__manufacturer__tip_adapter__k1__s2,t3,fgvc_aircraft,manufacturer,tip_adapter,1,2,1,Airbus,Boeing,277,2169,3333
+t3__fgvc_aircraft__manufacturer__tip_adapter__k1__s2,t3,fgvc_aircraft,manufacturer,tip_adapter,1,2,2,McDonnell Douglas,Boeing,175,2169,3333
+t3__fgvc_aircraft__manufacturer__tip_adapter__k1__s2,t3,fgvc_aircraft,manufacturer,tip_adapter,1,2,3,Boeing,Airbus,127,2169,3333
+t3__fgvc_aircraft__manufacturer__tip_adapter__k1__s2,t3,fgvc_aircraft,manufacturer,tip_adapter,1,2,4,Embraer,Boeing,115,2169,3333
+t3__fgvc_aircraft__manufacturer__tip_adapter__k1__s2,t3,fgvc_aircraft,manufacturer,tip_adapter,1,2,5,Douglas Aircraft Company,Boeing,72,2169,3333
+t3__fgvc_aircraft__manufacturer__tip_adapter__k1__s3,t3,fgvc_aircraft,manufacturer,tip_adapter,1,3,1,Airbus,Boeing,285,2091,3333
+t3__fgvc_aircraft__manufacturer__tip_adapter__k1__s3,t3,fgvc_aircraft,manufacturer,tip_adapter,1,3,2,McDonnell Douglas,Boeing,167,2091,3333
+t3__fgvc_aircraft__manufacturer__tip_adapter__k1__s3,t3,fgvc_aircraft,manufacturer,tip_adapter,1,3,3,Boeing,Airbus,86,2091,3333
+t3__fgvc_aircraft__manufacturer__tip_adapter__k1__s3,t3,fgvc_aircraft,manufacturer,tip_adapter,1,3,4,Embraer,Boeing,73,2091,3333
+t3__fgvc_aircraft__manufacturer__tip_adapter__k1__s3,t3,fgvc_aircraft,manufacturer,tip_adapter,1,3,5,Canadair,Embraer,66,2091,3333
+t3__fgvc_aircraft__manufacturer__tip_adapter__k4__s1,t3,fgvc_aircraft,manufacturer,tip_adapter,4,1,1,Airbus,Boeing,308,1993,3333
+t3__fgvc_aircraft__manufacturer__tip_adapter__k4__s1,t3,fgvc_aircraft,manufacturer,tip_adapter,4,1,2,McDonnell Douglas,Boeing,168,1993,3333
+t3__fgvc_aircraft__manufacturer__tip_adapter__k4__s1,t3,fgvc_aircraft,manufacturer,tip_adapter,4,1,3,Embraer,Boeing,99,1993,3333
+t3__fgvc_aircraft__manufacturer__tip_adapter__k4__s1,t3,fgvc_aircraft,manufacturer,tip_adapter,4,1,4,Canadair,Embraer,65,1993,3333
+t3__fgvc_aircraft__manufacturer__tip_adapter__k4__s1,t3,fgvc_aircraft,manufacturer,tip_adapter,4,1,5,Boeing,Airbus,63,1993,3333
+t3__fgvc_aircraft__manufacturer__tip_adapter__k4__s2,t3,fgvc_aircraft,manufacturer,tip_adapter,4,2,1,Airbus,Boeing,200,2008,3333
+t3__fgvc_aircraft__manufacturer__tip_adapter__k4__s2,t3,fgvc_aircraft,manufacturer,tip_adapter,4,2,2,Boeing,Airbus,174,2008,3333
+t3__fgvc_aircraft__manufacturer__tip_adapter__k4__s2,t3,fgvc_aircraft,manufacturer,tip_adapter,4,2,3,McDonnell Douglas,Boeing,150,2008,3333
+t3__fgvc_aircraft__manufacturer__tip_adapter__k4__s2,t3,fgvc_aircraft,manufacturer,tip_adapter,4,2,4,Embraer,Boeing,76,2008,3333
+t3__fgvc_aircraft__manufacturer__tip_adapter__k4__s2,t3,fgvc_aircraft,manufacturer,tip_adapter,4,2,5,Canadair,Embraer,57,2008,3333
+t3__fgvc_aircraft__manufacturer__tip_adapter__k4__s3,t3,fgvc_aircraft,manufacturer,tip_adapter,4,3,1,Airbus,Boeing,312,1992,3333
+t3__fgvc_aircraft__manufacturer__tip_adapter__k4__s3,t3,fgvc_aircraft,manufacturer,tip_adapter,4,3,2,McDonnell Douglas,Boeing,161,1992,3333
+t3__fgvc_aircraft__manufacturer__tip_adapter__k4__s3,t3,fgvc_aircraft,manufacturer,tip_adapter,4,3,3,Embraer,Boeing,90,1992,3333
+t3__fgvc_aircraft__manufacturer__tip_adapter__k4__s3,t3,fgvc_aircraft,manufacturer,tip_adapter,4,3,4,Boeing,Airbus,69,1992,3333
+t3__fgvc_aircraft__manufacturer__tip_adapter__k4__s3,t3,fgvc_aircraft,manufacturer,tip_adapter,4,3,5,Canadair,Embraer,69,1992,3333
+t3__fgvc_aircraft__manufacturer__zero_shot__k0__s0,t3,fgvc_aircraft,manufacturer,zero_shot,0,0,1,Boeing,McDonnell Douglas,134,2643,3333
+t3__fgvc_aircraft__manufacturer__zero_shot__k0__s0,t3,fgvc_aircraft,manufacturer,zero_shot,0,0,2,Boeing,Airbus,114,2643,3333
+t3__fgvc_aircraft__manufacturer__zero_shot__k0__s0,t3,fgvc_aircraft,manufacturer,zero_shot,0,0,3,Boeing,British Aerospace,88,2643,3333
+t3__fgvc_aircraft__manufacturer__zero_shot__k0__s0,t3,fgvc_aircraft,manufacturer,zero_shot,0,0,4,Boeing,Embraer,79,2643,3333
+t3__fgvc_aircraft__manufacturer__zero_shot__k0__s0,t3,fgvc_aircraft,manufacturer,zero_shot,0,0,5,Airbus,British Aerospace,64,2643,3333

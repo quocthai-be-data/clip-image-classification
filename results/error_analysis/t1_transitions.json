@@ -1,0 +1,1502 @@
+[
+  {
+    "dataset": "caltech101",
+    "label_level": "default",
+    "method": "linear_probe",
+    "seed": 1,
+    "k1_run_id": "base__caltech101__default__linear_probe__k1__s1",
+    "k16_run_id": "base__caltech101__default__linear_probe__k16__s1",
+    "counts": {
+      "wrong_to_right": 390,
+      "right_to_wrong": 32,
+      "wrong_to_wrong": 102
+    },
+    "examples": {
+      "wrong_to_right": [
+        "caltech101/Faces/image_0347.jpg",
+        "caltech101/Faces/image_0391.jpg",
+        "caltech101/accordion/image_0022.jpg",
+        "caltech101/accordion/image_0026.jpg",
+        "caltech101/airplanes/image_0104.jpg"
+      ],
+      "right_to_wrong": [
+        "caltech101/Faces/image_0389.jpg",
+        "caltech101/Faces/image_0392.jpg",
+        "caltech101/Leopards/image_0039.jpg",
+        "caltech101/ant/image_0021.jpg",
+        "caltech101/binocular/image_0011.jpg"
+      ],
+      "wrong_to_wrong": [
+        "caltech101/airplanes/image_0022.jpg",
+        "caltech101/airplanes/image_0256.jpg",
+        "caltech101/airplanes/image_0569.jpg",
+        "caltech101/anchor/image_0003.jpg",
+        "caltech101/anchor/image_0035.jpg"
+      ]
+    },
+    "top_confused_pairs_k16": [
+      {
+        "true_label": "ketch",
+        "pred_label": "schooner",
+        "count": 8
+      },
+      {
+        "true_label": "lotus",
+        "pred_label": "water_lilly",
+        "count": 7
+      },
+      {
+        "true_label": "crocodile_head",
+        "pred_label": "crocodile",
+        "count": 5
+      },
+      {
+        "true_label": "chair",
+        "pred_label": "windsor_chair",
+        "count": 4
+      },
+      {
+        "true_label": "lobster",
+        "pred_label": "crayfish",
+        "count": 4
+      }
+    ]
+  },
+  {
+    "dataset": "caltech101",
+    "label_level": "default",
+    "method": "linear_probe",
+    "seed": 2,
+    "k1_run_id": "base__caltech101__default__linear_probe__k1__s2",
+    "k16_run_id": "base__caltech101__default__linear_probe__k16__s2",
+    "counts": {
+      "wrong_to_right": 401,
+      "right_to_wrong": 29,
+      "wrong_to_wrong": 117
+    },
+    "examples": {
+      "wrong_to_right": [
+        "caltech101/Faces/image_0389.jpg",
+        "caltech101/Faces/image_0391.jpg",
+        "caltech101/Leopards/image_0039.jpg",
+        "caltech101/Leopards/image_0079.jpg",
+        "caltech101/Leopards/image_0081.jpg"
+      ],
+      "right_to_wrong": [
+        "caltech101/ant/image_0003.jpg",
+        "caltech101/cougar_face/image_0011.jpg",
+        "caltech101/cougar_face/image_0015.jpg",
+        "caltech101/cougar_face/image_0048.jpg",
+        "caltech101/crayfish/image_0004.jpg"
+      ],
+      "wrong_to_wrong": [
+        "caltech101/Faces/image_0392.jpg",
+        "caltech101/airplanes/image_0009.jpg",
+        "caltech101/airplanes/image_0010.jpg",
+        "caltech101/airplanes/image_0020.jpg",
+        "caltech101/airplanes/image_0022.jpg"
+      ]
+    },
+    "top_confused_pairs_k16": [
+      {
+        "true_label": "airplane",
+        "pred_label": "helicopter",
+        "count": 24
+      },
+      {
+        "true_label": "ketch",
+        "pred_label": "schooner",
+        "count": 8
+      },
+      {
+        "true_label": "chair",
+        "pred_label": "windsor_chair",
+        "count": 5
+      },
+      {
+        "true_label": "cougar_face",
+        "pred_label": "cougar_body",
+        "count": 4
+      },
+      {
+        "true_label": "crocodile_head",
+        "pred_label": "crocodile",
+        "count": 4
+      }
+    ]
+  },
+  {
+    "dataset": "caltech101",
+    "label_level": "default",
+    "method": "linear_probe",
+    "seed": 3,
+    "k1_run_id": "base__caltech101__default__linear_probe__k1__s3",
+    "k16_run_id": "base__caltech101__default__linear_probe__k16__s3",
+    "counts": {
+      "wrong_to_right": 397,
+      "right_to_wrong": 37,
+      "wrong_to_wrong": 108
+    },
+    "examples": {
+      "wrong_to_right": [
+        "caltech101/Leopards/image_0081.jpg",
+        "caltech101/Leopards/image_0181.jpg",
+        "caltech101/Leopards/image_0183.jpg",
+        "caltech101/Motorbikes/image_0103.jpg",
+        "caltech101/airplanes/image_0154.jpg"
+      ],
+      "right_to_wrong": [
+        "caltech101/airplanes/image_0256.jpg",
+        "caltech101/airplanes/image_0260.jpg",
+        "caltech101/anchor/image_0003.jpg",
+        "caltech101/binocular/image_0011.jpg",
+        "caltech101/chandelier/image_0018.jpg"
+      ],
+      "wrong_to_wrong": [
+        "caltech101/Faces/image_0389.jpg",
+        "caltech101/Faces/image_0391.jpg",
+        "caltech101/Faces/image_0392.jpg",
+        "caltech101/Leopards/image_0039.jpg",
+        "caltech101/accordion/image_0007.jpg"
+      ]
+    },
+    "top_confused_pairs_k16": [
+      {
+        "true_label": "ketch",
+        "pred_label": "schooner",
+        "count": 12
+      },
+      {
+        "true_label": "crocodile_head",
+        "pred_label": "crocodile",
+        "count": 6
+      },
+      {
+        "true_label": "lotus",
+        "pred_label": "water_lilly",
+        "count": 6
+      },
+      {
+        "true_label": "chair",
+        "pred_label": "windsor_chair",
+        "count": 5
+      },
+      {
+        "true_label": "crayfish",
+        "pred_label": "lobster",
+        "count": 4
+      }
+    ]
+  },
+  {
+    "dataset": "caltech101",
+    "label_level": "default",
+    "method": "tip_adapter",
+    "seed": 1,
+    "k1_run_id": "base__caltech101__default__tip_adapter__k1__s1",
+    "k16_run_id": "base__caltech101__default__tip_adapter__k16__s1",
+    "counts": {
+      "wrong_to_right": 80,
+      "right_to_wrong": 21,
+      "wrong_to_wrong": 138
+    },
+    "examples": {
+      "wrong_to_right": [
+        "caltech101/Faces/image_0069.jpg",
+        "caltech101/Faces/image_0084.jpg",
+        "caltech101/Faces/image_0087.jpg",
+        "caltech101/Faces/image_0088.jpg",
+        "caltech101/Faces/image_0089.jpg"
+      ],
+      "right_to_wrong": [
+        "caltech101/chair/image_0036.jpg",
+        "caltech101/chair/image_0062.jpg",
+        "caltech101/cougar_body/image_0040.jpg",
+        "caltech101/crocodile/image_0002.jpg",
+        "caltech101/cup/image_0026.jpg"
+      ],
+      "wrong_to_wrong": [
+        "caltech101/Faces/image_0391.jpg",
+        "caltech101/airplanes/image_0022.jpg",
+        "caltech101/airplanes/image_0130.jpg",
+        "caltech101/airplanes/image_0569.jpg",
+        "caltech101/anchor/image_0003.jpg"
+      ]
+    },
+    "top_confused_pairs_k16": [
+      {
+        "true_label": "ketch",
+        "pred_label": "schooner",
+        "count": 23
+      },
+      {
+        "true_label": "chair",
+        "pred_label": "windsor_chair",
+        "count": 15
+      },
+      {
+        "true_label": "flamingo_head",
+        "pred_label": "flamingo",
+        "count": 7
+      },
+      {
+        "true_label": "lotus",
+        "pred_label": "water_lilly",
+        "count": 7
+      },
+      {
+        "true_label": "crocodile_head",
+        "pred_label": "crocodile",
+        "count": 6
+      }
+    ]
+  },
+  {
+    "dataset": "caltech101",
+    "label_level": "default",
+    "method": "tip_adapter",
+    "seed": 2,
+    "k1_run_id": "base__caltech101__default__tip_adapter__k1__s2",
+    "k16_run_id": "base__caltech101__default__tip_adapter__k16__s2",
+    "counts": {
+      "wrong_to_right": 97,
+      "right_to_wrong": 34,
+      "wrong_to_wrong": 128
+    },
+    "examples": {
+      "wrong_to_right": [
+        "caltech101/Faces/image_0069.jpg",
+        "caltech101/Faces/image_0084.jpg",
+        "caltech101/Faces/image_0087.jpg",
+        "caltech101/Faces/image_0088.jpg",
+        "caltech101/Faces/image_0089.jpg"
+      ],
+      "right_to_wrong": [
+        "caltech101/accordion/image_0026.jpg",
+        "caltech101/airplanes/image_0104.jpg",
+        "caltech101/anchor/image_0001.jpg",
+        "caltech101/ceiling_fan/image_0014.jpg",
+        "caltech101/chair/image_0025.jpg"
+      ],
+      "wrong_to_wrong": [
+        "caltech101/Faces/image_0391.jpg",
+        "caltech101/airplanes/image_0022.jpg",
+        "caltech101/airplanes/image_0071.jpg",
+        "caltech101/airplanes/image_0077.jpg",
+        "caltech101/airplanes/image_0102.jpg"
+      ]
+    },
+    "top_confused_pairs_k16": [
+      {
+        "true_label": "ketch",
+        "pred_label": "schooner",
+        "count": 25
+      },
+      {
+        "true_label": "chair",
+        "pred_label": "windsor_chair",
+        "count": 14
+      },
+      {
+        "true_label": "lotus",
+        "pred_label": "water_lilly",
+        "count": 10
+      },
+      {
+        "true_label": "crocodile_head",
+        "pred_label": "crocodile",
+        "count": 9
+      },
+      {
+        "true_label": "lobster",
+        "pred_label": "crayfish",
+        "count": 6
+      }
+    ]
+  },
+  {
+    "dataset": "caltech101",
+    "label_level": "default",
+    "method": "tip_adapter",
+    "seed": 3,
+    "k1_run_id": "base__caltech101__default__tip_adapter__k1__s3",
+    "k16_run_id": "base__caltech101__default__tip_adapter__k16__s3",
+    "counts": {
+      "wrong_to_right": 67,
+      "right_to_wrong": 29,
+      "wrong_to_wrong": 143
+    },
+    "examples": {
+      "wrong_to_right": [
+        "caltech101/Faces/image_0084.jpg",
+        "caltech101/Faces/image_0087.jpg",
+        "caltech101/Faces/image_0088.jpg",
+        "caltech101/Faces/image_0089.jpg",
+        "caltech101/Faces/image_0177.jpg"
+      ],
+      "right_to_wrong": [
+        "caltech101/airplanes/image_0010.jpg",
+        "caltech101/airplanes/image_0770.jpg",
+        "caltech101/butterfly/image_0057.jpg",
+        "caltech101/chair/image_0025.jpg",
+        "caltech101/chair/image_0032.jpg"
+      ],
+      "wrong_to_wrong": [
+        "caltech101/Faces/image_0391.jpg",
+        "caltech101/airplanes/image_0022.jpg",
+        "caltech101/airplanes/image_0077.jpg",
+        "caltech101/airplanes/image_0130.jpg",
+        "caltech101/airplanes/image_0206.jpg"
+      ]
+    },
+    "top_confused_pairs_k16": [
+      {
+        "true_label": "ketch",
+        "pred_label": "schooner",
+        "count": 28
+      },
+      {
+        "true_label": "chair",
+        "pred_label": "windsor_chair",
+        "count": 14
+      },
+      {
+        "true_label": "lotus",
+        "pred_label": "water_lilly",
+        "count": 11
+      },
+      {
+        "true_label": "crocodile_head",
+        "pred_label": "crocodile",
+        "count": 10
+      },
+      {
+        "true_label": "airplane",
+        "pred_label": "helicopter",
+        "count": 6
+      }
+    ]
+  },
+  {
+    "dataset": "cifar10",
+    "label_level": "default",
+    "method": "linear_probe",
+    "seed": 1,
+    "k1_run_id": "base__cifar10__default__linear_probe__k1__s1",
+    "k16_run_id": "base__cifar10__default__linear_probe__k16__s1",
+    "counts": {
+      "wrong_to_right": 1902,
+      "right_to_wrong": 424,
+      "wrong_to_wrong": 1328
+    },
+    "examples": {
+      "wrong_to_right": [
+        "cifar10/test/00003",
+        "cifar10/test/00021",
+        "cifar10/test/00024",
+        "cifar10/test/00033",
+        "cifar10/test/00036"
+      ],
+      "right_to_wrong": [
+        "cifar10/test/00013",
+        "cifar10/test/00016",
+        "cifar10/test/00028",
+        "cifar10/test/00041",
+        "cifar10/test/00069"
+      ],
+      "wrong_to_wrong": [
+        "cifar10/test/00001",
+        "cifar10/test/00022",
+        "cifar10/test/00027",
+        "cifar10/test/00032",
+        "cifar10/test/00037"
+      ]
+    },
+    "top_confused_pairs_k16": [
+      {
+        "true_label": "dog",
+        "pred_label": "cat",
+        "count": 340
+      },
+      {
+        "true_label": "bird",
+        "pred_label": "frog",
+        "count": 270
+      },
+      {
+        "true_label": "deer",
+        "pred_label": "frog",
+        "count": 191
+      },
+      {
+        "true_label": "airplane",
+        "pred_label": "frog",
+        "count": 182
+      },
+      {
+        "true_label": "cat",
+        "pred_label": "frog",
+        "count": 150
+      }
+    ]
+  },
+  {
+    "dataset": "cifar10",
+    "label_level": "default",
+    "method": "linear_probe",
+    "seed": 2,
+    "k1_run_id": "base__cifar10__default__linear_probe__k1__s2",
+    "k16_run_id": "base__cifar10__default__linear_probe__k16__s2",
+    "counts": {
+      "wrong_to_right": 3254,
+      "right_to_wrong": 311,
+      "wrong_to_wrong": 906
+    },
+    "examples": {
+      "wrong_to_right": [
+        "cifar10/test/00004",
+        "cifar10/test/00006",
+        "cifar10/test/00008",
+        "cifar10/test/00012",
+        "cifar10/test/00016"
+      ],
+      "right_to_wrong": [
+        "cifar10/test/00036",
+        "cifar10/test/00038",
+        "cifar10/test/00041",
+        "cifar10/test/00062",
+        "cifar10/test/00119"
+      ],
+      "wrong_to_wrong": [
+        "cifar10/test/00001",
+        "cifar10/test/00022",
+        "cifar10/test/00053",
+        "cifar10/test/00054",
+        "cifar10/test/00059"
+      ]
+    },
+    "top_confused_pairs_k16": [
+      {
+        "true_label": "bird",
+        "pred_label": "frog",
+        "count": 168
+      },
+      {
+        "true_label": "dog",
+        "pred_label": "cat",
+        "count": 155
+      },
+      {
+        "true_label": "bird",
+        "pred_label": "deer",
+        "count": 93
+      },
+      {
+        "true_label": "cat",
+        "pred_label": "frog",
+        "count": 85
+      },
+      {
+        "true_label": "cat",
+        "pred_label": "dog",
+        "count": 80
+      }
+    ]
+  },
+  {
+    "dataset": "cifar10",
+    "label_level": "default",
+    "method": "linear_probe",
+    "seed": 3,
+    "k1_run_id": "base__cifar10__default__linear_probe__k1__s3",
+    "k16_run_id": "base__cifar10__default__linear_probe__k16__s3",
+    "counts": {
+      "wrong_to_right": 2690,
+      "right_to_wrong": 252,
+      "wrong_to_wrong": 787
+    },
+    "examples": {
+      "wrong_to_right": [
+        "cifar10/test/00001",
+        "cifar10/test/00005",
+        "cifar10/test/00006",
+        "cifar10/test/00008",
+        "cifar10/test/00009"
+      ],
+      "right_to_wrong": [
+        "cifar10/test/00053",
+        "cifar10/test/00084",
+        "cifar10/test/00142",
+        "cifar10/test/00221",
+        "cifar10/test/00276"
+      ],
+      "wrong_to_wrong": [
+        "cifar10/test/00038",
+        "cifar10/test/00059",
+        "cifar10/test/00060",
+        "cifar10/test/00062",
+        "cifar10/test/00075"
+      ]
+    },
+    "top_confused_pairs_k16": [
+      {
+        "true_label": "dog",
+        "pred_label": "cat",
+        "count": 114
+      },
+      {
+        "true_label": "cat",
+        "pred_label": "dog",
+        "count": 84
+      },
+      {
+        "true_label": "bird",
+        "pred_label": "deer",
+        "count": 69
+      },
+      {
+        "true_label": "bird",
+        "pred_label": "frog",
+        "count": 66
+      },
+      {
+        "true_label": "bird",
+        "pred_label": "cat",
+        "count": 64
+      }
+    ]
+  },
+  {
+    "dataset": "cifar10",
+    "label_level": "default",
+    "method": "tip_adapter",
+    "seed": 1,
+    "k1_run_id": "base__cifar10__default__tip_adapter__k1__s1",
+    "k16_run_id": "base__cifar10__default__tip_adapter__k16__s1",
+    "counts": {
+      "wrong_to_right": 0,
+      "right_to_wrong": 0,
+      "wrong_to_wrong": 1170
+    },
+    "examples": {
+      "wrong_to_right": [],
+      "right_to_wrong": [],
+      "wrong_to_wrong": [
+        "cifar10/test/00006",
+        "cifar10/test/00031",
+        "cifar10/test/00041",
+        "cifar10/test/00043",
+        "cifar10/test/00048"
+      ]
+    },
+    "top_confused_pairs_k16": [
+      {
+        "true_label": "deer",
+        "pred_label": "horse",
+        "count": 137
+      },
+      {
+        "true_label": "frog",
+        "pred_label": "bird",
+        "count": 105
+      },
+      {
+        "true_label": "frog",
+        "pred_label": "cat",
+        "count": 84
+      },
+      {
+        "true_label": "cat",
+        "pred_label": "dog",
+        "count": 83
+      },
+      {
+        "true_label": "dog",
+        "pred_label": "cat",
+        "count": 63
+      }
+    ]
+  },
+  {
+    "dataset": "cifar10",
+    "label_level": "default",
+    "method": "tip_adapter",
+    "seed": 2,
+    "k1_run_id": "base__cifar10__default__tip_adapter__k1__s2",
+    "k16_run_id": "base__cifar10__default__tip_adapter__k16__s2",
+    "counts": {
+      "wrong_to_right": 307,
+      "right_to_wrong": 113,
+      "wrong_to_wrong": 870
+    },
+    "examples": {
+      "wrong_to_right": [
+        "cifar10/test/00031",
+        "cifar10/test/00041",
+        "cifar10/test/00063",
+        "cifar10/test/00069",
+        "cifar10/test/00086"
+      ],
+      "right_to_wrong": [
+        "cifar10/test/00004",
+        "cifar10/test/00022",
+        "cifar10/test/00053",
+        "cifar10/test/00087",
+        "cifar10/test/00170"
+      ],
+      "wrong_to_wrong": [
+        "cifar10/test/00006",
+        "cifar10/test/00043",
+        "cifar10/test/00048",
+        "cifar10/test/00059",
+        "cifar10/test/00060"
+      ]
+    },
+    "top_confused_pairs_k16": [
+      {
+        "true_label": "deer",
+        "pred_label": "horse",
+        "count": 101
+      },
+      {
+        "true_label": "dog",
+        "pred_label": "cat",
+        "count": 85
+      },
+      {
+        "true_label": "frog",
+        "pred_label": "cat",
+        "count": 81
+      },
+      {
+        "true_label": "airplane",
+        "pred_label": "bird",
+        "count": 80
+      },
+      {
+        "true_label": "cat",
+        "pred_label": "dog",
+        "count": 75
+      }
+    ]
+  },
+  {
+    "dataset": "cifar10",
+    "label_level": "default",
+    "method": "tip_adapter",
+    "seed": 3,
+    "k1_run_id": "base__cifar10__default__tip_adapter__k1__s3",
+    "k16_run_id": "base__cifar10__default__tip_adapter__k16__s3",
+    "counts": {
+      "wrong_to_right": 201,
+      "right_to_wrong": 39,
+      "wrong_to_wrong": 969
+    },
+    "examples": {
+      "wrong_to_right": [
+        "cifar10/test/00031",
+        "cifar10/test/00041",
+        "cifar10/test/00069",
+        "cifar10/test/00086",
+        "cifar10/test/00108"
+      ],
+      "right_to_wrong": [
+        "cifar10/test/00181",
+        "cifar10/test/00270",
+        "cifar10/test/01211",
+        "cifar10/test/01228",
+        "cifar10/test/01615"
+      ],
+      "wrong_to_wrong": [
+        "cifar10/test/00006",
+        "cifar10/test/00043",
+        "cifar10/test/00048",
+        "cifar10/test/00059",
+        "cifar10/test/00060"
+      ]
+    },
+    "top_confused_pairs_k16": [
+      {
+        "true_label": "deer",
+        "pred_label": "horse",
+        "count": 116
+      },
+      {
+        "true_label": "cat",
+        "pred_label": "dog",
+        "count": 90
+      },
+      {
+        "true_label": "frog",
+        "pred_label": "cat",
+        "count": 76
+      },
+      {
+        "true_label": "airplane",
+        "pred_label": "bird",
+        "count": 65
+      },
+      {
+        "true_label": "dog",
+        "pred_label": "cat",
+        "count": 60
+      }
+    ]
+  },
+  {
+    "dataset": "fgvc_aircraft",
+    "label_level": "variant",
+    "method": "linear_probe",
+    "seed": 1,
+    "k1_run_id": "base__fgvc_aircraft__variant__linear_probe__k1__s1",
+    "k16_run_id": "base__fgvc_aircraft__variant__linear_probe__k16__s1",
+    "counts": {
+      "wrong_to_right": 943,
+      "right_to_wrong": 135,
+      "wrong_to_wrong": 1861
+    },
+    "examples": {
+      "wrong_to_right": [
+        "0062223",
+        "0062719",
+        "0064072",
+        "0066418",
+        "0066977"
+      ],
+      "right_to_wrong": [
+        "0066521",
+        "0067037",
+        "0091361",
+        "0127508",
+        "0181723"
+      ],
+      "wrong_to_wrong": [
+        "0037512",
+        "0043890",
+        "0056323",
+        "0056782",
+        "0061136"
+      ]
+    },
+    "top_confused_pairs_k16": [
+      {
+        "true_label": "BAE 146-200",
+        "pred_label": "BAE 146-300",
+        "count": 19
+      },
+      {
+        "true_label": "Gulfstream V",
+        "pred_label": "Gulfstream IV",
+        "count": 14
+      },
+      {
+        "true_label": "C-47",
+        "pred_label": "DC-3",
+        "count": 13
+      },
+      {
+        "true_label": "E-190",
+        "pred_label": "E-195",
+        "count": 13
+      },
+      {
+        "true_label": "DC-3",
+        "pred_label": "C-47",
+        "count": 12
+      }
+    ]
+  },
+  {
+    "dataset": "fgvc_aircraft",
+    "label_level": "variant",
+    "method": "linear_probe",
+    "seed": 2,
+    "k1_run_id": "base__fgvc_aircraft__variant__linear_probe__k1__s2",
+    "k16_run_id": "base__fgvc_aircraft__variant__linear_probe__k16__s2",
+    "counts": {
+      "wrong_to_right": 961,
+      "right_to_wrong": 135,
+      "wrong_to_wrong": 1919
+    },
+    "examples": {
+      "wrong_to_right": [
+        "0061401",
+        "0062223",
+        "0062679",
+        "0064932",
+        "0066406"
+      ],
+      "right_to_wrong": [
+        "0062719",
+        "0062765",
+        "0067619",
+        "0103329",
+        "0108172"
+      ],
+      "wrong_to_wrong": [
+        "0037512",
+        "0043890",
+        "0056323",
+        "0061136",
+        "0061581"
+      ]
+    },
+    "top_confused_pairs_k16": [
+      {
+        "true_label": "C-47",
+        "pred_label": "DC-3",
+        "count": 15
+      },
+      {
+        "true_label": "Gulfstream V",
+        "pred_label": "Gulfstream IV",
+        "count": 14
+      },
+      {
+        "true_label": "DC-3",
+        "pred_label": "C-47",
+        "count": 14
+      },
+      {
+        "true_label": "MD-90",
+        "pred_label": "MD-80",
+        "count": 10
+      },
+      {
+        "true_label": "ATR-72",
+        "pred_label": "ATR-42",
+        "count": 10
+      }
+    ]
+  },
+  {
+    "dataset": "fgvc_aircraft",
+    "label_level": "variant",
+    "method": "linear_probe",
+    "seed": 3,
+    "k1_run_id": "base__fgvc_aircraft__variant__linear_probe__k1__s3",
+    "k16_run_id": "base__fgvc_aircraft__variant__linear_probe__k16__s3",
+    "counts": {
+      "wrong_to_right": 873,
+      "right_to_wrong": 154,
+      "wrong_to_wrong": 1926
+    },
+    "examples": {
+      "wrong_to_right": [
+        "0062223",
+        "0063055",
+        "0064072",
+        "0064919",
+        "0065838"
+      ],
+      "right_to_wrong": [
+        "0075050",
+        "0076782",
+        "0114437",
+        "0115066",
+        "0115074"
+      ],
+      "wrong_to_wrong": [
+        "0037512",
+        "0043890",
+        "0056323",
+        "0061136",
+        "0061401"
+      ]
+    },
+    "top_confused_pairs_k16": [
+      {
+        "true_label": "Gulfstream V",
+        "pred_label": "Gulfstream IV",
+        "count": 15
+      },
+      {
+        "true_label": "DC-3",
+        "pred_label": "C-47",
+        "count": 11
+      },
+      {
+        "true_label": "C-47",
+        "pred_label": "DC-3",
+        "count": 11
+      },
+      {
+        "true_label": "Gulfstream IV",
+        "pred_label": "Gulfstream V",
+        "count": 11
+      },
+      {
+        "true_label": "Cessna 525",
+        "pred_label": "Cessna 560",
+        "count": 10
+      }
+    ]
+  },
+  {
+    "dataset": "fgvc_aircraft",
+    "label_level": "variant",
+    "method": "tip_adapter",
+    "seed": 1,
+    "k1_run_id": "base__fgvc_aircraft__variant__tip_adapter__k1__s1",
+    "k16_run_id": "base__fgvc_aircraft__variant__tip_adapter__k16__s1",
+    "counts": {
+      "wrong_to_right": 464,
+      "right_to_wrong": 221,
+      "wrong_to_wrong": 2185
+    },
+    "examples": {
+      "wrong_to_right": [
+        "0064072",
+        "0064793",
+        "0066418",
+        "0068810",
+        "0072491"
+      ],
+      "right_to_wrong": [
+        "0063059",
+        "0063284",
+        "0074462",
+        "0078400",
+        "0104855"
+      ],
+      "wrong_to_wrong": [
+        "0037512",
+        "0043890",
+        "0056323",
+        "0056782",
+        "0061136"
+      ]
+    },
+    "top_confused_pairs_k16": [
+      {
+        "true_label": "Gulfstream IV",
+        "pred_label": "Gulfstream V",
+        "count": 27
+      },
+      {
+        "true_label": "ATR-42",
+        "pred_label": "ATR-72",
+        "count": 24
+      },
+      {
+        "true_label": "DR-400",
+        "pred_label": "SR-20",
+        "count": 23
+      },
+      {
+        "true_label": "PA-28",
+        "pred_label": "SR-20",
+        "count": 17
+      },
+      {
+        "true_label": "BAE-125",
+        "pred_label": "Cessna 525",
+        "count": 17
+      }
+    ]
+  },
+  {
+    "dataset": "fgvc_aircraft",
+    "label_level": "variant",
+    "method": "tip_adapter",
+    "seed": 2,
+    "k1_run_id": "base__fgvc_aircraft__variant__tip_adapter__k1__s2",
+    "k16_run_id": "base__fgvc_aircraft__variant__tip_adapter__k16__s2",
+    "counts": {
+      "wrong_to_right": 431,
+      "right_to_wrong": 230,
+      "wrong_to_wrong": 2213
+    },
+    "examples": {
+      "wrong_to_right": [
+        "0062679",
+        "0064793",
+        "0064890",
+        "0065405",
+        "0066418"
+      ],
+      "right_to_wrong": [
+        "0062719",
+        "0063284",
+        "0065207",
+        "0074462",
+        "0109458"
+      ],
+      "wrong_to_wrong": [
+        "0037512",
+        "0043890",
+        "0056323",
+        "0061136",
+        "0061401"
+      ]
+    },
+    "top_confused_pairs_k16": [
+      {
+        "true_label": "DR-400",
+        "pred_label": "SR-20",
+        "count": 25
+      },
+      {
+        "true_label": "PA-28",
+        "pred_label": "SR-20",
+        "count": 21
+      },
+      {
+        "true_label": "707-320",
+        "pred_label": "DC-8",
+        "count": 18
+      },
+      {
+        "true_label": "Gulfstream IV",
+        "pred_label": "Gulfstream V",
+        "count": 17
+      },
+      {
+        "true_label": "Tornado",
+        "pred_label": "Eurofighter Typhoon",
+        "count": 17
+      }
+    ]
+  },
+  {
+    "dataset": "fgvc_aircraft",
+    "label_level": "variant",
+    "method": "tip_adapter",
+    "seed": 3,
+    "k1_run_id": "base__fgvc_aircraft__variant__tip_adapter__k1__s3",
+    "k16_run_id": "base__fgvc_aircraft__variant__tip_adapter__k16__s3",
+    "counts": {
+      "wrong_to_right": 419,
+      "right_to_wrong": 240,
+      "wrong_to_wrong": 2207
+    },
+    "examples": {
+      "wrong_to_right": [
+        "0061401",
+        "0064072",
+        "0064793",
+        "0064890",
+        "0065387"
+      ],
+      "right_to_wrong": [
+        "0062134",
+        "0062719",
+        "0074462",
+        "0078400",
+        "0104855"
+      ],
+      "wrong_to_wrong": [
+        "0037512",
+        "0043890",
+        "0056323",
+        "0061136",
+        "0061581"
+      ]
+    },
+    "top_confused_pairs_k16": [
+      {
+        "true_label": "Gulfstream IV",
+        "pred_label": "Gulfstream V",
+        "count": 27
+      },
+      {
+        "true_label": "DR-400",
+        "pred_label": "SR-20",
+        "count": 23
+      },
+      {
+        "true_label": "ATR-42",
+        "pred_label": "ATR-72",
+        "count": 19
+      },
+      {
+        "true_label": "737-500",
+        "pred_label": "737-600",
+        "count": 19
+      },
+      {
+        "true_label": "A319",
+        "pred_label": "737-600",
+        "count": 19
+      }
+    ]
+  },
+  {
+    "dataset": "flowers102",
+    "label_level": "default",
+    "method": "linear_probe",
+    "seed": 1,
+    "k1_run_id": "base__flowers102__default__linear_probe__k1__s1",
+    "k16_run_id": "base__flowers102__default__linear_probe__k16__s1",
+    "counts": {
+      "wrong_to_right": 749,
+      "right_to_wrong": 19,
+      "wrong_to_wrong": 106
+    },
+    "examples": {
+      "wrong_to_right": [
+        "image_00008",
+        "image_00025",
+        "image_00035",
+        "image_00054",
+        "image_00059"
+      ],
+      "right_to_wrong": [
+        "image_00472",
+        "image_00478",
+        "image_00825",
+        "image_01359",
+        "image_01822"
+      ],
+      "wrong_to_wrong": [
+        "image_00227",
+        "image_00404",
+        "image_00498",
+        "image_00534",
+        "image_00562"
+      ]
+    },
+    "top_confused_pairs_k16": [
+      {
+        "true_label": "canterbury bells",
+        "pred_label": "monkshood",
+        "count": 7
+      },
+      {
+        "true_label": "petunia",
+        "pred_label": "garden phlox",
+        "count": 5
+      },
+      {
+        "true_label": "cyclamen",
+        "pred_label": "siam tulip",
+        "count": 4
+      },
+      {
+        "true_label": "barbeton daisy",
+        "pred_label": "english marigold",
+        "count": 4
+      },
+      {
+        "true_label": "sword lily",
+        "pred_label": "bearded iris",
+        "count": 3
+      }
+    ]
+  },
+  {
+    "dataset": "flowers102",
+    "label_level": "default",
+    "method": "linear_probe",
+    "seed": 2,
+    "k1_run_id": "base__flowers102__default__linear_probe__k1__s2",
+    "k16_run_id": "base__flowers102__default__linear_probe__k16__s2",
+    "counts": {
+      "wrong_to_right": 860,
+      "right_to_wrong": 19,
+      "wrong_to_wrong": 85
+    },
+    "examples": {
+      "wrong_to_right": [
+        "image_00003",
+        "image_00006",
+        "image_00027",
+        "image_00031",
+        "image_00048"
+      ],
+      "right_to_wrong": [
+        "image_00572",
+        "image_00650",
+        "image_01233",
+        "image_01274",
+        "image_02307"
+      ],
+      "wrong_to_wrong": [
+        "image_00227",
+        "image_00404",
+        "image_00566",
+        "image_00574",
+        "image_00603"
+      ]
+    },
+    "top_confused_pairs_k16": [
+      {
+        "true_label": "canterbury bells",
+        "pred_label": "monkshood",
+        "count": 6
+      },
+      {
+        "true_label": "petunia",
+        "pred_label": "garden phlox",
+        "count": 4
+      },
+      {
+        "true_label": "sword lily",
+        "pred_label": "canna lily",
+        "count": 3
+      },
+      {
+        "true_label": "sweet william",
+        "pred_label": "carnation",
+        "count": 3
+      },
+      {
+        "true_label": "petunia",
+        "pred_label": "tree mallow",
+        "count": 3
+      }
+    ]
+  },
+  {
+    "dataset": "flowers102",
+    "label_level": "default",
+    "method": "linear_probe",
+    "seed": 3,
+    "k1_run_id": "base__flowers102__default__linear_probe__k1__s3",
+    "k16_run_id": "base__flowers102__default__linear_probe__k16__s3",
+    "counts": {
+      "wrong_to_right": 772,
+      "right_to_wrong": 16,
+      "wrong_to_wrong": 113
+    },
+    "examples": {
+      "wrong_to_right": [
+        "image_00008",
+        "image_00027",
+        "image_00031",
+        "image_00056",
+        "image_00057"
+      ],
+      "right_to_wrong": [
+        "image_00404",
+        "image_00574",
+        "image_00897",
+        "image_01811",
+        "image_02442"
+      ],
+      "wrong_to_wrong": [
+        "image_00167",
+        "image_00227",
+        "image_00566",
+        "image_00603",
+        "image_00757"
+      ]
+    },
+    "top_confused_pairs_k16": [
+      {
+        "true_label": "petunia",
+        "pred_label": "garden phlox",
+        "count": 7
+      },
+      {
+        "true_label": "petunia",
+        "pred_label": "tree mallow",
+        "count": 7
+      },
+      {
+        "true_label": "canterbury bells",
+        "pred_label": "monkshood",
+        "count": 5
+      },
+      {
+        "true_label": "sword lily",
+        "pred_label": "canna lily",
+        "count": 4
+      },
+      {
+        "true_label": "passion flower",
+        "pred_label": "clematis",
+        "count": 2
+      }
+    ]
+  },
+  {
+    "dataset": "flowers102",
+    "label_level": "default",
+    "method": "tip_adapter",
+    "seed": 1,
+    "k1_run_id": "base__flowers102__default__tip_adapter__k1__s1",
+    "k16_run_id": "base__flowers102__default__tip_adapter__k16__s1",
+    "counts": {
+      "wrong_to_right": 435,
+      "right_to_wrong": 56,
+      "wrong_to_wrong": 226
+    },
+    "examples": {
+      "wrong_to_right": [
+        "image_00089",
+        "image_00146",
+        "image_00268",
+        "image_00304",
+        "image_00306"
+      ],
+      "right_to_wrong": [
+        "image_00186",
+        "image_00227",
+        "image_00472",
+        "image_00534",
+        "image_00566"
+      ],
+      "wrong_to_wrong": [
+        "image_00404",
+        "image_00498",
+        "image_00574",
+        "image_00599",
+        "image_00603"
+      ]
+    },
+    "top_confused_pairs_k16": [
+      {
+        "true_label": "sword lily",
+        "pred_label": "canna lily",
+        "count": 16
+      },
+      {
+        "true_label": "cape flower",
+        "pred_label": "gaura",
+        "count": 15
+      },
+      {
+        "true_label": "petunia",
+        "pred_label": "tree mallow",
+        "count": 11
+      },
+      {
+        "true_label": "petunia",
+        "pred_label": "silverbush",
+        "count": 9
+      },
+      {
+        "true_label": "watercress",
+        "pred_label": "wallflower",
+        "count": 8
+      }
+    ]
+  },
+  {
+    "dataset": "flowers102",
+    "label_level": "default",
+    "method": "tip_adapter",
+    "seed": 2,
+    "k1_run_id": "base__flowers102__default__tip_adapter__k1__s2",
+    "k16_run_id": "base__flowers102__default__tip_adapter__k16__s2",
+    "counts": {
+      "wrong_to_right": 476,
+      "right_to_wrong": 45,
+      "wrong_to_wrong": 213
+    },
+    "examples": {
+      "wrong_to_right": [
+        "image_00048",
+        "image_00089",
+        "image_00146",
+        "image_00268",
+        "image_00292"
+      ],
+      "right_to_wrong": [
+        "image_00167",
+        "image_00186",
+        "image_00227",
+        "image_01603",
+        "image_01836"
+      ],
+      "wrong_to_wrong": [
+        "image_00498",
+        "image_00566",
+        "image_00572",
+        "image_00574",
+        "image_00599"
+      ]
+    },
+    "top_confused_pairs_k16": [
+      {
+        "true_label": "sword lily",
+        "pred_label": "canna lily",
+        "count": 14
+      },
+      {
+        "true_label": "petunia",
+        "pred_label": "silverbush",
+        "count": 13
+      },
+      {
+        "true_label": "petunia",
+        "pred_label": "tree mallow",
+        "count": 9
+      },
+      {
+        "true_label": "watercress",
+        "pred_label": "hibiscus",
+        "count": 8
+      },
+      {
+        "true_label": "ball moss",
+        "pred_label": "siam tulip",
+        "count": 8
+      }
+    ]
+  },
+  {
+    "dataset": "flowers102",
+    "label_level": "default",
+    "method": "tip_adapter",
+    "seed": 3,
+    "k1_run_id": "base__flowers102__default__tip_adapter__k1__s3",
+    "k16_run_id": "base__flowers102__default__tip_adapter__k16__s3",
+    "counts": {
+      "wrong_to_right": 385,
+      "right_to_wrong": 41,
+      "wrong_to_wrong": 270
+    },
+    "examples": {
+      "wrong_to_right": [
+        "image_00089",
+        "image_00146",
+        "image_00268",
+        "image_00292",
+        "image_00306"
+      ],
+      "right_to_wrong": [
+        "image_00121",
+        "image_00167",
+        "image_00186",
+        "image_00534",
+        "image_00566"
+      ],
+      "wrong_to_wrong": [
+        "image_00404",
+        "image_00498",
+        "image_00572",
+        "image_00576",
+        "image_00599"
+      ]
+    },
+    "top_confused_pairs_k16": [
+      {
+        "true_label": "petunia",
+        "pred_label": "tree mallow",
+        "count": 21
+      },
+      {
+        "true_label": "cape flower",
+        "pred_label": "gaura",
+        "count": 15
+      },
+      {
+        "true_label": "sword lily",
+        "pred_label": "canna lily",
+        "count": 14
+      },
+      {
+        "true_label": "watercress",
+        "pred_label": "wallflower",
+        "count": 12
+      },
+      {
+        "true_label": "watercress",
+        "pred_label": "californian poppy",
+        "count": 8
+      }
+    ]
+  }
+]

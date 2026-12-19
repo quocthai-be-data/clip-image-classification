@@ -1,0 +1,1656 @@
+prefix,dataset,label_level,k_shot,seed,category,image_id,y_true,zs_pred,lp_pred,tip_pred
+base,caltech101,default,1,1,zs_right_lp_wrong,caltech101/Faces/image_0347.jpg,face,face,saxophone,face
+base,caltech101,default,1,1,zs_right_lp_wrong,caltech101/accordion/image_0022.jpg,accordion,accordion,grand_piano,accordion
+base,caltech101,default,1,1,zs_right_lp_wrong,caltech101/accordion/image_0026.jpg,accordion,accordion,grand_piano,accordion
+base,caltech101,default,1,1,zs_right_lp_wrong,caltech101/airplanes/image_0104.jpg,airplane,airplane,helicopter,airplane
+base,caltech101,default,1,1,zs_right_lp_wrong,caltech101/airplanes/image_0107.jpg,airplane,airplane,helicopter,airplane
+base,caltech101,default,1,1,tip_fixes_zs,caltech101/Faces/image_0163.jpg,face,garfield,face,face
+base,caltech101,default,1,1,tip_fixes_zs,caltech101/Faces/image_0195.jpg,face,cougar_face,face,face
+base,caltech101,default,1,1,tip_fixes_zs,caltech101/Faces/image_0202.jpg,face,cougar_face,face,face
+base,caltech101,default,1,1,tip_fixes_zs,caltech101/Faces/image_0214.jpg,face,cougar_face,face,face
+base,caltech101,default,1,1,tip_fixes_zs,caltech101/Faces/image_0315.jpg,face,cougar_face,face,face
+base,caltech101,default,1,1,tip_fixes_lp,caltech101/Faces/image_0347.jpg,face,face,saxophone,face
+base,caltech101,default,1,1,tip_fixes_lp,caltech101/accordion/image_0022.jpg,accordion,accordion,grand_piano,accordion
+base,caltech101,default,1,1,tip_fixes_lp,caltech101/accordion/image_0026.jpg,accordion,accordion,grand_piano,accordion
+base,caltech101,default,1,1,tip_fixes_lp,caltech101/airplanes/image_0104.jpg,airplane,airplane,helicopter,airplane
+base,caltech101,default,1,1,tip_fixes_lp,caltech101/airplanes/image_0107.jpg,airplane,airplane,helicopter,airplane
+base,caltech101,default,1,1,all_three_wrong,caltech101/Faces/image_0391.jpg,face,joshua_tree,anchor,joshua_tree
+base,caltech101,default,1,1,all_three_wrong,caltech101/airplanes/image_0022.jpg,airplane,helicopter,helicopter,helicopter
+base,caltech101,default,1,1,all_three_wrong,caltech101/airplanes/image_0254.jpg,airplane,cougar_body,helicopter,cougar_body
+base,caltech101,default,1,1,all_three_wrong,caltech101/airplanes/image_0569.jpg,airplane,helicopter,helicopter,helicopter
+base,caltech101,default,1,1,all_three_wrong,caltech101/anchor/image_0003.jpg,anchor,wrench,mayfly,wrench
+base,caltech101,default,1,2,zs_right_lp_wrong,caltech101/Faces/image_0389.jpg,face,face,anchor,face
+base,caltech101,default,1,2,zs_right_lp_wrong,caltech101/Faces/image_0392.jpg,face,face,elephant,face
+base,caltech101,default,1,2,zs_right_lp_wrong,caltech101/Leopards/image_0039.jpg,leopard,leopard,wild_cat,leopard
+base,caltech101,default,1,2,zs_right_lp_wrong,caltech101/Leopards/image_0079.jpg,leopard,leopard,wild_cat,leopard
+base,caltech101,default,1,2,zs_right_lp_wrong,caltech101/Leopards/image_0081.jpg,leopard,leopard,wild_cat,leopard
+base,caltech101,default,1,2,tip_fixes_zs,caltech101/airplanes/image_0756.jpg,airplane,cougar_body,airplane,airplane
+base,caltech101,default,1,2,tip_fixes_zs,caltech101/car_side/image_0075.jpg,car_side,cougar_body,car_side,car_side
+base,caltech101,default,1,2,tip_fixes_zs,caltech101/car_side/image_0077.jpg,car_side,cougar_body,car_side,car_side
+base,caltech101,default,1,2,tip_fixes_zs,caltech101/car_side/image_0109.jpg,car_side,cougar_body,car_side,car_side
+base,caltech101,default,1,2,tip_fixes_zs,caltech101/crab/image_0010.jpg,crab,crayfish,crab,crab
+base,caltech101,default,1,2,tip_fixes_lp,caltech101/Faces/image_0389.jpg,face,face,anchor,face
+base,caltech101,default,1,2,tip_fixes_lp,caltech101/Faces/image_0392.jpg,face,face,elephant,face
+base,caltech101,default,1,2,tip_fixes_lp,caltech101/Leopards/image_0039.jpg,leopard,leopard,wild_cat,leopard
+base,caltech101,default,1,2,tip_fixes_lp,caltech101/Leopards/image_0079.jpg,leopard,leopard,wild_cat,leopard
+base,caltech101,default,1,2,tip_fixes_lp,caltech101/Leopards/image_0081.jpg,leopard,leopard,wild_cat,leopard
+base,caltech101,default,1,2,all_three_wrong,caltech101/Faces/image_0391.jpg,face,joshua_tree,anchor,joshua_tree
+base,caltech101,default,1,2,all_three_wrong,caltech101/airplanes/image_0022.jpg,airplane,helicopter,helicopter,helicopter
+base,caltech101,default,1,2,all_three_wrong,caltech101/airplanes/image_0055.jpg,airplane,cougar_body,schooner,cougar_body
+base,caltech101,default,1,2,all_three_wrong,caltech101/airplanes/image_0077.jpg,airplane,cougar_body,helicopter,cougar_body
+base,caltech101,default,1,2,all_three_wrong,caltech101/airplanes/image_0103.jpg,airplane,cougar_body,schooner,cougar_body
+base,caltech101,default,1,3,zs_right_lp_wrong,caltech101/Faces/image_0389.jpg,face,face,flamingo_head,face
+base,caltech101,default,1,3,zs_right_lp_wrong,caltech101/Faces/image_0392.jpg,face,face,garfield,face
+base,caltech101,default,1,3,zs_right_lp_wrong,caltech101/Leopards/image_0039.jpg,leopard,leopard,hedgehog,leopard
+base,caltech101,default,1,3,zs_right_lp_wrong,caltech101/Leopards/image_0081.jpg,leopard,leopard,wild_cat,leopard
+base,caltech101,default,1,3,zs_right_lp_wrong,caltech101/Leopards/image_0181.jpg,leopard,leopard,wild_cat,leopard
+base,caltech101,default,1,3,tip_fixes_zs,caltech101/Faces/image_0069.jpg,face,cougar_face,face,face
+base,caltech101,default,1,3,tip_fixes_zs,caltech101/Faces/image_0163.jpg,face,garfield,face,face
+base,caltech101,default,1,3,tip_fixes_zs,caltech101/Faces/image_0195.jpg,face,cougar_face,face,face
+base,caltech101,default,1,3,tip_fixes_zs,caltech101/Faces/image_0202.jpg,face,cougar_face,face,face
+base,caltech101,default,1,3,tip_fixes_zs,caltech101/Faces/image_0284.jpg,face,cougar_face,face,face
+base,caltech101,default,1,3,tip_fixes_lp,caltech101/Faces/image_0389.jpg,face,face,flamingo_head,face
+base,caltech101,default,1,3,tip_fixes_lp,caltech101/Faces/image_0392.jpg,face,face,garfield,face
+base,caltech101,default,1,3,tip_fixes_lp,caltech101/Leopards/image_0039.jpg,leopard,leopard,hedgehog,leopard
+base,caltech101,default,1,3,tip_fixes_lp,caltech101/Leopards/image_0081.jpg,leopard,leopard,wild_cat,leopard
+base,caltech101,default,1,3,tip_fixes_lp,caltech101/Leopards/image_0181.jpg,leopard,leopard,wild_cat,leopard
+base,caltech101,default,1,3,all_three_wrong,caltech101/Faces/image_0391.jpg,face,joshua_tree,garfield,joshua_tree
+base,caltech101,default,1,3,all_three_wrong,caltech101/airplanes/image_0254.jpg,airplane,cougar_body,dolphin,cougar_body
+base,caltech101,default,1,3,all_three_wrong,caltech101/anchor/image_0013.jpg,anchor,ewer,ewer,ewer
+base,caltech101,default,1,3,all_three_wrong,caltech101/anchor/image_0022.jpg,anchor,scorpion,lamp,scorpion
+base,caltech101,default,1,3,all_three_wrong,caltech101/anchor/image_0035.jpg,anchor,crocodile_head,minaret,crocodile_head
+base,caltech101,default,2,1,zs_right_lp_wrong,caltech101/Faces/image_0346.jpg,face,face,dalmatian,face
+base,caltech101,default,2,1,zs_right_lp_wrong,caltech101/Faces/image_0347.jpg,face,face,dalmatian,face
+base,caltech101,default,2,1,zs_right_lp_wrong,caltech101/Faces/image_0389.jpg,face,face,anchor,face
+base,caltech101,default,2,1,zs_right_lp_wrong,caltech101/Faces/image_0392.jpg,face,face,garfield,face
+base,caltech101,default,2,1,zs_right_lp_wrong,caltech101/accordion/image_0007.jpg,accordion,accordion,minaret,accordion
+base,caltech101,default,2,1,tip_fixes_zs,caltech101/Faces/image_0069.jpg,face,cougar_face,face,face
+base,caltech101,default,2,1,tip_fixes_zs,caltech101/Faces/image_0163.jpg,face,garfield,face,face
+base,caltech101,default,2,1,tip_fixes_zs,caltech101/Faces/image_0195.jpg,face,cougar_face,face,face
+base,caltech101,default,2,1,tip_fixes_zs,caltech101/Faces/image_0196.jpg,face,cougar_face,face,face
+base,caltech101,default,2,1,tip_fixes_zs,caltech101/Faces/image_0197.jpg,face,cougar_face,face,face
+base,caltech101,default,2,1,tip_fixes_lp,caltech101/Faces/image_0346.jpg,face,face,dalmatian,face
+base,caltech101,default,2,1,tip_fixes_lp,caltech101/Faces/image_0347.jpg,face,face,dalmatian,face
+base,caltech101,default,2,1,tip_fixes_lp,caltech101/Faces/image_0389.jpg,face,face,anchor,face
+base,caltech101,default,2,1,tip_fixes_lp,caltech101/Faces/image_0392.jpg,face,face,garfield,face
+base,caltech101,default,2,1,tip_fixes_lp,caltech101/accordion/image_0007.jpg,accordion,accordion,minaret,accordion
+base,caltech101,default,2,1,all_three_wrong,caltech101/Faces/image_0391.jpg,face,joshua_tree,anchor,joshua_tree
+base,caltech101,default,2,1,all_three_wrong,caltech101/airplanes/image_0022.jpg,airplane,helicopter,helicopter,helicopter
+base,caltech101,default,2,1,all_three_wrong,caltech101/airplanes/image_0569.jpg,airplane,helicopter,helicopter,helicopter
+base,caltech101,default,2,1,all_three_wrong,caltech101/anchor/image_0003.jpg,anchor,wrench,binocular,wrench
+base,caltech101,default,2,1,all_three_wrong,caltech101/anchor/image_0010.jpg,anchor,sea_horse,brontosaurus,brontosaurus
+base,caltech101,default,2,2,zs_right_lp_wrong,caltech101/Faces/image_0389.jpg,face,face,anchor,face
+base,caltech101,default,2,2,zs_right_lp_wrong,caltech101/Faces/image_0392.jpg,face,face,rooster,face
+base,caltech101,default,2,2,zs_right_lp_wrong,caltech101/Leopards/image_0039.jpg,leopard,leopard,wild_cat,leopard
+base,caltech101,default,2,2,zs_right_lp_wrong,caltech101/Motorbikes/image_0103.jpg,motorbike,motorbike,helicopter,motorbike
+base,caltech101,default,2,2,zs_right_lp_wrong,caltech101/accordion/image_0007.jpg,accordion,accordion,minaret,accordion
+base,caltech101,default,2,2,tip_fixes_zs,caltech101/Faces/image_0069.jpg,face,cougar_face,face,face
+base,caltech101,default,2,2,tip_fixes_zs,caltech101/Faces/image_0084.jpg,face,cougar_face,face,face
+base,caltech101,default,2,2,tip_fixes_zs,caltech101/Faces/image_0088.jpg,face,cougar_face,face,face
+base,caltech101,default,2,2,tip_fixes_zs,caltech101/Faces/image_0089.jpg,face,cougar_face,face,face
+base,caltech101,default,2,2,tip_fixes_zs,caltech101/Faces/image_0163.jpg,face,garfield,face,face
+base,caltech101,default,2,2,tip_fixes_lp,caltech101/Faces/image_0389.jpg,face,face,anchor,face
+base,caltech101,default,2,2,tip_fixes_lp,caltech101/Faces/image_0392.jpg,face,face,rooster,face
+base,caltech101,default,2,2,tip_fixes_lp,caltech101/Leopards/image_0039.jpg,leopard,leopard,wild_cat,leopard
+base,caltech101,default,2,2,tip_fixes_lp,caltech101/Motorbikes/image_0103.jpg,motorbike,motorbike,helicopter,motorbike
+base,caltech101,default,2,2,tip_fixes_lp,caltech101/accordion/image_0007.jpg,accordion,accordion,minaret,accordion
+base,caltech101,default,2,2,all_three_wrong,caltech101/airplanes/image_0022.jpg,airplane,helicopter,helicopter,helicopter
+base,caltech101,default,2,2,all_three_wrong,caltech101/airplanes/image_0355.jpg,airplane,cougar_body,helicopter,helicopter
+base,caltech101,default,2,2,all_three_wrong,caltech101/airplanes/image_0569.jpg,airplane,helicopter,helicopter,helicopter
+base,caltech101,default,2,2,all_three_wrong,caltech101/anchor/image_0003.jpg,anchor,wrench,metronome,wrench
+base,caltech101,default,2,2,all_three_wrong,caltech101/anchor/image_0018.jpg,anchor,wrench,wrench,wrench
+base,caltech101,default,2,3,zs_right_lp_wrong,caltech101/Faces/image_0389.jpg,face,face,chair,face
+base,caltech101,default,2,3,zs_right_lp_wrong,caltech101/Faces/image_0392.jpg,face,face,chair,face
+base,caltech101,default,2,3,zs_right_lp_wrong,caltech101/Motorbikes/image_0103.jpg,motorbike,motorbike,wheelchair,motorbike
+base,caltech101,default,2,3,zs_right_lp_wrong,caltech101/accordion/image_0007.jpg,accordion,accordion,trilobite,accordion
+base,caltech101,default,2,3,zs_right_lp_wrong,caltech101/accordion/image_0051.jpg,accordion,accordion,grand_piano,accordion
+base,caltech101,default,2,3,tip_fixes_zs,caltech101/Faces/image_0069.jpg,face,cougar_face,face,face
+base,caltech101,default,2,3,tip_fixes_zs,caltech101/Faces/image_0084.jpg,face,cougar_face,face,face
+base,caltech101,default,2,3,tip_fixes_zs,caltech101/Faces/image_0088.jpg,face,cougar_face,face,face
+base,caltech101,default,2,3,tip_fixes_zs,caltech101/Faces/image_0089.jpg,face,cougar_face,face,face
+base,caltech101,default,2,3,tip_fixes_zs,caltech101/Faces/image_0163.jpg,face,garfield,face,face
+base,caltech101,default,2,3,tip_fixes_lp,caltech101/Faces/image_0389.jpg,face,face,chair,face
+base,caltech101,default,2,3,tip_fixes_lp,caltech101/Faces/image_0392.jpg,face,face,chair,face
+base,caltech101,default,2,3,tip_fixes_lp,caltech101/Motorbikes/image_0103.jpg,motorbike,motorbike,wheelchair,motorbike
+base,caltech101,default,2,3,tip_fixes_lp,caltech101/accordion/image_0007.jpg,accordion,accordion,trilobite,accordion
+base,caltech101,default,2,3,tip_fixes_lp,caltech101/accordion/image_0051.jpg,accordion,accordion,grand_piano,accordion
+base,caltech101,default,2,3,all_three_wrong,caltech101/Faces/image_0391.jpg,face,joshua_tree,stegosaurus,joshua_tree
+base,caltech101,default,2,3,all_three_wrong,caltech101/airplanes/image_0130.jpg,airplane,cougar_body,helicopter,cougar_body
+base,caltech101,default,2,3,all_three_wrong,caltech101/airplanes/image_0355.jpg,airplane,cougar_body,helicopter,helicopter
+base,caltech101,default,2,3,all_three_wrong,caltech101/airplanes/image_0446.jpg,airplane,cougar_body,helicopter,cougar_body
+base,caltech101,default,2,3,all_three_wrong,caltech101/anchor/image_0019.jpg,anchor,scissors,scissors,scissors
+base,caltech101,default,4,1,zs_right_lp_wrong,caltech101/Faces/image_0389.jpg,face,face,headphone,face
+base,caltech101,default,4,1,zs_right_lp_wrong,caltech101/Faces/image_0392.jpg,face,face,chair,face
+base,caltech101,default,4,1,zs_right_lp_wrong,caltech101/Leopards/image_0039.jpg,leopard,leopard,wild_cat,leopard
+base,caltech101,default,4,1,zs_right_lp_wrong,caltech101/Motorbikes/image_0103.jpg,motorbike,motorbike,car_side,motorbike
+base,caltech101,default,4,1,zs_right_lp_wrong,caltech101/anchor/image_0002.jpg,anchor,anchor,ewer,anchor
+base,caltech101,default,4,1,tip_fixes_zs,caltech101/Faces/image_0069.jpg,face,cougar_face,face,face
+base,caltech101,default,4,1,tip_fixes_zs,caltech101/Faces/image_0087.jpg,face,cougar_face,face,face
+base,caltech101,default,4,1,tip_fixes_zs,caltech101/Faces/image_0088.jpg,face,cougar_face,face,face
+base,caltech101,default,4,1,tip_fixes_zs,caltech101/Faces/image_0089.jpg,face,cougar_face,face,face
+base,caltech101,default,4,1,tip_fixes_zs,caltech101/Faces/image_0163.jpg,face,garfield,face,face
+base,caltech101,default,4,1,tip_fixes_lp,caltech101/Faces/image_0389.jpg,face,face,headphone,face
+base,caltech101,default,4,1,tip_fixes_lp,caltech101/Faces/image_0392.jpg,face,face,chair,face
+base,caltech101,default,4,1,tip_fixes_lp,caltech101/Leopards/image_0039.jpg,leopard,leopard,wild_cat,leopard
+base,caltech101,default,4,1,tip_fixes_lp,caltech101/Motorbikes/image_0103.jpg,motorbike,motorbike,car_side,motorbike
+base,caltech101,default,4,1,tip_fixes_lp,caltech101/anchor/image_0002.jpg,anchor,anchor,ewer,anchor
+base,caltech101,default,4,1,all_three_wrong,caltech101/Faces/image_0391.jpg,face,joshua_tree,anchor,joshua_tree
+base,caltech101,default,4,1,all_three_wrong,caltech101/airplanes/image_0022.jpg,airplane,helicopter,helicopter,helicopter
+base,caltech101,default,4,1,all_three_wrong,caltech101/airplanes/image_0569.jpg,airplane,helicopter,helicopter,helicopter
+base,caltech101,default,4,1,all_three_wrong,caltech101/anchor/image_0013.jpg,anchor,ewer,ewer,ewer
+base,caltech101,default,4,1,all_three_wrong,caltech101/anchor/image_0019.jpg,anchor,scissors,scissors,scissors
+base,caltech101,default,4,2,zs_right_lp_wrong,caltech101/accordion/image_0007.jpg,accordion,accordion,minaret,accordion
+base,caltech101,default,4,2,zs_right_lp_wrong,caltech101/airplanes/image_0009.jpg,airplane,airplane,helicopter,helicopter
+base,caltech101,default,4,2,zs_right_lp_wrong,caltech101/airplanes/image_0010.jpg,airplane,airplane,helicopter,airplane
+base,caltech101,default,4,2,zs_right_lp_wrong,caltech101/airplanes/image_0020.jpg,airplane,airplane,helicopter,airplane
+base,caltech101,default,4,2,zs_right_lp_wrong,caltech101/airplanes/image_0039.jpg,airplane,airplane,helicopter,airplane
+base,caltech101,default,4,2,tip_fixes_zs,caltech101/Faces/image_0069.jpg,face,cougar_face,face,face
+base,caltech101,default,4,2,tip_fixes_zs,caltech101/Faces/image_0088.jpg,face,cougar_face,face,face
+base,caltech101,default,4,2,tip_fixes_zs,caltech101/Faces/image_0089.jpg,face,cougar_face,face,face
+base,caltech101,default,4,2,tip_fixes_zs,caltech101/Faces/image_0163.jpg,face,garfield,face,face
+base,caltech101,default,4,2,tip_fixes_zs,caltech101/Faces/image_0195.jpg,face,cougar_face,face,face
+base,caltech101,default,4,2,tip_fixes_lp,caltech101/accordion/image_0007.jpg,accordion,accordion,minaret,accordion
+base,caltech101,default,4,2,tip_fixes_lp,caltech101/airplanes/image_0010.jpg,airplane,airplane,helicopter,airplane
+base,caltech101,default,4,2,tip_fixes_lp,caltech101/airplanes/image_0020.jpg,airplane,airplane,helicopter,airplane
+base,caltech101,default,4,2,tip_fixes_lp,caltech101/airplanes/image_0039.jpg,airplane,airplane,helicopter,airplane
+base,caltech101,default,4,2,tip_fixes_lp,caltech101/airplanes/image_0042.jpg,airplane,airplane,helicopter,airplane
+base,caltech101,default,4,2,all_three_wrong,caltech101/airplanes/image_0022.jpg,airplane,helicopter,helicopter,helicopter
+base,caltech101,default,4,2,all_three_wrong,caltech101/airplanes/image_0071.jpg,airplane,cougar_body,helicopter,cougar_body
+base,caltech101,default,4,2,all_three_wrong,caltech101/airplanes/image_0077.jpg,airplane,cougar_body,helicopter,cougar_body
+base,caltech101,default,4,2,all_three_wrong,caltech101/airplanes/image_0102.jpg,airplane,cougar_body,helicopter,cougar_body
+base,caltech101,default,4,2,all_three_wrong,caltech101/airplanes/image_0129.jpg,airplane,cougar_body,helicopter,cougar_body
+base,caltech101,default,4,3,zs_right_lp_wrong,caltech101/Faces/image_0389.jpg,face,face,chair,face
+base,caltech101,default,4,3,zs_right_lp_wrong,caltech101/Faces/image_0392.jpg,face,face,garfield,face
+base,caltech101,default,4,3,zs_right_lp_wrong,caltech101/Motorbikes/image_0103.jpg,motorbike,motorbike,stapler,motorbike
+base,caltech101,default,4,3,zs_right_lp_wrong,caltech101/accordion/image_0007.jpg,accordion,accordion,minaret,accordion
+base,caltech101,default,4,3,zs_right_lp_wrong,caltech101/anchor/image_0001.jpg,anchor,anchor,minaret,anchor
+base,caltech101,default,4,3,tip_fixes_zs,caltech101/Faces/image_0069.jpg,face,cougar_face,face,face
+base,caltech101,default,4,3,tip_fixes_zs,caltech101/Faces/image_0084.jpg,face,cougar_face,face,face
+base,caltech101,default,4,3,tip_fixes_zs,caltech101/Faces/image_0087.jpg,face,cougar_face,face,face
+base,caltech101,default,4,3,tip_fixes_zs,caltech101/Faces/image_0088.jpg,face,cougar_face,face,face
+base,caltech101,default,4,3,tip_fixes_zs,caltech101/Faces/image_0089.jpg,face,cougar_face,face,face
+base,caltech101,default,4,3,tip_fixes_lp,caltech101/Faces/image_0389.jpg,face,face,chair,face
+base,caltech101,default,4,3,tip_fixes_lp,caltech101/Faces/image_0392.jpg,face,face,garfield,face
+base,caltech101,default,4,3,tip_fixes_lp,caltech101/Motorbikes/image_0103.jpg,motorbike,motorbike,stapler,motorbike
+base,caltech101,default,4,3,tip_fixes_lp,caltech101/accordion/image_0007.jpg,accordion,accordion,minaret,accordion
+base,caltech101,default,4,3,tip_fixes_lp,caltech101/anchor/image_0001.jpg,anchor,anchor,minaret,anchor
+base,caltech101,default,4,3,all_three_wrong,caltech101/Faces/image_0391.jpg,face,joshua_tree,garfield,joshua_tree
+base,caltech101,default,4,3,all_three_wrong,caltech101/anchor/image_0013.jpg,anchor,ewer,minaret,ewer
+base,caltech101,default,4,3,all_three_wrong,caltech101/anchor/image_0035.jpg,anchor,crocodile_head,stegosaurus,crocodile_head
+base,caltech101,default,4,3,all_three_wrong,caltech101/ant/image_0003.jpg,ant,binocular,platypus,platypus
+base,caltech101,default,4,3,all_three_wrong,caltech101/ant/image_0023.jpg,ant,tick,mayfly,tick
+base,caltech101,default,8,1,zs_right_lp_wrong,caltech101/Faces/image_0389.jpg,face,face,lamp,face
+base,caltech101,default,8,1,zs_right_lp_wrong,caltech101/Faces/image_0392.jpg,face,face,lamp,face
+base,caltech101,default,8,1,zs_right_lp_wrong,caltech101/Leopards/image_0039.jpg,leopard,leopard,wild_cat,leopard
+base,caltech101,default,8,1,zs_right_lp_wrong,caltech101/barrel/image_0022.jpg,barrel,barrel,anchor,barrel
+base,caltech101,default,8,1,zs_right_lp_wrong,caltech101/bass/image_0050.jpg,bass,bass,flamingo_head,bass
+base,caltech101,default,8,1,tip_fixes_zs,caltech101/Faces/image_0069.jpg,face,cougar_face,face,face
+base,caltech101,default,8,1,tip_fixes_zs,caltech101/Faces/image_0163.jpg,face,garfield,face,face
+base,caltech101,default,8,1,tip_fixes_zs,caltech101/Faces/image_0177.jpg,face,cougar_face,face,face
+base,caltech101,default,8,1,tip_fixes_zs,caltech101/Faces/image_0195.jpg,face,cougar_face,face,face
+base,caltech101,default,8,1,tip_fixes_zs,caltech101/Faces/image_0196.jpg,face,cougar_face,face,face
+base,caltech101,default,8,1,tip_fixes_lp,caltech101/Faces/image_0389.jpg,face,face,lamp,face
+base,caltech101,default,8,1,tip_fixes_lp,caltech101/Faces/image_0392.jpg,face,face,lamp,face
+base,caltech101,default,8,1,tip_fixes_lp,caltech101/Leopards/image_0039.jpg,leopard,leopard,wild_cat,leopard
+base,caltech101,default,8,1,tip_fixes_lp,caltech101/anchor/image_0018.jpg,anchor,wrench,dragonfly,anchor
+base,caltech101,default,8,1,tip_fixes_lp,caltech101/barrel/image_0022.jpg,barrel,barrel,anchor,barrel
+base,caltech101,default,8,1,all_three_wrong,caltech101/airplanes/image_0569.jpg,airplane,helicopter,helicopter,helicopter
+base,caltech101,default,8,1,all_three_wrong,caltech101/anchor/image_0003.jpg,anchor,wrench,wrench,wrench
+base,caltech101,default,8,1,all_three_wrong,caltech101/anchor/image_0035.jpg,anchor,crocodile_head,platypus,crocodile_head
+base,caltech101,default,8,1,all_three_wrong,caltech101/ant/image_0003.jpg,ant,binocular,platypus,platypus
+base,caltech101,default,8,1,all_three_wrong,caltech101/bass/image_0012.jpg,bass,mayfly,mayfly,mayfly
+base,caltech101,default,8,2,zs_right_lp_wrong,caltech101/accordion/image_0007.jpg,accordion,accordion,minaret,accordion
+base,caltech101,default,8,2,zs_right_lp_wrong,caltech101/airplanes/image_0009.jpg,airplane,airplane,helicopter,airplane
+base,caltech101,default,8,2,zs_right_lp_wrong,caltech101/airplanes/image_0020.jpg,airplane,airplane,helicopter,airplane
+base,caltech101,default,8,2,zs_right_lp_wrong,caltech101/airplanes/image_0039.jpg,airplane,airplane,helicopter,airplane
+base,caltech101,default,8,2,zs_right_lp_wrong,caltech101/airplanes/image_0042.jpg,airplane,airplane,helicopter,airplane
+base,caltech101,default,8,2,tip_fixes_zs,caltech101/Faces/image_0069.jpg,face,cougar_face,face,face
+base,caltech101,default,8,2,tip_fixes_zs,caltech101/Faces/image_0084.jpg,face,cougar_face,face,face
+base,caltech101,default,8,2,tip_fixes_zs,caltech101/Faces/image_0087.jpg,face,cougar_face,face,face
+base,caltech101,default,8,2,tip_fixes_zs,caltech101/Faces/image_0088.jpg,face,cougar_face,face,face
+base,caltech101,default,8,2,tip_fixes_zs,caltech101/Faces/image_0089.jpg,face,cougar_face,face,face
+base,caltech101,default,8,2,tip_fixes_lp,caltech101/accordion/image_0007.jpg,accordion,accordion,minaret,accordion
+base,caltech101,default,8,2,tip_fixes_lp,caltech101/airplanes/image_0009.jpg,airplane,airplane,helicopter,airplane
+base,caltech101,default,8,2,tip_fixes_lp,caltech101/airplanes/image_0020.jpg,airplane,airplane,helicopter,airplane
+base,caltech101,default,8,2,tip_fixes_lp,caltech101/airplanes/image_0039.jpg,airplane,airplane,helicopter,airplane
+base,caltech101,default,8,2,tip_fixes_lp,caltech101/airplanes/image_0042.jpg,airplane,airplane,helicopter,airplane
+base,caltech101,default,8,2,all_three_wrong,caltech101/airplanes/image_0022.jpg,airplane,helicopter,helicopter,helicopter
+base,caltech101,default,8,2,all_three_wrong,caltech101/airplanes/image_0130.jpg,airplane,cougar_body,helicopter,cougar_body
+base,caltech101,default,8,2,all_three_wrong,caltech101/airplanes/image_0355.jpg,airplane,cougar_body,helicopter,helicopter
+base,caltech101,default,8,2,all_three_wrong,caltech101/airplanes/image_0569.jpg,airplane,helicopter,helicopter,helicopter
+base,caltech101,default,8,2,all_three_wrong,caltech101/anchor/image_0003.jpg,anchor,wrench,wrench,wrench
+base,caltech101,default,8,3,zs_right_lp_wrong,caltech101/Faces/image_0389.jpg,face,face,dollar_bill,face
+base,caltech101,default,8,3,zs_right_lp_wrong,caltech101/Faces/image_0392.jpg,face,face,garfield,face
+base,caltech101,default,8,3,zs_right_lp_wrong,caltech101/Leopards/image_0039.jpg,leopard,leopard,wild_cat,leopard
+base,caltech101,default,8,3,zs_right_lp_wrong,caltech101/accordion/image_0007.jpg,accordion,accordion,minaret,accordion
+base,caltech101,default,8,3,zs_right_lp_wrong,caltech101/airplanes/image_0256.jpg,airplane,airplane,helicopter,airplane
+base,caltech101,default,8,3,tip_fixes_zs,caltech101/Faces/image_0069.jpg,face,cougar_face,face,face
+base,caltech101,default,8,3,tip_fixes_zs,caltech101/Faces/image_0084.jpg,face,cougar_face,face,face
+base,caltech101,default,8,3,tip_fixes_zs,caltech101/Faces/image_0087.jpg,face,cougar_face,face,face
+base,caltech101,default,8,3,tip_fixes_zs,caltech101/Faces/image_0088.jpg,face,cougar_face,face,face
+base,caltech101,default,8,3,tip_fixes_zs,caltech101/Faces/image_0089.jpg,face,cougar_face,face,face
+base,caltech101,default,8,3,tip_fixes_lp,caltech101/Faces/image_0389.jpg,face,face,dollar_bill,face
+base,caltech101,default,8,3,tip_fixes_lp,caltech101/Faces/image_0392.jpg,face,face,garfield,face
+base,caltech101,default,8,3,tip_fixes_lp,caltech101/Leopards/image_0039.jpg,leopard,leopard,wild_cat,leopard
+base,caltech101,default,8,3,tip_fixes_lp,caltech101/accordion/image_0007.jpg,accordion,accordion,minaret,accordion
+base,caltech101,default,8,3,tip_fixes_lp,caltech101/airplanes/image_0256.jpg,airplane,airplane,helicopter,airplane
+base,caltech101,default,8,3,all_three_wrong,caltech101/anchor/image_0035.jpg,anchor,crocodile_head,crocodile_head,crocodile_head
+base,caltech101,default,8,3,all_three_wrong,caltech101/ant/image_0003.jpg,ant,binocular,platypus,platypus
+base,caltech101,default,8,3,all_three_wrong,caltech101/ant/image_0021.jpg,ant,tick,tick,tick
+base,caltech101,default,8,3,all_three_wrong,caltech101/ant/image_0023.jpg,ant,tick,mayfly,tick
+base,caltech101,default,8,3,all_three_wrong,caltech101/bass/image_0012.jpg,bass,mayfly,mayfly,mayfly
+base,caltech101,default,16,1,zs_right_lp_wrong,caltech101/Faces/image_0389.jpg,face,face,octopus,face
+base,caltech101,default,16,1,zs_right_lp_wrong,caltech101/Faces/image_0392.jpg,face,face,chair,face
+base,caltech101,default,16,1,zs_right_lp_wrong,caltech101/Leopards/image_0039.jpg,leopard,leopard,wild_cat,leopard
+base,caltech101,default,16,1,zs_right_lp_wrong,caltech101/airplanes/image_0256.jpg,airplane,airplane,helicopter,airplane
+base,caltech101,default,16,1,zs_right_lp_wrong,caltech101/bass/image_0050.jpg,bass,bass,dolphin,bass
+base,caltech101,default,16,1,tip_fixes_zs,caltech101/Faces/image_0069.jpg,face,cougar_face,face,face
+base,caltech101,default,16,1,tip_fixes_zs,caltech101/Faces/image_0084.jpg,face,cougar_face,face,face
+base,caltech101,default,16,1,tip_fixes_zs,caltech101/Faces/image_0087.jpg,face,cougar_face,face,face
+base,caltech101,default,16,1,tip_fixes_zs,caltech101/Faces/image_0088.jpg,face,cougar_face,face,face
+base,caltech101,default,16,1,tip_fixes_zs,caltech101/Faces/image_0089.jpg,face,cougar_face,face,face
+base,caltech101,default,16,1,tip_fixes_lp,caltech101/Faces/image_0389.jpg,face,face,octopus,face
+base,caltech101,default,16,1,tip_fixes_lp,caltech101/Faces/image_0392.jpg,face,face,chair,face
+base,caltech101,default,16,1,tip_fixes_lp,caltech101/Leopards/image_0039.jpg,leopard,leopard,wild_cat,leopard
+base,caltech101,default,16,1,tip_fixes_lp,caltech101/airplanes/image_0256.jpg,airplane,airplane,helicopter,airplane
+base,caltech101,default,16,1,tip_fixes_lp,caltech101/bass/image_0050.jpg,bass,bass,dolphin,bass
+base,caltech101,default,16,1,all_three_wrong,caltech101/airplanes/image_0022.jpg,airplane,helicopter,helicopter,helicopter
+base,caltech101,default,16,1,all_three_wrong,caltech101/airplanes/image_0569.jpg,airplane,helicopter,helicopter,helicopter
+base,caltech101,default,16,1,all_three_wrong,caltech101/anchor/image_0003.jpg,anchor,wrench,wrench,wrench
+base,caltech101,default,16,1,all_three_wrong,caltech101/anchor/image_0035.jpg,anchor,crocodile_head,sea_horse,crocodile_head
+base,caltech101,default,16,1,all_three_wrong,caltech101/ant/image_0003.jpg,ant,binocular,platypus,platypus
+base,caltech101,default,16,2,zs_right_lp_wrong,caltech101/Faces/image_0392.jpg,face,face,octopus,face
+base,caltech101,default,16,2,zs_right_lp_wrong,caltech101/airplanes/image_0009.jpg,airplane,airplane,helicopter,airplane
+base,caltech101,default,16,2,zs_right_lp_wrong,caltech101/airplanes/image_0010.jpg,airplane,airplane,helicopter,airplane
+base,caltech101,default,16,2,zs_right_lp_wrong,caltech101/airplanes/image_0020.jpg,airplane,airplane,helicopter,airplane
+base,caltech101,default,16,2,zs_right_lp_wrong,caltech101/airplanes/image_0039.jpg,airplane,airplane,helicopter,airplane
+base,caltech101,default,16,2,tip_fixes_zs,caltech101/Faces/image_0069.jpg,face,cougar_face,face,face
+base,caltech101,default,16,2,tip_fixes_zs,caltech101/Faces/image_0084.jpg,face,cougar_face,face,face
+base,caltech101,default,16,2,tip_fixes_zs,caltech101/Faces/image_0087.jpg,face,cougar_face,face,face
+base,caltech101,default,16,2,tip_fixes_zs,caltech101/Faces/image_0088.jpg,face,cougar_face,face,face
+base,caltech101,default,16,2,tip_fixes_zs,caltech101/Faces/image_0089.jpg,face,cougar_face,face,face
+base,caltech101,default,16,2,tip_fixes_lp,caltech101/Faces/image_0392.jpg,face,face,octopus,face
+base,caltech101,default,16,2,tip_fixes_lp,caltech101/airplanes/image_0009.jpg,airplane,airplane,helicopter,airplane
+base,caltech101,default,16,2,tip_fixes_lp,caltech101/airplanes/image_0010.jpg,airplane,airplane,helicopter,airplane
+base,caltech101,default,16,2,tip_fixes_lp,caltech101/airplanes/image_0020.jpg,airplane,airplane,helicopter,airplane
+base,caltech101,default,16,2,tip_fixes_lp,caltech101/airplanes/image_0039.jpg,airplane,airplane,helicopter,airplane
+base,caltech101,default,16,2,all_three_wrong,caltech101/airplanes/image_0022.jpg,airplane,helicopter,helicopter,helicopter
+base,caltech101,default,16,2,all_three_wrong,caltech101/airplanes/image_0130.jpg,airplane,cougar_body,helicopter,cougar_body
+base,caltech101,default,16,2,all_three_wrong,caltech101/airplanes/image_0355.jpg,airplane,cougar_body,helicopter,helicopter
+base,caltech101,default,16,2,all_three_wrong,caltech101/airplanes/image_0569.jpg,airplane,helicopter,helicopter,helicopter
+base,caltech101,default,16,2,all_three_wrong,caltech101/anchor/image_0003.jpg,anchor,wrench,wrench,wrench
+base,caltech101,default,16,3,zs_right_lp_wrong,caltech101/Faces/image_0389.jpg,face,face,octopus,face
+base,caltech101,default,16,3,zs_right_lp_wrong,caltech101/Faces/image_0392.jpg,face,face,garfield,face
+base,caltech101,default,16,3,zs_right_lp_wrong,caltech101/Leopards/image_0039.jpg,leopard,leopard,wild_cat,leopard
+base,caltech101,default,16,3,zs_right_lp_wrong,caltech101/accordion/image_0007.jpg,accordion,accordion,minaret,accordion
+base,caltech101,default,16,3,zs_right_lp_wrong,caltech101/airplanes/image_0256.jpg,airplane,airplane,helicopter,airplane
+base,caltech101,default,16,3,tip_fixes_zs,caltech101/Faces/image_0069.jpg,face,cougar_face,face,face
+base,caltech101,default,16,3,tip_fixes_zs,caltech101/Faces/image_0084.jpg,face,cougar_face,face,face
+base,caltech101,default,16,3,tip_fixes_zs,caltech101/Faces/image_0087.jpg,face,cougar_face,face,face
+base,caltech101,default,16,3,tip_fixes_zs,caltech101/Faces/image_0088.jpg,face,cougar_face,face,face
+base,caltech101,default,16,3,tip_fixes_zs,caltech101/Faces/image_0089.jpg,face,cougar_face,face,face
+base,caltech101,default,16,3,tip_fixes_lp,caltech101/Faces/image_0389.jpg,face,face,octopus,face
+base,caltech101,default,16,3,tip_fixes_lp,caltech101/Faces/image_0392.jpg,face,face,garfield,face
+base,caltech101,default,16,3,tip_fixes_lp,caltech101/Leopards/image_0039.jpg,leopard,leopard,wild_cat,leopard
+base,caltech101,default,16,3,tip_fixes_lp,caltech101/accordion/image_0007.jpg,accordion,accordion,minaret,accordion
+base,caltech101,default,16,3,tip_fixes_lp,caltech101/airplanes/image_0256.jpg,airplane,airplane,helicopter,airplane
+base,caltech101,default,16,3,all_three_wrong,caltech101/Faces/image_0391.jpg,face,joshua_tree,umbrella,joshua_tree
+base,caltech101,default,16,3,all_three_wrong,caltech101/anchor/image_0003.jpg,anchor,wrench,wrench,wrench
+base,caltech101,default,16,3,all_three_wrong,caltech101/anchor/image_0035.jpg,anchor,crocodile_head,crocodile_head,crocodile_head
+base,caltech101,default,16,3,all_three_wrong,caltech101/ant/image_0003.jpg,ant,binocular,platypus,platypus
+base,caltech101,default,16,3,all_three_wrong,caltech101/bass/image_0012.jpg,bass,mayfly,mayfly,mayfly
+base,cifar10,default,1,1,zs_right_lp_wrong,cifar10/test/00001,cat,cat,frog,cat
+base,cifar10,default,1,1,zs_right_lp_wrong,cifar10/test/00003,ship,ship,truck,ship
+base,cifar10,default,1,1,zs_right_lp_wrong,cifar10/test/00021,horse,horse,truck,horse
+base,cifar10,default,1,1,zs_right_lp_wrong,cifar10/test/00022,airplane,airplane,bird,airplane
+base,cifar10,default,1,1,zs_right_lp_wrong,cifar10/test/00024,truck,truck,automobile,truck
+base,cifar10,default,1,1,tip_fixes_lp,cifar10/test/00001,cat,cat,frog,cat
+base,cifar10,default,1,1,tip_fixes_lp,cifar10/test/00003,ship,ship,truck,ship
+base,cifar10,default,1,1,tip_fixes_lp,cifar10/test/00021,horse,horse,truck,horse
+base,cifar10,default,1,1,tip_fixes_lp,cifar10/test/00022,airplane,airplane,bird,airplane
+base,cifar10,default,1,1,tip_fixes_lp,cifar10/test/00024,truck,truck,automobile,truck
+base,cifar10,default,1,1,all_three_wrong,cifar10/test/00043,dog,bird,cat,bird
+base,cifar10,default,1,1,all_three_wrong,cifar10/test/00048,truck,ship,automobile,ship
+base,cifar10,default,1,1,all_three_wrong,cifar10/test/00059,deer,dog,frog,dog
+base,cifar10,default,1,1,all_three_wrong,cifar10/test/00060,frog,dog,bird,dog
+base,cifar10,default,1,1,all_three_wrong,cifar10/test/00085,bird,dog,cat,dog
+base,cifar10,default,1,2,zs_right_lp_wrong,cifar10/test/00001,cat,cat,horse,cat
+base,cifar10,default,1,2,zs_right_lp_wrong,cifar10/test/00004,airplane,airplane,deer,airplane
+base,cifar10,default,1,2,zs_right_lp_wrong,cifar10/test/00008,frog,frog,bird,frog
+base,cifar10,default,1,2,zs_right_lp_wrong,cifar10/test/00012,truck,truck,automobile,truck
+base,cifar10,default,1,2,zs_right_lp_wrong,cifar10/test/00016,ship,ship,horse,ship
+base,cifar10,default,1,2,tip_fixes_zs,cifar10/test/00170,airplane,ship,deer,airplane
+base,cifar10,default,1,2,tip_fixes_zs,cifar10/test/00315,deer,horse,bird,deer
+base,cifar10,default,1,2,tip_fixes_zs,cifar10/test/00368,cat,dog,deer,cat
+base,cifar10,default,1,2,tip_fixes_zs,cifar10/test/00429,airplane,ship,truck,airplane
+base,cifar10,default,1,2,tip_fixes_zs,cifar10/test/00431,bird,horse,bird,bird
+base,cifar10,default,1,2,tip_fixes_lp,cifar10/test/00001,cat,cat,horse,cat
+base,cifar10,default,1,2,tip_fixes_lp,cifar10/test/00004,airplane,airplane,deer,airplane
+base,cifar10,default,1,2,tip_fixes_lp,cifar10/test/00008,frog,frog,bird,frog
+base,cifar10,default,1,2,tip_fixes_lp,cifar10/test/00012,truck,truck,automobile,truck
+base,cifar10,default,1,2,tip_fixes_lp,cifar10/test/00016,ship,ship,horse,ship
+base,cifar10,default,1,2,all_three_wrong,cifar10/test/00006,frog,dog,bird,cat
+base,cifar10,default,1,2,all_three_wrong,cifar10/test/00031,frog,bird,deer,bird
+base,cifar10,default,1,2,all_three_wrong,cifar10/test/00043,dog,bird,bird,bird
+base,cifar10,default,1,2,all_three_wrong,cifar10/test/00059,deer,dog,cat,dog
+base,cifar10,default,1,2,all_three_wrong,cifar10/test/00060,frog,dog,horse,dog
+base,cifar10,default,1,3,zs_right_lp_wrong,cifar10/test/00001,cat,cat,frog,cat
+base,cifar10,default,1,3,zs_right_lp_wrong,cifar10/test/00005,frog,frog,bird,frog
+base,cifar10,default,1,3,zs_right_lp_wrong,cifar10/test/00008,frog,frog,dog,frog
+base,cifar10,default,1,3,zs_right_lp_wrong,cifar10/test/00009,cat,cat,dog,cat
+base,cifar10,default,1,3,zs_right_lp_wrong,cifar10/test/00016,ship,ship,cat,ship
+base,cifar10,default,1,3,tip_fixes_lp,cifar10/test/00001,cat,cat,frog,cat
+base,cifar10,default,1,3,tip_fixes_lp,cifar10/test/00005,frog,frog,bird,frog
+base,cifar10,default,1,3,tip_fixes_lp,cifar10/test/00008,frog,frog,dog,frog
+base,cifar10,default,1,3,tip_fixes_lp,cifar10/test/00009,cat,cat,dog,cat
+base,cifar10,default,1,3,tip_fixes_lp,cifar10/test/00016,ship,ship,cat,ship
+base,cifar10,default,1,3,all_three_wrong,cifar10/test/00006,frog,dog,dog,dog
+base,cifar10,default,1,3,all_three_wrong,cifar10/test/00041,deer,horse,cat,horse
+base,cifar10,default,1,3,all_three_wrong,cifar10/test/00048,truck,ship,ship,ship
+base,cifar10,default,1,3,all_three_wrong,cifar10/test/00059,deer,dog,dog,dog
+base,cifar10,default,1,3,all_three_wrong,cifar10/test/00060,frog,dog,dog,dog
+base,cifar10,default,2,1,zs_right_lp_wrong,cifar10/test/00001,cat,cat,dog,cat
+base,cifar10,default,2,1,zs_right_lp_wrong,cifar10/test/00013,dog,dog,cat,dog
+base,cifar10,default,2,1,zs_right_lp_wrong,cifar10/test/00017,dog,dog,cat,dog
+base,cifar10,default,2,1,zs_right_lp_wrong,cifar10/test/00022,airplane,airplane,bird,airplane
+base,cifar10,default,2,1,zs_right_lp_wrong,cifar10/test/00025,dog,dog,horse,dog
+base,cifar10,default,2,1,tip_fixes_lp,cifar10/test/00001,cat,cat,dog,cat
+base,cifar10,default,2,1,tip_fixes_lp,cifar10/test/00013,dog,dog,cat,dog
+base,cifar10,default,2,1,tip_fixes_lp,cifar10/test/00017,dog,dog,cat,dog
+base,cifar10,default,2,1,tip_fixes_lp,cifar10/test/00022,airplane,airplane,bird,airplane
+base,cifar10,default,2,1,tip_fixes_lp,cifar10/test/00025,dog,dog,horse,dog
+base,cifar10,default,2,1,all_three_wrong,cifar10/test/00041,deer,horse,frog,horse
+base,cifar10,default,2,1,all_three_wrong,cifar10/test/00043,dog,bird,cat,bird
+base,cifar10,default,2,1,all_three_wrong,cifar10/test/00059,deer,dog,frog,dog
+base,cifar10,default,2,1,all_three_wrong,cifar10/test/00060,frog,dog,cat,dog
+base,cifar10,default,2,1,all_three_wrong,cifar10/test/00069,cat,dog,dog,dog
+base,cifar10,default,2,2,zs_right_lp_wrong,cifar10/test/00004,airplane,airplane,frog,airplane
+base,cifar10,default,2,2,zs_right_lp_wrong,cifar10/test/00008,frog,frog,dog,frog
+base,cifar10,default,2,2,zs_right_lp_wrong,cifar10/test/00012,truck,truck,automobile,truck
+base,cifar10,default,2,2,zs_right_lp_wrong,cifar10/test/00013,dog,dog,cat,dog
+base,cifar10,default,2,2,zs_right_lp_wrong,cifar10/test/00015,truck,truck,automobile,truck
+base,cifar10,default,2,2,tip_fixes_lp,cifar10/test/00004,airplane,airplane,frog,airplane
+base,cifar10,default,2,2,tip_fixes_lp,cifar10/test/00008,frog,frog,dog,frog
+base,cifar10,default,2,2,tip_fixes_lp,cifar10/test/00012,truck,truck,automobile,truck
+base,cifar10,default,2,2,tip_fixes_lp,cifar10/test/00013,dog,dog,cat,dog
+base,cifar10,default,2,2,tip_fixes_lp,cifar10/test/00015,truck,truck,automobile,truck
+base,cifar10,default,2,2,all_three_wrong,cifar10/test/00006,frog,dog,cat,dog
+base,cifar10,default,2,2,all_three_wrong,cifar10/test/00043,dog,bird,bird,bird
+base,cifar10,default,2,2,all_three_wrong,cifar10/test/00059,deer,dog,cat,dog
+base,cifar10,default,2,2,all_three_wrong,cifar10/test/00060,frog,dog,cat,dog
+base,cifar10,default,2,2,all_three_wrong,cifar10/test/00075,airplane,truck,ship,truck
+base,cifar10,default,2,3,zs_right_lp_wrong,cifar10/test/00001,cat,cat,frog,cat
+base,cifar10,default,2,3,zs_right_lp_wrong,cifar10/test/00005,frog,frog,bird,frog
+base,cifar10,default,2,3,zs_right_lp_wrong,cifar10/test/00008,frog,frog,dog,frog
+base,cifar10,default,2,3,zs_right_lp_wrong,cifar10/test/00009,cat,cat,dog,cat
+base,cifar10,default,2,3,zs_right_lp_wrong,cifar10/test/00022,airplane,airplane,frog,airplane
+base,cifar10,default,2,3,tip_fixes_lp,cifar10/test/00001,cat,cat,frog,cat
+base,cifar10,default,2,3,tip_fixes_lp,cifar10/test/00005,frog,frog,bird,frog
+base,cifar10,default,2,3,tip_fixes_lp,cifar10/test/00008,frog,frog,dog,frog
+base,cifar10,default,2,3,tip_fixes_lp,cifar10/test/00009,cat,cat,dog,cat
+base,cifar10,default,2,3,tip_fixes_lp,cifar10/test/00022,airplane,airplane,frog,airplane
+base,cifar10,default,2,3,all_three_wrong,cifar10/test/00006,frog,dog,dog,dog
+base,cifar10,default,2,3,all_three_wrong,cifar10/test/00041,deer,horse,frog,horse
+base,cifar10,default,2,3,all_three_wrong,cifar10/test/00043,dog,bird,frog,bird
+base,cifar10,default,2,3,all_three_wrong,cifar10/test/00059,deer,dog,dog,dog
+base,cifar10,default,2,3,all_three_wrong,cifar10/test/00060,frog,dog,cat,dog
+base,cifar10,default,4,1,zs_right_lp_wrong,cifar10/test/00001,cat,cat,dog,cat
+base,cifar10,default,4,1,zs_right_lp_wrong,cifar10/test/00013,dog,dog,cat,dog
+base,cifar10,default,4,1,zs_right_lp_wrong,cifar10/test/00017,dog,dog,cat,dog
+base,cifar10,default,4,1,zs_right_lp_wrong,cifar10/test/00022,airplane,airplane,frog,airplane
+base,cifar10,default,4,1,zs_right_lp_wrong,cifar10/test/00025,dog,dog,horse,dog
+base,cifar10,default,4,1,tip_fixes_lp,cifar10/test/00001,cat,cat,dog,cat
+base,cifar10,default,4,1,tip_fixes_lp,cifar10/test/00013,dog,dog,cat,dog
+base,cifar10,default,4,1,tip_fixes_lp,cifar10/test/00017,dog,dog,cat,dog
+base,cifar10,default,4,1,tip_fixes_lp,cifar10/test/00022,airplane,airplane,frog,airplane
+base,cifar10,default,4,1,tip_fixes_lp,cifar10/test/00025,dog,dog,horse,dog
+base,cifar10,default,4,1,all_three_wrong,cifar10/test/00041,deer,horse,frog,horse
+base,cifar10,default,4,1,all_three_wrong,cifar10/test/00059,deer,dog,cat,dog
+base,cifar10,default,4,1,all_three_wrong,cifar10/test/00060,frog,dog,cat,dog
+base,cifar10,default,4,1,all_three_wrong,cifar10/test/00069,cat,dog,dog,dog
+base,cifar10,default,4,1,all_three_wrong,cifar10/test/00075,airplane,truck,truck,truck
+base,cifar10,default,4,2,zs_right_lp_wrong,cifar10/test/00001,cat,cat,dog,cat
+base,cifar10,default,4,2,zs_right_lp_wrong,cifar10/test/00008,frog,frog,dog,frog
+base,cifar10,default,4,2,zs_right_lp_wrong,cifar10/test/00013,dog,dog,cat,dog
+base,cifar10,default,4,2,zs_right_lp_wrong,cifar10/test/00022,airplane,airplane,dog,airplane
+base,cifar10,default,4,2,zs_right_lp_wrong,cifar10/test/00024,truck,truck,automobile,truck
+base,cifar10,default,4,2,tip_fixes_lp,cifar10/test/00001,cat,cat,dog,cat
+base,cifar10,default,4,2,tip_fixes_lp,cifar10/test/00008,frog,frog,dog,frog
+base,cifar10,default,4,2,tip_fixes_lp,cifar10/test/00013,dog,dog,cat,dog
+base,cifar10,default,4,2,tip_fixes_lp,cifar10/test/00022,airplane,airplane,dog,airplane
+base,cifar10,default,4,2,tip_fixes_lp,cifar10/test/00024,truck,truck,automobile,truck
+base,cifar10,default,4,2,all_three_wrong,cifar10/test/00006,frog,dog,cat,dog
+base,cifar10,default,4,2,all_three_wrong,cifar10/test/00043,dog,bird,horse,bird
+base,cifar10,default,4,2,all_three_wrong,cifar10/test/00059,deer,dog,frog,dog
+base,cifar10,default,4,2,all_three_wrong,cifar10/test/00060,frog,dog,dog,dog
+base,cifar10,default,4,2,all_three_wrong,cifar10/test/00075,airplane,truck,ship,truck
+base,cifar10,default,4,3,zs_right_lp_wrong,cifar10/test/00001,cat,cat,frog,cat
+base,cifar10,default,4,3,zs_right_lp_wrong,cifar10/test/00005,frog,frog,bird,frog
+base,cifar10,default,4,3,zs_right_lp_wrong,cifar10/test/00008,frog,frog,dog,frog
+base,cifar10,default,4,3,zs_right_lp_wrong,cifar10/test/00009,cat,cat,dog,cat
+base,cifar10,default,4,3,zs_right_lp_wrong,cifar10/test/00025,dog,dog,horse,dog
+base,cifar10,default,4,3,tip_fixes_lp,cifar10/test/00001,cat,cat,frog,cat
+base,cifar10,default,4,3,tip_fixes_lp,cifar10/test/00005,frog,frog,bird,frog
+base,cifar10,default,4,3,tip_fixes_lp,cifar10/test/00008,frog,frog,dog,frog
+base,cifar10,default,4,3,tip_fixes_lp,cifar10/test/00009,cat,cat,dog,cat
+base,cifar10,default,4,3,tip_fixes_lp,cifar10/test/00025,dog,dog,horse,dog
+base,cifar10,default,4,3,all_three_wrong,cifar10/test/00006,frog,dog,dog,dog
+base,cifar10,default,4,3,all_three_wrong,cifar10/test/00041,deer,horse,frog,horse
+base,cifar10,default,4,3,all_three_wrong,cifar10/test/00059,deer,dog,dog,dog
+base,cifar10,default,4,3,all_three_wrong,cifar10/test/00060,frog,dog,cat,dog
+base,cifar10,default,4,3,all_three_wrong,cifar10/test/00069,cat,dog,frog,dog
+base,cifar10,default,8,1,zs_right_lp_wrong,cifar10/test/00001,cat,cat,frog,cat
+base,cifar10,default,8,1,zs_right_lp_wrong,cifar10/test/00024,truck,truck,automobile,truck
+base,cifar10,default,8,1,zs_right_lp_wrong,cifar10/test/00028,airplane,airplane,frog,airplane
+base,cifar10,default,8,1,zs_right_lp_wrong,cifar10/test/00053,airplane,airplane,frog,airplane
+base,cifar10,default,8,1,zs_right_lp_wrong,cifar10/test/00054,cat,cat,frog,cat
+base,cifar10,default,8,1,tip_fixes_lp,cifar10/test/00001,cat,cat,frog,cat
+base,cifar10,default,8,1,tip_fixes_lp,cifar10/test/00024,truck,truck,automobile,truck
+base,cifar10,default,8,1,tip_fixes_lp,cifar10/test/00028,airplane,airplane,frog,airplane
+base,cifar10,default,8,1,tip_fixes_lp,cifar10/test/00053,airplane,airplane,frog,airplane
+base,cifar10,default,8,1,tip_fixes_lp,cifar10/test/00054,cat,cat,frog,cat
+base,cifar10,default,8,1,all_three_wrong,cifar10/test/00059,deer,dog,frog,dog
+base,cifar10,default,8,1,all_three_wrong,cifar10/test/00060,frog,dog,cat,dog
+base,cifar10,default,8,1,all_three_wrong,cifar10/test/00069,cat,dog,dog,dog
+base,cifar10,default,8,1,all_three_wrong,cifar10/test/00085,bird,dog,dog,dog
+base,cifar10,default,8,1,all_three_wrong,cifar10/test/00086,dog,horse,deer,horse
+base,cifar10,default,8,2,zs_right_lp_wrong,cifar10/test/00004,airplane,airplane,bird,bird
+base,cifar10,default,8,2,zs_right_lp_wrong,cifar10/test/00022,airplane,airplane,dog,bird
+base,cifar10,default,8,2,zs_right_lp_wrong,cifar10/test/00028,airplane,airplane,frog,airplane
+base,cifar10,default,8,2,zs_right_lp_wrong,cifar10/test/00033,deer,deer,bird,deer
+base,cifar10,default,8,2,zs_right_lp_wrong,cifar10/test/00036,bird,bird,frog,bird
+base,cifar10,default,8,2,tip_fixes_zs,cifar10/test/00031,frog,bird,frog,frog
+base,cifar10,default,8,2,tip_fixes_zs,cifar10/test/00069,cat,dog,cat,cat
+base,cifar10,default,8,2,tip_fixes_zs,cifar10/test/00108,frog,bird,frog,frog
+base,cifar10,default,8,2,tip_fixes_zs,cifar10/test/00153,frog,dog,frog,frog
+base,cifar10,default,8,2,tip_fixes_zs,cifar10/test/00315,deer,horse,deer,deer
+base,cifar10,default,8,2,tip_fixes_lp,cifar10/test/00028,airplane,airplane,frog,airplane
+base,cifar10,default,8,2,tip_fixes_lp,cifar10/test/00033,deer,deer,bird,deer
+base,cifar10,default,8,2,tip_fixes_lp,cifar10/test/00036,bird,bird,frog,bird
+base,cifar10,default,8,2,tip_fixes_lp,cifar10/test/00038,automobile,automobile,truck,automobile
+base,cifar10,default,8,2,tip_fixes_lp,cifar10/test/00053,airplane,airplane,frog,airplane
+base,cifar10,default,8,2,all_three_wrong,cifar10/test/00041,deer,horse,frog,horse
+base,cifar10,default,8,2,all_three_wrong,cifar10/test/00043,dog,bird,bird,cat
+base,cifar10,default,8,2,all_three_wrong,cifar10/test/00059,deer,dog,dog,dog
+base,cifar10,default,8,2,all_three_wrong,cifar10/test/00060,frog,dog,dog,dog
+base,cifar10,default,8,2,all_three_wrong,cifar10/test/00075,airplane,truck,truck,truck
+base,cifar10,default,8,3,zs_right_lp_wrong,cifar10/test/00009,cat,cat,dog,cat
+base,cifar10,default,8,3,zs_right_lp_wrong,cifar10/test/00037,deer,deer,horse,deer
+base,cifar10,default,8,3,zs_right_lp_wrong,cifar10/test/00038,automobile,automobile,truck,automobile
+base,cifar10,default,8,3,zs_right_lp_wrong,cifar10/test/00053,airplane,airplane,frog,airplane
+base,cifar10,default,8,3,zs_right_lp_wrong,cifar10/test/00054,cat,cat,frog,cat
+base,cifar10,default,8,3,tip_fixes_lp,cifar10/test/00009,cat,cat,dog,cat
+base,cifar10,default,8,3,tip_fixes_lp,cifar10/test/00037,deer,deer,horse,deer
+base,cifar10,default,8,3,tip_fixes_lp,cifar10/test/00038,automobile,automobile,truck,automobile
+base,cifar10,default,8,3,tip_fixes_lp,cifar10/test/00053,airplane,airplane,frog,airplane
+base,cifar10,default,8,3,tip_fixes_lp,cifar10/test/00054,cat,cat,frog,cat
+base,cifar10,default,8,3,all_three_wrong,cifar10/test/00006,frog,dog,cat,dog
+base,cifar10,default,8,3,all_three_wrong,cifar10/test/00059,deer,dog,dog,dog
+base,cifar10,default,8,3,all_three_wrong,cifar10/test/00060,frog,dog,dog,dog
+base,cifar10,default,8,3,all_three_wrong,cifar10/test/00075,airplane,truck,truck,truck
+base,cifar10,default,8,3,all_three_wrong,cifar10/test/00085,bird,dog,cat,dog
+base,cifar10,default,16,1,zs_right_lp_wrong,cifar10/test/00001,cat,cat,frog,cat
+base,cifar10,default,16,1,zs_right_lp_wrong,cifar10/test/00013,dog,dog,cat,dog
+base,cifar10,default,16,1,zs_right_lp_wrong,cifar10/test/00016,ship,ship,frog,ship
+base,cifar10,default,16,1,zs_right_lp_wrong,cifar10/test/00022,airplane,airplane,frog,airplane
+base,cifar10,default,16,1,zs_right_lp_wrong,cifar10/test/00027,deer,deer,frog,deer
+base,cifar10,default,16,1,tip_fixes_lp,cifar10/test/00001,cat,cat,frog,cat
+base,cifar10,default,16,1,tip_fixes_lp,cifar10/test/00013,dog,dog,cat,dog
+base,cifar10,default,16,1,tip_fixes_lp,cifar10/test/00016,ship,ship,frog,ship
+base,cifar10,default,16,1,tip_fixes_lp,cifar10/test/00022,airplane,airplane,frog,airplane
+base,cifar10,default,16,1,tip_fixes_lp,cifar10/test/00027,deer,deer,frog,deer
+base,cifar10,default,16,1,all_three_wrong,cifar10/test/00041,deer,horse,frog,horse
+base,cifar10,default,16,1,all_three_wrong,cifar10/test/00043,dog,bird,cat,bird
+base,cifar10,default,16,1,all_three_wrong,cifar10/test/00059,deer,dog,frog,dog
+base,cifar10,default,16,1,all_three_wrong,cifar10/test/00060,frog,dog,cat,dog
+base,cifar10,default,16,1,all_three_wrong,cifar10/test/00069,cat,dog,frog,dog
+base,cifar10,default,16,2,zs_right_lp_wrong,cifar10/test/00001,cat,cat,frog,cat
+base,cifar10,default,16,2,zs_right_lp_wrong,cifar10/test/00022,airplane,airplane,frog,bird
+base,cifar10,default,16,2,zs_right_lp_wrong,cifar10/test/00036,bird,bird,frog,bird
+base,cifar10,default,16,2,zs_right_lp_wrong,cifar10/test/00038,automobile,automobile,truck,automobile
+base,cifar10,default,16,2,zs_right_lp_wrong,cifar10/test/00053,airplane,airplane,frog,bird
+base,cifar10,default,16,2,tip_fixes_zs,cifar10/test/00031,frog,bird,frog,frog
+base,cifar10,default,16,2,tip_fixes_zs,cifar10/test/00041,deer,horse,frog,deer
+base,cifar10,default,16,2,tip_fixes_zs,cifar10/test/00069,cat,dog,cat,cat
+base,cifar10,default,16,2,tip_fixes_zs,cifar10/test/00086,dog,horse,deer,dog
+base,cifar10,default,16,2,tip_fixes_zs,cifar10/test/00108,frog,bird,frog,frog
+base,cifar10,default,16,2,tip_fixes_lp,cifar10/test/00001,cat,cat,frog,cat
+base,cifar10,default,16,2,tip_fixes_lp,cifar10/test/00036,bird,bird,frog,bird
+base,cifar10,default,16,2,tip_fixes_lp,cifar10/test/00038,automobile,automobile,truck,automobile
+base,cifar10,default,16,2,tip_fixes_lp,cifar10/test/00041,deer,horse,frog,deer
+base,cifar10,default,16,2,tip_fixes_lp,cifar10/test/00054,cat,cat,frog,cat
+base,cifar10,default,16,2,all_three_wrong,cifar10/test/00059,deer,dog,frog,dog
+base,cifar10,default,16,2,all_three_wrong,cifar10/test/00060,frog,dog,dog,dog
+base,cifar10,default,16,2,all_three_wrong,cifar10/test/00085,bird,dog,cat,dog
+base,cifar10,default,16,2,all_three_wrong,cifar10/test/00129,dog,cat,cat,cat
+base,cifar10,default,16,2,all_three_wrong,cifar10/test/00141,frog,cat,cat,cat
+base,cifar10,default,16,3,zs_right_lp_wrong,cifar10/test/00038,automobile,automobile,truck,automobile
+base,cifar10,default,16,3,zs_right_lp_wrong,cifar10/test/00053,airplane,airplane,frog,airplane
+base,cifar10,default,16,3,zs_right_lp_wrong,cifar10/test/00062,cat,cat,dog,cat
+base,cifar10,default,16,3,zs_right_lp_wrong,cifar10/test/00084,horse,horse,deer,horse
+base,cifar10,default,16,3,zs_right_lp_wrong,cifar10/test/00087,bird,bird,deer,bird
+base,cifar10,default,16,3,tip_fixes_zs,cifar10/test/00031,frog,bird,frog,frog
+base,cifar10,default,16,3,tip_fixes_zs,cifar10/test/00041,deer,horse,deer,deer
+base,cifar10,default,16,3,tip_fixes_zs,cifar10/test/00069,cat,dog,cat,cat
+base,cifar10,default,16,3,tip_fixes_zs,cifar10/test/00086,dog,horse,deer,dog
+base,cifar10,default,16,3,tip_fixes_zs,cifar10/test/00108,frog,bird,frog,frog
+base,cifar10,default,16,3,tip_fixes_lp,cifar10/test/00038,automobile,automobile,truck,automobile
+base,cifar10,default,16,3,tip_fixes_lp,cifar10/test/00053,airplane,airplane,frog,airplane
+base,cifar10,default,16,3,tip_fixes_lp,cifar10/test/00062,cat,cat,dog,cat
+base,cifar10,default,16,3,tip_fixes_lp,cifar10/test/00084,horse,horse,deer,horse
+base,cifar10,default,16,3,tip_fixes_lp,cifar10/test/00086,dog,horse,deer,dog
+base,cifar10,default,16,3,all_three_wrong,cifar10/test/00059,deer,dog,dog,dog
+base,cifar10,default,16,3,all_three_wrong,cifar10/test/00060,frog,dog,cat,dog
+base,cifar10,default,16,3,all_three_wrong,cifar10/test/00075,airplane,truck,truck,truck
+base,cifar10,default,16,3,all_three_wrong,cifar10/test/00085,bird,dog,cat,dog
+base,cifar10,default,16,3,all_three_wrong,cifar10/test/00142,dog,cat,cat,cat
+base,fgvc_aircraft,variant,1,1,zs_right_lp_wrong,0062134,DC-9-30,DC-9-30,737-300,727-200
+base,fgvc_aircraft,variant,1,1,zs_right_lp_wrong,0062719,A310,A310,A380,A310
+base,fgvc_aircraft,variant,1,1,zs_right_lp_wrong,0063284,737-400,737-400,MD-87,737-400
+base,fgvc_aircraft,variant,1,1,zs_right_lp_wrong,0065207,DC-10,DC-10,747-300,DC-10
+base,fgvc_aircraft,variant,1,1,zs_right_lp_wrong,0065387,L-1011,L-1011,737-300,L-1011
+base,fgvc_aircraft,variant,1,1,tip_fixes_zs,0061401,L-1011,DC-8,737-200,L-1011
+base,fgvc_aircraft,variant,1,1,tip_fixes_zs,0063059,DC-10,707-320,L-1011,DC-10
+base,fgvc_aircraft,variant,1,1,tip_fixes_zs,0149352,747-100,747-200,747-100,747-100
+base,fgvc_aircraft,variant,1,1,tip_fixes_zs,0176131,767-400,777-300,767-400,767-400
+base,fgvc_aircraft,variant,1,1,tip_fixes_zs,0225221,767-400,MD-11,767-400,767-400
+base,fgvc_aircraft,variant,1,1,tip_fixes_lp,0061401,L-1011,DC-8,737-200,L-1011
+base,fgvc_aircraft,variant,1,1,tip_fixes_lp,0062719,A310,A310,A380,A310
+base,fgvc_aircraft,variant,1,1,tip_fixes_lp,0063059,DC-10,707-320,L-1011,DC-10
+base,fgvc_aircraft,variant,1,1,tip_fixes_lp,0063284,737-400,737-400,MD-87,737-400
+base,fgvc_aircraft,variant,1,1,tip_fixes_lp,0065207,DC-10,DC-10,747-300,DC-10
+base,fgvc_aircraft,variant,1,1,all_three_wrong,0037512,737-200,DC-9-30,737-400,DC-9-30
+base,fgvc_aircraft,variant,1,1,all_three_wrong,0043890,DC-10,DC-8,E-190,CRJ-900
+base,fgvc_aircraft,variant,1,1,all_three_wrong,0056323,757-200,Metroliner,737-400,727-200
+base,fgvc_aircraft,variant,1,1,all_three_wrong,0056782,A340-200,A340-500,767-400,A340-500
+base,fgvc_aircraft,variant,1,1,all_three_wrong,0061136,Boeing 717,MD-90,737-400,MD-90
+base,fgvc_aircraft,variant,1,2,zs_right_lp_wrong,0062134,DC-9-30,DC-9-30,707-320,DC-9-30
+base,fgvc_aircraft,variant,1,2,zs_right_lp_wrong,0063284,737-400,737-400,CRJ-200,737-400
+base,fgvc_aircraft,variant,1,2,zs_right_lp_wrong,0065207,DC-10,DC-10,MD-87,DC-10
+base,fgvc_aircraft,variant,1,2,zs_right_lp_wrong,0065387,L-1011,L-1011,707-320,DC-9-30
+base,fgvc_aircraft,variant,1,2,zs_right_lp_wrong,0068810,Metroliner,Metroliner,Tu-154,Metroliner
+base,fgvc_aircraft,variant,1,2,tip_fixes_zs,0056782,A340-200,A340-500,A340-200,A340-200
+base,fgvc_aircraft,variant,1,2,tip_fixes_zs,0115074,A340-200,777-300,MD-11,A340-200
+base,fgvc_aircraft,variant,1,2,tip_fixes_zs,0116702,DC-9-30,Boeing 717,DC-9-30,DC-9-30
+base,fgvc_aircraft,variant,1,2,tip_fixes_zs,0133438,DC-9-30,MD-90,707-320,DC-9-30
+base,fgvc_aircraft,variant,1,2,tip_fixes_zs,0136489,777-200,A340-200,777-200,777-200
+base,fgvc_aircraft,variant,1,2,tip_fixes_lp,0062134,DC-9-30,DC-9-30,707-320,DC-9-30
+base,fgvc_aircraft,variant,1,2,tip_fixes_lp,0063284,737-400,737-400,CRJ-200,737-400
+base,fgvc_aircraft,variant,1,2,tip_fixes_lp,0065207,DC-10,DC-10,MD-87,DC-10
+base,fgvc_aircraft,variant,1,2,tip_fixes_lp,0068810,Metroliner,Metroliner,Tu-154,Metroliner
+base,fgvc_aircraft,variant,1,2,tip_fixes_lp,0074462,Metroliner,Metroliner,Falcon 900,Metroliner
+base,fgvc_aircraft,variant,1,2,all_three_wrong,0037512,737-200,DC-9-30,ATR-72,DC-9-30
+base,fgvc_aircraft,variant,1,2,all_three_wrong,0043890,DC-10,DC-8,767-400,CRJ-900
+base,fgvc_aircraft,variant,1,2,all_three_wrong,0056323,757-200,Metroliner,MD-87,727-200
+base,fgvc_aircraft,variant,1,2,all_three_wrong,0061136,Boeing 717,MD-90,727-200,MD-90
+base,fgvc_aircraft,variant,1,2,all_three_wrong,0061401,L-1011,DC-8,ATR-72,DC-9-30
+base,fgvc_aircraft,variant,1,3,zs_right_lp_wrong,0062134,DC-9-30,DC-9-30,DC-3,DC-9-30
+base,fgvc_aircraft,variant,1,3,zs_right_lp_wrong,0062719,A310,A310,737-200,A310
+base,fgvc_aircraft,variant,1,3,zs_right_lp_wrong,0063284,737-400,737-400,767-200,737-200
+base,fgvc_aircraft,variant,1,3,zs_right_lp_wrong,0065207,DC-10,DC-10,767-200,DC-10
+base,fgvc_aircraft,variant,1,3,zs_right_lp_wrong,0065387,L-1011,L-1011,DC-9-30,DC-9-30
+base,fgvc_aircraft,variant,1,3,tip_fixes_zs,0056782,A340-200,A340-500,A340-200,A340-200
+base,fgvc_aircraft,variant,1,3,tip_fixes_zs,0114437,ATR-42,Dornier 328,ATR-42,ATR-42
+base,fgvc_aircraft,variant,1,3,tip_fixes_zs,0115074,A340-200,777-300,A340-200,A340-200
+base,fgvc_aircraft,variant,1,3,tip_fixes_zs,0127621,Beechcraft 1900,CRJ-200,ATR-42,Beechcraft 1900
+base,fgvc_aircraft,variant,1,3,tip_fixes_zs,0257029,757-300,MD-90,757-300,757-300
+base,fgvc_aircraft,variant,1,3,tip_fixes_lp,0062134,DC-9-30,DC-9-30,DC-3,DC-9-30
+base,fgvc_aircraft,variant,1,3,tip_fixes_lp,0062719,A310,A310,737-200,A310
+base,fgvc_aircraft,variant,1,3,tip_fixes_lp,0065207,DC-10,DC-10,767-200,DC-10
+base,fgvc_aircraft,variant,1,3,tip_fixes_lp,0065838,Il-76,Il-76,Tu-154,Il-76
+base,fgvc_aircraft,variant,1,3,tip_fixes_lp,0068810,Metroliner,Metroliner,Cessna 560,Metroliner
+base,fgvc_aircraft,variant,1,3,all_three_wrong,0037512,737-200,DC-9-30,C-47,DC-9-30
+base,fgvc_aircraft,variant,1,3,all_three_wrong,0043890,DC-10,DC-8,747-200,DC-8
+base,fgvc_aircraft,variant,1,3,all_three_wrong,0056323,757-200,Metroliner,727-200,727-200
+base,fgvc_aircraft,variant,1,3,all_three_wrong,0061136,Boeing 717,MD-90,ATR-42,MD-90
+base,fgvc_aircraft,variant,1,3,all_three_wrong,0061401,L-1011,DC-8,Tu-154,DC-9-30
+base,fgvc_aircraft,variant,2,1,zs_right_lp_wrong,0062134,DC-9-30,DC-9-30,707-320,727-200
+base,fgvc_aircraft,variant,2,1,zs_right_lp_wrong,0062719,A310,A310,L-1011,A310
+base,fgvc_aircraft,variant,2,1,zs_right_lp_wrong,0063284,737-400,737-400,737-300,737-300
+base,fgvc_aircraft,variant,2,1,zs_right_lp_wrong,0065207,DC-10,DC-10,L-1011,DC-10
+base,fgvc_aircraft,variant,2,1,zs_right_lp_wrong,0068810,Metroliner,Metroliner,Cessna 208,ATR-42
+base,fgvc_aircraft,variant,2,1,tip_fixes_zs,0063838,DC-10,MD-11,L-1011,DC-10
+base,fgvc_aircraft,variant,2,1,tip_fixes_zs,0064793,DC-9-30,MD-90,Tu-134,DC-9-30
+base,fgvc_aircraft,variant,2,1,tip_fixes_zs,0066418,Tu-134,MD-90,Tu-134,Tu-134
+base,fgvc_aircraft,variant,2,1,tip_fixes_zs,0066521,DC-10,MD-11,L-1011,DC-10
+base,fgvc_aircraft,variant,2,1,tip_fixes_zs,0066977,ATR-42,Saab 2000,ATR-42,ATR-42
+base,fgvc_aircraft,variant,2,1,tip_fixes_lp,0062719,A310,A310,L-1011,A310
+base,fgvc_aircraft,variant,2,1,tip_fixes_lp,0063838,DC-10,MD-11,L-1011,DC-10
+base,fgvc_aircraft,variant,2,1,tip_fixes_lp,0064793,DC-9-30,MD-90,Tu-134,DC-9-30
+base,fgvc_aircraft,variant,2,1,tip_fixes_lp,0065207,DC-10,DC-10,L-1011,DC-10
+base,fgvc_aircraft,variant,2,1,tip_fixes_lp,0066521,DC-10,MD-11,L-1011,DC-10
+base,fgvc_aircraft,variant,2,1,all_three_wrong,0037512,737-200,DC-9-30,DC-6,DC-9-30
+base,fgvc_aircraft,variant,2,1,all_three_wrong,0043890,DC-10,DC-8,MD-11,E-190
+base,fgvc_aircraft,variant,2,1,all_three_wrong,0056323,757-200,Metroliner,727-200,727-200
+base,fgvc_aircraft,variant,2,1,all_three_wrong,0056782,A340-200,A340-500,767-400,A340-500
+base,fgvc_aircraft,variant,2,1,all_three_wrong,0061136,Boeing 717,MD-90,CRJ-200,MD-90
+base,fgvc_aircraft,variant,2,2,zs_right_lp_wrong,0062134,DC-9-30,DC-9-30,707-320,DC-9-30
+base,fgvc_aircraft,variant,2,2,zs_right_lp_wrong,0062719,A310,A310,747-200,A310
+base,fgvc_aircraft,variant,2,2,zs_right_lp_wrong,0063284,737-400,737-400,CRJ-200,A321
+base,fgvc_aircraft,variant,2,2,zs_right_lp_wrong,0065207,DC-10,DC-10,747-300,DC-10
+base,fgvc_aircraft,variant,2,2,zs_right_lp_wrong,0065387,L-1011,L-1011,707-320,DC-9-30
+base,fgvc_aircraft,variant,2,2,tip_fixes_zs,0056782,A340-200,A340-500,A380,A340-200
+base,fgvc_aircraft,variant,2,2,tip_fixes_zs,0065405,DC-8,MD-90,747-400,DC-8
+base,fgvc_aircraft,variant,2,2,tip_fixes_zs,0066418,Tu-134,MD-90,Tu-134,Tu-134
+base,fgvc_aircraft,variant,2,2,tip_fixes_zs,0114437,ATR-42,Dornier 328,Saab 340,ATR-42
+base,fgvc_aircraft,variant,2,2,tip_fixes_zs,0115074,A340-200,777-300,747-200,A340-200
+base,fgvc_aircraft,variant,2,2,tip_fixes_lp,0056782,A340-200,A340-500,A380,A340-200
+base,fgvc_aircraft,variant,2,2,tip_fixes_lp,0062134,DC-9-30,DC-9-30,707-320,DC-9-30
+base,fgvc_aircraft,variant,2,2,tip_fixes_lp,0062719,A310,A310,747-200,A310
+base,fgvc_aircraft,variant,2,2,tip_fixes_lp,0065207,DC-10,DC-10,747-300,DC-10
+base,fgvc_aircraft,variant,2,2,tip_fixes_lp,0065405,DC-8,MD-90,747-400,DC-8
+base,fgvc_aircraft,variant,2,2,all_three_wrong,0037512,737-200,DC-9-30,Saab 340,DC-9-30
+base,fgvc_aircraft,variant,2,2,all_three_wrong,0043890,DC-10,DC-8,767-400,CRJ-200
+base,fgvc_aircraft,variant,2,2,all_three_wrong,0056323,757-200,Metroliner,DC-3,727-200
+base,fgvc_aircraft,variant,2,2,all_three_wrong,0061136,Boeing 717,MD-90,737-200,MD-87
+base,fgvc_aircraft,variant,2,2,all_three_wrong,0061401,L-1011,DC-8,747-100,DC-8
+base,fgvc_aircraft,variant,2,3,zs_right_lp_wrong,0062134,DC-9-30,DC-9-30,DC-3,DC-9-30
+base,fgvc_aircraft,variant,2,3,zs_right_lp_wrong,0062719,A310,A310,A330-300,A310
+base,fgvc_aircraft,variant,2,3,zs_right_lp_wrong,0065207,DC-10,DC-10,767-200,DC-10
+base,fgvc_aircraft,variant,2,3,zs_right_lp_wrong,0065387,L-1011,L-1011,DC-9-30,DC-9-30
+base,fgvc_aircraft,variant,2,3,zs_right_lp_wrong,0068810,Metroliner,Metroliner,Boeing 717,Metroliner
+base,fgvc_aircraft,variant,2,3,tip_fixes_zs,0056782,A340-200,A340-500,A340-200,A340-200
+base,fgvc_aircraft,variant,2,3,tip_fixes_zs,0064793,DC-9-30,MD-90,DC-9-30,DC-9-30
+base,fgvc_aircraft,variant,2,3,tip_fixes_zs,0074246,737-800,737-300,A330-300,737-800
+base,fgvc_aircraft,variant,2,3,tip_fixes_zs,0114437,ATR-42,Dornier 328,ATR-42,ATR-42
+base,fgvc_aircraft,variant,2,3,tip_fixes_zs,0127032,767-400,MD-90,767-400,767-400
+base,fgvc_aircraft,variant,2,3,tip_fixes_lp,0062134,DC-9-30,DC-9-30,DC-3,DC-9-30
+base,fgvc_aircraft,variant,2,3,tip_fixes_lp,0062719,A310,A310,A330-300,A310
+base,fgvc_aircraft,variant,2,3,tip_fixes_lp,0065207,DC-10,DC-10,767-200,DC-10
+base,fgvc_aircraft,variant,2,3,tip_fixes_lp,0068810,Metroliner,Metroliner,Boeing 717,Metroliner
+base,fgvc_aircraft,variant,2,3,tip_fixes_lp,0074246,737-800,737-300,A330-300,737-800
+base,fgvc_aircraft,variant,2,3,all_three_wrong,0037512,737-200,DC-9-30,C-47,DC-9-30
+base,fgvc_aircraft,variant,2,3,all_three_wrong,0043890,DC-10,DC-8,747-200,DC-8
+base,fgvc_aircraft,variant,2,3,all_three_wrong,0056323,757-200,Metroliner,727-200,727-200
+base,fgvc_aircraft,variant,2,3,all_three_wrong,0061136,Boeing 717,MD-90,MD-80,MD-80
+base,fgvc_aircraft,variant,2,3,all_three_wrong,0061401,L-1011,DC-8,747-100,DC-9-30
+base,fgvc_aircraft,variant,4,1,zs_right_lp_wrong,0062134,DC-9-30,DC-9-30,L-1011,DC-9-30
+base,fgvc_aircraft,variant,4,1,zs_right_lp_wrong,0063284,737-400,737-400,767-400,737-300
+base,fgvc_aircraft,variant,4,1,zs_right_lp_wrong,0065207,DC-10,DC-10,L-1011,DC-10
+base,fgvc_aircraft,variant,4,1,zs_right_lp_wrong,0065387,L-1011,L-1011,DC-9-30,DC-9-30
+base,fgvc_aircraft,variant,4,1,zs_right_lp_wrong,0068810,Metroliner,Metroliner,Beechcraft 1900,CRJ-900
+base,fgvc_aircraft,variant,4,1,tip_fixes_zs,0064793,DC-9-30,MD-90,737-200,DC-9-30
+base,fgvc_aircraft,variant,4,1,tip_fixes_zs,0072491,DHC-8-100,Fokker 50,DHC-8-100,DHC-8-100
+base,fgvc_aircraft,variant,4,1,tip_fixes_zs,0116702,DC-9-30,Boeing 717,DC-9-30,DC-9-30
+base,fgvc_aircraft,variant,4,1,tip_fixes_zs,0127032,767-400,MD-90,767-400,767-400
+base,fgvc_aircraft,variant,4,1,tip_fixes_zs,0133438,DC-9-30,MD-90,DC-9-30,DC-9-30
+base,fgvc_aircraft,variant,4,1,tip_fixes_lp,0062134,DC-9-30,DC-9-30,L-1011,DC-9-30
+base,fgvc_aircraft,variant,4,1,tip_fixes_lp,0064793,DC-9-30,MD-90,737-200,DC-9-30
+base,fgvc_aircraft,variant,4,1,tip_fixes_lp,0065207,DC-10,DC-10,L-1011,DC-10
+base,fgvc_aircraft,variant,4,1,tip_fixes_lp,0078400,Cessna 208,Cessna 208,EMB-120,Cessna 208
+base,fgvc_aircraft,variant,4,1,tip_fixes_lp,0109458,ATR-72,ATR-72,Fokker 50,ATR-72
+base,fgvc_aircraft,variant,4,1,all_three_wrong,0037512,737-200,DC-9-30,DC-6,DC-6
+base,fgvc_aircraft,variant,4,1,all_three_wrong,0043890,DC-10,DC-8,E-190,CRJ-900
+base,fgvc_aircraft,variant,4,1,all_three_wrong,0056323,757-200,Metroliner,727-200,727-200
+base,fgvc_aircraft,variant,4,1,all_three_wrong,0056782,A340-200,A340-500,A330-300,A340-500
+base,fgvc_aircraft,variant,4,1,all_three_wrong,0061136,Boeing 717,MD-90,A320,MD-90
+base,fgvc_aircraft,variant,4,2,zs_right_lp_wrong,0062134,DC-9-30,DC-9-30,737-200,DC-9-30
+base,fgvc_aircraft,variant,4,2,zs_right_lp_wrong,0062719,A310,A310,747-300,A310
+base,fgvc_aircraft,variant,4,2,zs_right_lp_wrong,0063284,737-400,737-400,DC-9-30,737-700
+base,fgvc_aircraft,variant,4,2,zs_right_lp_wrong,0065207,DC-10,DC-10,747-300,DC-10
+base,fgvc_aircraft,variant,4,2,zs_right_lp_wrong,0068810,Metroliner,Metroliner,EMB-120,Metroliner
+base,fgvc_aircraft,variant,4,2,tip_fixes_zs,0056782,A340-200,A340-500,A380,A340-200
+base,fgvc_aircraft,variant,4,2,tip_fixes_zs,0064072,A300B4,757-200,707-320,A300B4
+base,fgvc_aircraft,variant,4,2,tip_fixes_zs,0064793,DC-9-30,MD-90,DC-9-30,DC-9-30
+base,fgvc_aircraft,variant,4,2,tip_fixes_zs,0065286,747-200,747-400,DC-8,747-200
+base,fgvc_aircraft,variant,4,2,tip_fixes_zs,0066418,Tu-134,MD-90,Tu-134,Tu-134
+base,fgvc_aircraft,variant,4,2,tip_fixes_lp,0056782,A340-200,A340-500,A380,A340-200
+base,fgvc_aircraft,variant,4,2,tip_fixes_lp,0062134,DC-9-30,DC-9-30,737-200,DC-9-30
+base,fgvc_aircraft,variant,4,2,tip_fixes_lp,0062719,A310,A310,747-300,A310
+base,fgvc_aircraft,variant,4,2,tip_fixes_lp,0064072,A300B4,757-200,707-320,A300B4
+base,fgvc_aircraft,variant,4,2,tip_fixes_lp,0065207,DC-10,DC-10,747-300,DC-10
+base,fgvc_aircraft,variant,4,2,all_three_wrong,0037512,737-200,DC-9-30,C-47,DC-9-30
+base,fgvc_aircraft,variant,4,2,all_three_wrong,0043890,DC-10,DC-8,CRJ-200,CRJ-200
+base,fgvc_aircraft,variant,4,2,all_three_wrong,0056323,757-200,Metroliner,737-200,Metroliner
+base,fgvc_aircraft,variant,4,2,all_three_wrong,0061136,Boeing 717,MD-90,737-200,MD-87
+base,fgvc_aircraft,variant,4,2,all_three_wrong,0061401,L-1011,DC-8,747-100,DC-8
+base,fgvc_aircraft,variant,4,3,zs_right_lp_wrong,0062134,DC-9-30,DC-9-30,727-200,727-200
+base,fgvc_aircraft,variant,4,3,zs_right_lp_wrong,0065207,DC-10,DC-10,747-100,DC-10
+base,fgvc_aircraft,variant,4,3,zs_right_lp_wrong,0065387,L-1011,L-1011,727-200,DC-9-30
+base,fgvc_aircraft,variant,4,3,zs_right_lp_wrong,0068810,Metroliner,Metroliner,Cessna 208,CRJ-700
+base,fgvc_aircraft,variant,4,3,zs_right_lp_wrong,0074462,Metroliner,Metroliner,Tu-134,Metroliner
+base,fgvc_aircraft,variant,4,3,tip_fixes_zs,0056782,A340-200,A340-500,A340-200,A340-200
+base,fgvc_aircraft,variant,4,3,tip_fixes_zs,0061401,L-1011,DC-8,DC-10,L-1011
+base,fgvc_aircraft,variant,4,3,tip_fixes_zs,0064793,DC-9-30,MD-90,727-200,DC-9-30
+base,fgvc_aircraft,variant,4,3,tip_fixes_zs,0064932,707-320,DC-9-30,707-320,707-320
+base,fgvc_aircraft,variant,4,3,tip_fixes_zs,0072491,DHC-8-100,Fokker 50,DHC-8-100,DHC-8-100
+base,fgvc_aircraft,variant,4,3,tip_fixes_lp,0061401,L-1011,DC-8,DC-10,L-1011
+base,fgvc_aircraft,variant,4,3,tip_fixes_lp,0064793,DC-9-30,MD-90,727-200,DC-9-30
+base,fgvc_aircraft,variant,4,3,tip_fixes_lp,0065207,DC-10,DC-10,747-100,DC-10
+base,fgvc_aircraft,variant,4,3,tip_fixes_lp,0074246,737-800,737-300,A330-300,737-800
+base,fgvc_aircraft,variant,4,3,tip_fixes_lp,0074462,Metroliner,Metroliner,Tu-134,Metroliner
+base,fgvc_aircraft,variant,4,3,all_three_wrong,0037512,737-200,DC-9-30,C-47,DC-9-30
+base,fgvc_aircraft,variant,4,3,all_three_wrong,0043890,DC-10,DC-8,757-300,CRJ-900
+base,fgvc_aircraft,variant,4,3,all_three_wrong,0056323,757-200,Metroliner,Cessna 208,727-200
+base,fgvc_aircraft,variant,4,3,all_three_wrong,0061136,Boeing 717,MD-90,MD-80,MD-80
+base,fgvc_aircraft,variant,4,3,all_three_wrong,0062125,ERJ 145,CRJ-700,Fokker 100,CRJ-700
+base,fgvc_aircraft,variant,8,1,zs_right_lp_wrong,0062134,DC-9-30,DC-9-30,L-1011,DC-9-30
+base,fgvc_aircraft,variant,8,1,zs_right_lp_wrong,0063284,737-400,737-400,A320,A320
+base,fgvc_aircraft,variant,8,1,zs_right_lp_wrong,0065207,DC-10,DC-10,707-320,DC-10
+base,fgvc_aircraft,variant,8,1,zs_right_lp_wrong,0065387,L-1011,L-1011,DC-10,L-1011
+base,fgvc_aircraft,variant,8,1,zs_right_lp_wrong,0068810,Metroliner,Metroliner,DHC-8-300,CRJ-700
+base,fgvc_aircraft,variant,8,1,tip_fixes_zs,0061401,L-1011,DC-8,DC-10,L-1011
+base,fgvc_aircraft,variant,8,1,tip_fixes_zs,0062679,737-200,A319,737-200,737-200
+base,fgvc_aircraft,variant,8,1,tip_fixes_zs,0064793,DC-9-30,MD-90,737-200,DC-9-30
+base,fgvc_aircraft,variant,8,1,tip_fixes_zs,0065286,747-200,747-400,MD-11,747-200
+base,fgvc_aircraft,variant,8,1,tip_fixes_zs,0066418,Tu-134,MD-90,Tu-134,Tu-134
+base,fgvc_aircraft,variant,8,1,tip_fixes_lp,0061401,L-1011,DC-8,DC-10,L-1011
+base,fgvc_aircraft,variant,8,1,tip_fixes_lp,0062134,DC-9-30,DC-9-30,L-1011,DC-9-30
+base,fgvc_aircraft,variant,8,1,tip_fixes_lp,0064793,DC-9-30,MD-90,737-200,DC-9-30
+base,fgvc_aircraft,variant,8,1,tip_fixes_lp,0065207,DC-10,DC-10,707-320,DC-10
+base,fgvc_aircraft,variant,8,1,tip_fixes_lp,0065286,747-200,747-400,MD-11,747-200
+base,fgvc_aircraft,variant,8,1,all_three_wrong,0037512,737-200,DC-9-30,DC-6,DC-6
+base,fgvc_aircraft,variant,8,1,all_three_wrong,0043890,DC-10,DC-8,E-190,CRJ-900
+base,fgvc_aircraft,variant,8,1,all_three_wrong,0056323,757-200,Metroliner,727-200,727-200
+base,fgvc_aircraft,variant,8,1,all_three_wrong,0056782,A340-200,A340-500,A310,767-400
+base,fgvc_aircraft,variant,8,1,all_three_wrong,0061136,Boeing 717,MD-90,DC-10,MD-90
+base,fgvc_aircraft,variant,8,2,zs_right_lp_wrong,0062134,DC-9-30,DC-9-30,MD-90,727-200
+base,fgvc_aircraft,variant,8,2,zs_right_lp_wrong,0062719,A310,A310,747-300,A340-200
+base,fgvc_aircraft,variant,8,2,zs_right_lp_wrong,0063284,737-400,737-400,A320,A321
+base,fgvc_aircraft,variant,8,2,zs_right_lp_wrong,0065207,DC-10,DC-10,747-300,DC-10
+base,fgvc_aircraft,variant,8,2,zs_right_lp_wrong,0065387,L-1011,L-1011,767-300,L-1011
+base,fgvc_aircraft,variant,8,2,tip_fixes_zs,0056782,A340-200,A340-500,A340-200,A340-200
+base,fgvc_aircraft,variant,8,2,tip_fixes_zs,0061401,L-1011,DC-8,747-100,L-1011
+base,fgvc_aircraft,variant,8,2,tip_fixes_zs,0064793,DC-9-30,MD-90,Tu-154,DC-9-30
+base,fgvc_aircraft,variant,8,2,tip_fixes_zs,0064890,747-200,DC-10,747-200,747-200
+base,fgvc_aircraft,variant,8,2,tip_fixes_zs,0065286,747-200,747-400,DC-8,747-200
+base,fgvc_aircraft,variant,8,2,tip_fixes_lp,0061401,L-1011,DC-8,747-100,L-1011
+base,fgvc_aircraft,variant,8,2,tip_fixes_lp,0064793,DC-9-30,MD-90,Tu-154,DC-9-30
+base,fgvc_aircraft,variant,8,2,tip_fixes_lp,0065207,DC-10,DC-10,747-300,DC-10
+base,fgvc_aircraft,variant,8,2,tip_fixes_lp,0065286,747-200,747-400,DC-8,747-200
+base,fgvc_aircraft,variant,8,2,tip_fixes_lp,0065387,L-1011,L-1011,767-300,L-1011
+base,fgvc_aircraft,variant,8,2,all_three_wrong,0037512,737-200,DC-9-30,Saab 340,DC-6
+base,fgvc_aircraft,variant,8,2,all_three_wrong,0043890,DC-10,DC-8,CRJ-200,CRJ-200
+base,fgvc_aircraft,variant,8,2,all_three_wrong,0056323,757-200,Metroliner,Tu-154,727-200
+base,fgvc_aircraft,variant,8,2,all_three_wrong,0061136,Boeing 717,MD-90,MD-80,MD-80
+base,fgvc_aircraft,variant,8,2,all_three_wrong,0061581,727-200,MD-90,Tu-134,MD-87
+base,fgvc_aircraft,variant,8,3,zs_right_lp_wrong,0062134,DC-9-30,DC-9-30,727-200,727-200
+base,fgvc_aircraft,variant,8,3,zs_right_lp_wrong,0062719,A310,A310,A330-300,A310
+base,fgvc_aircraft,variant,8,3,zs_right_lp_wrong,0065207,DC-10,DC-10,747-100,DC-10
+base,fgvc_aircraft,variant,8,3,zs_right_lp_wrong,0065387,L-1011,L-1011,767-200,L-1011
+base,fgvc_aircraft,variant,8,3,zs_right_lp_wrong,0074462,Metroliner,Metroliner,Beechcraft 1900,Metroliner
+base,fgvc_aircraft,variant,8,3,tip_fixes_zs,0056782,A340-200,A340-500,A340-200,A340-200
+base,fgvc_aircraft,variant,8,3,tip_fixes_zs,0061401,L-1011,DC-8,L-1011,L-1011
+base,fgvc_aircraft,variant,8,3,tip_fixes_zs,0063838,DC-10,MD-11,A300B4,DC-10
+base,fgvc_aircraft,variant,8,3,tip_fixes_zs,0071754,Gulfstream V,Gulfstream IV,Gulfstream IV,Gulfstream V
+base,fgvc_aircraft,variant,8,3,tip_fixes_zs,0072491,DHC-8-100,Fokker 50,DHC-8-100,DHC-8-100
+base,fgvc_aircraft,variant,8,3,tip_fixes_lp,0062719,A310,A310,A330-300,A310
+base,fgvc_aircraft,variant,8,3,tip_fixes_lp,0063838,DC-10,MD-11,A300B4,DC-10
+base,fgvc_aircraft,variant,8,3,tip_fixes_lp,0065207,DC-10,DC-10,747-100,DC-10
+base,fgvc_aircraft,variant,8,3,tip_fixes_lp,0065387,L-1011,L-1011,767-200,L-1011
+base,fgvc_aircraft,variant,8,3,tip_fixes_lp,0071754,Gulfstream V,Gulfstream IV,Gulfstream IV,Gulfstream V
+base,fgvc_aircraft,variant,8,3,all_three_wrong,0037512,737-200,DC-9-30,DC-6,DC-9-30
+base,fgvc_aircraft,variant,8,3,all_three_wrong,0043890,DC-10,DC-8,737-400,DC-8
+base,fgvc_aircraft,variant,8,3,all_three_wrong,0056323,757-200,Metroliner,Cessna 208,Metroliner
+base,fgvc_aircraft,variant,8,3,all_three_wrong,0061136,Boeing 717,MD-90,MD-80,MD-80
+base,fgvc_aircraft,variant,8,3,all_three_wrong,0061581,727-200,MD-90,DC-9-30,MD-90
+base,fgvc_aircraft,variant,16,1,zs_right_lp_wrong,0062134,DC-9-30,DC-9-30,L-1011,727-200
+base,fgvc_aircraft,variant,16,1,zs_right_lp_wrong,0063284,737-400,737-400,A320,A320
+base,fgvc_aircraft,variant,16,1,zs_right_lp_wrong,0065207,DC-10,DC-10,A300B4,DC-10
+base,fgvc_aircraft,variant,16,1,zs_right_lp_wrong,0065387,L-1011,L-1011,DC-10,L-1011
+base,fgvc_aircraft,variant,16,1,zs_right_lp_wrong,0068810,Metroliner,Metroliner,DHC-8-300,Metroliner
+base,fgvc_aircraft,variant,16,1,tip_fixes_zs,0061401,L-1011,DC-8,747-100,L-1011
+base,fgvc_aircraft,variant,16,1,tip_fixes_zs,0064072,A300B4,757-200,A300B4,A300B4
+base,fgvc_aircraft,variant,16,1,tip_fixes_zs,0064793,DC-9-30,MD-90,737-200,DC-9-30
+base,fgvc_aircraft,variant,16,1,tip_fixes_zs,0066418,Tu-134,MD-90,Tu-134,Tu-134
+base,fgvc_aircraft,variant,16,1,tip_fixes_zs,0072491,DHC-8-100,Fokker 50,DHC-8-100,DHC-8-100
+base,fgvc_aircraft,variant,16,1,tip_fixes_lp,0061401,L-1011,DC-8,747-100,L-1011
+base,fgvc_aircraft,variant,16,1,tip_fixes_lp,0064793,DC-9-30,MD-90,737-200,DC-9-30
+base,fgvc_aircraft,variant,16,1,tip_fixes_lp,0065207,DC-10,DC-10,A300B4,DC-10
+base,fgvc_aircraft,variant,16,1,tip_fixes_lp,0065387,L-1011,L-1011,DC-10,L-1011
+base,fgvc_aircraft,variant,16,1,tip_fixes_lp,0068810,Metroliner,Metroliner,DHC-8-300,Metroliner
+base,fgvc_aircraft,variant,16,1,all_three_wrong,0037512,737-200,DC-9-30,DC-6,DC-6
+base,fgvc_aircraft,variant,16,1,all_three_wrong,0043890,DC-10,DC-8,Fokker 100,CRJ-700
+base,fgvc_aircraft,variant,16,1,all_three_wrong,0056323,757-200,Metroliner,727-200,727-200
+base,fgvc_aircraft,variant,16,1,all_three_wrong,0056782,A340-200,A340-500,A310,767-400
+base,fgvc_aircraft,variant,16,1,all_three_wrong,0061136,Boeing 717,MD-90,727-200,MD-87
+base,fgvc_aircraft,variant,16,2,zs_right_lp_wrong,0062134,DC-9-30,DC-9-30,707-320,DC-9-30
+base,fgvc_aircraft,variant,16,2,zs_right_lp_wrong,0062719,A310,A310,A340-200,A340-200
+base,fgvc_aircraft,variant,16,2,zs_right_lp_wrong,0063284,737-400,737-400,A320,A320
+base,fgvc_aircraft,variant,16,2,zs_right_lp_wrong,0065207,DC-10,DC-10,747-300,747-200
+base,fgvc_aircraft,variant,16,2,zs_right_lp_wrong,0065387,L-1011,L-1011,DC-10,DC-8
+base,fgvc_aircraft,variant,16,2,tip_fixes_zs,0056782,A340-200,A340-500,A340-200,A340-200
+base,fgvc_aircraft,variant,16,2,tip_fixes_zs,0062679,737-200,A319,737-200,737-200
+base,fgvc_aircraft,variant,16,2,tip_fixes_zs,0064793,DC-9-30,MD-90,MD-80,DC-9-30
+base,fgvc_aircraft,variant,16,2,tip_fixes_zs,0064890,747-200,DC-10,A330-300,747-200
+base,fgvc_aircraft,variant,16,2,tip_fixes_zs,0065405,DC-8,MD-90,747-100,DC-8
+base,fgvc_aircraft,variant,16,2,tip_fixes_lp,0062134,DC-9-30,DC-9-30,707-320,DC-9-30
+base,fgvc_aircraft,variant,16,2,tip_fixes_lp,0064793,DC-9-30,MD-90,MD-80,DC-9-30
+base,fgvc_aircraft,variant,16,2,tip_fixes_lp,0064890,747-200,DC-10,A330-300,747-200
+base,fgvc_aircraft,variant,16,2,tip_fixes_lp,0065405,DC-8,MD-90,747-100,DC-8
+base,fgvc_aircraft,variant,16,2,tip_fixes_lp,0067863,A330-200,A321,Fokker 70,A330-200
+base,fgvc_aircraft,variant,16,2,all_three_wrong,0037512,737-200,DC-9-30,DC-6,DC-6
+base,fgvc_aircraft,variant,16,2,all_three_wrong,0043890,DC-10,DC-8,727-200,CRJ-700
+base,fgvc_aircraft,variant,16,2,all_three_wrong,0056323,757-200,Metroliner,DC-10,727-200
+base,fgvc_aircraft,variant,16,2,all_three_wrong,0061136,Boeing 717,MD-90,MD-80,MD-80
+base,fgvc_aircraft,variant,16,2,all_three_wrong,0061581,727-200,MD-90,Tu-134,DC-9-30
+base,fgvc_aircraft,variant,16,3,zs_right_lp_wrong,0062134,DC-9-30,DC-9-30,L-1011,727-200
+base,fgvc_aircraft,variant,16,3,zs_right_lp_wrong,0062719,A310,A310,A340-200,A340-200
+base,fgvc_aircraft,variant,16,3,zs_right_lp_wrong,0063284,737-400,737-400,A320,737-300
+base,fgvc_aircraft,variant,16,3,zs_right_lp_wrong,0065207,DC-10,DC-10,747-100,DC-10
+base,fgvc_aircraft,variant,16,3,zs_right_lp_wrong,0065387,L-1011,L-1011,DC-10,L-1011
+base,fgvc_aircraft,variant,16,3,tip_fixes_zs,0056782,A340-200,A340-500,A340-200,A340-200
+base,fgvc_aircraft,variant,16,3,tip_fixes_zs,0061401,L-1011,DC-8,DC-10,L-1011
+base,fgvc_aircraft,variant,16,3,tip_fixes_zs,0064072,A300B4,757-200,A300B4,A300B4
+base,fgvc_aircraft,variant,16,3,tip_fixes_zs,0064793,DC-9-30,MD-90,DC-9-30,DC-9-30
+base,fgvc_aircraft,variant,16,3,tip_fixes_zs,0064890,747-200,DC-10,DC-10,747-200
+base,fgvc_aircraft,variant,16,3,tip_fixes_lp,0061401,L-1011,DC-8,DC-10,L-1011
+base,fgvc_aircraft,variant,16,3,tip_fixes_lp,0064890,747-200,DC-10,DC-10,747-200
+base,fgvc_aircraft,variant,16,3,tip_fixes_lp,0065207,DC-10,DC-10,747-100,DC-10
+base,fgvc_aircraft,variant,16,3,tip_fixes_lp,0065387,L-1011,L-1011,DC-10,L-1011
+base,fgvc_aircraft,variant,16,3,tip_fixes_lp,0065405,DC-8,MD-90,707-320,DC-8
+base,fgvc_aircraft,variant,16,3,all_three_wrong,0037512,737-200,DC-9-30,707-320,DC-6
+base,fgvc_aircraft,variant,16,3,all_three_wrong,0043890,DC-10,DC-8,737-400,CRJ-900
+base,fgvc_aircraft,variant,16,3,all_three_wrong,0056323,757-200,Metroliner,727-200,727-200
+base,fgvc_aircraft,variant,16,3,all_three_wrong,0061136,Boeing 717,MD-90,MD-80,MD-80
+base,fgvc_aircraft,variant,16,3,all_three_wrong,0061581,727-200,MD-90,737-200,DC-9-30
+base,flowers102,default,1,1,zs_right_lp_wrong,image_00008,passion flower,passion flower,artichoke,passion flower
+base,flowers102,default,1,1,zs_right_lp_wrong,image_00025,passion flower,passion flower,globe thistle,passion flower
+base,flowers102,default,1,1,zs_right_lp_wrong,image_00035,passion flower,passion flower,artichoke,passion flower
+base,flowers102,default,1,1,zs_right_lp_wrong,image_00054,passion flower,passion flower,artichoke,passion flower
+base,flowers102,default,1,1,zs_right_lp_wrong,image_00059,passion flower,passion flower,artichoke,passion flower
+base,flowers102,default,1,1,tip_fixes_zs,image_00003,passion flower,cape flower,passion flower,passion flower
+base,flowers102,default,1,1,tip_fixes_zs,image_00048,passion flower,clematis,passion flower,passion flower
+base,flowers102,default,1,1,tip_fixes_zs,image_00139,passion flower,silverbush,passion flower,passion flower
+base,flowers102,default,1,1,tip_fixes_zs,image_00243,passion flower,clematis,globe thistle,passion flower
+base,flowers102,default,1,1,tip_fixes_zs,image_00278,water lily,lotus,water lily,water lily
+base,flowers102,default,1,1,tip_fixes_lp,image_00008,passion flower,passion flower,artichoke,passion flower
+base,flowers102,default,1,1,tip_fixes_lp,image_00025,passion flower,passion flower,globe thistle,passion flower
+base,flowers102,default,1,1,tip_fixes_lp,image_00035,passion flower,passion flower,artichoke,passion flower
+base,flowers102,default,1,1,tip_fixes_lp,image_00054,passion flower,passion flower,artichoke,passion flower
+base,flowers102,default,1,1,tip_fixes_lp,image_00059,passion flower,passion flower,artichoke,passion flower
+base,flowers102,default,1,1,all_three_wrong,image_00146,passion flower,bolero deep blue,king protea,bolero deep blue
+base,flowers102,default,1,1,all_three_wrong,image_00306,water lily,lotus,lotus,lotus
+base,flowers102,default,1,1,all_three_wrong,image_00337,water lily,lotus,lotus,lotus
+base,flowers102,default,1,1,all_three_wrong,image_00349,water lily,lotus,lotus,lotus
+base,flowers102,default,1,1,all_three_wrong,image_00378,water lily,lotus,lotus,lotus
+base,flowers102,default,1,2,zs_right_lp_wrong,image_00006,passion flower,passion flower,king protea,passion flower
+base,flowers102,default,1,2,zs_right_lp_wrong,image_00027,passion flower,passion flower,azalea,passion flower
+base,flowers102,default,1,2,zs_right_lp_wrong,image_00031,passion flower,passion flower,love in the mist,passion flower
+base,flowers102,default,1,2,zs_right_lp_wrong,image_00056,passion flower,passion flower,king protea,passion flower
+base,flowers102,default,1,2,zs_right_lp_wrong,image_00059,passion flower,passion flower,king protea,passion flower
+base,flowers102,default,1,2,tip_fixes_zs,image_00003,passion flower,cape flower,king protea,passion flower
+base,flowers102,default,1,2,tip_fixes_zs,image_00139,passion flower,silverbush,columbine,passion flower
+base,flowers102,default,1,2,tip_fixes_zs,image_00243,passion flower,clematis,great masterwort,passion flower
+base,flowers102,default,1,2,tip_fixes_zs,image_00278,water lily,lotus,water lily,water lily
+base,flowers102,default,1,2,tip_fixes_zs,image_00320,water lily,lotus,water lily,water lily
+base,flowers102,default,1,2,tip_fixes_lp,image_00003,passion flower,cape flower,king protea,passion flower
+base,flowers102,default,1,2,tip_fixes_lp,image_00006,passion flower,passion flower,king protea,passion flower
+base,flowers102,default,1,2,tip_fixes_lp,image_00027,passion flower,passion flower,azalea,passion flower
+base,flowers102,default,1,2,tip_fixes_lp,image_00031,passion flower,passion flower,love in the mist,passion flower
+base,flowers102,default,1,2,tip_fixes_lp,image_00056,passion flower,passion flower,king protea,passion flower
+base,flowers102,default,1,2,all_three_wrong,image_00048,passion flower,clematis,columbine,clematis
+base,flowers102,default,1,2,all_three_wrong,image_00146,passion flower,bolero deep blue,king protea,bolero deep blue
+base,flowers102,default,1,2,all_three_wrong,image_00292,water lily,lotus,lotus,lotus
+base,flowers102,default,1,2,all_three_wrong,image_00306,water lily,lotus,lotus,lotus
+base,flowers102,default,1,2,all_three_wrong,image_00312,water lily,lotus,lotus,lotus
+base,flowers102,default,1,3,zs_right_lp_wrong,image_00008,passion flower,passion flower,artichoke,passion flower
+base,flowers102,default,1,3,zs_right_lp_wrong,image_00027,passion flower,passion flower,stemless gentian,passion flower
+base,flowers102,default,1,3,zs_right_lp_wrong,image_00031,passion flower,passion flower,love in the mist,passion flower
+base,flowers102,default,1,3,zs_right_lp_wrong,image_00056,passion flower,passion flower,artichoke,passion flower
+base,flowers102,default,1,3,zs_right_lp_wrong,image_00057,passion flower,passion flower,love in the mist,passion flower
+base,flowers102,default,1,3,tip_fixes_zs,image_00003,passion flower,cape flower,passion flower,passion flower
+base,flowers102,default,1,3,tip_fixes_zs,image_00048,passion flower,clematis,passion flower,passion flower
+base,flowers102,default,1,3,tip_fixes_zs,image_00139,passion flower,silverbush,passion flower,passion flower
+base,flowers102,default,1,3,tip_fixes_zs,image_00243,passion flower,clematis,passion flower,passion flower
+base,flowers102,default,1,3,tip_fixes_zs,image_00278,water lily,lotus,water lily,water lily
+base,flowers102,default,1,3,tip_fixes_lp,image_00008,passion flower,passion flower,artichoke,passion flower
+base,flowers102,default,1,3,tip_fixes_lp,image_00027,passion flower,passion flower,stemless gentian,passion flower
+base,flowers102,default,1,3,tip_fixes_lp,image_00031,passion flower,passion flower,love in the mist,passion flower
+base,flowers102,default,1,3,tip_fixes_lp,image_00056,passion flower,passion flower,artichoke,passion flower
+base,flowers102,default,1,3,tip_fixes_lp,image_00057,passion flower,passion flower,love in the mist,passion flower
+base,flowers102,default,1,3,all_three_wrong,image_00146,passion flower,bolero deep blue,artichoke,bolero deep blue
+base,flowers102,default,1,3,all_three_wrong,image_00520,cyclamen,spring crocus,mexican aster,spring crocus
+base,flowers102,default,1,3,all_three_wrong,image_00527,cyclamen,siam tulip,bromelia,siam tulip
+base,flowers102,default,1,3,all_three_wrong,image_00572,cyclamen,siam tulip,giant white arum lily,giant white arum lily
+base,flowers102,default,1,3,all_three_wrong,image_00599,watercress,corn poppy,primula,corn poppy
+base,flowers102,default,2,1,zs_right_lp_wrong,image_00054,passion flower,passion flower,artichoke,passion flower
+base,flowers102,default,2,1,zs_right_lp_wrong,image_00113,passion flower,passion flower,bee balm,passion flower
+base,flowers102,default,2,1,zs_right_lp_wrong,image_00256,water lily,water lily,lotus,water lily
+base,flowers102,default,2,1,zs_right_lp_wrong,image_00294,water lily,water lily,lotus,water lily
+base,flowers102,default,2,1,zs_right_lp_wrong,image_00338,water lily,water lily,lotus,water lily
+base,flowers102,default,2,1,tip_fixes_zs,image_00003,passion flower,cape flower,passion flower,passion flower
+base,flowers102,default,2,1,tip_fixes_zs,image_00048,passion flower,clematis,passion flower,passion flower
+base,flowers102,default,2,1,tip_fixes_zs,image_00089,passion flower,cape flower,passion flower,passion flower
+base,flowers102,default,2,1,tip_fixes_zs,image_00139,passion flower,silverbush,passion flower,passion flower
+base,flowers102,default,2,1,tip_fixes_zs,image_00146,passion flower,bolero deep blue,passion flower,passion flower
+base,flowers102,default,2,1,tip_fixes_lp,image_00054,passion flower,passion flower,artichoke,passion flower
+base,flowers102,default,2,1,tip_fixes_lp,image_00113,passion flower,passion flower,bee balm,passion flower
+base,flowers102,default,2,1,tip_fixes_lp,image_00256,water lily,water lily,lotus,water lily
+base,flowers102,default,2,1,tip_fixes_lp,image_00294,water lily,water lily,lotus,water lily
+base,flowers102,default,2,1,tip_fixes_lp,image_00338,water lily,water lily,lotus,water lily
+base,flowers102,default,2,1,all_three_wrong,image_00268,water lily,lotus,lotus,lotus
+base,flowers102,default,2,1,all_three_wrong,image_00306,water lily,lotus,lotus,lotus
+base,flowers102,default,2,1,all_three_wrong,image_00337,water lily,lotus,lotus,lotus
+base,flowers102,default,2,1,all_three_wrong,image_00378,water lily,lotus,lotus,lotus
+base,flowers102,default,2,1,all_three_wrong,image_00381,water lily,lotus,lotus,lotus
+base,flowers102,default,2,2,zs_right_lp_wrong,image_00027,passion flower,passion flower,mexican petunia,passion flower
+base,flowers102,default,2,2,zs_right_lp_wrong,image_00121,passion flower,passion flower,tiger lily,passion flower
+base,flowers102,default,2,2,zs_right_lp_wrong,image_00130,passion flower,passion flower,pink primrose,passion flower
+base,flowers102,default,2,2,zs_right_lp_wrong,image_00186,passion flower,passion flower,japanese anemone,passion flower
+base,flowers102,default,2,2,zs_right_lp_wrong,image_00277,water lily,water lily,lotus,water lily
+base,flowers102,default,2,2,tip_fixes_zs,image_00003,passion flower,cape flower,passion flower,passion flower
+base,flowers102,default,2,2,tip_fixes_zs,image_00048,passion flower,clematis,columbine,passion flower
+base,flowers102,default,2,2,tip_fixes_zs,image_00089,passion flower,cape flower,passion flower,passion flower
+base,flowers102,default,2,2,tip_fixes_zs,image_00139,passion flower,silverbush,passion flower,passion flower
+base,flowers102,default,2,2,tip_fixes_zs,image_00146,passion flower,bolero deep blue,passion flower,passion flower
+base,flowers102,default,2,2,tip_fixes_lp,image_00027,passion flower,passion flower,mexican petunia,passion flower
+base,flowers102,default,2,2,tip_fixes_lp,image_00048,passion flower,clematis,columbine,passion flower
+base,flowers102,default,2,2,tip_fixes_lp,image_00121,passion flower,passion flower,tiger lily,passion flower
+base,flowers102,default,2,2,tip_fixes_lp,image_00130,passion flower,passion flower,pink primrose,passion flower
+base,flowers102,default,2,2,tip_fixes_lp,image_00186,passion flower,passion flower,japanese anemone,passion flower
+base,flowers102,default,2,2,all_three_wrong,image_00268,water lily,lotus,lotus,lotus
+base,flowers102,default,2,2,all_three_wrong,image_00292,water lily,lotus,lotus,lotus
+base,flowers102,default,2,2,all_three_wrong,image_00312,water lily,lotus,lotus,lotus
+base,flowers102,default,2,2,all_three_wrong,image_00354,water lily,lotus,lotus,lotus
+base,flowers102,default,2,2,all_three_wrong,image_00378,water lily,lotus,lotus,lotus
+base,flowers102,default,2,3,zs_right_lp_wrong,image_00008,passion flower,passion flower,artichoke,passion flower
+base,flowers102,default,2,3,zs_right_lp_wrong,image_00027,passion flower,passion flower,balloon flower,passion flower
+base,flowers102,default,2,3,zs_right_lp_wrong,image_00031,passion flower,passion flower,love in the mist,passion flower
+base,flowers102,default,2,3,zs_right_lp_wrong,image_00059,passion flower,passion flower,artichoke,passion flower
+base,flowers102,default,2,3,zs_right_lp_wrong,image_00086,passion flower,passion flower,artichoke,passion flower
+base,flowers102,default,2,3,tip_fixes_zs,image_00003,passion flower,cape flower,passion flower,passion flower
+base,flowers102,default,2,3,tip_fixes_zs,image_00139,passion flower,silverbush,passion flower,passion flower
+base,flowers102,default,2,3,tip_fixes_zs,image_00278,water lily,lotus,water lily,water lily
+base,flowers102,default,2,3,tip_fixes_zs,image_00320,water lily,lotus,water lily,water lily
+base,flowers102,default,2,3,tip_fixes_zs,image_00337,water lily,lotus,water lily,water lily
+base,flowers102,default,2,3,tip_fixes_lp,image_00008,passion flower,passion flower,artichoke,passion flower
+base,flowers102,default,2,3,tip_fixes_lp,image_00027,passion flower,passion flower,balloon flower,passion flower
+base,flowers102,default,2,3,tip_fixes_lp,image_00031,passion flower,passion flower,love in the mist,passion flower
+base,flowers102,default,2,3,tip_fixes_lp,image_00059,passion flower,passion flower,artichoke,passion flower
+base,flowers102,default,2,3,tip_fixes_lp,image_00086,passion flower,passion flower,artichoke,passion flower
+base,flowers102,default,2,3,all_three_wrong,image_00312,water lily,lotus,lotus,lotus
+base,flowers102,default,2,3,all_three_wrong,image_00404,water lily,lotus,lotus,lotus
+base,flowers102,default,2,3,all_three_wrong,image_00428,water lily,lotus,lotus,lotus
+base,flowers102,default,2,3,all_three_wrong,image_00527,cyclamen,siam tulip,rose,siam tulip
+base,flowers102,default,2,3,all_three_wrong,image_00572,cyclamen,siam tulip,giant white arum lily,giant white arum lily
+base,flowers102,default,4,1,zs_right_lp_wrong,image_00410,water lily,water lily,lotus,lotus
+base,flowers102,default,4,1,zs_right_lp_wrong,image_00423,water lily,water lily,lotus,water lily
+base,flowers102,default,4,1,zs_right_lp_wrong,image_00465,cyclamen,cyclamen,spring crocus,cyclamen
+base,flowers102,default,4,1,zs_right_lp_wrong,image_00472,cyclamen,cyclamen,siam tulip,cyclamen
+base,flowers102,default,4,1,zs_right_lp_wrong,image_00490,cyclamen,cyclamen,siam tulip,cyclamen
+base,flowers102,default,4,1,tip_fixes_zs,image_00003,passion flower,cape flower,passion flower,passion flower
+base,flowers102,default,4,1,tip_fixes_zs,image_00048,passion flower,clematis,passion flower,passion flower
+base,flowers102,default,4,1,tip_fixes_zs,image_00089,passion flower,cape flower,passion flower,passion flower
+base,flowers102,default,4,1,tip_fixes_zs,image_00139,passion flower,silverbush,passion flower,passion flower
+base,flowers102,default,4,1,tip_fixes_zs,image_00146,passion flower,bolero deep blue,passion flower,passion flower
+base,flowers102,default,4,1,tip_fixes_lp,image_00423,water lily,water lily,lotus,water lily
+base,flowers102,default,4,1,tip_fixes_lp,image_00465,cyclamen,cyclamen,spring crocus,cyclamen
+base,flowers102,default,4,1,tip_fixes_lp,image_00472,cyclamen,cyclamen,siam tulip,cyclamen
+base,flowers102,default,4,1,tip_fixes_lp,image_00490,cyclamen,cyclamen,siam tulip,cyclamen
+base,flowers102,default,4,1,tip_fixes_lp,image_00527,cyclamen,siam tulip,rose,cyclamen
+base,flowers102,default,4,1,all_three_wrong,image_00404,water lily,lotus,lotus,lotus
+base,flowers102,default,4,1,all_three_wrong,image_00498,cyclamen,spring crocus,siam tulip,spring crocus
+base,flowers102,default,4,1,all_three_wrong,image_00574,cyclamen,spring crocus,siam tulip,spring crocus
+base,flowers102,default,4,1,all_three_wrong,image_00603,watercress,hibiscus,hibiscus,hibiscus
+base,flowers102,default,4,1,all_three_wrong,image_00621,watercress,wallflower,wallflower,wallflower
+base,flowers102,default,4,2,zs_right_lp_wrong,image_00186,passion flower,passion flower,windflower,windflower
+base,flowers102,default,4,2,zs_right_lp_wrong,image_00227,passion flower,passion flower,clematis,clematis
+base,flowers102,default,4,2,zs_right_lp_wrong,image_00448,cyclamen,cyclamen,cape flower,cyclamen
+base,flowers102,default,4,2,zs_right_lp_wrong,image_00450,cyclamen,cyclamen,siam tulip,cyclamen
+base,flowers102,default,4,2,zs_right_lp_wrong,image_00451,cyclamen,cyclamen,magnolia,cyclamen
+base,flowers102,default,4,2,tip_fixes_zs,image_00003,passion flower,cape flower,passion flower,passion flower
+base,flowers102,default,4,2,tip_fixes_zs,image_00089,passion flower,cape flower,passion flower,passion flower
+base,flowers102,default,4,2,tip_fixes_zs,image_00139,passion flower,silverbush,passion flower,passion flower
+base,flowers102,default,4,2,tip_fixes_zs,image_00146,passion flower,bolero deep blue,passion flower,passion flower
+base,flowers102,default,4,2,tip_fixes_zs,image_00243,passion flower,clematis,passion flower,passion flower
+base,flowers102,default,4,2,tip_fixes_lp,image_00448,cyclamen,cyclamen,cape flower,cyclamen
+base,flowers102,default,4,2,tip_fixes_lp,image_00450,cyclamen,cyclamen,siam tulip,cyclamen
+base,flowers102,default,4,2,tip_fixes_lp,image_00451,cyclamen,cyclamen,magnolia,cyclamen
+base,flowers102,default,4,2,tip_fixes_lp,image_00465,cyclamen,cyclamen,siam tulip,cyclamen
+base,flowers102,default,4,2,tip_fixes_lp,image_00472,cyclamen,cyclamen,siam tulip,cyclamen
+base,flowers102,default,4,2,all_three_wrong,image_00378,water lily,lotus,lotus,lotus
+base,flowers102,default,4,2,all_three_wrong,image_00404,water lily,lotus,lotus,lotus
+base,flowers102,default,4,2,all_three_wrong,image_00498,cyclamen,spring crocus,spring crocus,spring crocus
+base,flowers102,default,4,2,all_three_wrong,image_00561,cyclamen,spring crocus,spring crocus,spring crocus
+base,flowers102,default,4,2,all_three_wrong,image_00572,cyclamen,siam tulip,giant white arum lily,hippeastrum
+base,flowers102,default,4,3,zs_right_lp_wrong,image_00121,passion flower,passion flower,peruvian lily,peruvian lily
+base,flowers102,default,4,3,zs_right_lp_wrong,image_00167,passion flower,passion flower,clematis,clematis
+base,flowers102,default,4,3,zs_right_lp_wrong,image_00410,water lily,water lily,lotus,water lily
+base,flowers102,default,4,3,zs_right_lp_wrong,image_00534,cyclamen,cyclamen,desert-rose,cyclamen
+base,flowers102,default,4,3,zs_right_lp_wrong,image_00545,cyclamen,cyclamen,bougainvillea,cyclamen
+base,flowers102,default,4,3,tip_fixes_zs,image_00003,passion flower,cape flower,passion flower,passion flower
+base,flowers102,default,4,3,tip_fixes_zs,image_00089,passion flower,cape flower,passion flower,passion flower
+base,flowers102,default,4,3,tip_fixes_zs,image_00139,passion flower,silverbush,passion flower,passion flower
+base,flowers102,default,4,3,tip_fixes_zs,image_00146,passion flower,bolero deep blue,passion flower,passion flower
+base,flowers102,default,4,3,tip_fixes_zs,image_00243,passion flower,clematis,passion flower,passion flower
+base,flowers102,default,4,3,tip_fixes_lp,image_00404,water lily,lotus,lotus,water lily
+base,flowers102,default,4,3,tip_fixes_lp,image_00410,water lily,water lily,lotus,water lily
+base,flowers102,default,4,3,tip_fixes_lp,image_00534,cyclamen,cyclamen,desert-rose,cyclamen
+base,flowers102,default,4,3,tip_fixes_lp,image_00545,cyclamen,cyclamen,bougainvillea,cyclamen
+base,flowers102,default,4,3,tip_fixes_lp,image_00551,cyclamen,cyclamen,bougainvillea,cyclamen
+base,flowers102,default,4,3,all_three_wrong,image_00268,water lily,lotus,lotus,lotus
+base,flowers102,default,4,3,all_three_wrong,image_00527,cyclamen,siam tulip,ball moss,bromelia
+base,flowers102,default,4,3,all_three_wrong,image_00572,cyclamen,siam tulip,giant white arum lily,giant white arum lily
+base,flowers102,default,4,3,all_three_wrong,image_00574,cyclamen,spring crocus,siam tulip,spring crocus
+base,flowers102,default,4,3,all_three_wrong,image_00646,watercress,corn poppy,californian poppy,californian poppy
+base,flowers102,default,8,1,zs_right_lp_wrong,image_00167,passion flower,passion flower,clematis,passion flower
+base,flowers102,default,8,1,zs_right_lp_wrong,image_00227,passion flower,passion flower,clematis,passion flower
+base,flowers102,default,8,1,zs_right_lp_wrong,image_00472,cyclamen,cyclamen,siam tulip,cyclamen
+base,flowers102,default,8,1,zs_right_lp_wrong,image_00478,cyclamen,cyclamen,siam tulip,cyclamen
+base,flowers102,default,8,1,zs_right_lp_wrong,image_00482,cyclamen,cyclamen,magnolia,cyclamen
+base,flowers102,default,8,1,tip_fixes_zs,image_00003,passion flower,cape flower,passion flower,passion flower
+base,flowers102,default,8,1,tip_fixes_zs,image_00048,passion flower,clematis,passion flower,passion flower
+base,flowers102,default,8,1,tip_fixes_zs,image_00089,passion flower,cape flower,passion flower,passion flower
+base,flowers102,default,8,1,tip_fixes_zs,image_00139,passion flower,silverbush,passion flower,passion flower
+base,flowers102,default,8,1,tip_fixes_zs,image_00146,passion flower,bolero deep blue,passion flower,passion flower
+base,flowers102,default,8,1,tip_fixes_lp,image_00167,passion flower,passion flower,clematis,passion flower
+base,flowers102,default,8,1,tip_fixes_lp,image_00227,passion flower,passion flower,clematis,passion flower
+base,flowers102,default,8,1,tip_fixes_lp,image_00472,cyclamen,cyclamen,siam tulip,cyclamen
+base,flowers102,default,8,1,tip_fixes_lp,image_00478,cyclamen,cyclamen,siam tulip,cyclamen
+base,flowers102,default,8,1,tip_fixes_lp,image_00482,cyclamen,cyclamen,magnolia,cyclamen
+base,flowers102,default,8,1,all_three_wrong,image_00404,water lily,lotus,lotus,lotus
+base,flowers102,default,8,1,all_three_wrong,image_00498,cyclamen,spring crocus,siam tulip,spring crocus
+base,flowers102,default,8,1,all_three_wrong,image_00527,cyclamen,siam tulip,magnolia,siam tulip
+base,flowers102,default,8,1,all_three_wrong,image_00574,cyclamen,spring crocus,siam tulip,spring crocus
+base,flowers102,default,8,1,all_three_wrong,image_00603,watercress,hibiscus,hibiscus,hibiscus
+base,flowers102,default,8,2,zs_right_lp_wrong,image_00227,passion flower,passion flower,clematis,clematis
+base,flowers102,default,8,2,zs_right_lp_wrong,image_00566,cyclamen,cyclamen,spring crocus,cyclamen
+base,flowers102,default,8,2,zs_right_lp_wrong,image_00837,frangipani,frangipani,magnolia,frangipani
+base,flowers102,default,8,2,zs_right_lp_wrong,image_00897,frangipani,frangipani,moon orchid,frangipani
+base,flowers102,default,8,2,zs_right_lp_wrong,image_01161,rose,rose,carnation,rose
+base,flowers102,default,8,2,tip_fixes_zs,image_00003,passion flower,cape flower,passion flower,passion flower
+base,flowers102,default,8,2,tip_fixes_zs,image_00048,passion flower,clematis,passion flower,passion flower
+base,flowers102,default,8,2,tip_fixes_zs,image_00089,passion flower,cape flower,passion flower,passion flower
+base,flowers102,default,8,2,tip_fixes_zs,image_00139,passion flower,silverbush,passion flower,passion flower
+base,flowers102,default,8,2,tip_fixes_zs,image_00146,passion flower,bolero deep blue,passion flower,passion flower
+base,flowers102,default,8,2,tip_fixes_lp,image_00566,cyclamen,cyclamen,spring crocus,cyclamen
+base,flowers102,default,8,2,tip_fixes_lp,image_00837,frangipani,frangipani,magnolia,frangipani
+base,flowers102,default,8,2,tip_fixes_lp,image_00897,frangipani,frangipani,moon orchid,frangipani
+base,flowers102,default,8,2,tip_fixes_lp,image_01161,rose,rose,carnation,rose
+base,flowers102,default,8,2,tip_fixes_lp,image_01233,rose,rose,globe-flower,rose
+base,flowers102,default,8,2,all_three_wrong,image_00404,water lily,lotus,lotus,lotus
+base,flowers102,default,8,2,all_three_wrong,image_00572,cyclamen,siam tulip,giant white arum lily,hippeastrum
+base,flowers102,default,8,2,all_three_wrong,image_00574,cyclamen,spring crocus,spring crocus,spring crocus
+base,flowers102,default,8,2,all_three_wrong,image_00603,watercress,hibiscus,camellia,hibiscus
+base,flowers102,default,8,2,all_three_wrong,image_00621,watercress,wallflower,wallflower,wallflower
+base,flowers102,default,8,3,zs_right_lp_wrong,image_00167,passion flower,passion flower,clematis,clematis
+base,flowers102,default,8,3,zs_right_lp_wrong,image_00534,cyclamen,cyclamen,desert-rose,cyclamen
+base,flowers102,default,8,3,zs_right_lp_wrong,image_00576,cyclamen,cyclamen,anthurium,cyclamen
+base,flowers102,default,8,3,zs_right_lp_wrong,image_00837,frangipani,frangipani,moon orchid,frangipani
+base,flowers102,default,8,3,zs_right_lp_wrong,image_00897,frangipani,frangipani,barbeton daisy,frangipani
+base,flowers102,default,8,3,tip_fixes_zs,image_00003,passion flower,cape flower,passion flower,passion flower
+base,flowers102,default,8,3,tip_fixes_zs,image_00048,passion flower,clematis,passion flower,passion flower
+base,flowers102,default,8,3,tip_fixes_zs,image_00089,passion flower,cape flower,passion flower,passion flower
+base,flowers102,default,8,3,tip_fixes_zs,image_00139,passion flower,silverbush,passion flower,passion flower
+base,flowers102,default,8,3,tip_fixes_zs,image_00146,passion flower,bolero deep blue,passion flower,passion flower
+base,flowers102,default,8,3,tip_fixes_lp,image_00317,water lily,lotus,lotus,water lily
+base,flowers102,default,8,3,tip_fixes_lp,image_00534,cyclamen,cyclamen,desert-rose,cyclamen
+base,flowers102,default,8,3,tip_fixes_lp,image_00574,cyclamen,spring crocus,siam tulip,cyclamen
+base,flowers102,default,8,3,tip_fixes_lp,image_00576,cyclamen,cyclamen,anthurium,cyclamen
+base,flowers102,default,8,3,tip_fixes_lp,image_00837,frangipani,frangipani,moon orchid,frangipani
+base,flowers102,default,8,3,all_three_wrong,image_00404,water lily,lotus,lotus,lotus
+base,flowers102,default,8,3,all_three_wrong,image_00527,cyclamen,siam tulip,ball moss,siam tulip
+base,flowers102,default,8,3,all_three_wrong,image_00572,cyclamen,siam tulip,giant white arum lily,giant white arum lily
+base,flowers102,default,8,3,all_three_wrong,image_00755,watercress,cape flower,pink primrose,hibiscus
+base,flowers102,default,8,3,all_three_wrong,image_00825,frangipani,rose,rose,rose
+base,flowers102,default,16,1,zs_right_lp_wrong,image_00227,passion flower,passion flower,clematis,clematis
+base,flowers102,default,16,1,zs_right_lp_wrong,image_00472,cyclamen,cyclamen,siam tulip,siam tulip
+base,flowers102,default,16,1,zs_right_lp_wrong,image_00478,cyclamen,cyclamen,siam tulip,cyclamen
+base,flowers102,default,16,1,zs_right_lp_wrong,image_00534,cyclamen,cyclamen,bougainvillea,tree mallow
+base,flowers102,default,16,1,zs_right_lp_wrong,image_00562,cyclamen,cyclamen,bougainvillea,cyclamen
+base,flowers102,default,16,1,tip_fixes_zs,image_00003,passion flower,cape flower,passion flower,passion flower
+base,flowers102,default,16,1,tip_fixes_zs,image_00048,passion flower,clematis,passion flower,passion flower
+base,flowers102,default,16,1,tip_fixes_zs,image_00089,passion flower,cape flower,passion flower,passion flower
+base,flowers102,default,16,1,tip_fixes_zs,image_00139,passion flower,silverbush,passion flower,passion flower
+base,flowers102,default,16,1,tip_fixes_zs,image_00146,passion flower,bolero deep blue,passion flower,passion flower
+base,flowers102,default,16,1,tip_fixes_lp,image_00478,cyclamen,cyclamen,siam tulip,cyclamen
+base,flowers102,default,16,1,tip_fixes_lp,image_00562,cyclamen,cyclamen,bougainvillea,cyclamen
+base,flowers102,default,16,1,tip_fixes_lp,image_00953,wallflower,wallflower,snapdragon,wallflower
+base,flowers102,default,16,1,tip_fixes_lp,image_01522,poinsettia,poinsettia,desert-rose,poinsettia
+base,flowers102,default,16,1,tip_fixes_lp,image_01822,hibiscus,hibiscus,tree mallow,hibiscus
+base,flowers102,default,16,1,all_three_wrong,image_00404,water lily,lotus,lotus,lotus
+base,flowers102,default,16,1,all_three_wrong,image_00498,cyclamen,spring crocus,siam tulip,spring crocus
+base,flowers102,default,16,1,all_three_wrong,image_00574,cyclamen,spring crocus,siam tulip,spring crocus
+base,flowers102,default,16,1,all_three_wrong,image_00603,watercress,hibiscus,hibiscus,hibiscus
+base,flowers102,default,16,1,all_three_wrong,image_00650,watercress,primula,primula,primula
+base,flowers102,default,16,2,zs_right_lp_wrong,image_00227,passion flower,passion flower,clematis,clematis
+base,flowers102,default,16,2,zs_right_lp_wrong,image_00566,cyclamen,cyclamen,spring crocus,lotus
+base,flowers102,default,16,2,zs_right_lp_wrong,image_01233,rose,rose,globe-flower,rose
+base,flowers102,default,16,2,zs_right_lp_wrong,image_01637,clematis,clematis,gaura,clematis
+base,flowers102,default,16,2,zs_right_lp_wrong,image_02492,morning glory,morning glory,thorn apple,morning glory
+base,flowers102,default,16,2,tip_fixes_zs,image_00003,passion flower,cape flower,passion flower,passion flower
+base,flowers102,default,16,2,tip_fixes_zs,image_00048,passion flower,clematis,passion flower,passion flower
+base,flowers102,default,16,2,tip_fixes_zs,image_00089,passion flower,cape flower,passion flower,passion flower
+base,flowers102,default,16,2,tip_fixes_zs,image_00139,passion flower,silverbush,passion flower,passion flower
+base,flowers102,default,16,2,tip_fixes_zs,image_00146,passion flower,bolero deep blue,passion flower,passion flower
+base,flowers102,default,16,2,tip_fixes_lp,image_00404,water lily,lotus,lotus,water lily
+base,flowers102,default,16,2,tip_fixes_lp,image_01233,rose,rose,globe-flower,rose
+base,flowers102,default,16,2,tip_fixes_lp,image_01274,rose,snapdragon,snapdragon,rose
+base,flowers102,default,16,2,tip_fixes_lp,image_01637,clematis,clematis,gaura,clematis
+base,flowers102,default,16,2,tip_fixes_lp,image_02271,barbeton daisy,orange dahlia,english marigold,barbeton daisy
+base,flowers102,default,16,2,all_three_wrong,image_00572,cyclamen,siam tulip,giant white arum lily,giant white arum lily
+base,flowers102,default,16,2,all_three_wrong,image_00574,cyclamen,spring crocus,siam tulip,spring crocus
+base,flowers102,default,16,2,all_three_wrong,image_00603,watercress,hibiscus,hibiscus,hibiscus
+base,flowers102,default,16,2,all_three_wrong,image_00650,watercress,primula,primula,primula
+base,flowers102,default,16,2,all_three_wrong,image_00825,frangipani,rose,rose,rose
+base,flowers102,default,16,3,zs_right_lp_wrong,image_00167,passion flower,passion flower,clematis,clematis
+base,flowers102,default,16,3,zs_right_lp_wrong,image_00227,passion flower,passion flower,clematis,passion flower
+base,flowers102,default,16,3,zs_right_lp_wrong,image_00566,cyclamen,cyclamen,spring crocus,lotus
+base,flowers102,default,16,3,zs_right_lp_wrong,image_00897,frangipani,frangipani,moon orchid,frangipani
+base,flowers102,default,16,3,zs_right_lp_wrong,image_01522,poinsettia,poinsettia,trumpet creeper,poinsettia
+base,flowers102,default,16,3,tip_fixes_zs,image_00003,passion flower,cape flower,passion flower,passion flower
+base,flowers102,default,16,3,tip_fixes_zs,image_00048,passion flower,clematis,passion flower,passion flower
+base,flowers102,default,16,3,tip_fixes_zs,image_00089,passion flower,cape flower,passion flower,passion flower
+base,flowers102,default,16,3,tip_fixes_zs,image_00139,passion flower,silverbush,passion flower,passion flower
+base,flowers102,default,16,3,tip_fixes_zs,image_00146,passion flower,bolero deep blue,passion flower,passion flower
+base,flowers102,default,16,3,tip_fixes_lp,image_00227,passion flower,passion flower,clematis,passion flower
+base,flowers102,default,16,3,tip_fixes_lp,image_00897,frangipani,frangipani,moon orchid,frangipani
+base,flowers102,default,16,3,tip_fixes_lp,image_01482,petunia,mexican petunia,trumpet creeper,petunia
+base,flowers102,default,16,3,tip_fixes_lp,image_01522,poinsettia,poinsettia,trumpet creeper,poinsettia
+base,flowers102,default,16,3,tip_fixes_lp,image_01637,clematis,clematis,columbine,clematis
+base,flowers102,default,16,3,all_three_wrong,image_00404,water lily,lotus,lotus,lotus
+base,flowers102,default,16,3,all_three_wrong,image_00574,cyclamen,spring crocus,siam tulip,siam tulip
+base,flowers102,default,16,3,all_three_wrong,image_00603,watercress,hibiscus,hibiscus,hibiscus
+base,flowers102,default,16,3,all_three_wrong,image_00757,watercress,red ginger,bougainvillea,wallflower
+base,flowers102,default,16,3,all_three_wrong,image_00825,frangipani,rose,rose,rose
+t2,cifar10_1_v6,default,1,1,zs_right_lp_wrong,cifar10.1_v6/0011,airplane,airplane,deer,airplane
+t2,cifar10_1_v6,default,1,1,zs_right_lp_wrong,cifar10.1_v6/0014,airplane,airplane,ship,airplane
+t2,cifar10_1_v6,default,1,1,zs_right_lp_wrong,cifar10.1_v6/0040,airplane,airplane,cat,airplane
+t2,cifar10_1_v6,default,1,1,zs_right_lp_wrong,cifar10.1_v6/0041,airplane,airplane,ship,airplane
+t2,cifar10_1_v6,default,1,1,zs_right_lp_wrong,cifar10.1_v6/0042,airplane,airplane,bird,airplane
+t2,cifar10_1_v6,default,1,1,tip_fixes_lp,cifar10.1_v6/0011,airplane,airplane,deer,airplane
+t2,cifar10_1_v6,default,1,1,tip_fixes_lp,cifar10.1_v6/0014,airplane,airplane,ship,airplane
+t2,cifar10_1_v6,default,1,1,tip_fixes_lp,cifar10.1_v6/0040,airplane,airplane,cat,airplane
+t2,cifar10_1_v6,default,1,1,tip_fixes_lp,cifar10.1_v6/0041,airplane,airplane,ship,airplane
+t2,cifar10_1_v6,default,1,1,tip_fixes_lp,cifar10.1_v6/0042,airplane,airplane,bird,airplane
+t2,cifar10_1_v6,default,1,1,all_three_wrong,cifar10.1_v6/0001,airplane,bird,bird,bird
+t2,cifar10_1_v6,default,1,1,all_three_wrong,cifar10.1_v6/0004,airplane,truck,truck,truck
+t2,cifar10_1_v6,default,1,1,all_three_wrong,cifar10.1_v6/0005,airplane,ship,frog,ship
+t2,cifar10_1_v6,default,1,1,all_three_wrong,cifar10.1_v6/0007,airplane,ship,automobile,ship
+t2,cifar10_1_v6,default,1,1,all_three_wrong,cifar10.1_v6/0009,airplane,bird,bird,bird
+t2,cifar10_1_v6,default,1,2,zs_right_lp_wrong,cifar10.1_v6/0002,airplane,airplane,ship,airplane
+t2,cifar10_1_v6,default,1,2,zs_right_lp_wrong,cifar10.1_v6/0003,airplane,airplane,deer,airplane
+t2,cifar10_1_v6,default,1,2,zs_right_lp_wrong,cifar10.1_v6/0011,airplane,airplane,deer,airplane
+t2,cifar10_1_v6,default,1,2,zs_right_lp_wrong,cifar10.1_v6/0014,airplane,airplane,horse,airplane
+t2,cifar10_1_v6,default,1,2,zs_right_lp_wrong,cifar10.1_v6/0034,airplane,airplane,deer,airplane
+t2,cifar10_1_v6,default,1,2,tip_fixes_zs,cifar10.1_v6/0179,airplane,ship,deer,airplane
+t2,cifar10_1_v6,default,1,2,tip_fixes_zs,cifar10.1_v6/0238,automobile,truck,automobile,automobile
+t2,cifar10_1_v6,default,1,2,tip_fixes_zs,cifar10.1_v6/0451,bird,horse,deer,bird
+t2,cifar10_1_v6,default,1,2,tip_fixes_zs,cifar10.1_v6/0485,bird,dog,bird,bird
+t2,cifar10_1_v6,default,1,2,tip_fixes_zs,cifar10.1_v6/0515,bird,frog,horse,bird
+t2,cifar10_1_v6,default,1,2,tip_fixes_lp,cifar10.1_v6/0002,airplane,airplane,ship,airplane
+t2,cifar10_1_v6,default,1,2,tip_fixes_lp,cifar10.1_v6/0003,airplane,airplane,deer,airplane
+t2,cifar10_1_v6,default,1,2,tip_fixes_lp,cifar10.1_v6/0011,airplane,airplane,deer,airplane
+t2,cifar10_1_v6,default,1,2,tip_fixes_lp,cifar10.1_v6/0014,airplane,airplane,horse,airplane
+t2,cifar10_1_v6,default,1,2,tip_fixes_lp,cifar10.1_v6/0034,airplane,airplane,deer,airplane
+t2,cifar10_1_v6,default,1,2,all_three_wrong,cifar10.1_v6/0001,airplane,bird,bird,bird
+t2,cifar10_1_v6,default,1,2,all_three_wrong,cifar10.1_v6/0004,airplane,truck,truck,truck
+t2,cifar10_1_v6,default,1,2,all_three_wrong,cifar10.1_v6/0005,airplane,ship,deer,ship
+t2,cifar10_1_v6,default,1,2,all_three_wrong,cifar10.1_v6/0007,airplane,ship,automobile,ship
+t2,cifar10_1_v6,default,1,2,all_three_wrong,cifar10.1_v6/0009,airplane,bird,cat,bird
+t2,cifar10_1_v6,default,1,3,zs_right_lp_wrong,cifar10.1_v6/0002,airplane,airplane,ship,airplane
+t2,cifar10_1_v6,default,1,3,zs_right_lp_wrong,cifar10.1_v6/0003,airplane,airplane,deer,airplane
+t2,cifar10_1_v6,default,1,3,zs_right_lp_wrong,cifar10.1_v6/0006,airplane,airplane,cat,airplane
+t2,cifar10_1_v6,default,1,3,zs_right_lp_wrong,cifar10.1_v6/0010,airplane,airplane,ship,airplane
+t2,cifar10_1_v6,default,1,3,zs_right_lp_wrong,cifar10.1_v6/0014,airplane,airplane,cat,airplane
+t2,cifar10_1_v6,default,1,3,tip_fixes_lp,cifar10.1_v6/0002,airplane,airplane,ship,airplane
+t2,cifar10_1_v6,default,1,3,tip_fixes_lp,cifar10.1_v6/0003,airplane,airplane,deer,airplane
+t2,cifar10_1_v6,default,1,3,tip_fixes_lp,cifar10.1_v6/0006,airplane,airplane,cat,airplane
+t2,cifar10_1_v6,default,1,3,tip_fixes_lp,cifar10.1_v6/0010,airplane,airplane,ship,airplane
+t2,cifar10_1_v6,default,1,3,tip_fixes_lp,cifar10.1_v6/0014,airplane,airplane,cat,airplane
+t2,cifar10_1_v6,default,1,3,all_three_wrong,cifar10.1_v6/0004,airplane,truck,truck,truck
+t2,cifar10_1_v6,default,1,3,all_three_wrong,cifar10.1_v6/0005,airplane,ship,ship,ship
+t2,cifar10_1_v6,default,1,3,all_three_wrong,cifar10.1_v6/0017,airplane,bird,cat,bird
+t2,cifar10_1_v6,default,1,3,all_three_wrong,cifar10.1_v6/0018,airplane,automobile,truck,automobile
+t2,cifar10_1_v6,default,1,3,all_three_wrong,cifar10.1_v6/0020,airplane,ship,ship,ship
+t2,cifar10_1_v6,default,4,1,zs_right_lp_wrong,cifar10.1_v6/0014,airplane,airplane,frog,airplane
+t2,cifar10_1_v6,default,4,1,zs_right_lp_wrong,cifar10.1_v6/0040,airplane,airplane,dog,airplane
+t2,cifar10_1_v6,default,4,1,zs_right_lp_wrong,cifar10.1_v6/0042,airplane,airplane,frog,airplane
+t2,cifar10_1_v6,default,4,1,zs_right_lp_wrong,cifar10.1_v6/0051,airplane,airplane,frog,airplane
+t2,cifar10_1_v6,default,4,1,zs_right_lp_wrong,cifar10.1_v6/0060,airplane,airplane,truck,airplane
+t2,cifar10_1_v6,default,4,1,tip_fixes_lp,cifar10.1_v6/0014,airplane,airplane,frog,airplane
+t2,cifar10_1_v6,default,4,1,tip_fixes_lp,cifar10.1_v6/0040,airplane,airplane,dog,airplane
+t2,cifar10_1_v6,default,4,1,tip_fixes_lp,cifar10.1_v6/0042,airplane,airplane,frog,airplane
+t2,cifar10_1_v6,default,4,1,tip_fixes_lp,cifar10.1_v6/0051,airplane,airplane,frog,airplane
+t2,cifar10_1_v6,default,4,1,tip_fixes_lp,cifar10.1_v6/0060,airplane,airplane,truck,airplane
+t2,cifar10_1_v6,default,4,1,all_three_wrong,cifar10.1_v6/0001,airplane,bird,bird,bird
+t2,cifar10_1_v6,default,4,1,all_three_wrong,cifar10.1_v6/0004,airplane,truck,truck,truck
+t2,cifar10_1_v6,default,4,1,all_three_wrong,cifar10.1_v6/0007,airplane,ship,automobile,ship
+t2,cifar10_1_v6,default,4,1,all_three_wrong,cifar10.1_v6/0012,airplane,ship,truck,ship
+t2,cifar10_1_v6,default,4,1,all_three_wrong,cifar10.1_v6/0017,airplane,bird,frog,bird
+t2,cifar10_1_v6,default,4,2,zs_right_lp_wrong,cifar10.1_v6/0006,airplane,airplane,ship,airplane
+t2,cifar10_1_v6,default,4,2,zs_right_lp_wrong,cifar10.1_v6/0040,airplane,airplane,frog,airplane
+t2,cifar10_1_v6,default,4,2,zs_right_lp_wrong,cifar10.1_v6/0042,airplane,airplane,dog,airplane
+t2,cifar10_1_v6,default,4,2,zs_right_lp_wrong,cifar10.1_v6/0051,airplane,airplane,frog,airplane
+t2,cifar10_1_v6,default,4,2,zs_right_lp_wrong,cifar10.1_v6/0060,airplane,airplane,ship,airplane
+t2,cifar10_1_v6,default,4,2,tip_fixes_lp,cifar10.1_v6/0006,airplane,airplane,ship,airplane
+t2,cifar10_1_v6,default,4,2,tip_fixes_lp,cifar10.1_v6/0040,airplane,airplane,frog,airplane
+t2,cifar10_1_v6,default,4,2,tip_fixes_lp,cifar10.1_v6/0042,airplane,airplane,dog,airplane
+t2,cifar10_1_v6,default,4,2,tip_fixes_lp,cifar10.1_v6/0051,airplane,airplane,frog,airplane
+t2,cifar10_1_v6,default,4,2,tip_fixes_lp,cifar10.1_v6/0060,airplane,airplane,ship,airplane
+t2,cifar10_1_v6,default,4,2,all_three_wrong,cifar10.1_v6/0001,airplane,bird,bird,bird
+t2,cifar10_1_v6,default,4,2,all_three_wrong,cifar10.1_v6/0004,airplane,truck,truck,truck
+t2,cifar10_1_v6,default,4,2,all_three_wrong,cifar10.1_v6/0005,airplane,ship,ship,ship
+t2,cifar10_1_v6,default,4,2,all_three_wrong,cifar10.1_v6/0007,airplane,ship,truck,ship
+t2,cifar10_1_v6,default,4,2,all_three_wrong,cifar10.1_v6/0009,airplane,bird,frog,bird
+t2,cifar10_1_v6,default,4,3,zs_right_lp_wrong,cifar10.1_v6/0014,airplane,airplane,frog,airplane
+t2,cifar10_1_v6,default,4,3,zs_right_lp_wrong,cifar10.1_v6/0040,airplane,airplane,frog,airplane
+t2,cifar10_1_v6,default,4,3,zs_right_lp_wrong,cifar10.1_v6/0042,airplane,airplane,frog,airplane
+t2,cifar10_1_v6,default,4,3,zs_right_lp_wrong,cifar10.1_v6/0051,airplane,airplane,frog,airplane
+t2,cifar10_1_v6,default,4,3,zs_right_lp_wrong,cifar10.1_v6/0060,airplane,airplane,cat,airplane
+t2,cifar10_1_v6,default,4,3,tip_fixes_lp,cifar10.1_v6/0014,airplane,airplane,frog,airplane
+t2,cifar10_1_v6,default,4,3,tip_fixes_lp,cifar10.1_v6/0040,airplane,airplane,frog,airplane
+t2,cifar10_1_v6,default,4,3,tip_fixes_lp,cifar10.1_v6/0042,airplane,airplane,frog,airplane
+t2,cifar10_1_v6,default,4,3,tip_fixes_lp,cifar10.1_v6/0051,airplane,airplane,frog,airplane
+t2,cifar10_1_v6,default,4,3,tip_fixes_lp,cifar10.1_v6/0060,airplane,airplane,cat,airplane
+t2,cifar10_1_v6,default,4,3,all_three_wrong,cifar10.1_v6/0001,airplane,bird,cat,bird
+t2,cifar10_1_v6,default,4,3,all_three_wrong,cifar10.1_v6/0004,airplane,truck,truck,truck
+t2,cifar10_1_v6,default,4,3,all_three_wrong,cifar10.1_v6/0005,airplane,ship,ship,ship
+t2,cifar10_1_v6,default,4,3,all_three_wrong,cifar10.1_v6/0007,airplane,ship,truck,ship
+t2,cifar10_1_v6,default,4,3,all_three_wrong,cifar10.1_v6/0009,airplane,bird,cat,bird
+t2,cifar10_1_v6,default,16,1,zs_right_lp_wrong,cifar10.1_v6/0003,airplane,airplane,frog,airplane
+t2,cifar10_1_v6,default,16,1,zs_right_lp_wrong,cifar10.1_v6/0008,airplane,airplane,frog,airplane
+t2,cifar10_1_v6,default,16,1,zs_right_lp_wrong,cifar10.1_v6/0014,airplane,airplane,frog,airplane
+t2,cifar10_1_v6,default,16,1,zs_right_lp_wrong,cifar10.1_v6/0034,airplane,airplane,frog,airplane
+t2,cifar10_1_v6,default,16,1,zs_right_lp_wrong,cifar10.1_v6/0040,airplane,airplane,frog,airplane
+t2,cifar10_1_v6,default,16,1,tip_fixes_lp,cifar10.1_v6/0003,airplane,airplane,frog,airplane
+t2,cifar10_1_v6,default,16,1,tip_fixes_lp,cifar10.1_v6/0008,airplane,airplane,frog,airplane
+t2,cifar10_1_v6,default,16,1,tip_fixes_lp,cifar10.1_v6/0014,airplane,airplane,frog,airplane
+t2,cifar10_1_v6,default,16,1,tip_fixes_lp,cifar10.1_v6/0034,airplane,airplane,frog,airplane
+t2,cifar10_1_v6,default,16,1,tip_fixes_lp,cifar10.1_v6/0040,airplane,airplane,frog,airplane
+t2,cifar10_1_v6,default,16,1,all_three_wrong,cifar10.1_v6/0001,airplane,bird,bird,bird
+t2,cifar10_1_v6,default,16,1,all_three_wrong,cifar10.1_v6/0004,airplane,truck,truck,truck
+t2,cifar10_1_v6,default,16,1,all_three_wrong,cifar10.1_v6/0005,airplane,ship,frog,ship
+t2,cifar10_1_v6,default,16,1,all_three_wrong,cifar10.1_v6/0007,airplane,ship,frog,ship
+t2,cifar10_1_v6,default,16,1,all_three_wrong,cifar10.1_v6/0009,airplane,bird,frog,bird
+t2,cifar10_1_v6,default,16,2,zs_right_lp_wrong,cifar10.1_v6/0014,airplane,airplane,cat,airplane
+t2,cifar10_1_v6,default,16,2,zs_right_lp_wrong,cifar10.1_v6/0040,airplane,airplane,frog,airplane
+t2,cifar10_1_v6,default,16,2,zs_right_lp_wrong,cifar10.1_v6/0042,airplane,airplane,frog,bird
+t2,cifar10_1_v6,default,16,2,zs_right_lp_wrong,cifar10.1_v6/0051,airplane,airplane,frog,airplane
+t2,cifar10_1_v6,default,16,2,zs_right_lp_wrong,cifar10.1_v6/0060,airplane,airplane,truck,airplane
+t2,cifar10_1_v6,default,16,2,tip_fixes_zs,cifar10.1_v6/0203,automobile,truck,automobile,automobile
+t2,cifar10_1_v6,default,16,2,tip_fixes_zs,cifar10.1_v6/0224,automobile,truck,automobile,automobile
+t2,cifar10_1_v6,default,16,2,tip_fixes_zs,cifar10.1_v6/0230,automobile,truck,automobile,automobile
+t2,cifar10_1_v6,default,16,2,tip_fixes_zs,cifar10.1_v6/0238,automobile,truck,automobile,automobile
+t2,cifar10_1_v6,default,16,2,tip_fixes_zs,cifar10.1_v6/0250,automobile,truck,automobile,automobile
+t2,cifar10_1_v6,default,16,2,tip_fixes_lp,cifar10.1_v6/0014,airplane,airplane,cat,airplane
+t2,cifar10_1_v6,default,16,2,tip_fixes_lp,cifar10.1_v6/0040,airplane,airplane,frog,airplane
+t2,cifar10_1_v6,default,16,2,tip_fixes_lp,cifar10.1_v6/0051,airplane,airplane,frog,airplane
+t2,cifar10_1_v6,default,16,2,tip_fixes_lp,cifar10.1_v6/0060,airplane,airplane,truck,airplane
+t2,cifar10_1_v6,default,16,2,tip_fixes_lp,cifar10.1_v6/0076,airplane,airplane,ship,airplane
+t2,cifar10_1_v6,default,16,2,all_three_wrong,cifar10.1_v6/0001,airplane,bird,bird,bird
+t2,cifar10_1_v6,default,16,2,all_three_wrong,cifar10.1_v6/0004,airplane,truck,truck,truck
+t2,cifar10_1_v6,default,16,2,all_three_wrong,cifar10.1_v6/0005,airplane,ship,ship,ship
+t2,cifar10_1_v6,default,16,2,all_three_wrong,cifar10.1_v6/0007,airplane,ship,truck,ship
+t2,cifar10_1_v6,default,16,2,all_three_wrong,cifar10.1_v6/0009,airplane,bird,bird,bird
+t2,cifar10_1_v6,default,16,3,zs_right_lp_wrong,cifar10.1_v6/0042,airplane,airplane,frog,bird
+t2,cifar10_1_v6,default,16,3,zs_right_lp_wrong,cifar10.1_v6/0060,airplane,airplane,cat,airplane
+t2,cifar10_1_v6,default,16,3,zs_right_lp_wrong,cifar10.1_v6/0079,airplane,airplane,truck,truck
+t2,cifar10_1_v6,default,16,3,zs_right_lp_wrong,cifar10.1_v6/0091,airplane,airplane,cat,airplane
+t2,cifar10_1_v6,default,16,3,zs_right_lp_wrong,cifar10.1_v6/0135,airplane,airplane,cat,airplane
+t2,cifar10_1_v6,default,16,3,tip_fixes_zs,cifar10.1_v6/0129,airplane,automobile,airplane,airplane
+t2,cifar10_1_v6,default,16,3,tip_fixes_zs,cifar10.1_v6/0179,airplane,ship,airplane,airplane
+t2,cifar10_1_v6,default,16,3,tip_fixes_zs,cifar10.1_v6/0224,automobile,truck,automobile,automobile
+t2,cifar10_1_v6,default,16,3,tip_fixes_zs,cifar10.1_v6/0238,automobile,truck,automobile,automobile
+t2,cifar10_1_v6,default,16,3,tip_fixes_zs,cifar10.1_v6/0451,bird,horse,deer,bird
+t2,cifar10_1_v6,default,16,3,tip_fixes_lp,cifar10.1_v6/0060,airplane,airplane,cat,airplane
+t2,cifar10_1_v6,default,16,3,tip_fixes_lp,cifar10.1_v6/0091,airplane,airplane,cat,airplane
+t2,cifar10_1_v6,default,16,3,tip_fixes_lp,cifar10.1_v6/0135,airplane,airplane,cat,airplane
+t2,cifar10_1_v6,default,16,3,tip_fixes_lp,cifar10.1_v6/0170,airplane,airplane,truck,airplane
+t2,cifar10_1_v6,default,16,3,tip_fixes_lp,cifar10.1_v6/0252,automobile,automobile,truck,automobile
+t2,cifar10_1_v6,default,16,3,all_three_wrong,cifar10.1_v6/0001,airplane,bird,cat,bird
+t2,cifar10_1_v6,default,16,3,all_three_wrong,cifar10.1_v6/0004,airplane,truck,truck,truck
+t2,cifar10_1_v6,default,16,3,all_three_wrong,cifar10.1_v6/0005,airplane,ship,frog,ship
+t2,cifar10_1_v6,default,16,3,all_three_wrong,cifar10.1_v6/0007,airplane,ship,frog,ship
+t2,cifar10_1_v6,default,16,3,all_three_wrong,cifar10.1_v6/0009,airplane,bird,frog,bird
+t3,fgvc_aircraft,family,1,1,zs_right_lp_wrong,0056782,A340,A340,Boeing 767,A340
+t3,fgvc_aircraft,family,1,1,zs_right_lp_wrong,0062719,A310,A310,Boeing 767,A340
+t3,fgvc_aircraft,family,1,1,zs_right_lp_wrong,0063059,DC-10,DC-10,Boeing 767,DC-10
+t3,fgvc_aircraft,family,1,1,zs_right_lp_wrong,0065207,DC-10,DC-10,Boeing 767,DC-10
+t3,fgvc_aircraft,family,1,1,zs_right_lp_wrong,0065387,L-1011,L-1011,Boeing 737,L-1011
+t3,fgvc_aircraft,family,1,1,tip_fixes_zs,0061401,L-1011,DC-8,Boeing 737,L-1011
+t3,fgvc_aircraft,family,1,1,tip_fixes_zs,0064890,Boeing 747,Boeing 777,Boeing 747,Boeing 747
+t3,fgvc_aircraft,family,1,1,tip_fixes_zs,0066410,Boeing 737,DC-9,Boeing 737,Boeing 737
+t3,fgvc_aircraft,family,1,1,tip_fixes_zs,0067619,Boeing 737,DC-9,Boeing 737,Boeing 737
+t3,fgvc_aircraft,family,1,1,tip_fixes_zs,0075050,Boeing 737,DC-9,Boeing 737,Boeing 737
+t3,fgvc_aircraft,family,1,1,tip_fixes_lp,0056782,A340,A340,Boeing 767,A340
+t3,fgvc_aircraft,family,1,1,tip_fixes_lp,0061401,L-1011,DC-8,Boeing 737,L-1011
+t3,fgvc_aircraft,family,1,1,tip_fixes_lp,0063059,DC-10,DC-10,Boeing 767,DC-10
+t3,fgvc_aircraft,family,1,1,tip_fixes_lp,0065207,DC-10,DC-10,Boeing 767,DC-10
+t3,fgvc_aircraft,family,1,1,tip_fixes_lp,0065387,L-1011,L-1011,Boeing 737,L-1011
+t3,fgvc_aircraft,family,1,1,all_three_wrong,0043890,DC-10,DC-8,Boeing 737,Boeing 737
+t3,fgvc_aircraft,family,1,1,all_three_wrong,0056323,Boeing 757,Metroliner,Boeing 737,Metroliner
+t3,fgvc_aircraft,family,1,1,all_three_wrong,0061136,Boeing 717,MD-90,Boeing 737,MD-90
+t3,fgvc_aircraft,family,1,1,all_three_wrong,0061581,Boeing 727,MD-90,Boeing 737,MD-90
+t3,fgvc_aircraft,family,1,1,all_three_wrong,0062125,Embraer ERJ 145,CRJ-700,MD-80,CRJ-700
+t3,fgvc_aircraft,family,1,2,zs_right_lp_wrong,0062719,A310,A310,Boeing 737,A340
+t3,fgvc_aircraft,family,1,2,zs_right_lp_wrong,0063059,DC-10,DC-10,MD-80,DC-8
+t3,fgvc_aircraft,family,1,2,zs_right_lp_wrong,0065207,DC-10,DC-10,MD-80,Boeing 747
+t3,fgvc_aircraft,family,1,2,zs_right_lp_wrong,0065387,L-1011,L-1011,Boeing 737,Boeing 737
+t3,fgvc_aircraft,family,1,2,zs_right_lp_wrong,0068810,Metroliner,Metroliner,Tu-154,CRJ-700
+t3,fgvc_aircraft,family,1,2,tip_fixes_zs,0064890,Boeing 747,Boeing 777,A340,Boeing 747
+t3,fgvc_aircraft,family,1,2,tip_fixes_zs,0066410,Boeing 737,DC-9,Boeing 737,Boeing 737
+t3,fgvc_aircraft,family,1,2,tip_fixes_zs,0067619,Boeing 737,DC-9,Boeing 737,Boeing 737
+t3,fgvc_aircraft,family,1,2,tip_fixes_zs,0072369,Boeing 737,DC-9,Boeing 737,Boeing 737
+t3,fgvc_aircraft,family,1,2,tip_fixes_zs,0075050,Boeing 737,DC-9,Boeing 737,Boeing 737
+t3,fgvc_aircraft,family,1,2,tip_fixes_lp,0064890,Boeing 747,Boeing 777,A340,Boeing 747
+t3,fgvc_aircraft,family,1,2,tip_fixes_lp,0071754,Gulfstream,Gulfstream,Global Express,Gulfstream
+t3,fgvc_aircraft,family,1,2,tip_fixes_lp,0074462,Metroliner,Metroliner,Falcon 900,Metroliner
+t3,fgvc_aircraft,family,1,2,tip_fixes_lp,0093510,Gulfstream,Falcon 2000,Falcon 900,Gulfstream
+t3,fgvc_aircraft,family,1,2,tip_fixes_lp,0097111,Boeing 737,Boeing 737,Boeing 767,Boeing 737
+t3,fgvc_aircraft,family,1,2,all_three_wrong,0037512,Boeing 737,Boeing 727,ATR-72,Boeing 727
+t3,fgvc_aircraft,family,1,2,all_three_wrong,0043890,DC-10,DC-8,Boeing 737,Boeing 737
+t3,fgvc_aircraft,family,1,2,all_three_wrong,0056323,Boeing 757,Metroliner,MD-80,Boeing 737
+t3,fgvc_aircraft,family,1,2,all_three_wrong,0061136,Boeing 717,MD-90,Boeing 737,Boeing 737
+t3,fgvc_aircraft,family,1,2,all_three_wrong,0061401,L-1011,DC-8,Boeing 737,Boeing 737
+t3,fgvc_aircraft,family,1,3,zs_right_lp_wrong,0056782,A340,A340,Boeing 767,A340
+t3,fgvc_aircraft,family,1,3,zs_right_lp_wrong,0062719,A310,A310,Boeing 737,A340
+t3,fgvc_aircraft,family,1,3,zs_right_lp_wrong,0063059,DC-10,DC-10,Boeing 747,DC-10
+t3,fgvc_aircraft,family,1,3,zs_right_lp_wrong,0063284,Boeing 737,Boeing 737,Boeing 767,Boeing 737
+t3,fgvc_aircraft,family,1,3,zs_right_lp_wrong,0065207,DC-10,DC-10,Boeing 767,DC-10
+t3,fgvc_aircraft,family,1,3,tip_fixes_zs,0075050,Boeing 737,DC-9,Boeing 737,Boeing 737
+t3,fgvc_aircraft,family,1,3,tip_fixes_zs,0093510,Gulfstream,Falcon 2000,Gulfstream,Gulfstream
+t3,fgvc_aircraft,family,1,3,tip_fixes_zs,0104828,Boeing 747,Boeing 707,Boeing 747,Boeing 747
+t3,fgvc_aircraft,family,1,3,tip_fixes_zs,0115074,A340,Boeing 767,Boeing 767,A340
+t3,fgvc_aircraft,family,1,3,tip_fixes_zs,0127032,Boeing 767,Boeing 777,Boeing 767,Boeing 767
+t3,fgvc_aircraft,family,1,3,tip_fixes_lp,0056782,A340,A340,Boeing 767,A340
+t3,fgvc_aircraft,family,1,3,tip_fixes_lp,0063059,DC-10,DC-10,Boeing 747,DC-10
+t3,fgvc_aircraft,family,1,3,tip_fixes_lp,0063284,Boeing 737,Boeing 737,Boeing 767,Boeing 737
+t3,fgvc_aircraft,family,1,3,tip_fixes_lp,0065207,DC-10,DC-10,Boeing 767,DC-10
+t3,fgvc_aircraft,family,1,3,tip_fixes_lp,0065387,L-1011,L-1011,DC-9,L-1011
+t3,fgvc_aircraft,family,1,3,all_three_wrong,0037512,Boeing 737,Boeing 727,Boeing 747,Boeing 727
+t3,fgvc_aircraft,family,1,3,all_three_wrong,0043890,DC-10,DC-8,Boeing 747,DC-8
+t3,fgvc_aircraft,family,1,3,all_three_wrong,0056323,Boeing 757,Metroliner,Boeing 727,Metroliner
+t3,fgvc_aircraft,family,1,3,all_three_wrong,0061136,Boeing 717,MD-90,Boeing 737,MD-90
+t3,fgvc_aircraft,family,1,3,all_three_wrong,0061401,L-1011,DC-8,Tu-154,DC-9
+t3,fgvc_aircraft,family,4,1,zs_right_lp_wrong,0056782,A340,A340,A330,A340
+t3,fgvc_aircraft,family,4,1,zs_right_lp_wrong,0062719,A310,A310,A340,A340
+t3,fgvc_aircraft,family,4,1,zs_right_lp_wrong,0063059,DC-10,DC-10,Boeing 707,DC-10
+t3,fgvc_aircraft,family,4,1,zs_right_lp_wrong,0063284,Boeing 737,Boeing 737,Boeing 767,Boeing 737
+t3,fgvc_aircraft,family,4,1,zs_right_lp_wrong,0065207,DC-10,DC-10,L-1011,DC-10
+t3,fgvc_aircraft,family,4,1,tip_fixes_zs,0064890,Boeing 747,Boeing 777,Boeing 737,Boeing 747
+t3,fgvc_aircraft,family,4,1,tip_fixes_zs,0072491,Dash 8,Fokker 50,Dash 8,Dash 8
+t3,fgvc_aircraft,family,4,1,tip_fixes_zs,0075050,Boeing 737,DC-9,A320,Boeing 737
+t3,fgvc_aircraft,family,4,1,tip_fixes_zs,0093510,Gulfstream,Falcon 2000,Gulfstream,Gulfstream
+t3,fgvc_aircraft,family,4,1,tip_fixes_zs,0104828,Boeing 747,Boeing 707,Boeing 747,Boeing 747
+t3,fgvc_aircraft,family,4,1,tip_fixes_lp,0056782,A340,A340,A330,A340
+t3,fgvc_aircraft,family,4,1,tip_fixes_lp,0063059,DC-10,DC-10,Boeing 707,DC-10
+t3,fgvc_aircraft,family,4,1,tip_fixes_lp,0063284,Boeing 737,Boeing 737,Boeing 767,Boeing 737
+t3,fgvc_aircraft,family,4,1,tip_fixes_lp,0064890,Boeing 747,Boeing 777,Boeing 737,Boeing 747
+t3,fgvc_aircraft,family,4,1,tip_fixes_lp,0065207,DC-10,DC-10,L-1011,DC-10
+t3,fgvc_aircraft,family,4,1,all_three_wrong,0037512,Boeing 737,Boeing 727,DC-6,Boeing 727
+t3,fgvc_aircraft,family,4,1,all_three_wrong,0043890,DC-10,DC-8,Fokker 100,DC-8
+t3,fgvc_aircraft,family,4,1,all_three_wrong,0056323,Boeing 757,Metroliner,Boeing 727,Metroliner
+t3,fgvc_aircraft,family,4,1,all_three_wrong,0061136,Boeing 717,MD-90,Boeing 767,Boeing 737
+t3,fgvc_aircraft,family,4,1,all_three_wrong,0061401,L-1011,DC-8,Boeing 747,DC-8
+t3,fgvc_aircraft,family,4,2,zs_right_lp_wrong,0062719,A310,A310,Boeing 747,A340
+t3,fgvc_aircraft,family,4,2,zs_right_lp_wrong,0063059,DC-10,DC-10,Boeing 747,DC-8
+t3,fgvc_aircraft,family,4,2,zs_right_lp_wrong,0063284,Boeing 737,Boeing 737,A320,Boeing 737
+t3,fgvc_aircraft,family,4,2,zs_right_lp_wrong,0065207,DC-10,DC-10,Boeing 747,DC-10
+t3,fgvc_aircraft,family,4,2,zs_right_lp_wrong,0065387,L-1011,L-1011,Boeing 767,L-1011
+t3,fgvc_aircraft,family,4,2,tip_fixes_zs,0064890,Boeing 747,Boeing 777,Boeing 747,Boeing 747
+t3,fgvc_aircraft,family,4,2,tip_fixes_zs,0067619,Boeing 737,DC-9,Boeing 737,Boeing 737
+t3,fgvc_aircraft,family,4,2,tip_fixes_zs,0075050,Boeing 737,DC-9,Boeing 737,Boeing 737
+t3,fgvc_aircraft,family,4,2,tip_fixes_zs,0093510,Gulfstream,Falcon 2000,Gulfstream,Gulfstream
+t3,fgvc_aircraft,family,4,2,tip_fixes_zs,0104828,Boeing 747,Boeing 707,Boeing 747,Boeing 747
+t3,fgvc_aircraft,family,4,2,tip_fixes_lp,0063284,Boeing 737,Boeing 737,A320,Boeing 737
+t3,fgvc_aircraft,family,4,2,tip_fixes_lp,0065207,DC-10,DC-10,Boeing 747,DC-10
+t3,fgvc_aircraft,family,4,2,tip_fixes_lp,0065387,L-1011,L-1011,Boeing 767,L-1011
+t3,fgvc_aircraft,family,4,2,tip_fixes_lp,0074462,Metroliner,Metroliner,Cessna Citation,Metroliner
+t3,fgvc_aircraft,family,4,2,tip_fixes_lp,0078400,Cessna 208,Cessna 208,DHC-6,Cessna 208
+t3,fgvc_aircraft,family,4,2,all_three_wrong,0037512,Boeing 737,Boeing 727,Saab 340,Boeing 727
+t3,fgvc_aircraft,family,4,2,all_three_wrong,0043890,DC-10,DC-8,Boeing 737,DC-8
+t3,fgvc_aircraft,family,4,2,all_three_wrong,0056323,Boeing 757,Metroliner,Boeing 747,Metroliner
+t3,fgvc_aircraft,family,4,2,all_three_wrong,0061136,Boeing 717,MD-90,Boeing 737,MD-80
+t3,fgvc_aircraft,family,4,2,all_three_wrong,0061401,L-1011,DC-8,Boeing 747,DC-8
+t3,fgvc_aircraft,family,4,3,zs_right_lp_wrong,0062679,Boeing 737,Boeing 737,MD-80,Boeing 737
+t3,fgvc_aircraft,family,4,3,zs_right_lp_wrong,0062719,A310,A310,Boeing 747,A340
+t3,fgvc_aircraft,family,4,3,zs_right_lp_wrong,0063059,DC-10,DC-10,Boeing 707,DC-8
+t3,fgvc_aircraft,family,4,3,zs_right_lp_wrong,0065207,DC-10,DC-10,Boeing 747,DC-10
+t3,fgvc_aircraft,family,4,3,zs_right_lp_wrong,0065387,L-1011,L-1011,Boeing 727,L-1011
+t3,fgvc_aircraft,family,4,3,tip_fixes_zs,0061401,L-1011,DC-8,DC-10,L-1011
+t3,fgvc_aircraft,family,4,3,tip_fixes_zs,0064890,Boeing 747,Boeing 777,A340,Boeing 747
+t3,fgvc_aircraft,family,4,3,tip_fixes_zs,0064932,Boeing 707,DC-8,A300,Boeing 707
+t3,fgvc_aircraft,family,4,3,tip_fixes_zs,0072491,Dash 8,Fokker 50,Dash 8,Dash 8
+t3,fgvc_aircraft,family,4,3,tip_fixes_zs,0075050,Boeing 737,DC-9,Boeing 737,Boeing 737
+t3,fgvc_aircraft,family,4,3,tip_fixes_lp,0061401,L-1011,DC-8,DC-10,L-1011
+t3,fgvc_aircraft,family,4,3,tip_fixes_lp,0062679,Boeing 737,Boeing 737,MD-80,Boeing 737
+t3,fgvc_aircraft,family,4,3,tip_fixes_lp,0064890,Boeing 747,Boeing 777,A340,Boeing 747
+t3,fgvc_aircraft,family,4,3,tip_fixes_lp,0064932,Boeing 707,DC-8,A300,Boeing 707
+t3,fgvc_aircraft,family,4,3,tip_fixes_lp,0065207,DC-10,DC-10,Boeing 747,DC-10
+t3,fgvc_aircraft,family,4,3,all_three_wrong,0037512,Boeing 737,Boeing 727,C-47,Boeing 727
+t3,fgvc_aircraft,family,4,3,all_three_wrong,0043890,DC-10,DC-8,MD-80,DC-8
+t3,fgvc_aircraft,family,4,3,all_three_wrong,0056323,Boeing 757,Metroliner,Boeing 727,Metroliner
+t3,fgvc_aircraft,family,4,3,all_three_wrong,0061136,Boeing 717,MD-90,MD-80,MD-80
+t3,fgvc_aircraft,family,4,3,all_three_wrong,0062125,Embraer ERJ 145,CRJ-700,CRJ-700,CRJ-700
+t3,fgvc_aircraft,family,16,1,zs_right_lp_wrong,0063059,DC-10,DC-10,Boeing 747,DC-10
+t3,fgvc_aircraft,family,16,1,zs_right_lp_wrong,0063284,Boeing 737,Boeing 737,A320,Boeing 737
+t3,fgvc_aircraft,family,16,1,zs_right_lp_wrong,0065207,DC-10,DC-10,A300,DC-10
+t3,fgvc_aircraft,family,16,1,zs_right_lp_wrong,0065387,L-1011,L-1011,Boeing 767,L-1011
+t3,fgvc_aircraft,family,16,1,zs_right_lp_wrong,0068810,Metroliner,Metroliner,Dash 8,CRJ-700
+t3,fgvc_aircraft,family,16,1,tip_fixes_zs,0061401,L-1011,DC-8,Boeing 747,L-1011
+t3,fgvc_aircraft,family,16,1,tip_fixes_zs,0062769,Boeing 747,MD-11,Boeing 747,Boeing 747
+t3,fgvc_aircraft,family,16,1,tip_fixes_zs,0064890,Boeing 747,Boeing 777,Boeing 747,Boeing 747
+t3,fgvc_aircraft,family,16,1,tip_fixes_zs,0066410,Boeing 737,DC-9,Boeing 737,Boeing 737
+t3,fgvc_aircraft,family,16,1,tip_fixes_zs,0067619,Boeing 737,DC-9,Boeing 737,Boeing 737
+t3,fgvc_aircraft,family,16,1,tip_fixes_lp,0061401,L-1011,DC-8,Boeing 747,L-1011
+t3,fgvc_aircraft,family,16,1,tip_fixes_lp,0063059,DC-10,DC-10,Boeing 747,DC-10
+t3,fgvc_aircraft,family,16,1,tip_fixes_lp,0063284,Boeing 737,Boeing 737,A320,Boeing 737
+t3,fgvc_aircraft,family,16,1,tip_fixes_lp,0065207,DC-10,DC-10,A300,DC-10
+t3,fgvc_aircraft,family,16,1,tip_fixes_lp,0065387,L-1011,L-1011,Boeing 767,L-1011
+t3,fgvc_aircraft,family,16,1,all_three_wrong,0037512,Boeing 737,Boeing 727,DC-6,Boeing 727
+t3,fgvc_aircraft,family,16,1,all_three_wrong,0043890,DC-10,DC-8,Boeing 737,Boeing 737
+t3,fgvc_aircraft,family,16,1,all_three_wrong,0056323,Boeing 757,Metroliner,Boeing 727,Metroliner
+t3,fgvc_aircraft,family,16,1,all_three_wrong,0061136,Boeing 717,MD-90,Boeing 737,Boeing 737
+t3,fgvc_aircraft,family,16,1,all_three_wrong,0061581,Boeing 727,MD-90,Boeing 737,MD-90
+t3,fgvc_aircraft,family,16,2,zs_right_lp_wrong,0062719,A310,A310,Boeing 747,A340
+t3,fgvc_aircraft,family,16,2,zs_right_lp_wrong,0063059,DC-10,DC-10,Boeing 747,DC-8
+t3,fgvc_aircraft,family,16,2,zs_right_lp_wrong,0063284,Boeing 737,Boeing 737,A320,Boeing 737
+t3,fgvc_aircraft,family,16,2,zs_right_lp_wrong,0065207,DC-10,DC-10,Boeing 747,DC-10
+t3,fgvc_aircraft,family,16,2,zs_right_lp_wrong,0065387,L-1011,L-1011,Boeing 767,L-1011
+t3,fgvc_aircraft,family,16,2,tip_fixes_zs,0064890,Boeing 747,Boeing 777,Boeing 747,Boeing 747
+t3,fgvc_aircraft,family,16,2,tip_fixes_zs,0075050,Boeing 737,DC-9,Boeing 737,Boeing 737
+t3,fgvc_aircraft,family,16,2,tip_fixes_zs,0093510,Gulfstream,Falcon 2000,Gulfstream,Gulfstream
+t3,fgvc_aircraft,family,16,2,tip_fixes_zs,0104828,Boeing 747,Boeing 707,L-1011,Boeing 747
+t3,fgvc_aircraft,family,16,2,tip_fixes_zs,0114437,ATR-42,Dornier 328,ATR-42,ATR-42
+t3,fgvc_aircraft,family,16,2,tip_fixes_lp,0063284,Boeing 737,Boeing 737,A320,Boeing 737
+t3,fgvc_aircraft,family,16,2,tip_fixes_lp,0065207,DC-10,DC-10,Boeing 747,DC-10
+t3,fgvc_aircraft,family,16,2,tip_fixes_lp,0065387,L-1011,L-1011,Boeing 767,L-1011
+t3,fgvc_aircraft,family,16,2,tip_fixes_lp,0097111,Boeing 737,Boeing 737,A320,Boeing 737
+t3,fgvc_aircraft,family,16,2,tip_fixes_lp,0104828,Boeing 747,Boeing 707,L-1011,Boeing 747
+t3,fgvc_aircraft,family,16,2,all_three_wrong,0037512,Boeing 737,Boeing 727,DC-6,Boeing 727
+t3,fgvc_aircraft,family,16,2,all_three_wrong,0043890,DC-10,DC-8,Boeing 737,DC-8
+t3,fgvc_aircraft,family,16,2,all_three_wrong,0056323,Boeing 757,Metroliner,Dash 8,Metroliner
+t3,fgvc_aircraft,family,16,2,all_three_wrong,0061136,Boeing 717,MD-90,MD-80,MD-80
+t3,fgvc_aircraft,family,16,2,all_three_wrong,0061581,Boeing 727,MD-90,Tu-134,MD-90
+t3,fgvc_aircraft,family,16,3,zs_right_lp_wrong,0062719,A310,A310,A340,A340
+t3,fgvc_aircraft,family,16,3,zs_right_lp_wrong,0063059,DC-10,DC-10,A300,DC-10
+t3,fgvc_aircraft,family,16,3,zs_right_lp_wrong,0065207,DC-10,DC-10,Boeing 747,DC-10
+t3,fgvc_aircraft,family,16,3,zs_right_lp_wrong,0065387,L-1011,L-1011,DC-10,L-1011
+t3,fgvc_aircraft,family,16,3,zs_right_lp_wrong,0074462,Metroliner,Metroliner,Beechcraft 1900,Metroliner
+t3,fgvc_aircraft,family,16,3,tip_fixes_zs,0061401,L-1011,DC-8,DC-10,L-1011
+t3,fgvc_aircraft,family,16,3,tip_fixes_zs,0064890,Boeing 747,Boeing 777,Boeing 747,Boeing 747
+t3,fgvc_aircraft,family,16,3,tip_fixes_zs,0072491,Dash 8,Fokker 50,Dash 8,Dash 8
+t3,fgvc_aircraft,family,16,3,tip_fixes_zs,0075050,Boeing 737,DC-9,Boeing 737,Boeing 737
+t3,fgvc_aircraft,family,16,3,tip_fixes_zs,0093510,Gulfstream,Falcon 2000,Gulfstream,Gulfstream
+t3,fgvc_aircraft,family,16,3,tip_fixes_lp,0061401,L-1011,DC-8,DC-10,L-1011
+t3,fgvc_aircraft,family,16,3,tip_fixes_lp,0063059,DC-10,DC-10,A300,DC-10
+t3,fgvc_aircraft,family,16,3,tip_fixes_lp,0065207,DC-10,DC-10,Boeing 747,DC-10
+t3,fgvc_aircraft,family,16,3,tip_fixes_lp,0065387,L-1011,L-1011,DC-10,L-1011
+t3,fgvc_aircraft,family,16,3,tip_fixes_lp,0074462,Metroliner,Metroliner,Beechcraft 1900,Metroliner
+t3,fgvc_aircraft,family,16,3,all_three_wrong,0037512,Boeing 737,Boeing 727,DC-6,Boeing 727
+t3,fgvc_aircraft,family,16,3,all_three_wrong,0043890,DC-10,DC-8,Boeing 737,DC-8
+t3,fgvc_aircraft,family,16,3,all_three_wrong,0056323,Boeing 757,Metroliner,Boeing 727,Metroliner
+t3,fgvc_aircraft,family,16,3,all_three_wrong,0061136,Boeing 717,MD-90,MD-80,MD-80
+t3,fgvc_aircraft,family,16,3,all_three_wrong,0061581,Boeing 727,MD-90,Boeing 737,MD-90
+t3,fgvc_aircraft,manufacturer,1,1,zs_right_lp_wrong,0062125,Embraer,Embraer,Canadair,Embraer
+t3,fgvc_aircraft,manufacturer,1,1,zs_right_lp_wrong,0062719,Airbus,Airbus,Boeing,Airbus
+t3,fgvc_aircraft,manufacturer,1,1,zs_right_lp_wrong,0063096,Airbus,Airbus,Boeing,Boeing
+t3,fgvc_aircraft,manufacturer,1,1,zs_right_lp_wrong,0066406,Tupolev,Tupolev,Douglas Aircraft Company,Boeing
+t3,fgvc_aircraft,manufacturer,1,1,zs_right_lp_wrong,0066418,Tupolev,Tupolev,Airbus,Tupolev
+t3,fgvc_aircraft,manufacturer,1,1,tip_fixes_zs,0037512,Boeing,Canadair,Boeing,Boeing
+t3,fgvc_aircraft,manufacturer,1,1,tip_fixes_zs,0061136,Boeing,McDonnell Douglas,Boeing,Boeing
+t3,fgvc_aircraft,manufacturer,1,1,tip_fixes_zs,0061581,Boeing,Tupolev,Boeing,Boeing
+t3,fgvc_aircraft,manufacturer,1,1,tip_fixes_zs,0062223,Boeing,McDonnell Douglas,Boeing,Boeing
+t3,fgvc_aircraft,manufacturer,1,1,tip_fixes_zs,0062672,Boeing,Canadair,Boeing,Boeing
+t3,fgvc_aircraft,manufacturer,1,1,tip_fixes_lp,0062125,Embraer,Embraer,Canadair,Embraer
+t3,fgvc_aircraft,manufacturer,1,1,tip_fixes_lp,0062719,Airbus,Airbus,Boeing,Airbus
+t3,fgvc_aircraft,manufacturer,1,1,tip_fixes_lp,0066418,Tupolev,Tupolev,Airbus,Tupolev
+t3,fgvc_aircraft,manufacturer,1,1,tip_fixes_lp,0066532,Airbus,Tupolev,Boeing,Airbus
+t3,fgvc_aircraft,manufacturer,1,1,tip_fixes_lp,0071754,Gulfstream Aerospace,Gulfstream Aerospace,Dassault Aviation,Gulfstream Aerospace
+t3,fgvc_aircraft,manufacturer,1,1,all_three_wrong,0043890,McDonnell Douglas,Embraer,Airbus,Boeing
+t3,fgvc_aircraft,manufacturer,1,1,all_three_wrong,0061401,Lockheed Corporation,Tupolev,Boeing,Boeing
+t3,fgvc_aircraft,manufacturer,1,1,all_three_wrong,0062134,McDonnell Douglas,Tupolev,Boeing,Boeing
+t3,fgvc_aircraft,manufacturer,1,1,all_three_wrong,0063059,McDonnell Douglas,Fairchild,Boeing,Airbus
+t3,fgvc_aircraft,manufacturer,1,1,all_three_wrong,0063105,Airbus,British Aerospace,Boeing,Boeing
+t3,fgvc_aircraft,manufacturer,1,2,zs_right_lp_wrong,0056782,Airbus,Airbus,Boeing,Airbus
+t3,fgvc_aircraft,manufacturer,1,2,zs_right_lp_wrong,0062125,Embraer,Embraer,McDonnell Douglas,Embraer
+t3,fgvc_aircraft,manufacturer,1,2,zs_right_lp_wrong,0062719,Airbus,Airbus,Boeing,Airbus
+t3,fgvc_aircraft,manufacturer,1,2,zs_right_lp_wrong,0063096,Airbus,Airbus,Boeing,Boeing
+t3,fgvc_aircraft,manufacturer,1,2,zs_right_lp_wrong,0066406,Tupolev,Tupolev,Boeing,Boeing
+t3,fgvc_aircraft,manufacturer,1,2,tip_fixes_zs,0037512,Boeing,Canadair,Boeing,Boeing
+t3,fgvc_aircraft,manufacturer,1,2,tip_fixes_zs,0061136,Boeing,McDonnell Douglas,Boeing,Boeing
+t3,fgvc_aircraft,manufacturer,1,2,tip_fixes_zs,0061581,Boeing,Tupolev,Boeing,Boeing
+t3,fgvc_aircraft,manufacturer,1,2,tip_fixes_zs,0062223,Boeing,McDonnell Douglas,Boeing,Boeing
+t3,fgvc_aircraft,manufacturer,1,2,tip_fixes_zs,0062672,Boeing,Canadair,Boeing,Boeing
+t3,fgvc_aircraft,manufacturer,1,2,tip_fixes_lp,0056782,Airbus,Airbus,Boeing,Airbus
+t3,fgvc_aircraft,manufacturer,1,2,tip_fixes_lp,0062125,Embraer,Embraer,McDonnell Douglas,Embraer
+t3,fgvc_aircraft,manufacturer,1,2,tip_fixes_lp,0062719,Airbus,Airbus,Boeing,Airbus
+t3,fgvc_aircraft,manufacturer,1,2,tip_fixes_lp,0064005,Boeing,Embraer,McDonnell Douglas,Boeing
+t3,fgvc_aircraft,manufacturer,1,2,tip_fixes_lp,0066418,Tupolev,Tupolev,Embraer,Tupolev
+t3,fgvc_aircraft,manufacturer,1,2,all_three_wrong,0061401,Lockheed Corporation,Tupolev,Boeing,Boeing
+t3,fgvc_aircraft,manufacturer,1,2,all_three_wrong,0062134,McDonnell Douglas,Tupolev,Boeing,Boeing
+t3,fgvc_aircraft,manufacturer,1,2,all_three_wrong,0063055,Boeing,Airbus,McDonnell Douglas,Airbus
+t3,fgvc_aircraft,manufacturer,1,2,all_three_wrong,0063105,Airbus,British Aerospace,Boeing,Boeing
+t3,fgvc_aircraft,manufacturer,1,2,all_three_wrong,0063293,Tupolev,Canadair,Saab,Canadair
+t3,fgvc_aircraft,manufacturer,1,3,zs_right_lp_wrong,0056782,Airbus,Airbus,Boeing,Airbus
+t3,fgvc_aircraft,manufacturer,1,3,zs_right_lp_wrong,0062125,Embraer,Embraer,Boeing,Embraer
+t3,fgvc_aircraft,manufacturer,1,3,zs_right_lp_wrong,0062719,Airbus,Airbus,Boeing,Airbus
+t3,fgvc_aircraft,manufacturer,1,3,zs_right_lp_wrong,0063096,Airbus,Airbus,Boeing,Boeing
+t3,fgvc_aircraft,manufacturer,1,3,zs_right_lp_wrong,0066406,Tupolev,Tupolev,Airbus,Boeing
+t3,fgvc_aircraft,manufacturer,1,3,tip_fixes_zs,0061136,Boeing,McDonnell Douglas,Boeing,Boeing
+t3,fgvc_aircraft,manufacturer,1,3,tip_fixes_zs,0062223,Boeing,McDonnell Douglas,Boeing,Boeing
+t3,fgvc_aircraft,manufacturer,1,3,tip_fixes_zs,0062672,Boeing,Canadair,Boeing,Boeing
+t3,fgvc_aircraft,manufacturer,1,3,tip_fixes_zs,0062765,Boeing,Airbus,Boeing,Boeing
+t3,fgvc_aircraft,manufacturer,1,3,tip_fixes_zs,0063284,Boeing,Airbus,Boeing,Boeing
+t3,fgvc_aircraft,manufacturer,1,3,tip_fixes_lp,0056782,Airbus,Airbus,Boeing,Airbus
+t3,fgvc_aircraft,manufacturer,1,3,tip_fixes_lp,0062125,Embraer,Embraer,Boeing,Embraer
+t3,fgvc_aircraft,manufacturer,1,3,tip_fixes_lp,0062719,Airbus,Airbus,Boeing,Airbus
+t3,fgvc_aircraft,manufacturer,1,3,tip_fixes_lp,0066418,Tupolev,Tupolev,Boeing,Tupolev
+t3,fgvc_aircraft,manufacturer,1,3,tip_fixes_lp,0066532,Airbus,Tupolev,Boeing,Airbus
+t3,fgvc_aircraft,manufacturer,1,3,all_three_wrong,0043890,McDonnell Douglas,Embraer,Boeing,Boeing
+t3,fgvc_aircraft,manufacturer,1,3,all_three_wrong,0061401,Lockheed Corporation,Tupolev,Boeing,Boeing
+t3,fgvc_aircraft,manufacturer,1,3,all_three_wrong,0062134,McDonnell Douglas,Tupolev,Boeing,Boeing
+t3,fgvc_aircraft,manufacturer,1,3,all_three_wrong,0063059,McDonnell Douglas,Fairchild,Boeing,Airbus
+t3,fgvc_aircraft,manufacturer,1,3,all_three_wrong,0063105,Airbus,British Aerospace,Boeing,Boeing
+t3,fgvc_aircraft,manufacturer,4,1,zs_right_lp_wrong,0062125,Embraer,Embraer,Canadair,Embraer
+t3,fgvc_aircraft,manufacturer,4,1,zs_right_lp_wrong,0071754,Gulfstream Aerospace,Gulfstream Aerospace,British Aerospace,Gulfstream Aerospace
+t3,fgvc_aircraft,manufacturer,4,1,zs_right_lp_wrong,0072617,Embraer,Embraer,Beechcraft,Embraer
+t3,fgvc_aircraft,manufacturer,4,1,zs_right_lp_wrong,0077517,Dornier,Dornier,Saab,Dornier
+t3,fgvc_aircraft,manufacturer,4,1,zs_right_lp_wrong,0082497,Beechcraft,Beechcraft,Canadair,McDonnell Douglas
+t3,fgvc_aircraft,manufacturer,4,1,tip_fixes_zs,0061136,Boeing,McDonnell Douglas,McDonnell Douglas,Boeing
+t3,fgvc_aircraft,manufacturer,4,1,tip_fixes_zs,0062223,Boeing,McDonnell Douglas,Boeing,Boeing
+t3,fgvc_aircraft,manufacturer,4,1,tip_fixes_zs,0062672,Boeing,Canadair,Airbus,Boeing
+t3,fgvc_aircraft,manufacturer,4,1,tip_fixes_zs,0063284,Boeing,Airbus,Airbus,Boeing
+t3,fgvc_aircraft,manufacturer,4,1,tip_fixes_zs,0064005,Boeing,Embraer,British Aerospace,Boeing
+t3,fgvc_aircraft,manufacturer,4,1,tip_fixes_lp,0061136,Boeing,McDonnell Douglas,McDonnell Douglas,Boeing
+t3,fgvc_aircraft,manufacturer,4,1,tip_fixes_lp,0062125,Embraer,Embraer,Canadair,Embraer
+t3,fgvc_aircraft,manufacturer,4,1,tip_fixes_lp,0062672,Boeing,Canadair,Airbus,Boeing
+t3,fgvc_aircraft,manufacturer,4,1,tip_fixes_lp,0063284,Boeing,Airbus,Airbus,Boeing
+t3,fgvc_aircraft,manufacturer,4,1,tip_fixes_lp,0064005,Boeing,Embraer,British Aerospace,Boeing
+t3,fgvc_aircraft,manufacturer,4,1,all_three_wrong,0037512,Boeing,Canadair,McDonnell Douglas,Canadair
+t3,fgvc_aircraft,manufacturer,4,1,all_three_wrong,0056323,Boeing,Canadair,McDonnell Douglas,Canadair
+t3,fgvc_aircraft,manufacturer,4,1,all_three_wrong,0061401,Lockheed Corporation,Tupolev,Boeing,Boeing
+t3,fgvc_aircraft,manufacturer,4,1,all_three_wrong,0061581,Boeing,Tupolev,McDonnell Douglas,Tupolev
+t3,fgvc_aircraft,manufacturer,4,1,all_three_wrong,0062679,Boeing,Airbus,Airbus,Airbus
+t3,fgvc_aircraft,manufacturer,4,2,zs_right_lp_wrong,0062125,Embraer,Embraer,Canadair,Embraer
+t3,fgvc_aircraft,manufacturer,4,2,zs_right_lp_wrong,0063096,Airbus,Airbus,Boeing,Boeing
+t3,fgvc_aircraft,manufacturer,4,2,zs_right_lp_wrong,0067037,Embraer,Embraer,ATR,Embraer
+t3,fgvc_aircraft,manufacturer,4,2,zs_right_lp_wrong,0067863,Airbus,Airbus,McDonnell Douglas,Boeing
+t3,fgvc_aircraft,manufacturer,4,2,zs_right_lp_wrong,0071754,Gulfstream Aerospace,Gulfstream Aerospace,Embraer,Gulfstream Aerospace
+t3,fgvc_aircraft,manufacturer,4,2,tip_fixes_zs,0043890,McDonnell Douglas,Embraer,McDonnell Douglas,McDonnell Douglas
+t3,fgvc_aircraft,manufacturer,4,2,tip_fixes_zs,0061136,Boeing,McDonnell Douglas,Boeing,Boeing
+t3,fgvc_aircraft,manufacturer,4,2,tip_fixes_zs,0062223,Boeing,McDonnell Douglas,Boeing,Boeing
+t3,fgvc_aircraft,manufacturer,4,2,tip_fixes_zs,0062765,Boeing,Airbus,McDonnell Douglas,Boeing
+t3,fgvc_aircraft,manufacturer,4,2,tip_fixes_zs,0063284,Boeing,Airbus,Boeing,Boeing
+t3,fgvc_aircraft,manufacturer,4,2,tip_fixes_lp,0062125,Embraer,Embraer,Canadair,Embraer
+t3,fgvc_aircraft,manufacturer,4,2,tip_fixes_lp,0062765,Boeing,Airbus,McDonnell Douglas,Boeing
+t3,fgvc_aircraft,manufacturer,4,2,tip_fixes_lp,0064005,Boeing,Embraer,Embraer,Boeing
+t3,fgvc_aircraft,manufacturer,4,2,tip_fixes_lp,0064890,Boeing,British Aerospace,McDonnell Douglas,Boeing
+t3,fgvc_aircraft,manufacturer,4,2,tip_fixes_lp,0064932,Boeing,Tupolev,Douglas Aircraft Company,Boeing
+t3,fgvc_aircraft,manufacturer,4,2,all_three_wrong,0061401,Lockheed Corporation,Tupolev,Boeing,Boeing
+t3,fgvc_aircraft,manufacturer,4,2,all_three_wrong,0063105,Airbus,British Aerospace,Boeing,Boeing
+t3,fgvc_aircraft,manufacturer,4,2,all_three_wrong,0063293,Tupolev,Canadair,Saab,Canadair
+t3,fgvc_aircraft,manufacturer,4,2,all_three_wrong,0064072,Airbus,Tupolev,Boeing,Boeing
+t3,fgvc_aircraft,manufacturer,4,2,all_three_wrong,0064200,Tupolev,Dornier,Douglas Aircraft Company,Canadair
+t3,fgvc_aircraft,manufacturer,4,3,zs_right_lp_wrong,0062125,Embraer,Embraer,Canadair,Embraer
+t3,fgvc_aircraft,manufacturer,4,3,zs_right_lp_wrong,0063096,Airbus,Airbus,Boeing,Boeing
+t3,fgvc_aircraft,manufacturer,4,3,zs_right_lp_wrong,0067037,Embraer,Embraer,ATR,Embraer
+t3,fgvc_aircraft,manufacturer,4,3,zs_right_lp_wrong,0071754,Gulfstream Aerospace,Gulfstream Aerospace,Dassault Aviation,Gulfstream Aerospace
+t3,fgvc_aircraft,manufacturer,4,3,zs_right_lp_wrong,0072617,Embraer,Embraer,Beechcraft,Embraer
+t3,fgvc_aircraft,manufacturer,4,3,tip_fixes_zs,0061136,Boeing,McDonnell Douglas,Airbus,Boeing
+t3,fgvc_aircraft,manufacturer,4,3,tip_fixes_zs,0062223,Boeing,McDonnell Douglas,Boeing,Boeing
+t3,fgvc_aircraft,manufacturer,4,3,tip_fixes_zs,0062672,Boeing,Canadair,Boeing,Boeing
+t3,fgvc_aircraft,manufacturer,4,3,tip_fixes_zs,0062765,Boeing,Airbus,Boeing,Boeing
+t3,fgvc_aircraft,manufacturer,4,3,tip_fixes_zs,0063284,Boeing,Airbus,Boeing,Boeing
+t3,fgvc_aircraft,manufacturer,4,3,tip_fixes_lp,0061136,Boeing,McDonnell Douglas,Airbus,Boeing
+t3,fgvc_aircraft,manufacturer,4,3,tip_fixes_lp,0062125,Embraer,Embraer,Canadair,Embraer
+t3,fgvc_aircraft,manufacturer,4,3,tip_fixes_lp,0063295,Boeing,British Aerospace,Airbus,Boeing
+t3,fgvc_aircraft,manufacturer,4,3,tip_fixes_lp,0067037,Embraer,Embraer,ATR,Embraer
+t3,fgvc_aircraft,manufacturer,4,3,tip_fixes_lp,0071754,Gulfstream Aerospace,Gulfstream Aerospace,Dassault Aviation,Gulfstream Aerospace
+t3,fgvc_aircraft,manufacturer,4,3,all_three_wrong,0043890,McDonnell Douglas,Embraer,Boeing,Embraer
+t3,fgvc_aircraft,manufacturer,4,3,all_three_wrong,0056323,Boeing,Canadair,Fokker,Canadair
+t3,fgvc_aircraft,manufacturer,4,3,all_three_wrong,0061401,Lockheed Corporation,Tupolev,McDonnell Douglas,Boeing
+t3,fgvc_aircraft,manufacturer,4,3,all_three_wrong,0062134,McDonnell Douglas,Tupolev,Boeing,Boeing
+t3,fgvc_aircraft,manufacturer,4,3,all_three_wrong,0062679,Boeing,Airbus,Airbus,Airbus
+t3,fgvc_aircraft,manufacturer,16,1,zs_right_lp_wrong,0062125,Embraer,Embraer,Saab,Embraer
+t3,fgvc_aircraft,manufacturer,16,1,zs_right_lp_wrong,0062769,Boeing,Boeing,Airbus,Boeing
+t3,fgvc_aircraft,manufacturer,16,1,zs_right_lp_wrong,0063096,Airbus,Airbus,Boeing,Boeing
+t3,fgvc_aircraft,manufacturer,16,1,zs_right_lp_wrong,0067037,Embraer,Embraer,ATR,Embraer
+t3,fgvc_aircraft,manufacturer,16,1,zs_right_lp_wrong,0072617,Embraer,Embraer,Saab,Embraer
+t3,fgvc_aircraft,manufacturer,16,1,tip_fixes_zs,0061136,Boeing,McDonnell Douglas,McDonnell Douglas,Boeing
+t3,fgvc_aircraft,manufacturer,16,1,tip_fixes_zs,0061581,Boeing,Tupolev,Airbus,Boeing
+t3,fgvc_aircraft,manufacturer,16,1,tip_fixes_zs,0062223,Boeing,McDonnell Douglas,Boeing,Boeing
+t3,fgvc_aircraft,manufacturer,16,1,tip_fixes_zs,0062672,Boeing,Canadair,Boeing,Boeing
+t3,fgvc_aircraft,manufacturer,16,1,tip_fixes_zs,0062679,Boeing,Airbus,Boeing,Boeing
+t3,fgvc_aircraft,manufacturer,16,1,tip_fixes_lp,0061136,Boeing,McDonnell Douglas,McDonnell Douglas,Boeing
+t3,fgvc_aircraft,manufacturer,16,1,tip_fixes_lp,0061581,Boeing,Tupolev,Airbus,Boeing
+t3,fgvc_aircraft,manufacturer,16,1,tip_fixes_lp,0062125,Embraer,Embraer,Saab,Embraer
+t3,fgvc_aircraft,manufacturer,16,1,tip_fixes_lp,0062765,Boeing,Airbus,McDonnell Douglas,Boeing
+t3,fgvc_aircraft,manufacturer,16,1,tip_fixes_lp,0062769,Boeing,Boeing,Airbus,Boeing
+t3,fgvc_aircraft,manufacturer,16,1,all_three_wrong,0056323,Boeing,Canadair,McDonnell Douglas,Canadair
+t3,fgvc_aircraft,manufacturer,16,1,all_three_wrong,0061401,Lockheed Corporation,Tupolev,Boeing,Boeing
+t3,fgvc_aircraft,manufacturer,16,1,all_three_wrong,0063059,McDonnell Douglas,Fairchild,Boeing,Boeing
+t3,fgvc_aircraft,manufacturer,16,1,all_three_wrong,0063105,Airbus,British Aerospace,Boeing,Boeing
+t3,fgvc_aircraft,manufacturer,16,1,all_three_wrong,0063293,Tupolev,Canadair,de Havilland,Boeing
+t3,fgvc_aircraft,manufacturer,16,2,zs_right_lp_wrong,0063096,Airbus,Airbus,Boeing,Boeing
+t3,fgvc_aircraft,manufacturer,16,2,zs_right_lp_wrong,0077517,Dornier,Dornier,Beechcraft,Embraer
+t3,fgvc_aircraft,manufacturer,16,2,zs_right_lp_wrong,0082497,Beechcraft,Beechcraft,Fairchild,Embraer
+t3,fgvc_aircraft,manufacturer,16,2,zs_right_lp_wrong,0087248,Boeing,Boeing,McDonnell Douglas,Boeing
+t3,fgvc_aircraft,manufacturer,16,2,zs_right_lp_wrong,0104855,Airbus,Airbus,Boeing,Boeing
+t3,fgvc_aircraft,manufacturer,16,2,tip_fixes_zs,0061136,Boeing,McDonnell Douglas,McDonnell Douglas,Boeing
+t3,fgvc_aircraft,manufacturer,16,2,tip_fixes_zs,0061581,Boeing,Tupolev,Tupolev,Boeing
+t3,fgvc_aircraft,manufacturer,16,2,tip_fixes_zs,0062223,Boeing,McDonnell Douglas,Boeing,Boeing
+t3,fgvc_aircraft,manufacturer,16,2,tip_fixes_zs,0062672,Boeing,Canadair,Boeing,Boeing
+t3,fgvc_aircraft,manufacturer,16,2,tip_fixes_zs,0062679,Boeing,Airbus,Airbus,Boeing
+t3,fgvc_aircraft,manufacturer,16,2,tip_fixes_lp,0061136,Boeing,McDonnell Douglas,McDonnell Douglas,Boeing
+t3,fgvc_aircraft,manufacturer,16,2,tip_fixes_lp,0061581,Boeing,Tupolev,Tupolev,Boeing
+t3,fgvc_aircraft,manufacturer,16,2,tip_fixes_lp,0062679,Boeing,Airbus,Airbus,Boeing
+t3,fgvc_aircraft,manufacturer,16,2,tip_fixes_lp,0064005,Boeing,Embraer,British Aerospace,Boeing
+t3,fgvc_aircraft,manufacturer,16,2,tip_fixes_lp,0065286,Boeing,Tupolev,Airbus,Boeing
+t3,fgvc_aircraft,manufacturer,16,2,all_three_wrong,0043890,McDonnell Douglas,Embraer,Canadair,Boeing
+t3,fgvc_aircraft,manufacturer,16,2,all_three_wrong,0056323,Boeing,Canadair,McDonnell Douglas,Canadair
+t3,fgvc_aircraft,manufacturer,16,2,all_three_wrong,0061401,Lockheed Corporation,Tupolev,Boeing,Boeing
+t3,fgvc_aircraft,manufacturer,16,2,all_three_wrong,0063059,McDonnell Douglas,Fairchild,Boeing,Boeing
+t3,fgvc_aircraft,manufacturer,16,2,all_three_wrong,0063293,Tupolev,Canadair,Embraer,Boeing
+t3,fgvc_aircraft,manufacturer,16,3,zs_right_lp_wrong,0062125,Embraer,Embraer,Canadair,Embraer
+t3,fgvc_aircraft,manufacturer,16,3,zs_right_lp_wrong,0062769,Boeing,Boeing,Airbus,Boeing
+t3,fgvc_aircraft,manufacturer,16,3,zs_right_lp_wrong,0063096,Airbus,Airbus,Boeing,Boeing
+t3,fgvc_aircraft,manufacturer,16,3,zs_right_lp_wrong,0067037,Embraer,Embraer,Fairchild,Embraer
+t3,fgvc_aircraft,manufacturer,16,3,zs_right_lp_wrong,0077517,Dornier,Dornier,Fairchild,Dornier
+t3,fgvc_aircraft,manufacturer,16,3,tip_fixes_zs,0061136,Boeing,McDonnell Douglas,McDonnell Douglas,Boeing
+t3,fgvc_aircraft,manufacturer,16,3,tip_fixes_zs,0062223,Boeing,McDonnell Douglas,Boeing,Boeing
+t3,fgvc_aircraft,manufacturer,16,3,tip_fixes_zs,0062672,Boeing,Canadair,Boeing,Boeing
+t3,fgvc_aircraft,manufacturer,16,3,tip_fixes_zs,0062765,Boeing,Airbus,Boeing,Boeing
+t3,fgvc_aircraft,manufacturer,16,3,tip_fixes_zs,0063284,Boeing,Airbus,Boeing,Boeing
+t3,fgvc_aircraft,manufacturer,16,3,tip_fixes_lp,0061136,Boeing,McDonnell Douglas,McDonnell Douglas,Boeing
+t3,fgvc_aircraft,manufacturer,16,3,tip_fixes_lp,0062125,Embraer,Embraer,Canadair,Embraer
+t3,fgvc_aircraft,manufacturer,16,3,tip_fixes_lp,0062769,Boeing,Boeing,Airbus,Boeing
+t3,fgvc_aircraft,manufacturer,16,3,tip_fixes_lp,0064932,Boeing,Tupolev,McDonnell Douglas,Boeing
+t3,fgvc_aircraft,manufacturer,16,3,tip_fixes_lp,0066410,Boeing,Canadair,McDonnell Douglas,Boeing
+t3,fgvc_aircraft,manufacturer,16,3,all_three_wrong,0043890,McDonnell Douglas,Embraer,Canadair,Embraer
+t3,fgvc_aircraft,manufacturer,16,3,all_three_wrong,0061401,Lockheed Corporation,Tupolev,McDonnell Douglas,Boeing
+t3,fgvc_aircraft,manufacturer,16,3,all_three_wrong,0062134,McDonnell Douglas,Tupolev,Boeing,Boeing
+t3,fgvc_aircraft,manufacturer,16,3,all_three_wrong,0062679,Boeing,Airbus,Airbus,Airbus
+t3,fgvc_aircraft,manufacturer,16,3,all_three_wrong,0063059,McDonnell Douglas,Fairchild,Boeing,Airbus
