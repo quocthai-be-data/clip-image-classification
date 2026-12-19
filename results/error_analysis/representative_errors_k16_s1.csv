@@ -1,0 +1,6 @@
+dataset,image_id,rel_path,y_true_name,zs_pred,zs_prob,lp_pred,lp_prob,tip_pred,tip_prob,error_pattern
+cifar10,cifar10/test/00001,cifar-10-official/cifar-10-batches-py/test_batch[0],cat,cat,0.417101,frog,0.100110,cat,0.417101,zs_right_lp_wrong_tip_fixes
+flowers102,image_00404,flowers-102/jpg/image_00404.jpg,water lily,lotus,0.600748,lotus,0.612550,lotus,0.625078,all_three_wrong
+flowers102,image_00478,flowers-102/jpg/image_00478.jpg,cyclamen,cyclamen,0.920178,siam tulip,0.347104,cyclamen,0.831689,zs_right_lp_wrong_tip_fixes
+fgvc_aircraft,0071754,fgvc-aircraft/fgvc-aircraft-2013b/data/images/0071754.jpg,Gulfstream V,Gulfstream IV,0.219463,Gulfstream IV,0.470736,Gulfstream IV,0.494905,same_family_error (family=Gulfstream)
+fgvc_aircraft,0065207,fgvc-aircraft/fgvc-aircraft-2013b/data/images/0065207.jpg,DC-10,DC-10,0.090685,A300B4,0.536516,DC-10,0.518553,zs_right_lp_wrong_tip_fixes

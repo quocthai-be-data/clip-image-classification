@@ -1,0 +1,5 @@
+run_id,dataset,label_level,num_samples,official_top1_acc,rerun_top1_acc,delta_top1_pp,official_mpca,rerun_mpca,delta_mpca_pp,pred_match_count,pred_mismatch_count,pred_match_rate_pct,max_prob_abs_diff
+base__cifar10__default__zero_shot__k0__s0,cifar10,default,10000,88.300000,88.300000,0.000000,88.300000,88.300000,0.000000,10000,0,100.0000,0.00e+00
+base__caltech101__default__zero_shot__k0__s0,caltech101,default,2465,90.709939,90.709939,0.000000,89.417593,89.417593,0.000000,2465,0,100.0000,0.00e+00
+base__flowers102__default__zero_shot__k0__s0,flowers102,default,2463,66.544864,66.544864,0.000000,66.534527,66.534527,0.000000,2463,0,100.0000,0.00e+00
+base__fgvc_aircraft__variant__zero_shot__k0__s0,fgvc_aircraft,variant,3333,19.741974,19.741974,0.000000,19.719251,19.719251,0.000000,3333,0,100.0000,0.00e+00
