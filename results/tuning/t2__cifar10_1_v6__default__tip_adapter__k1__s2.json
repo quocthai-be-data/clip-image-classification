@@ -1,0 +1,11 @@
+{
+  "run_id": "t2__cifar10_1_v6__default__tip_adapter__k1__s2",
+  "method": "tip_adapter",
+  "reused_without_refit": true,
+  "source_run_id": "base__cifar10__default__tip_adapter__k1__s2",
+  "source_cache_file": "D:\\HK1-Year3\\XLAV\\Project\\results\\tuning\\base__cifar10__default__tip_adapter__k1__s2_cache.npz",
+  "best_alpha": 2.0,
+  "best_beta": 4.0,
+  "best_val_top1_acc": 95.0,
+  "best_val_mean_per_class_acc": 95.0
+}
