@@ -1,0 +1,895 @@
+[
+  {
+    "method": "linear_probe",
+    "k_shot": 1,
+    "seed": 1,
+    "variant_run_id": "base__fgvc_aircraft__variant__linear_probe__k1__s1",
+    "family_run_id": "t3__fgvc_aircraft__family__linear_probe__k1__s1",
+    "manufacturer_run_id": "t3__fgvc_aircraft__manufacturer__linear_probe__k1__s1",
+    "num_samples": 3333,
+    "level_acc_manufacturer": 38.133813381338136,
+    "level_acc_family": 25.202520252025202,
+    "level_acc_variant": 15.871587158715872,
+    "mean_per_class_manufacturer": 24.903765372551696,
+    "mean_per_class_family": 19.488359039324592,
+    "mean_per_class_variant": 15.859180035650624,
+    "exact_path_acc": 8.7008700870087,
+    "consistency_rate": 35.4035403540354,
+    "ancestor_acc_family": 21.602160216021602,
+    "ancestor_acc_manufacturer": 32.73327332733273,
+    "error_breakdown": {
+      "wrong_variant_right_parent_count": 306,
+      "wrong_parent_count": 2737,
+      "hierarchy_violation_count": 2153,
+      "examples": {
+        "wrong_variant_right_parent": [
+          "0037512",
+          "0062679",
+          "0062769",
+          "0063284",
+          "0064890"
+        ],
+        "wrong_parent": [
+          "0043890",
+          "0056323",
+          "0056782",
+          "0061136",
+          "0061401"
+        ],
+        "hierarchy_violation": [
+          "0043890",
+          "0056782",
+          "0062125",
+          "0062719",
+          "0062765"
+        ]
+      }
+    }
+  },
+  {
+    "method": "linear_probe",
+    "k_shot": 1,
+    "seed": 2,
+    "variant_run_id": "base__fgvc_aircraft__variant__linear_probe__k1__s2",
+    "family_run_id": "t3__fgvc_aircraft__family__linear_probe__k1__s2",
+    "manufacturer_run_id": "t3__fgvc_aircraft__manufacturer__linear_probe__k1__s2",
+    "num_samples": 3333,
+    "level_acc_manufacturer": 36.393639363936394,
+    "level_acc_family": 22.892289228922895,
+    "level_acc_variant": 13.591359135913592,
+    "mean_per_class_manufacturer": 21.02608126794221,
+    "mean_per_class_family": 17.860530038904983,
+    "mean_per_class_variant": 13.590017825311943,
+    "exact_path_acc": 7.410741074107411,
+    "consistency_rate": 33.273327332733274,
+    "ancestor_acc_family": 18.57185718571857,
+    "ancestor_acc_manufacturer": 30.303030303030305,
+    "error_breakdown": {
+      "wrong_variant_right_parent_count": 313,
+      "wrong_parent_count": 2773,
+      "hierarchy_violation_count": 2224,
+      "examples": {
+        "wrong_variant_right_parent": [
+          "0062679",
+          "0063284",
+          "0066410",
+          "0072369",
+          "0074246"
+        ],
+        "wrong_parent": [
+          "0037512",
+          "0043890",
+          "0056323",
+          "0056782",
+          "0061136"
+        ],
+        "hierarchy_violation": [
+          "0037512",
+          "0043890",
+          "0056323",
+          "0056782",
+          "0061136"
+        ]
+      }
+    }
+  },
+  {
+    "method": "linear_probe",
+    "k_shot": 1,
+    "seed": 3,
+    "variant_run_id": "base__fgvc_aircraft__variant__linear_probe__k1__s3",
+    "family_run_id": "t3__fgvc_aircraft__family__linear_probe__k1__s3",
+    "manufacturer_run_id": "t3__fgvc_aircraft__manufacturer__linear_probe__k1__s3",
+    "num_samples": 3333,
+    "level_acc_manufacturer": 38.793879387938794,
+    "level_acc_family": 23.25232523252325,
+    "level_acc_variant": 16.021602160216023,
+    "mean_per_class_manufacturer": 25.749082880971844,
+    "mean_per_class_family": 19.56558813783299,
+    "mean_per_class_variant": 15.998217468805707,
+    "exact_path_acc": 9.090909090909092,
+    "consistency_rate": 34.8034803480348,
+    "ancestor_acc_family": 19.861986198619864,
+    "ancestor_acc_manufacturer": 33.06330633063306,
+    "error_breakdown": {
+      "wrong_variant_right_parent_count": 276,
+      "wrong_parent_count": 2754,
+      "hierarchy_violation_count": 2173,
+      "examples": {
+        "wrong_variant_right_parent": [
+          "0063295",
+          "0066410",
+          "0066420",
+          "0067619",
+          "0076843"
+        ],
+        "wrong_parent": [
+          "0037512",
+          "0043890",
+          "0056323",
+          "0056782",
+          "0061136"
+        ],
+        "hierarchy_violation": [
+          "0037512",
+          "0056782",
+          "0061136",
+          "0061401",
+          "0061581"
+        ]
+      }
+    }
+  },
+  {
+    "method": "linear_probe",
+    "k_shot": 4,
+    "seed": 1,
+    "variant_run_id": "base__fgvc_aircraft__variant__linear_probe__k4__s1",
+    "family_run_id": "t3__fgvc_aircraft__family__linear_probe__k4__s1",
+    "manufacturer_run_id": "t3__fgvc_aircraft__manufacturer__linear_probe__k4__s1",
+    "num_samples": 3333,
+    "level_acc_manufacturer": 46.41464146414641,
+    "level_acc_family": 35.31353135313531,
+    "level_acc_variant": 26.13261326132613,
+    "mean_per_class_manufacturer": 39.621879900716856,
+    "mean_per_class_family": 32.116169016113304,
+    "mean_per_class_variant": 26.12477718360071,
+    "exact_path_acc": 17.76177617761776,
+    "consistency_rate": 45.93459345934593,
+    "ancestor_acc_family": 32.34323432343234,
+    "ancestor_acc_manufacturer": 44.13441344134414,
+    "error_breakdown": {
+      "wrong_variant_right_parent_count": 302,
+      "wrong_parent_count": 2439,
+      "hierarchy_violation_count": 1802,
+      "examples": {
+        "wrong_variant_right_parent": [
+          "0066420",
+          "0091403",
+          "0097111",
+          "0097578",
+          "0115565"
+        ],
+        "wrong_parent": [
+          "0037512",
+          "0043890",
+          "0056323",
+          "0056782",
+          "0061136"
+        ],
+        "hierarchy_violation": [
+          "0037512",
+          "0043890",
+          "0056323",
+          "0061136",
+          "0061401"
+        ]
+      }
+    }
+  },
+  {
+    "method": "linear_probe",
+    "k_shot": 4,
+    "seed": 2,
+    "variant_run_id": "base__fgvc_aircraft__variant__linear_probe__k4__s2",
+    "family_run_id": "t3__fgvc_aircraft__family__linear_probe__k4__s2",
+    "manufacturer_run_id": "t3__fgvc_aircraft__manufacturer__linear_probe__k4__s2",
+    "num_samples": 3333,
+    "level_acc_manufacturer": 47.01470147014702,
+    "level_acc_family": 37.08370837083708,
+    "level_acc_variant": 24.482448244824482,
+    "mean_per_class_manufacturer": 40.555363359375015,
+    "mean_per_class_family": 32.83081877402549,
+    "mean_per_class_variant": 24.46434937611408,
+    "exact_path_acc": 16.141614161416143,
+    "consistency_rate": 42.33423342334233,
+    "ancestor_acc_family": 31.563156315631563,
+    "ancestor_acc_manufacturer": 43.984398439843986,
+    "error_breakdown": {
+      "wrong_variant_right_parent_count": 403,
+      "wrong_parent_count": 2392,
+      "hierarchy_violation_count": 1922,
+      "examples": {
+        "wrong_variant_right_parent": [
+          "0056782",
+          "0062223",
+          "0062679",
+          "0063295",
+          "0066410"
+        ],
+        "wrong_parent": [
+          "0037512",
+          "0043890",
+          "0056323",
+          "0061136",
+          "0061401"
+        ],
+        "hierarchy_violation": [
+          "0037512",
+          "0043890",
+          "0056323",
+          "0056782",
+          "0061581"
+        ]
+      }
+    }
+  },
+  {
+    "method": "linear_probe",
+    "k_shot": 4,
+    "seed": 3,
+    "variant_run_id": "base__fgvc_aircraft__variant__linear_probe__k4__s3",
+    "family_run_id": "t3__fgvc_aircraft__family__linear_probe__k4__s3",
+    "manufacturer_run_id": "t3__fgvc_aircraft__manufacturer__linear_probe__k4__s3",
+    "num_samples": 3333,
+    "level_acc_manufacturer": 46.624662466246626,
+    "level_acc_family": 34.77347734773477,
+    "level_acc_variant": 24.782478247824784,
+    "mean_per_class_manufacturer": 38.336231680379264,
+    "mean_per_class_family": 31.469782736515274,
+    "mean_per_class_variant": 24.788770053475933,
+    "exact_path_acc": 16.17161716171617,
+    "consistency_rate": 41.85418541854185,
+    "ancestor_acc_family": 31.323132313231323,
+    "ancestor_acc_manufacturer": 43.89438943894389,
+    "error_breakdown": {
+      "wrong_variant_right_parent_count": 352,
+      "wrong_parent_count": 2442,
+      "hierarchy_violation_count": 1938,
+      "examples": {
+        "wrong_variant_right_parent": [
+          "0062223",
+          "0064930",
+          "0066410",
+          "0066418",
+          "0066420"
+        ],
+        "wrong_parent": [
+          "0037512",
+          "0043890",
+          "0056323",
+          "0061136",
+          "0061401"
+        ],
+        "hierarchy_violation": [
+          "0037512",
+          "0043890",
+          "0056323",
+          "0061136",
+          "0062125"
+        ]
+      }
+    }
+  },
+  {
+    "method": "linear_probe",
+    "k_shot": 16,
+    "seed": 1,
+    "variant_run_id": "base__fgvc_aircraft__variant__linear_probe__k16__s1",
+    "family_run_id": "t3__fgvc_aircraft__family__linear_probe__k16__s1",
+    "manufacturer_run_id": "t3__fgvc_aircraft__manufacturer__linear_probe__k16__s1",
+    "num_samples": 3333,
+    "level_acc_manufacturer": 57.515751575157516,
+    "level_acc_family": 50.10501050105011,
+    "level_acc_variant": 40.11401140114012,
+    "mean_per_class_manufacturer": 57.56552693313857,
+    "mean_per_class_family": 47.57179678793308,
+    "mean_per_class_variant": 40.11319073083779,
+    "exact_path_acc": 29.492949294929495,
+    "consistency_rate": 54.54545454545454,
+    "ancestor_acc_family": 48.66486648664867,
+    "ancestor_acc_manufacturer": 58.98589858985899,
+    "error_breakdown": {
+      "wrong_variant_right_parent_count": 365,
+      "wrong_parent_count": 1985,
+      "hierarchy_violation_count": 1515,
+      "examples": {
+        "wrong_variant_right_parent": [
+          "0056782",
+          "0062679",
+          "0063295",
+          "0064890",
+          "0071754"
+        ],
+        "wrong_parent": [
+          "0037512",
+          "0043890",
+          "0056323",
+          "0061136",
+          "0061401"
+        ],
+        "hierarchy_violation": [
+          "0037512",
+          "0043890",
+          "0056323",
+          "0056782",
+          "0061136"
+        ]
+      }
+    }
+  },
+  {
+    "method": "linear_probe",
+    "k_shot": 16,
+    "seed": 2,
+    "variant_run_id": "base__fgvc_aircraft__variant__linear_probe__k16__s2",
+    "family_run_id": "t3__fgvc_aircraft__family__linear_probe__k16__s2",
+    "manufacturer_run_id": "t3__fgvc_aircraft__manufacturer__linear_probe__k16__s2",
+    "num_samples": 3333,
+    "level_acc_manufacturer": 57.755775577557756,
+    "level_acc_family": 50.10501050105011,
+    "level_acc_variant": 38.373837383738376,
+    "mean_per_class_manufacturer": 56.66933784962021,
+    "mean_per_class_family": 46.58859275167291,
+    "mean_per_class_variant": 38.389483065953655,
+    "exact_path_acc": 28.802880288028803,
+    "consistency_rate": 56.52565256525652,
+    "ancestor_acc_family": 47.4947494749475,
+    "ancestor_acc_manufacturer": 58.745874587458744,
+    "error_breakdown": {
+      "wrong_variant_right_parent_count": 389,
+      "wrong_parent_count": 1984,
+      "hierarchy_violation_count": 1449,
+      "examples": {
+        "wrong_variant_right_parent": [
+          "0062769",
+          "0063295",
+          "0064890",
+          "0066420",
+          "0067619"
+        ],
+        "wrong_parent": [
+          "0037512",
+          "0043890",
+          "0056323",
+          "0061136",
+          "0061401"
+        ],
+        "hierarchy_violation": [
+          "0037512",
+          "0043890",
+          "0056323",
+          "0061401",
+          "0062125"
+        ]
+      }
+    }
+  },
+  {
+    "method": "linear_probe",
+    "k_shot": 16,
+    "seed": 3,
+    "variant_run_id": "base__fgvc_aircraft__variant__linear_probe__k16__s3",
+    "family_run_id": "t3__fgvc_aircraft__family__linear_probe__k16__s3",
+    "manufacturer_run_id": "t3__fgvc_aircraft__manufacturer__linear_probe__k16__s3",
+    "num_samples": 3333,
+    "level_acc_manufacturer": 58.5958595859586,
+    "level_acc_family": 49.02490249024902,
+    "level_acc_variant": 37.593759375937594,
+    "mean_per_class_manufacturer": 58.32031498114114,
+    "mean_per_class_family": 46.235341455045884,
+    "mean_per_class_variant": 37.593582887700535,
+    "exact_path_acc": 28.38283828382838,
+    "consistency_rate": 54.96549654965497,
+    "ancestor_acc_family": 47.16471647164717,
+    "ancestor_acc_manufacturer": 58.53585358535853,
+    "error_breakdown": {
+      "wrong_variant_right_parent_count": 378,
+      "wrong_parent_count": 2009,
+      "hierarchy_violation_count": 1501,
+      "examples": {
+        "wrong_variant_right_parent": [
+          "0063284",
+          "0063295",
+          "0064890",
+          "0066278",
+          "0066420"
+        ],
+        "wrong_parent": [
+          "0037512",
+          "0043890",
+          "0056323",
+          "0061136",
+          "0061401"
+        ],
+        "hierarchy_violation": [
+          "0037512",
+          "0043890",
+          "0062134",
+          "0062223",
+          "0062672"
+        ]
+      }
+    }
+  },
+  {
+    "method": "tip_adapter",
+    "k_shot": 1,
+    "seed": 1,
+    "variant_run_id": "base__fgvc_aircraft__variant__tip_adapter__k1__s1",
+    "family_run_id": "t3__fgvc_aircraft__family__tip_adapter__k1__s1",
+    "manufacturer_run_id": "t3__fgvc_aircraft__manufacturer__tip_adapter__k1__s1",
+    "num_samples": 3333,
+    "level_acc_manufacturer": 35.52355235523552,
+    "level_acc_family": 33.273327332733274,
+    "level_acc_variant": 20.522052205220522,
+    "mean_per_class_manufacturer": 26.968745549664032,
+    "mean_per_class_family": 28.900832256559433,
+    "mean_per_class_variant": 20.518716577540108,
+    "exact_path_acc": 7.140714071407141,
+    "consistency_rate": 23.25232523252325,
+    "ancestor_acc_family": 29.282928292829286,
+    "ancestor_acc_manufacturer": 41.64416441644164,
+    "error_breakdown": {
+      "wrong_variant_right_parent_count": 321,
+      "wrong_parent_count": 2774,
+      "hierarchy_violation_count": 2558,
+      "examples": {
+        "wrong_variant_right_parent": [
+          "0056782",
+          "0064890",
+          "0066410",
+          "0067619",
+          "0071754"
+        ],
+        "wrong_parent": [
+          "0037512",
+          "0043890",
+          "0056323",
+          "0061136",
+          "0061401"
+        ],
+        "hierarchy_violation": [
+          "0037512",
+          "0043890",
+          "0056323",
+          "0061136",
+          "0061401"
+        ]
+      }
+    }
+  },
+  {
+    "method": "tip_adapter",
+    "k_shot": 1,
+    "seed": 2,
+    "variant_run_id": "base__fgvc_aircraft__variant__tip_adapter__k1__s2",
+    "family_run_id": "t3__fgvc_aircraft__family__tip_adapter__k1__s2",
+    "manufacturer_run_id": "t3__fgvc_aircraft__manufacturer__tip_adapter__k1__s2",
+    "num_samples": 3333,
+    "level_acc_manufacturer": 34.92349234923493,
+    "level_acc_family": 31.203120312031203,
+    "level_acc_variant": 20.672067206720673,
+    "mean_per_class_manufacturer": 25.673119462002468,
+    "mean_per_class_family": 25.71619133133491,
+    "mean_per_class_variant": 20.63547237076649,
+    "exact_path_acc": 6.840684068406841,
+    "consistency_rate": 23.13231323132313,
+    "ancestor_acc_family": 30.003000300030003,
+    "ancestor_acc_manufacturer": 43.08430843084308,
+    "error_breakdown": {
+      "wrong_variant_right_parent_count": 338,
+      "wrong_parent_count": 2767,
+      "hierarchy_violation_count": 2562,
+      "examples": {
+        "wrong_variant_right_parent": [
+          "0064890",
+          "0066410",
+          "0067619",
+          "0071754",
+          "0072369"
+        ],
+        "wrong_parent": [
+          "0037512",
+          "0043890",
+          "0056323",
+          "0061136",
+          "0061401"
+        ],
+        "hierarchy_violation": [
+          "0037512",
+          "0043890",
+          "0056323",
+          "0061136",
+          "0061401"
+        ]
+      }
+    }
+  },
+  {
+    "method": "tip_adapter",
+    "k_shot": 1,
+    "seed": 3,
+    "variant_run_id": "base__fgvc_aircraft__variant__tip_adapter__k1__s3",
+    "family_run_id": "t3__fgvc_aircraft__family__tip_adapter__k1__s3",
+    "manufacturer_run_id": "t3__fgvc_aircraft__manufacturer__tip_adapter__k1__s3",
+    "num_samples": 3333,
+    "level_acc_manufacturer": 37.263726372637265,
+    "level_acc_family": 33.69336933693369,
+    "level_acc_variant": 21.21212121212121,
+    "mean_per_class_manufacturer": 27.79857577725411,
+    "mean_per_class_family": 30.067485589127443,
+    "mean_per_class_variant": 21.18270944741533,
+    "exact_path_acc": 7.950795079507951,
+    "consistency_rate": 25.65256525652565,
+    "ancestor_acc_family": 29.432943294329434,
+    "ancestor_acc_manufacturer": 42.93429342934294,
+    "error_breakdown": {
+      "wrong_variant_right_parent_count": 342,
+      "wrong_parent_count": 2726,
+      "hierarchy_violation_count": 2478,
+      "examples": {
+        "wrong_variant_right_parent": [
+          "0063284",
+          "0071754",
+          "0074246",
+          "0075050",
+          "0093510"
+        ],
+        "wrong_parent": [
+          "0037512",
+          "0043890",
+          "0056323",
+          "0061136",
+          "0061401"
+        ],
+        "hierarchy_violation": [
+          "0037512",
+          "0043890",
+          "0056323",
+          "0061136",
+          "0061401"
+        ]
+      }
+    }
+  },
+  {
+    "method": "tip_adapter",
+    "k_shot": 4,
+    "seed": 1,
+    "variant_run_id": "base__fgvc_aircraft__variant__tip_adapter__k4__s1",
+    "family_run_id": "t3__fgvc_aircraft__family__tip_adapter__k4__s1",
+    "manufacturer_run_id": "t3__fgvc_aircraft__manufacturer__tip_adapter__k4__s1",
+    "num_samples": 3333,
+    "level_acc_manufacturer": 40.2040204020402,
+    "level_acc_family": 34.233423342334234,
+    "level_acc_variant": 24.57245724572457,
+    "mean_per_class_manufacturer": 31.01473048393448,
+    "mean_per_class_family": 29.92998305027289,
+    "mean_per_class_variant": 24.530303030303035,
+    "exact_path_acc": 11.311131113111312,
+    "consistency_rate": 30.093009300930092,
+    "ancestor_acc_family": 33.96339633963396,
+    "ancestor_acc_manufacturer": 45.24452445244525,
+    "error_breakdown": {
+      "wrong_variant_right_parent_count": 336,
+      "wrong_parent_count": 2620,
+      "hierarchy_violation_count": 2330,
+      "examples": {
+        "wrong_variant_right_parent": [
+          "0056782",
+          "0063284",
+          "0064890",
+          "0071754",
+          "0074246"
+        ],
+        "wrong_parent": [
+          "0037512",
+          "0043890",
+          "0056323",
+          "0061136",
+          "0061401"
+        ],
+        "hierarchy_violation": [
+          "0037512",
+          "0043890",
+          "0056323",
+          "0061136",
+          "0061401"
+        ]
+      }
+    }
+  },
+  {
+    "method": "tip_adapter",
+    "k_shot": 4,
+    "seed": 2,
+    "variant_run_id": "base__fgvc_aircraft__variant__tip_adapter__k4__s2",
+    "family_run_id": "t3__fgvc_aircraft__family__tip_adapter__k4__s2",
+    "manufacturer_run_id": "t3__fgvc_aircraft__manufacturer__tip_adapter__k4__s2",
+    "num_samples": 3333,
+    "level_acc_manufacturer": 39.753975397539755,
+    "level_acc_family": 34.56345634563456,
+    "level_acc_variant": 23.912391239123913,
+    "mean_per_class_manufacturer": 30.511790555029577,
+    "mean_per_class_family": 29.594562067160165,
+    "mean_per_class_variant": 23.852049910873443,
+    "exact_path_acc": 11.281128112811281,
+    "consistency_rate": 32.43324332433243,
+    "ancestor_acc_family": 32.4032403240324,
+    "ancestor_acc_manufacturer": 44.61446144614462,
+    "error_breakdown": {
+      "wrong_variant_right_parent_count": 338,
+      "wrong_parent_count": 2619,
+      "hierarchy_violation_count": 2252,
+      "examples": {
+        "wrong_variant_right_parent": [
+          "0063284",
+          "0064890",
+          "0067619",
+          "0071754",
+          "0074246"
+        ],
+        "wrong_parent": [
+          "0037512",
+          "0043890",
+          "0056323",
+          "0061136",
+          "0061401"
+        ],
+        "hierarchy_violation": [
+          "0037512",
+          "0043890",
+          "0056323",
+          "0061136",
+          "0061401"
+        ]
+      }
+    }
+  },
+  {
+    "method": "tip_adapter",
+    "k_shot": 4,
+    "seed": 3,
+    "variant_run_id": "base__fgvc_aircraft__variant__tip_adapter__k4__s3",
+    "family_run_id": "t3__fgvc_aircraft__family__tip_adapter__k4__s3",
+    "manufacturer_run_id": "t3__fgvc_aircraft__manufacturer__tip_adapter__k4__s3",
+    "num_samples": 3333,
+    "level_acc_manufacturer": 40.234023402340235,
+    "level_acc_family": 34.41344134413441,
+    "level_acc_variant": 24.182418241824184,
+    "mean_per_class_manufacturer": 30.677322440994153,
+    "mean_per_class_family": 29.965352817770235,
+    "mean_per_class_variant": 24.149732620320854,
+    "exact_path_acc": 11.49114911491149,
+    "consistency_rate": 33.36333633363336,
+    "ancestor_acc_family": 32.793279327932794,
+    "ancestor_acc_manufacturer": 45.754575457545755,
+    "error_breakdown": {
+      "wrong_variant_right_parent_count": 342,
+      "wrong_parent_count": 2608,
+      "hierarchy_violation_count": 2221,
+      "examples": {
+        "wrong_variant_right_parent": [
+          "0064890",
+          "0071754",
+          "0075050",
+          "0097111",
+          "0104601"
+        ],
+        "wrong_parent": [
+          "0037512",
+          "0043890",
+          "0056323",
+          "0061136",
+          "0061401"
+        ],
+        "hierarchy_violation": [
+          "0037512",
+          "0043890",
+          "0056323",
+          "0061136",
+          "0061401"
+        ]
+      }
+    }
+  },
+  {
+    "method": "tip_adapter",
+    "k_shot": 16,
+    "seed": 1,
+    "variant_run_id": "base__fgvc_aircraft__variant__tip_adapter__k16__s1",
+    "family_run_id": "t3__fgvc_aircraft__family__tip_adapter__k16__s1",
+    "manufacturer_run_id": "t3__fgvc_aircraft__manufacturer__tip_adapter__k16__s1",
+    "num_samples": 3333,
+    "level_acc_manufacturer": 39.69396939693969,
+    "level_acc_family": 34.68346834683469,
+    "level_acc_variant": 27.81278127812781,
+    "mean_per_class_manufacturer": 28.20527046894274,
+    "mean_per_class_family": 29.10886427956741,
+    "mean_per_class_variant": 27.79055258467023,
+    "exact_path_acc": 12.751275127512752,
+    "consistency_rate": 29.82298229822982,
+    "ancestor_acc_family": 37.08370837083708,
+    "ancestor_acc_manufacturer": 48.03480348034804,
+    "error_breakdown": {
+      "wrong_variant_right_parent_count": 346,
+      "wrong_parent_count": 2562,
+      "hierarchy_violation_count": 2339,
+      "examples": {
+        "wrong_variant_right_parent": [
+          "0056782",
+          "0062679",
+          "0062769",
+          "0063284",
+          "0064890"
+        ],
+        "wrong_parent": [
+          "0037512",
+          "0043890",
+          "0056323",
+          "0061136",
+          "0061401"
+        ],
+        "hierarchy_violation": [
+          "0037512",
+          "0043890",
+          "0056323",
+          "0056782",
+          "0061136"
+        ]
+      }
+    }
+  },
+  {
+    "method": "tip_adapter",
+    "k_shot": 16,
+    "seed": 2,
+    "variant_run_id": "base__fgvc_aircraft__variant__tip_adapter__k16__s2",
+    "family_run_id": "t3__fgvc_aircraft__family__tip_adapter__k16__s2",
+    "manufacturer_run_id": "t3__fgvc_aircraft__manufacturer__tip_adapter__k16__s2",
+    "num_samples": 3333,
+    "level_acc_manufacturer": 40.534053405340536,
+    "level_acc_family": 35.55355535553556,
+    "level_acc_variant": 26.7026702670267,
+    "mean_per_class_manufacturer": 28.567402009832893,
+    "mean_per_class_family": 30.76871430535229,
+    "mean_per_class_variant": 26.693404634581103,
+    "exact_path_acc": 12.031203120312032,
+    "consistency_rate": 26.912691269126913,
+    "ancestor_acc_family": 35.52355235523552,
+    "ancestor_acc_manufacturer": 46.714671467146715,
+    "error_breakdown": {
+      "wrong_variant_right_parent_count": 341,
+      "wrong_parent_count": 2591,
+      "hierarchy_violation_count": 2436,
+      "examples": {
+        "wrong_variant_right_parent": [
+          "0063284",
+          "0071754",
+          "0074246",
+          "0075050",
+          "0078400"
+        ],
+        "wrong_parent": [
+          "0037512",
+          "0043890",
+          "0056323",
+          "0061136",
+          "0061401"
+        ],
+        "hierarchy_violation": [
+          "0037512",
+          "0043890",
+          "0056323",
+          "0061136",
+          "0061401"
+        ]
+      }
+    }
+  },
+  {
+    "method": "tip_adapter",
+    "k_shot": 16,
+    "seed": 3,
+    "variant_run_id": "base__fgvc_aircraft__variant__tip_adapter__k16__s3",
+    "family_run_id": "t3__fgvc_aircraft__family__tip_adapter__k16__s3",
+    "manufacturer_run_id": "t3__fgvc_aircraft__manufacturer__tip_adapter__k16__s3",
+    "num_samples": 3333,
+    "level_acc_manufacturer": 40.41404140414041,
+    "level_acc_family": 35.433543354335434,
+    "level_acc_variant": 26.58265826582658,
+    "mean_per_class_manufacturer": 31.110847388072443,
+    "mean_per_class_family": 30.623411048520808,
+    "mean_per_class_variant": 26.55436720142602,
+    "exact_path_acc": 11.91119111911191,
+    "consistency_rate": 31.863186318631865,
+    "ancestor_acc_family": 36.66366636663667,
+    "ancestor_acc_manufacturer": 48.45484548454845,
+    "error_breakdown": {
+      "wrong_variant_right_parent_count": 330,
+      "wrong_parent_count": 2606,
+      "hierarchy_violation_count": 2271,
+      "examples": {
+        "wrong_variant_right_parent": [
+          "0063284",
+          "0074246",
+          "0075050",
+          "0078400",
+          "0097111"
+        ],
+        "wrong_parent": [
+          "0037512",
+          "0043890",
+          "0056323",
+          "0061136",
+          "0061401"
+        ],
+        "hierarchy_violation": [
+          "0037512",
+          "0043890",
+          "0056323",
+          "0061136",
+          "0061401"
+        ]
+      }
+    }
+  },
+  {
+    "method": "zero_shot",
+    "k_shot": 0,
+    "seed": 0,
+    "variant_run_id": "base__fgvc_aircraft__variant__zero_shot__k0__s0",
+    "family_run_id": "t3__fgvc_aircraft__family__zero_shot__k0__s0",
+    "manufacturer_run_id": "t3__fgvc_aircraft__manufacturer__zero_shot__k0__s0",
+    "num_samples": 3333,
+    "level_acc_manufacturer": 20.7020702070207,
+    "level_acc_family": 29.552955295529554,
+    "level_acc_variant": 19.741974197419744,
+    "mean_per_class_manufacturer": 26.46378617847817,
+    "mean_per_class_family": 29.57898335090114,
+    "mean_per_class_variant": 19.719251336898395,
+    "exact_path_acc": 5.4605460546054605,
+    "consistency_rate": 19.171917191719174,
+    "ancestor_acc_family": 28.352835283528353,
+    "ancestor_acc_manufacturer": 41.344134413441346,
+    "error_breakdown": {
+      "wrong_variant_right_parent_count": 124,
+      "wrong_parent_count": 3027,
+      "hierarchy_violation_count": 2694,
+      "examples": {
+        "wrong_variant_right_parent": [
+          "0056782",
+          "0071754",
+          "0115062",
+          "0214193",
+          "0230833"
+        ],
+        "wrong_parent": [
+          "0037512",
+          "0043890",
+          "0056323",
+          "0061136",
+          "0061401"
+        ],
+        "hierarchy_violation": [
+          "0037512",
+          "0043890",
+          "0056323",
+          "0061401",
+          "0061581"
+        ]
+      }
+    }
+  }
+]
