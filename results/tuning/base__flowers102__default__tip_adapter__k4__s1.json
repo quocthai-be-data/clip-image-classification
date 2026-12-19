@@ -1,0 +1,163 @@
+{
+  "run_id": "base__flowers102__default__tip_adapter__k4__s1",
+  "method": "tip_adapter",
+  "reused_without_refit": false,
+  "cache_file": "D:\\HK1-Year3\\XLAV\\Project\\results\\tuning\\base__flowers102__default__tip_adapter__k4__s1_cache.npz",
+  "best_alpha": 4.0,
+  "best_beta": 8.0,
+  "best_val_top1_acc": 77.69607843137256,
+  "best_val_mean_per_class_acc": 77.69607843137256,
+  "alpha_zero_max_diff": 0.0,
+  "grid_results": [
+    {
+      "alpha": 0.0,
+      "beta": 1.0,
+      "val_top1_acc": 64.95098039215686,
+      "val_mean_per_class_acc": 64.95098039215686
+    },
+    {
+      "alpha": 0.5,
+      "beta": 1.0,
+      "val_top1_acc": 65.93137254901961,
+      "val_mean_per_class_acc": 65.93137254901961
+    },
+    {
+      "alpha": 1.0,
+      "beta": 1.0,
+      "val_top1_acc": 66.66666666666666,
+      "val_mean_per_class_acc": 66.66666666666667
+    },
+    {
+      "alpha": 2.0,
+      "beta": 1.0,
+      "val_top1_acc": 69.36274509803921,
+      "val_mean_per_class_acc": 69.36274509803921
+    },
+    {
+      "alpha": 4.0,
+      "beta": 1.0,
+      "val_top1_acc": 73.0392156862745,
+      "val_mean_per_class_acc": 73.03921568627452
+    },
+    {
+      "alpha": 0.0,
+      "beta": 2.0,
+      "val_top1_acc": 64.95098039215686,
+      "val_mean_per_class_acc": 64.95098039215686
+    },
+    {
+      "alpha": 0.5,
+      "beta": 2.0,
+      "val_top1_acc": 66.17647058823529,
+      "val_mean_per_class_acc": 66.17647058823529
+    },
+    {
+      "alpha": 1.0,
+      "beta": 2.0,
+      "val_top1_acc": 68.38235294117648,
+      "val_mean_per_class_acc": 68.38235294117646
+    },
+    {
+      "alpha": 2.0,
+      "beta": 2.0,
+      "val_top1_acc": 72.05882352941177,
+      "val_mean_per_class_acc": 72.05882352941177
+    },
+    {
+      "alpha": 4.0,
+      "beta": 2.0,
+      "val_top1_acc": 75.49019607843137,
+      "val_mean_per_class_acc": 75.49019607843137
+    },
+    {
+      "alpha": 0.0,
+      "beta": 4.0,
+      "val_top1_acc": 64.95098039215686,
+      "val_mean_per_class_acc": 64.95098039215686
+    },
+    {
+      "alpha": 0.5,
+      "beta": 4.0,
+      "val_top1_acc": 67.40196078431373,
+      "val_mean_per_class_acc": 67.40196078431373
+    },
+    {
+      "alpha": 1.0,
+      "beta": 4.0,
+      "val_top1_acc": 70.34313725490196,
+      "val_mean_per_class_acc": 70.34313725490196
+    },
+    {
+      "alpha": 2.0,
+      "beta": 4.0,
+      "val_top1_acc": 74.01960784313727,
+      "val_mean_per_class_acc": 74.01960784313725
+    },
+    {
+      "alpha": 4.0,
+      "beta": 4.0,
+      "val_top1_acc": 76.9607843137255,
+      "val_mean_per_class_acc": 76.96078431372548
+    },
+    {
+      "alpha": 0.0,
+      "beta": 8.0,
+      "val_top1_acc": 64.95098039215686,
+      "val_mean_per_class_acc": 64.95098039215686
+    },
+    {
+      "alpha": 0.5,
+      "beta": 8.0,
+      "val_top1_acc": 67.8921568627451,
+      "val_mean_per_class_acc": 67.8921568627451
+    },
+    {
+      "alpha": 1.0,
+      "beta": 8.0,
+      "val_top1_acc": 70.58823529411765,
+      "val_mean_per_class_acc": 70.58823529411765
+    },
+    {
+      "alpha": 2.0,
+      "beta": 8.0,
+      "val_top1_acc": 75.49019607843137,
+      "val_mean_per_class_acc": 75.49019607843137
+    },
+    {
+      "alpha": 4.0,
+      "beta": 8.0,
+      "val_top1_acc": 77.69607843137256,
+      "val_mean_per_class_acc": 77.69607843137256
+    },
+    {
+      "alpha": 0.0,
+      "beta": 16.0,
+      "val_top1_acc": 64.95098039215686,
+      "val_mean_per_class_acc": 64.95098039215686
+    },
+    {
+      "alpha": 0.5,
+      "beta": 16.0,
+      "val_top1_acc": 67.15686274509804,
+      "val_mean_per_class_acc": 67.15686274509804
+    },
+    {
+      "alpha": 1.0,
+      "beta": 16.0,
+      "val_top1_acc": 69.85294117647058,
+      "val_mean_per_class_acc": 69.8529411764706
+    },
+    {
+      "alpha": 2.0,
+      "beta": 16.0,
+      "val_top1_acc": 74.26470588235294,
+      "val_mean_per_class_acc": 74.26470588235294
+    },
+    {
+      "alpha": 4.0,
+      "beta": 16.0,
+      "val_top1_acc": 76.9607843137255,
+      "val_mean_per_class_acc": 76.96078431372548
+    }
+  ]
+}

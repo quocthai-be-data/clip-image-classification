@@ -1,0 +1,163 @@
+{
+  "run_id": "t3__fgvc_aircraft__manufacturer__tip_adapter__k1__s2",
+  "method": "tip_adapter",
+  "reused_without_refit": false,
+  "cache_file": "D:\\HK1-Year3\\XLAV\\Project\\results\\tuning\\t3__fgvc_aircraft__manufacturer__tip_adapter__k1__s2_cache.npz",
+  "best_alpha": 2.0,
+  "best_beta": 8.0,
+  "best_val_top1_acc": 34.5,
+  "best_val_mean_per_class_acc": 24.299492174492173,
+  "alpha_zero_max_diff": 0.0,
+  "grid_results": [
+    {
+      "alpha": 0.0,
+      "beta": 1.0,
+      "val_top1_acc": 17.25,
+      "val_mean_per_class_acc": 22.948093573093573
+    },
+    {
+      "alpha": 0.5,
+      "beta": 1.0,
+      "val_top1_acc": 25.75,
+      "val_mean_per_class_acc": 13.361180486180485
+    },
+    {
+      "alpha": 1.0,
+      "beta": 1.0,
+      "val_top1_acc": 22.0,
+      "val_mean_per_class_acc": 3.3333333333333335
+    },
+    {
+      "alpha": 2.0,
+      "beta": 1.0,
+      "val_top1_acc": 22.0,
+      "val_mean_per_class_acc": 3.3333333333333335
+    },
+    {
+      "alpha": 4.0,
+      "beta": 1.0,
+      "val_top1_acc": 22.0,
+      "val_mean_per_class_acc": 3.3333333333333335
+    },
+    {
+      "alpha": 0.0,
+      "beta": 2.0,
+      "val_top1_acc": 17.25,
+      "val_mean_per_class_acc": 22.948093573093573
+    },
+    {
+      "alpha": 0.5,
+      "beta": 2.0,
+      "val_top1_acc": 31.5,
+      "val_mean_per_class_acc": 20.79449716949717
+    },
+    {
+      "alpha": 1.0,
+      "beta": 2.0,
+      "val_top1_acc": 22.5,
+      "val_mean_per_class_acc": 5.0
+    },
+    {
+      "alpha": 2.0,
+      "beta": 2.0,
+      "val_top1_acc": 22.0,
+      "val_mean_per_class_acc": 3.3333333333333335
+    },
+    {
+      "alpha": 4.0,
+      "beta": 2.0,
+      "val_top1_acc": 22.0,
+      "val_mean_per_class_acc": 3.3333333333333335
+    },
+    {
+      "alpha": 0.0,
+      "beta": 4.0,
+      "val_top1_acc": 17.25,
+      "val_mean_per_class_acc": 22.948093573093573
+    },
+    {
+      "alpha": 0.5,
+      "beta": 4.0,
+      "val_top1_acc": 31.75,
+      "val_mean_per_class_acc": 23.67207792207792
+    },
+    {
+      "alpha": 1.0,
+      "beta": 4.0,
+      "val_top1_acc": 31.5,
+      "val_mean_per_class_acc": 19.859723609723613
+    },
+    {
+      "alpha": 2.0,
+      "beta": 4.0,
+      "val_top1_acc": 25.75,
+      "val_mean_per_class_acc": 9.333333333333334
+    },
+    {
+      "alpha": 4.0,
+      "beta": 4.0,
+      "val_top1_acc": 22.0,
+      "val_mean_per_class_acc": 3.3333333333333335
+    },
+    {
+      "alpha": 0.0,
+      "beta": 8.0,
+      "val_top1_acc": 17.25,
+      "val_mean_per_class_acc": 22.948093573093573
+    },
+    {
+      "alpha": 0.5,
+      "beta": 8.0,
+      "val_top1_acc": 26.0,
+      "val_mean_per_class_acc": 24.229229104229102
+    },
+    {
+      "alpha": 1.0,
+      "beta": 8.0,
+      "val_top1_acc": 32.5,
+      "val_mean_per_class_acc": 25.155386280386278
+    },
+    {
+      "alpha": 2.0,
+      "beta": 8.0,
+      "val_top1_acc": 34.5,
+      "val_mean_per_class_acc": 24.299492174492173
+    },
+    {
+      "alpha": 4.0,
+      "beta": 8.0,
+      "val_top1_acc": 31.25,
+      "val_mean_per_class_acc": 18.32184482184482
+    },
+    {
+      "alpha": 0.0,
+      "beta": 16.0,
+      "val_top1_acc": 17.25,
+      "val_mean_per_class_acc": 22.948093573093573
+    },
+    {
+      "alpha": 0.5,
+      "beta": 16.0,
+      "val_top1_acc": 19.25,
+      "val_mean_per_class_acc": 23.526473526473524
+    },
+    {
+      "alpha": 1.0,
+      "beta": 16.0,
+      "val_top1_acc": 21.0,
+      "val_mean_per_class_acc": 24.040750915750916
+    },
+    {
+      "alpha": 2.0,
+      "beta": 16.0,
+      "val_top1_acc": 23.75,
+      "val_mean_per_class_acc": 24.91167166167166
+    },
+    {
+      "alpha": 4.0,
+      "beta": 16.0,
+      "val_top1_acc": 30.0,
+      "val_mean_per_class_acc": 26.41745754245754
+    }
+  ]
+}

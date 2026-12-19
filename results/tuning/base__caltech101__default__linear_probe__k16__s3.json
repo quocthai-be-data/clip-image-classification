@@ -1,0 +1,54 @@
+{
+  "run_id": "base__caltech101__default__linear_probe__k16__s3",
+  "method": "linear_probe",
+  "reused_without_refit": false,
+  "best_C": 10.0,
+  "val_top1_acc": 94.0,
+  "val_mean_per_class_acc": 94.0,
+  "weights_file": "D:\\KHTN\\Year_3\\Period 1\\XLA\\Project-CLIP\\clip-image-classification\\results\\tuning\\base__caltech101__default__linear_probe__k16__s3.npz",
+  "log_csv_file": "D:\\KHTN\\Year_3\\Period 1\\XLA\\Project-CLIP\\clip-image-classification\\results\\tuning\\base__caltech101__default__linear_probe__k16__s3_log.csv",
+  "grid_results": [
+    {
+      "C": 0.001,
+      "val_top1": 86.5,
+      "val_mpca": 86.5,
+      "n_iter": 1,
+      "converged": true
+    },
+    {
+      "C": 0.01,
+      "val_top1": 85.75,
+      "val_mpca": 85.75,
+      "n_iter": 3,
+      "converged": true
+    },
+    {
+      "C": 0.1,
+      "val_top1": 86.5,
+      "val_mpca": 86.5,
+      "n_iter": 4,
+      "converged": true
+    },
+    {
+      "C": 1.0,
+      "val_top1": 90.25,
+      "val_mpca": 90.25,
+      "n_iter": 8,
+      "converged": true
+    },
+    {
+      "C": 10.0,
+      "val_top1": 94.0,
+      "val_mpca": 94.0,
+      "n_iter": 19,
+      "converged": true
+    },
+    {
+      "C": 100.0,
+      "val_top1": 93.5,
+      "val_mpca": 93.5,
+      "n_iter": 25,
+      "converged": true
+    }
+  ]
+}
