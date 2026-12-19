@@ -1,0 +1,9 @@
+dataset,label_level,split,num_samples,prompt_key,prompt_id,template,top1_acc,mpca,delta_vs_baseline_top1_pp,delta_vs_baseline_mpca_pp,text_max_l2_err
+cifar10,default,val,40,baseline_locked,p_coarse_default,a photo of a {class}.,92.500000,92.500000,0.000000,0.000000,1.19e-07
+cifar10,default,val,40,p1_a_photo,p1_a_photo,a photo of a {class}.,92.500000,92.500000,0.000000,0.000000,1.19e-07
+cifar10,default,val,40,p2_the_photo,p2_the_photo,a photo of the {class}.,87.500000,87.500000,-5.000000,-5.000000,5.96e-08
+cifar10,default,val,40,p3_domain,p3_domain,"a photo of a {class}, a type of object.",92.500000,92.500000,0.000000,0.000000,2.38e-07
+fgvc_aircraft,variant,val,400,baseline_locked,p_aircraft_variant,"a photo of a {class}, a type of aircraft.",17.000000,17.000000,0.000000,0.000000,1.79e-07
+fgvc_aircraft,variant,val,400,p1_a_photo,p1_a_photo,a photo of a {class}.,18.750000,18.750000,1.750000,1.750000,1.79e-07
+fgvc_aircraft,variant,val,400,p2_the_photo,p2_the_photo,a photo of the {class}.,17.750000,17.750000,0.750000,0.750000,1.19e-07
+fgvc_aircraft,variant,val,400,p3_domain,p3_domain,"a photo of a {class}, a type of aircraft.",17.000000,17.000000,0.000000,0.000000,1.79e-07
