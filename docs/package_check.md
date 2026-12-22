@@ -14,7 +14,7 @@
 | 1 | `python src/check_splits.py` | 5/5 bộ dữ liệu (`cifar10`, `caltech101`, `cifar10_1_v6`, `flowers102`, `fgvc_aircraft`) | **`PASS`** cả 5 bộ (`49 960/40/10 000`; `4 128/400/1 249/2 465`; `2 000`; `4 093/408/1 633/2 463`; `3 334/400/3 333/3 333`) |
 | 2 | `python src/check_manifest.py --verify-outputs --require-all-done` | Toàn bộ `181` bản ghi (`124` nền + `19` T2 + `38` T3) | **`PASS`** (`done=181, todo=0, failed=0, running=0, errors=0`) |
 | 3 | `python src/aggregate_results.py --strict-existing` | Đối soát lại 181 tệp `results/predictions/*.csv` với `splits/` | **`OK`** xuất đủ 6 tệp (`summary.csv`, `challenge_summary.csv`, `ood_gap.csv`, `t1_errors.csv`, `t2_errors.csv`, `hierarchy_metrics.csv`) không sai lệch |
-| 4 | `python -m unittest discover -s tests -p "test_*.py" -v` | Toàn bộ bộ kiểm thử tự động trong `tests/` (`24,16 s` trên bản sạch không có `features/`) | **`OK`** (`82/82` `unittest` pass, 1 test chạy lại trên đặc trưng thật tự bỏ qua khi thiếu `features/`; + `all linear probe/split/timing checks passed`) |
+| 4 | `python -m unittest discover -s tests -p "test_*.py" -v` | Toàn bộ bộ kiểm thử tự động trong `tests/` (`24,16 s` trên bản sạch không có `features/` tại PR `#11`) | **`OK`** (`82` tests discovered: `81 passed, 1 skipped, 0 failed`; `TestRerunOnRealFeatures` tự bỏ qua khi thiếu `features/`; + `all linear probe/split/timing checks passed`) |
 | 5 | `python src/lp_checks.py rerun` (chạy lại 4 cấu hình Linear Probe đại diện `K=16, seed=1` qua `src/run.py` vào thư mục tạm; `python src/lp_checks.py all` sinh lại cả `lp_c_sensitivity_val.csv`, `timing_summary_rq4.csv` và hai hình) | 4 tập (`cifar10`, `caltech101`, `flowers102`, `fgvc_aircraft:variant`) | **`100%` khớp** từng mẫu dự đoán (`pred_mismatch_count=0`, `delta_top1_pp=0.000000` trong `results/error_analysis/rerun_check_lp.csv`) |
 
 ---
@@ -66,3 +66,11 @@
 - Vì vậy `summary.csv`, `challenge_summary.csv`, `hierarchy_metrics.csv`, `t1_errors.csv` sinh từ lần chạy lại khác bản đã nộp; `ood_gap.csv` và `t2_errors.csv` trùng.
 - **Chưa kiểm:** `notebooks/demo.ipynb` (`requirements.txt` không có Jupyter).
 - **Đo lại thời gian (22/12):** `results/timing.csv` do ba thành viên chạy riêng nên thời gian không so được với nhau. Cả 181 lượt được đo lại trên cùng một máy (i7-14650HX) vào `results/timing_same_machine.csv`, Top-1 trùng 181/181; `timing_summary_rq4.csv` và `rq4_cost_comparison.png` từ nay lấy từ tệp này.
+- **Cập nhật mốc `main @ 5f5331a`:** Tổng bộ kiểm thử hiện tại là **`83` tests** (`83/83 PASS` khi có `features/`, `82 passed + 1 skipped` khi không có `features/`). Lệnh `python src/aggregate_results.py --strict-existing` không còn cần truyền cờ `--predictions-dir` (đã mặc định trỏ tới `<results-dir>/predictions`).
+
+---
+
+## 5. Trạng thái chốt P8
+- **`notebooks/demo.ipynb`:** Chưa kiểm trong môi trường sạch vì `requirements.txt` không kèm Jupyter *(đã kiểm chạy trực tiếp code cell trước đó ở P7 trên môi trường cục bộ)*.
+- **`README_final.md`:** Đã tạo tại thư mục gốc repository với cấu trúc 8 thư mục gói nộp, trình tự lệnh tái lập trọn gói và quy ước RQ4 (`results/timing_same_machine.csv`).
+- **Cấu trúc 8 thư mục gói nộp bài:** `configs/`, `src/`, `tests/`, `splits/`, `supports/`, `results/`, `notebooks/`, `docs/` *(không commit `data/` và `features/`)*.
