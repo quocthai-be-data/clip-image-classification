@@ -126,15 +126,15 @@ def plot_ood_gap(
     for i, (r1, r2) in enumerate(zip(b1, b2)):
         gap = float(id_accs[i]) - float(ood_accs[i])
         top = max(r1.get_height(), r2.get_height())
-        ax.text(x[i], top + 1.2, f"Gap: {gap:+.2f} pp", ha="center", va="bottom", fontsize=8.5, fontweight="bold")
+        ax.text(x[i], top + 1.2, f"Gap (pp)\n{gap:+.2f}", ha="center", va="bottom", fontsize=8.5, fontweight="bold")  # hai dòng để 7 nhóm không đè nhau
 
     ax.set_xticks(x)
     ax.set_xticklabels(labels)
     ax.set_ylabel("Top-1 Accuracy (%)")
-    ax.set_ylim(0, min(108.0, max(max(id_accs), max(ood_accs)) + 12.0))
-    ax.set_title("Thách thức T2: Độ bền vững chuyển phân phối (CIFAR-10 → CIFAR-10.1 v6)")
+    ax.set_ylim(0, max(max(id_accs), max(ood_accs)) + 14.0)  # chừa chỗ cho nhãn Gap hai dòng
+    ax.set_title("Thách thức T2: Độ bền vững chuyển phân phối\n(CIFAR-10 → CIFAR-10.1 v6)")
     ax.grid(axis="y", linestyle=":", alpha=0.55)
-    ax.legend(loc="best", frameon=True)
+    ax.legend(loc="upper center", bbox_to_anchor=(0.5, -0.09), ncol=2, frameon=False)  # ngoài vùng vẽ, không che nhãn
     fig.tight_layout()
     fig.savefig(out_path, dpi=300)
     plt.close(fig)

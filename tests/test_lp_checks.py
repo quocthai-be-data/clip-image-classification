@@ -42,7 +42,7 @@ class TestTimingSummary(unittest.TestCase):
         rows.append({"feature_task_id": "cifar10_1_v6__test", "run_id": "t2__cifar10_1_v6__default__zero_shot__k0__s0", "phase": "infer", "repeat": 1, "seconds": 0.001, "peak_mem_mb": "", "device": "cpu"})
         with tempfile.TemporaryDirectory() as td:
             root = Path(td)
-            _write(root / "results" / "timing.csv", fields, rows)
+            _write(root / "results" / lc.TIMING_FILE, fields, rows)
             out = lc.timing_summary(root, root / "out.csv")
             got = _read(out)
         self.assertEqual([(r["phase"], r["method"], r["dataset"]) for r in got],
@@ -60,7 +60,7 @@ class TestTimingSummary(unittest.TestCase):
         fields = ["feature_task_id", "run_id", "phase", "repeat", "seconds", "peak_mem_mb", "device"]
         row = {"feature_task_id": "x__y", "run_id": "base__cifar10__default__mystery__k1__s1", "phase": "prepare", "repeat": 1, "seconds": 1, "peak_mem_mb": "", "device": "cpu"}
         with tempfile.TemporaryDirectory() as td:
-            _write(Path(td) / "results" / "timing.csv", fields, [row])
+            _write(Path(td) / "results" / lc.TIMING_FILE, fields, [row])
             with self.assertRaises(ValueError):
                 lc.timing_summary(Path(td), Path(td) / "out.csv")
 

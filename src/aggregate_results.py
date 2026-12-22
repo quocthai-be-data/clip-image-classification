@@ -693,7 +693,7 @@ def run_aggregation(
 def main() -> None:
     parser = argparse.ArgumentParser(description="Kiểm chứng độc lập 181 lượt chạy và xuất bảng P7.")
     parser.add_argument("--results-dir", type=Path, default=Path("results"))
-    parser.add_argument("--predictions-dir", type=Path, default=Path("predictions"))
+    parser.add_argument("--predictions-dir", type=Path, default=None, help="Mặc định: <results-dir>/predictions, nơi run.py ghi")
     parser.add_argument("--out-dir", type=Path, default=None)
     parser.add_argument(
         "--hierarchy-json",
@@ -713,7 +713,7 @@ def main() -> None:
     try:
         outputs = run_aggregation(
             results_dir=args.results_dir,
-            predictions_dir=args.predictions_dir,
+            predictions_dir=args.predictions_dir or args.results_dir / "predictions",
             out_dir=args.out_dir,
             hierarchy_json=args.hierarchy_json,
             strict_existing=args.strict_existing,

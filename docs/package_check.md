@@ -31,3 +31,38 @@
 ## 3. Ghi chú về chạy sạch từ thư mục trống
 - Phiên kiểm thử trên được thực thi trong môi trường `.venv` đã cài đúng các phiên bản trong `requirements.txt` (khớp `environment.json`) trên nhánh `main` đầy đủ sau PR `#10` (`9569bd5`).
 - Nếu dựng lại từ máy mới hoặc thư mục trống: cài môi trường theo `README.md`, tải dữ liệu thô (`data/`) hoặc giải nén 2 tệp `features_coarse_ood_vitb32.zip` và `features_fine_vitb32.zip` từ Drive `Data/` vào `features/`, sau đó chạy lần lượt 4 lệnh kiểm định ở Mục 1 để xác nhận lại toàn bộ kết quả.
+
+---
+
+## 4. Chạy sạch từ thư mục trống (22/12/2026)
+
+- **Mốc mã nguồn:** clone mới của `main` (`e2b7d7e`) vào thư mục trống, môi trường `venv` mới, bộ đệm pip mới, trọng số CLIP tải mới.
+- **Máy:** Windows 11, GPU RTX 4060 Laptop, cài theo `requirements.txt` (`torch 2.11.0+cu128`). Chưa có `README_final.md`, nên làm theo `requirements.txt` và `README.md`.
+- **Dữ liệu:** ảnh gốc đọc từ thư mục có sẵn trên máy (git không lưu ảnh); đặc trưng của cả 5 tập được trích lại từ đầu, không chép từ `features/` cũ.
+
+| Bước | Lệnh | Thời gian | Kết quả |
+|---|---|---|---|
+| 1 | `git clone <repo>` | 35 s | Đạt |
+| 2 | `python -m venv venv` | 7 s | Đạt |
+| 3 | `pip install -r requirements.txt --extra-index-url https://download.pytorch.org/whl/cu128` | 1162 s | Đạt |
+| 4 | `python src/env_check.py` (tải và nạp ViT-B/32) | 139 s | Đạt |
+| 5 | `python src/check_splits.py` | 1 s | 5/5 `PASS` |
+| 6 | `python src/encode.py --dataset <tập> --device cuda --data-dir <ảnh gốc>` (CIFAR-10.1 thêm `--splits test`) | cifar10 41 s, caltech101 56 s, cifar10_1_v6 14 s, flowers102 79 s, fgvc_aircraft 149 s | Đạt |
+| 7 | `python -m unittest discover -s tests` | 36 s | 82/82 `OK` |
+| 8 | `python src/zero_shot.py --self-test` | 1 s | Đạt |
+| 9 | `python src/check_manifest.py --verify-outputs --require-all-done` | 2 s | `PASS`, done=181, errors=0 |
+| 10 | `python src/aggregate_results.py --strict-existing` (trên kết quả đã nộp) | 3 s | Cả 6 bảng sinh lại khớp bản đã nộp |
+| 11 | `python src/run.py --results-dir <tạm> --warmup 0 --repeats 1` (chạy lại 181 lượt) | 231 s | 181 chạy, 0 lỗi |
+| 12 | `python src/aggregate_results.py --strict-existing` (trên kết quả chạy lại) | 4 s | Đạt |
+| 13 | `python src/lp_checks.py all --out-dir <tạm> --fig-dir <tạm>` | 21 s | `lp_c_sensitivity_val.csv`, `timing_summary_rq4.csv` khớp (hai bảng này chỉ đọc lại `results/` đã nộp, nên chỉ cho thấy script cho kết quả ổn định, không chứng minh thí nghiệm tái lập); `rerun_check_lp.csv` khác (xem dưới) |
+
+**Trạng thái hội tụ (chạy lại):** 78 log, 468/468 lần fit hội tụ, tối đa 210 vòng lặp (bản đã nộp: tối đa 194).
+
+**Độ tái lập so với kết quả đã nộp (181 lượt, 730 745 dự đoán):**
+
+- 157 lượt trùng Top-1. 24 lượt lệch, tất cả là Linear Probe trên FGVC-Aircraft (21) và Flowers102 (3). Zero-shot, Tip-Adapter và toàn bộ CIFAR-10, Caltech-101, CIFAR-10.1 trùng Top-1.
+- 31 lượt có dự đoán khác (2 469 ảnh): Linear Probe FGVC-Aircraft 25, Linear Probe Flowers102 3, Tip-Adapter FGVC-Aircraft 3 (3 lượt này đổi dự đoán nhưng Top-1 không đổi). Lệch Top-1 lớn nhất: 2,79 điểm (`t3 family linear_probe K=4 s2`); trong 7 lượt lệch lớn tiếp theo, tối đa 0,33 điểm.
+- **Nguyên nhân:** đặc trưng Flowers102 và Aircraft dùng cho kết quả đã nộp được trích trên **CPU** với `python 3.13.17`, `torch 2.14.1+cpu` (theo `meta.json`), khác môi trường ghim. Trích lại trên GPU cho vector lệch rất nhỏ (tối đa khoảng 1e-5; riêng Flowers102 test tối đa 9,5e-3), đủ để Linear Probe đổi `C` được chọn khi điểm validation sát nhau (ví dụ 36,00 so với 36,25). Ba tập Coarse/OOD trích lại trùng từng số.
+- Vì vậy `summary.csv`, `challenge_summary.csv`, `hierarchy_metrics.csv`, `t1_errors.csv` sinh từ lần chạy lại khác bản đã nộp; `ood_gap.csv` và `t2_errors.csv` trùng.
+- **Chưa kiểm:** `notebooks/demo.ipynb` (`requirements.txt` không có Jupyter).
+- **Đo lại thời gian (22/12):** `results/timing.csv` do ba thành viên chạy riêng nên thời gian không so được với nhau. Cả 181 lượt được đo lại trên cùng một máy (i7-14650HX) vào `results/timing_same_machine.csv`, Top-1 trùng 181/181; `timing_summary_rq4.csv` và `rq4_cost_comparison.png` từ nay lấy từ tệp này.

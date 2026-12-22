@@ -4,7 +4,7 @@ Sinh lại từ mã nguồn (không gõ tay) ba bảng và hai hình đã nộp 
   rerun_check_lp.csv       chạy lại 4 cấu hình Linear Probe đại diện (K=16, seed 1) qua src/run.py vào thư mục tạm,
                            so từng ảnh dự đoán với kết quả chính thức (không ghi đè results/)
   lp_c_sensitivity_val.csv độ nhạy Validation Top-1 theo C_lp, hội tụ, số lần mỗi C được chọn (từ results/tuning/)
-  timing_summary_rq4.csv   tổng hợp results/timing.csv theo (pha, phương pháp, tập, thiết bị)
+  timing_summary_rq4.csv   tổng hợp results/timing_same_machine.csv theo (pha, phương pháp, tập, thiết bị)
   figures/lp_c_sensitivity.png, figures/rq4_cost_comparison.png
 
 Chạy từ thư mục gốc dự án:
@@ -40,6 +40,8 @@ DEFAULT_RERUN_IDS = (
     "base__fgvc_aircraft__variant__linear_probe__k16__s1",
 )
 SENSITIVITY_KS = (1, 4, 16)
+# timing.csv ghi lúc ba thành viên chạy riêng phần của mình, không so được với nhau; tệp này đo lại cả 181 lượt trên một máy
+TIMING_FILE = "timing_same_machine.csv"
 METHODS = ("zero_shot", "linear_probe", "tip_adapter")
 # số lớp từng tập x 4 ảnh/lớp = số ảnh Selected Val (protocol: 4 ảnh/lớp, seed 2026)
 VAL_CLASSES = {"cifar10": 10, "caltech101": 100, "flowers102": 102, "fgvc_aircraft": 100}
@@ -195,9 +197,9 @@ def _method_of(run_id: str) -> str | None:
 
 
 def timing_summary(root: Path, out_csv: Path, out_png: Path | None = None) -> Path:
-    """Gộp results/timing.csv theo (pha, phương pháp, tập, thiết bị); encode_shared dùng chung nên method = 'shared'."""
+    """Gộp results/timing_same_machine.csv theo (pha, phương pháp, tập, thiết bị); encode_shared dùng chung nên method = 'shared'."""
     groups: dict[tuple, list[float]] = defaultdict(list)
-    for r in _read(root / "results" / "timing.csv"):
+    for r in _read(root / "results" / TIMING_FILE):
         if r["phase"] == "encode_shared":
             key = (r["phase"], "shared", r["feature_task_id"].split("__")[0], r["device"])
         else:

@@ -585,6 +585,20 @@ class TestGroundTruthVerification(unittest.TestCase):
         with self.assertRaises(TypeError):
             verify_runs([], Path("predictions"))
 
+    def test_cli_default_predictions_dir_is_inside_results_dir(self) -> None:
+        """run.py ghi vào <results-dir>/predictions; CLI không có --predictions-dir phải đọc đúng chỗ đó."""
+        with tempfile.TemporaryDirectory() as td:
+            res_dir, pred_dir, _ = TestAggregateResults()._build_synthetic_workspace(Path(td))
+            shutil.move(str(pred_dir), str(res_dir / "predictions"))
+            old = sys.argv
+            sys.argv = ["aggregate_results.py", "--results-dir", str(res_dir), "--hierarchy-json", str(HIERARCHY_PATH),
+                        "--strict-existing", "--fixture-mode"]
+            try:
+                aggregate_results.main()
+            finally:
+                sys.argv = old
+            self.assertTrue((res_dir / "summary.csv").exists())
+
     def test_default_cli_mode_rejects_the_synthetic_fixture(self) -> None:
         with tempfile.TemporaryDirectory() as td:
             res_dir, pred_dir, _ = TestAggregateResults()._build_synthetic_workspace(Path(td))
