@@ -71,6 +71,14 @@
 ---
 
 ## 5. Trạng thái chốt P8
-- **`notebooks/demo.ipynb`:** Chưa kiểm trong môi trường sạch vì `requirements.txt` không kèm Jupyter *(đã kiểm chạy trực tiếp code cell trước đó ở P7 trên môi trường cục bộ)*.
+- **`notebooks/demo.ipynb`:** Tại mốc P8 ban đầu, chưa kiểm qua Jupyter trong môi trường sạch. Kết quả Windows của bản demo đã vá được cập nhật ở Mục 6.
 - **`README_final.md`:** Đã tạo tại thư mục gốc repository với cấu trúc 8 thư mục gói nộp, trình tự lệnh tái lập trọn gói và quy ước RQ4 (`results/timing_same_machine.csv`).
 - **Cấu trúc 8 thư mục gói nộp bài:** `configs/`, `src/`, `tests/`, `splits/`, `supports/`, `results/`, `notebooks/`, `docs/` *(không commit `data/` và `features/`)*.
+
+## 6. Kiểm thử demo Jupyter trên Windows (hồ sơ v4)
+
+- **Định danh bản demo:** snapshot Test `b3d04bafad47b73403fed762ecfdc60c63165013` + `demo_v3_from_b3d04ba.patch` hoặc `demo_v3_overlay_from_b3d04ba.zip`. Chọn một cách dựng trên checkout riêng của snapshot. SHA-256 của `notebooks/demo.ipynb`: `9cb0473f031bd1140ddaffdcaaca084184e3bf5b3d36255e637dae44a8af9dc4`.
+- **Windows, Python 3.13.17:** 54/54 ca chính và 7/7 ca bổ sung qua kernel Jupyter; 6/6 ca dự phòng chạy các ô theo thứ tự với CLIP ViT-B/32 trên ảnh mẫu; 108/108 unit test. Trong ma trận chính, 29/29 ca `official_test` có Top-5 khớp phương pháp và mã lượt chạy trong manifest. SHA-256 trước/sau khớp ở cả 948 tệp Test và đặc trưng được bảo vệ.
+- **Bằng chứng:** biên bản `demo_jupyter_handoff_20261224_v4.md` trong gói bàn giao `CLIP_Demo_Handoff_v4`. Đối chiếu ma trận và log chính trong `windows_v4_full_matrix.json`, `jupyter_v4_full.log`; các ca bổ sung trong `ab_supplemental_checks_v4.json`; dự phòng trong `real_fallback_matrix_v4.json`, `real_fallback_v4.log`; unit test trong `unittest_windows_v4.log`. Hash và kernel được ghi trong `demo_v3_file_checksums_v4.json`, `patch_and_kernel_check_v4.json`.
+
+Các ca bổ sung xác nhận đầu ra dự phòng ghi đúng phương pháp đã chạy và nguồn ảnh mẫu, đồng thời giá trị `MODE` sai bị chặn trước khi nạp dữ liệu Test. Mẫu số 29 là phần đối chiếu bên trong ma trận 54 ca.
